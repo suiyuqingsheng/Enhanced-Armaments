@@ -144,6 +144,7 @@
       <Containable items="scp_127kirprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
         <SpawnItem identifier="scp_127kirprojectile" spawnposition="ThisInventory" />
+        <ParticleEmitter particle="scp_spentcasingriflelarge" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.28" scalemax="0.28" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -171,7 +172,7 @@
     </Projectile>
   </Item>
   <!--GM6-->
-  <Item name="" identifier="scp_gm6" description="" tags="mediumitem,weapon,gun,gunsmith,specialgun,mountableweapon" Scale="0.39" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_gm6" description="" tags="mediumitem,weapon,gun,gunsmith,specialgun,mountableweapon,bulkyweapon" Scale="0.39" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0065" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" />
     <PreferredContainer secondary="weaponholder" />

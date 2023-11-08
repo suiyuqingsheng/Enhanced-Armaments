@@ -12,30 +12,30 @@
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
     <Deconstruct time="15">
-      <Item identifier="bodyarmor" />
+      <Item identifier="ballisticfiber" />
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="35">
+    <Fabricate suitablefabricators="fabricator" requiredtime="40">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredItem identifier="bodyarmor" />
-      <RequiredItem identifier="ballisticfiber" amount="2" />
+      <RequiredItem identifier="ballisticfiber" amount="4" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
     <InventoryIcon texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="11,8,97,114" depth="0.6" origin="0.5,0.5" />
     <Sprite name="Heavy Security Vest Item" texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="0,0,117,168" depth="0.6" />
     <Body radius="45" height="25" density="40" />
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
-      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.8" />
+      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="armourmedimpact" />
       <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="armourmedimpact" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.25" damagesound="LimbArmor" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="armourmedimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="LimbArmor" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.9" damagesound="LimbArmor" />
       <sprite name="Heavy Security Vest Wearable" texture="%ModDir%/Jobgear/heavyarmor.png" limb="Torso" hidelimb="false" inheritscale="true" scale="1" inheritorigin="false" origin="0.5,0.565" inheritsourcerect="false" sourcerect="11,7,97,115" />
       <sprite name="Heavy Security Vest Holster" texture="renegadeplatecarrier.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
-      <StatValue stattype="WalkingSpeed" value="-0.1" />
+      <StatValue stattype="WalkingSpeed" value="-0.05" />
     </Wearable>
-    <ItemContainer capacity="6" slotsperrow="8" keepopenwhenequipped="false" movableframe="true">
+    <ItemContainer capacity="4" slotsperrow="8" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem" excludeditems="toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
     </ItemContainer>
   </Item>
@@ -55,22 +55,23 @@
       <Item identifier="plastic" />
       <Item identifier="organicfiber" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="55" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="40">
+      <RequiredSkill identifier="weapons" level="65" />
       <RequiredItem identifier="scp_heavyvest" />
-      <RequiredItem identifier="plastic" amount="3" />
-      <RequiredItem identifier="organicfiber" amount="5" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="plastic" amount="4" />
+      <RequiredItem identifier="organicfiber" amount="4" />
     </Fabricate>
     <InventoryIcon name="hriginv" texture="%ModDir%/Jobgear/heavyarmorrig.png" sourcerect="175,37,97,112" origin="0.5,0.5" />
     <Sprite name="hrigground" texture="%ModDir%/Jobgear/heavyarmorrig.png" sourcerect="175,37,97,112" depth="0.6" origin="0.5,0.5" />
     <Body radius="45" height="40" density="40" />
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
-      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.85" />
-      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="armourmedimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.7" />
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.125" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.25" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourmedimpact" deflectprojectiles="true" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="armourmedimpact" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.9" damagesound="armourmedimpact" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.8" damagesound="armourmedimpact" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.8" damagesound="armourmedimpact" />
       <SkillModifier skillidentifier="weapons" skillvalue="-5" />
       <sprite name="Heavy Rig Wearable" texture="%ModDir%/Jobgear/heavyarmorrig.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Heavy Rig Holster" texture="renegadeplatecarrier.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
@@ -79,10 +80,10 @@
       <sprite name="Heavy Rig Left Lower Arm" texture="%ModDir%/Jobgear/heavyarmorrig.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Heavy Rig Left Kneepad" texture="%ModDir%/Jobgear/heavyarmorrig.png" limb="LeftLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Heavy Rig Right Kneepad" texture="%ModDir%/Jobgear/heavyarmorrig.png" limb="RightLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
-      <StatValue stattype="WalkingSpeed" value="-0.125" />
+      <StatValue stattype="WalkingSpeed" value="-0.075" />
       <StatValue stattype="SwimmingSpeed" value="-0.05" />
     </Wearable>
-    <ItemContainer capacity="9" slotsperrow="8" keepopenwhenequipped="false" movableframe="true">
+    <ItemContainer capacity="6" slotsperrow="8" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem" excludeditems="toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
     </ItemContainer>
   </Item>
@@ -107,7 +108,7 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="40">
       <RequiredSkill identifier="weapons" level="65" />
       <RequiredItem identifier="scp_heavyrig" />
-      <RequiredItem identifier="physicorium" amount="2" />
+      <RequiredItem identifier="physicorium" amount="4" />
       <RequiredItem identifier="scp_durasteel" amount="4" />
     </Fabricate>
     <InventoryIcon name="specialriginv" texture="%ModDir%/Jobgear/specialrig.png" sourcerect="166,33,106,113" origin="0.5,0.5" />
@@ -115,11 +116,11 @@
     <Body radius="45" height="30" density="40" />
     <Wearable slots="OuterClothes+Bag" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.05" damagesound="armourheavyimpact" deflectprojectiles="true" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bleeding" damagemultiplier="0.02" damagesound="armourheavyimpact" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bleeding" damagemultiplier="0.01" damagesound="armourheavyimpact" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.5" damagesound="armourheavyimpact" />
       <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.7" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="armourheavyimpact" deflectprojectiles="true" />
-      <SkillModifier skillidentifier="weapons" skillvalue="-15" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-10" />
       <sprite name="Special Rig Wearable" texture="%ModDir%/Jobgear/specialrig.png" sound="footstep_armor_heavy" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" hideotherwearables="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Right Protector" texture="%ModDir%/Jobgear/specialrig.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Left Protector" texture="%ModDir%/Jobgear/specialrig.png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
@@ -162,8 +163,8 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredItem identifier="ballisticfiber" amount="4" />
-      <RequiredItem identifier="titaniumaluminiumalloy" amount="3" />
-      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
+      <RequiredItem identifier="steel" amount="6" />
     </Fabricate>
     <InventoryIcon name="renegadespecialriginv" texture="%ModDir%/Jobgear/renegadespecialrig.png" sourcerect="160,43,98,112" origin="0.5,0.5" />
     <Sprite name="renegadespecialrigground" texture="%ModDir%/Jobgear/renegadespecialrig.png" sourcerect="160,43,98,112" depth="0.6" origin="0.53862745,0.49777433" />
@@ -206,8 +207,8 @@
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="15">
       <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="rubber" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" />
     </Fabricate>
     <Sprite name="Simple Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="168,0,72,55" depth="0.6" origin="0.5,0.5" />
     <Body radius="30" density="50" />
@@ -220,8 +221,8 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_combathelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
-    <PreferredContainer primary="armcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" notcampaign="true" />
+    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -233,11 +234,11 @@
     <Deconstruct time="20">
       <Item identifier="titanium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="20">
-      <RequiredSkill identifier="weapons" level="45" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+      <RequiredSkill identifier="weapons" level="55" />
       <RequiredItem identifier="ballistichelmet1" />
-      <RequiredItem identifier="ballisticfiber" amount="3" />
-      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="ballisticfiber" amount="4" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="3" />
     </Fabricate>
     <Sprite name="Combat Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="1,1,69,72" depth="0.6" origin="0.5,0.5" />
     <Body radius="30" density="50" />
@@ -254,8 +255,8 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_heavycombathelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
-    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.065" />
+    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.02" />
+    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.035" />
     <Price baseprice="950" displaynonempty="true" minleveldifficulty="30">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -268,8 +269,8 @@
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="scp_durasteel" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="60" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="45">
+      <RequiredSkill identifier="weapons" level="70" />
       <RequiredItem identifier="scp_combathelmet" />
       <RequiredItem identifier="ballisticfiber" amount="4" />
       <RequiredItem identifier="scp_durasteel" amount="2" />
@@ -283,7 +284,7 @@
       <damagemodifier afflictionidentifiers="radiationsickness" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.75" damagesound="armourheavyimpact" />
-      <SkillModifier skillidentifier="weapons" skillvalue="-5" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-3" />
       <sprite name="Heavy Combat Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.8" hidewearablesoftype="hair" sourcerect="82,0,83,77" origin="0.59,0.47" />
       <StatValue stattype="WalkingSpeed" value="-0.025" />
       <StatusEffect type="OnWearing" target="Character" setvalue="true" HideFace="true" disabledeltatime="true" ObstructVision="true"></StatusEffect>
@@ -324,9 +325,9 @@
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.175" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="radiationsickness" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="radiationsickness" armorsector="0.0,360.0" damagemultiplier="0.9" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <SkillModifier skillidentifier="weapons" skillvalue="-10" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-5" />
       <StatValue stattype="WalkingSpeed" value="-0.05" />
       <sprite name="renheavycombatwear" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.8" hidewearablesoftype="hair" sourcerect="423,76,83,77" origin="0.5422843,0.543" />
       <StatusEffect type="OnWearing" target="Character" setvalue="true" HideFace="true" disabledeltatime="true" ObstructVision="true"></StatusEffect>
@@ -369,9 +370,9 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_assaultpack" scale="0.6" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
-    <PreferredContainer primary="armcab" minamount="0" maxamount="2" spawnprobability="0.35" />
-    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.06" />
-    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.15" />
+    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.3" />
+    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.08" />
+    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <Price baseprice="250" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="3" />
@@ -388,23 +389,24 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
-      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredSkill identifier="weapons" level="25" />
       <RequiredItem identifier="plastic" />
       <RequiredItem identifier="rubber" />
       <RequiredItem identifier="organicfiber" amount="4" />
     </Fabricate>
     <ItemContainer capacity="8" depth="0.5">
-      <Containable items="smallitem,ammo,explosive" excludeditems="toolbelt,toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
+      <Containable items="smallitem,ammo,explosive" excludeditems="toolbelt,toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack,bulkyweapon" />
     </ItemContainer>
     <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Assault Backpack Wearable" texture="%ModDir%/Jobgear/smolpacc.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" hideotherwearables="false" canbehiddenbyotherwearables="false" sourcerect="5,7,94,89" origin="0.7110833,0.6007368" scale="0.6" />
+      <StatValue stattype="SwimmingSpeed" value="-0.05" />
     </Wearable>
   </Item>
   <Item name="" identifier="scp_heavypack" scale="0.6" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="750" displaynonempty="true" minleveldifficulty="15">
+    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.03" />
+    <Price baseprice="750" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -422,28 +424,28 @@
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
-      <RequiredSkill identifier="weapons" level="55" />
+      <RequiredSkill identifier="weapons" level="65" />
       <RequiredItem identifier="scp_fieldpack" />
       <RequiredItem identifier="ballisticfiber" amount="8" />
       <RequiredItem identifier="plastic" amount="4" />
-      <RequiredItem identifier="scp_durasteel" amount="2" />
+      <RequiredItem identifier="scp_durasteel" />
     </Fabricate>
-    <ItemContainer capacity="25" depth="0.5">
-      <Containable items="smallitem,mediumitem,ammo,explosive" excludeditems="mobilecontainer,rucksack,backpack,weaponcrate,vest" />
+    <ItemContainer capacity="24" depth="0.5">
+      <Containable items="smallitem,mediumitem,ammo,explosive" excludeditems="mobilecontainer,rucksack,backpack,weaponcrate,vest,bulkyweapon" />
     </ItemContainer>
     <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Heavy Backpack Wearable" texture="%ModDir%/Jobgear/largepack.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" hideotherwearables="false" canbehiddenbyotherwearables="false" sourcerect="17,8,117,146" origin="0.78,0.57" scale="0.6" />
       <SkillModifier skillidentifier="weapons" skillvalue="-15" />
-      <SkillModifier skillidentifier="mechanical" skillvalue="10" />
-      <SkillModifier skillidentifier="electrical" skillvalue="10" />
-      <StatValue stattype="WalkingSpeed" value="-0.1" />
-      <StatValue stattype="SwimmingSpeed" value="-0.1" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="-10" />
+      <SkillModifier skillidentifier="electrical" skillvalue="-10" />
+      <StatValue stattype="WalkingSpeed" value="-0.2" />
+      <StatValue stattype="SwimmingSpeed" value="-0.25" />
     </Wearable>
   </Item>
   <Item name="" identifier="scp_tacpack" scale="0.7" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
-    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -460,7 +462,7 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="scp_assaultpack" />
       <RequiredItem identifier="ballisticfiber" amount="2" />
       <RequiredItem identifier="organicfiber" amount="4" />
@@ -471,14 +473,13 @@
     <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Tactical Backpack Wearable" texture="%ModDir%/Jobgear/tacpacc.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" hideotherwearables="false" canbehiddenbyotherwearables="false" sourcerect="0,4,102,104" origin="0.7608965,0.49651888" scale="0.7" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bleeding" damagemultiplier="0.95" bleedingmultiplier="0.9" damagesound="LimbArmor" deflectprojectiles="true" />
       <StatValue stattype="WalkingSpeed" value="-0.05" />
-      <StatValue stattype="SwimmingSpeed" value="-0.025" />
+      <StatValue stattype="SwimmingSpeed" value="-0.1" />
     </Wearable>
   </Item>
   <Item name="" identifier="scp_fieldpack" scale="0.366" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -497,20 +498,20 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="40" />
+      <RequiredSkill identifier="weapons" level="55" />
       <RequiredItem identifier="scp_tacpack" />
       <RequiredItem identifier="ballisticfiber" amount="4" />
       <RequiredItem identifier="organicfiber" amount="6" />
     </Fabricate>
-    <ItemContainer capacity="20" depth="0.5">
+    <ItemContainer capacity="16" depth="0.5">
       <Containable items="smallitem,mediumitem,ammo,explosive" excludeditems="weaponcrate,toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
     </ItemContainer>
     <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Field Pack Wearable" texture="%ModDir%/Jobgear/fieldpack.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" hideotherwearables="false" canbehiddenbyotherwearables="false" sourcerect="0,0,151,224" origin="0.9174738,0.47647867" scale="0.35" />
       <SkillModifier skillidentifier="weapons" skillvalue="-5" />
-      <StatValue stattype="WalkingSpeed" value="-0.05" />
-      <StatValue stattype="SwimmingSpeed" value="-0.05" />
+      <StatValue stattype="WalkingSpeed" value="-0.1" />
+      <StatValue stattype="SwimmingSpeed" value="-0.15" />
     </Wearable>
   </Item>
   <Item name="" identifier="scp_renegadevest" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
@@ -544,7 +545,6 @@
     <Sprite name="Renegade Vest Item" texture="%ModDir%/Jobgear/renegadevest.png" sourcerect="0,6,76,103" depth="0.6" origin="0.5,0.5" />
     <Body radius="45" height="50" density="40" />
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
-      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.9" />
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.65" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -596,13 +596,13 @@
       <sprite name="Heavy Uniform Left Leg" texture="heavyuniform.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Heavy Uniform Left Shoe" texture="heavyuniform.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Heavy Uniform Right Shoe" texture="heavyuniform.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
-      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.9" />
+      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.8" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="explosiondamage,lacerations" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.55" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.55" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="stun" armorsector="0.0,360.0" damagemultiplier="0.9" damagesound="LimbArmor" deflectprojectiles="true" />
-      <SkillModifier skillidentifier="weapons" skillvalue="-4" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-3" />
       <StatValue stattype="WalkingSpeed" value="-0.05" />
       <StatValue stattype="SwimmingSpeed" value="-0.05" />
     </Wearable>
@@ -663,7 +663,7 @@
       <damagemodifier afflictionidentifiers="explosiondamage,lacerations" armorsector="0.0,360.0" damagemultiplier="0.45" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.65" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.65" damagesound="LimbArmor" deflectprojectiles="true" />
-      <SkillModifier skillidentifier="weapons" skillvalue="-8" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-5" />
       <StatValue stattype="WalkingSpeed" value="-0.075" />
       <StatValue stattype="SwimmingSpeed" value="-0.1" />
     </Wearable>
@@ -694,7 +694,7 @@
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="30" />
-      <Item identifier="steel" amount="3" />
+      <Item identifier="steel" amount="4" />
       <Item identifier="ballisticfiber" />
       <Item identifier="scp_renegadevest" />
     </Fabricate>
@@ -735,7 +735,7 @@
       <RequiredSkill identifier="electrical" level="45" />
       <Item identifier="lead" amount="5" />
       <Item identifier="orangejumpsuit1" />
-      <Item identifier="organicfiber" />
+      <Item identifier="scp_hardeneddivingmask" />
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="lead" />
@@ -765,6 +765,7 @@
       <sprite name="Heavy HAZMAT Left Shoe" texture="heavyhazmat.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
       <sprite name="Heavy HAZMAT Right Shoe" texture="heavyhazmat.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="scp_presolatexinfection" damagemultiplier="0" probabilitymultiplier="0" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="scp_hexgasdamage" damagemultiplier="0.1" probabilitymultiplier="0.3" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,burn" damagemultiplier="0.15" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acidburn" damagemultiplier="0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,bitewounds,gunshotwound" damagemultiplier="0.85" />
@@ -797,6 +798,75 @@
       <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true"></StatusEffect>
     </Wearable>
   </Item>
+  <Item name="" identifier="scp_liquidatorsuit" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wreckengcab" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <Price baseprice="900" sold="false"></Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="35">
+      <RequiredSkill identifier="mechanical" level="50" />
+      <RequiredSkill identifier="electrical" level="85" />
+      <Item identifier="scp_heavyhazmatuniform" />
+      <Item identifier="lead" amount="8" />
+      <Item identifier="dementonite" amount="8" />
+    </Fabricate>
+    <Deconstruct time="20">
+      <Item identifier="lead" amount="2" />
+      <Item identifier="dementonite" amount="2" />
+    </Deconstruct>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
+      <Containable items="oxygensource,weldingtoolfuel" />
+    </ItemContainer>
+    <InventoryIcon name="highperfhazmatinv" texture="%ModDir%/Jobgear/highperfhazmat.png" sourcerect="677,0,78,67" origin="0.5,0.5" />
+    <Sprite name="highperfhazmatground" texture="%ModDir%/Jobgear/highperfhazmat.png" sourcerect="640,69,115,62" depth="0.6" origin="0.5,0.5" />
+    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes+Head" msg="ItemMsgPickUpSelect">
+      <sprite name="highperfhazmat helm Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.82" hidewearablesoftype="hair,beard" sourcerect="689,271,88,86" origin="0.59,0.51" />
+      <sprite name="highperfhazmat Torso" texture="highperfhazmat.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Hand" texture="highperfhazmat.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Hand" texture="highperfhazmat.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Lower Arm" texture="highperfhazmat.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Lower Arm" texture="highperfhazmat.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Upper Arm" texture="highperfhazmat.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Upper Arm" texture="highperfhazmat.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Waist" texture="highperfhazmat.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Thigh" texture="highperfhazmat.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Thigh" texture="highperfhazmat.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Leg" texture="highperfhazmat.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Leg" texture="highperfhazmat.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Left Shoe" texture="highperfhazmat.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <sprite name="highperfhazmat Right Shoe" texture="highperfhazmat.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="scp_presolatexinfection,acidburn,scp_hexgasdamage" damagemultiplier="0" probabilitymultiplier="0" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,burn" damagemultiplier="0.05" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,bitewounds,gunshotwound" damagemultiplier="0.8" />
+      <SkillModifier skillidentifier="electrical" skillvalue="15" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-5" />
+      <StatValue stattype="WalkingSpeed" value="-0.1" />
+      <StatValue stattype="SwimmingSpeed" value="-0.15" />
+      <StatusEffect tags="cbrnsuit" type="OnWearing" target="Character" duration="1" stackable="false" setvalue="true" />
+      <StatusEffect type="OnWearing" target="Character" HideFace="true" disabledeltatime="true" />
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1000.0" Condition="-0.25" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygentank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="-100.0" Oxygen="-5.0" Condition="-5.0">
+        <Conditional IsDead="false" />
+        <RequiredItem items="weldingfueltank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="-100.0" Oxygen="-7.0" Condition="-5.0">
+        <RequiredItem items="incendiumfueltank" type="Contained" />
+        <Affliction identifier="burn" amount="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" OxygenAvailable="1500.0" Condition="-0.1" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" SpeedMultiplier="1.2" setvalue="true" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="oxygenitetank" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" HideFace="true" PressureProtection="4500.0"></StatusEffect>
+    </Wearable>
+  </Item>
   <Item name="" identifier="scp_heavymechanicsuit" category="Equipment" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer primary="outpostcrewcabinet" minamount="1" maxamount="1" spawnprobability="0.125" />
@@ -815,11 +885,11 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
-      <RequiredSkill identifier="mechanical" level="45" />
+      <RequiredSkill identifier="mechanical" level="55" />
       <Item identifier="ballisticfiber" />
-      <Item identifier="rubber" />
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="rubber" amount="3" />
       <Item identifier="bluejumpsuit1" />
-      <Item identifier="organicfiber" />
     </Fabricate>
     <InventoryIcon name="engineeringsuitinv" texture="%ModDir%/Jobgear/engineersuit.png" sourcerect="635,0,90,77" origin="0.5,0.5" />
     <Sprite name="engineeringsuitground" texture="%ModDir%/Jobgear/engineersuit.png" sourcerect="609,91,115,51" depth="0.6" origin="0.5,0.5" />
@@ -859,11 +929,11 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
-      <RequiredSkill identifier="mechanical" level="45" />
+      <RequiredSkill identifier="mechanical" level="55" />
       <Item identifier="ballisticfiber" />
-      <Item identifier="rubber" />
-      <Item identifier="bluejumpsuit2" />
-      <Item identifier="organicfiber" />
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="rubber" amount="3" />
+      <Item identifier="bluejumpsuit1" />
     </Fabricate>
     <InventoryIcon name="engineeringsuitinv" texture="%ModDir%/Jobgear/engineersuit.png" sourcerect="635,0,90,77" origin="0.5,0.5" />
     <Sprite name="engineeringsuitground" texture="%ModDir%/Jobgear/engineersuit.png" sourcerect="609,91,115,51" depth="0.6" origin="0.5,0.5" />
@@ -918,11 +988,11 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
-      <RequiredSkill identifier="weapons" level="25" />
-      <RequiredSkill identifier="medical" level="45" />
+      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredSkill identifier="medical" level="60" />
       <Item identifier="doctorsuniform1" />
       <Item identifier="ballisticfiber" amount="3" />
-      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="organicfiber" amount="6" />
     </Fabricate>
     <InventoryIcon name="combatmedicinv" texture="%ModDir%/Jobgear/combatmedic.png" sourcerect="690,2,96,86" origin="0.5,0.5" />
     <Sprite name="combatmedicground" texture="%ModDir%/Jobgear/combatmedic.png" sourcerect="668,92,117,73" depth="0.6" origin="0.5,0.5" />
@@ -1035,7 +1105,7 @@
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="25">
       <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem identifier="ballisticfiber" />
+      <RequiredItem identifier="ballisticfiber" amount="2" />
       <RequiredItem identifier="scp_simplehelmet" />
     </Fabricate>
     <Sprite name="Renegade Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="436,257,75,79" depth="0.6" origin="0.5,0.5" />
@@ -1043,7 +1113,7 @@
     <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.25" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="armourmedimpact" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0" damagesound="" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.95" damagesound="armourmedimpact" />
       <StatValue stattype="WalkingSpeed" value="-0.025" />
       <sprite name="Renegade Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.75" hidewearablesoftype="hair" sourcerect="436,257,75,79" origin="0.6190023,0.61465394" />
@@ -1329,14 +1399,12 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="ballisticfiber" />
-      <RequiredItem identifier="carbon" />
-      <RequiredItem identifier="carbon" />
+      <RequiredItem identifier="carbon" amount="2" />
     </Fabricate>
     <InventoryIcon name="softinv" texture="%ModDir%/Jobgear/softvest.png" sourcerect="187,23,76,83" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/jobgear/softvest.png" sourcerect="12,9,124,154" depth="0.6" origin="0.42228565,0.5229562" />
     <Body width="85" height="90" density="40" />
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
-      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.8" />
       <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.8" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -1361,13 +1429,11 @@
     </Price>
     <Deconstruct time="20">
       <Item identifier="rubber" />
-      <Item identifier="rubber" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="15">
       <RequiredSkill identifier="weapons" level="20" />
       <RequiredItem identifier="ballisticfiber" />
-      <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="rubber" />
+      <RequiredItem identifier="rubber" amount="2" />
     </Fabricate>
     <InventoryIcon name="riotinv" texture="%ModDir%/Jobgear/riotvest.png" sourcerect="131,7,62,78" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/jobgear/riotvest.png" sourcerect="2,5,102,137" depth="0.6" origin="0.5,0.35" />
@@ -1380,7 +1446,7 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_bulldozerhelm" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.47">
-    <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="armcab" />
     <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" />
     <Price baseprice="1250" sold="false" displaynonempty="true"></Price>
     <Deconstruct time="20">
@@ -1406,18 +1472,7 @@
   <Item name="" identifier="scp_yuihelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="armcab" />
     <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <Price baseprice="1000" displaynonempty="true" minleveldifficulty="15">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="0.5"></Price>
-      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="95" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="95" />
-      </Price>
-    </Price>
+    <Price baseprice="1000" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="titaniumaluminiumalloy" amount="4" />
@@ -1429,7 +1484,6 @@
     <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="armourmedimpact" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="radiationsickness" armorsector="0.0,360.0" damagemultiplier="0.4" damagesound="armourmedimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.9" damagesound="armourmedimpact" />
       <SkillModifier skillidentifier="weapons" skillvalue="10" />
@@ -1444,18 +1498,7 @@
   </Item>
   <Item name="" identifier="scp_yuirig" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="abandonedsecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <Price baseprice="1500" displaynonempty="true" minleveldifficulty="15">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
-      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="95" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="95" />
-      </Price>
-    </Price>
+    <Price baseprice="1500" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="40">
       <Item identifier="titaniumaluminiumalloy" amount="3" />
       <Item identifier="plastic" />
@@ -1494,6 +1537,7 @@
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="physicorium" amount="3" />
+      <Item identifier="antibleeding2" amount="2" />
     </Deconstruct>
     <ItemContainer capacity="4" depth="0.5">
       <Containable items="smallitem,ammo" excludeditems="clothing,toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
@@ -1517,9 +1561,9 @@
       <sprite name="Spec Ops Uniform Left Shoe" texture="specopsuniform.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Spec Ops Uniform Right Shoe" texture="specopsuniform.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.75" />
-      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.7" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.75" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.65" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.6" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.5" />
       <damagemodifier afflictionidentifiers="stun" armorsector="0.0,360.0" damagemultiplier="0.9" />
       <StatValue stattype="SwimmingSpeed" value="0.125" />
@@ -1531,21 +1575,11 @@
   </Item>
   <Item name="" identifier="scp_livuniform" description="" category="Equipment" subcategory="Renegade" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="wreckarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" />
-    <Price baseprice="800" displaynonempty="true" minleveldifficulty="25">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
-      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-    </Price>
+    <Price baseprice="800" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="10">
-      <Item identifier="ballisticfiber" amount="2" />
+      <Item identifier="ballisticfiber" amount="4" />
       <Item identifier="physicorium" amount="3" />
+      <Item identifier="antibleeding2" amount="4" />
     </Deconstruct>
     <InventoryIcon name="specopsuniforminv" texture="%ModDir%/Jobgear/vanguarduniform.png" sourcerect="595,2,76,61" origin="0.5,0.5" />
     <Sprite name="specopsuniformground" texture="%ModDir%/Jobgear/vanguarduniform.png" sourcerect="571,75,132,74" depth="0.6" origin="0.5,0.5" />
@@ -1566,9 +1600,9 @@
       <sprite name="Spec Ops Uniform Left Shoe" texture="vanguarduniform.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Spec Ops Uniform Right Shoe" texture="vanguarduniform.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.75" />
-      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.6" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.65" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bitewounds,bleeding" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds,bleeding" armorsector="0.0,360.0" damagemultiplier="0.6" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="stun" armorsector="0.0,360.0" damagemultiplier="0.8" />
       <StatValue stattype="SwimmingSpeed" value="-0.05" />
       <StatusEffect type="OnWearing" target="Character">
@@ -1580,18 +1614,7 @@
   <!--https://sketchfab.com/3d-models/liv-specops-wolf-6a3312f50fab4e5a8fa6fd9c15e11ce4-->
   <Item name="" identifier="scp_livrig" category="Equipment" subcategory="Renegade" tags="mediumitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <Price baseprice="1800" displaynonempty="true" minleveldifficulty="25">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
-      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-    </Price>
+    <Price baseprice="1800" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="20">
       <Item identifier="titaniumaluminiumalloy" />
       <Item identifier="physicorium" />
@@ -1603,7 +1626,8 @@
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.85" />
       <damagemodifier afflictionidentifiers="blunttrauma,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bitewounds,lacerations" armorsector="0.0,360.0" damagemultiplier="0.05" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.05" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="armourheavyimpact" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.9" damagesound="armourheavyimpact" />
@@ -1618,18 +1642,7 @@
   </Item>
   <Item name="" identifier="scp_livhelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="armcab" />
-    <Price baseprice="1500" displaynonempty="true">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
-      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="100" />
-      </Price>
-    </Price>
+    <Price baseprice="1500" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="titaniumaluminiumalloy" amount="4" />
@@ -1639,7 +1652,8 @@
     <InventoryIcon name="vanguardinv" texture="%ModDir%/Jobgear/helmets.png" sourcerect="536,391,56,56" origin="0.5,0.5" />
     <Body radius="30" density="50" />
     <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
-      <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.25" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="radiationsickness" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
@@ -1715,9 +1729,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_lightuniform" />
-      <RequiredItem identifier="silicon" amount="2" />
-      <RequiredItem identifier="rubber" amount="2" />
-      <RequiredItem identifier="lead" />
+      <RequiredItem identifier="scp_hardeneddivingmask" />
+      <RequiredItem identifier="rubber" amount="4" />
+      <RequiredItem identifier="lead" amount="2" />
     </Fabricate>
     <ItemContainer capacity="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,93,120,29" origin="0.5,0.45" />
@@ -1790,10 +1804,10 @@
       <Price storeidentifier="merchantmilitary" minavailable="2" />
       <Price storeidentifier="merchantmine" multiplier="1.25" minavailable="15" />
     </Price>
-    <PreferredContainer primary="divingcab" minamount="0" maxamount="2" allowtransfershere="false" spawnprobability="0.25" />
-    <PreferredContainer primary="supplycab" minamount="0" maxamount="1" spawnprobability="0.25" transferonlyonepercontainer="true" />
+    <PreferredContainer primary="divingcab" minamount="0" maxamount="2" allowtransfershere="false" spawnprobability="0.1" />
+    <PreferredContainer primary="supplycab" minamount="0" maxamount="1" spawnprobability="0.1" transferonlyonepercontainer="true" />
     <PreferredContainer secondary="wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="outpostsupplycab" amount="1" spawnprobability="0.25" />
+    <PreferredContainer secondary="outpostsupplycab" amount="1" spawnprobability="0.2" />
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="rubber" amount="2" />
@@ -1837,5 +1851,37 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
       <Containable items="oxygensource,weldingtoolfuel" />
     </ItemContainer>
+  </Item>
+  <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
+    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.008" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.01" />
+    <Price baseprice="4500" sold="false"></Price>
+    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
+    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
+    <Body radius="30" density="50" />
+    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
+      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="740,31,118,106" origin="0.43316093,0.55733234" />
+      <StatusEffect type="OnWearing" target="Character" ObstructVision="true" interval="0.25">
+        <Affliction identifier="scp_presolatexinfection" amount="30" />
+        <Affliction identifier="scp_ae035curse" amount="0.5" />
+      </StatusEffect>
+      <StatusEffect type="always" target="this">
+        <sound file="%ModDir%/Sounds/whispers.ogg" volume="0.25" loop="true" range="600" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="500" interval="1">
+        <Affliction identifier="psychosis" amount="2.5" />
+        <Affliction identifier="watchersgaze" amount="60" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="500" interval="2">
+        <Affliction identifier="scp_ae035damage" amount="7" probability="0.08" />
+        <Affliction identifier="scp_ae035damage" amount="21" probability="0.03" />
+        <Affliction identifier="scp_ae035curse" amount="5" probability="0.001" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" comparison="and" interval="15">
+        <Conditional IsLocalPlayer="True" />
+        <Conditional IsDead="False" />
+        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
+      </StatusEffect>
+    </Wearable>
   </Item>
 </Items>

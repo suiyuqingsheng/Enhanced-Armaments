@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" description="" maxstacksize="2" identifier="scp_replicatinglatex" category="equipment" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+  <Item name="" description="" maxstacksize="2" identifier="scp_replicatinglatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
     <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.15" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <Price baseprice="300" displaynonempty="true" minleveldifficulty="15">
@@ -11,11 +11,10 @@
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
-      <RequiredSkill identifier="medical" level="30" />
+    <Fabricate suitablefabricators="chemstation" requiredtime="25">
+      <RequiredSkill identifier="medical" level="45" />
       <RequiredItem identifier="elastin" />
-      <RequiredItem identifier="carbon" />
-      <RequiredItem identifier="carbon" />
+      <RequiredItem identifier="carbon" amount="3" />
       <RequiredItem identifier="morbusine" />
     </Fabricate>
     <Deconstruct time="10">
@@ -38,12 +37,18 @@
         <Affliction identifier="nausea" amount="3" />
         <Affliction identifier="scp_presolatexinfection" amount="1" />
       </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="7.5">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="organdamage" amount="5" probability="0.01" />
+        <Affliction identifier="scp_ae035damage" amount="5" probability="0.03" />
+        <Affliction identifier="nausea" amount="50" probability="0.1" />
+      </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
     </MeleeWeapon>
   </Item>
-  <Item name="" description="" maxstacksize="2" identifier="scp_firelatex" category="equipment" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+  <Item name="" description="" maxstacksize="2" identifier="scp_firelatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
     <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <Price baseprice="400" displaynonempty="true" minleveldifficulty="15">
@@ -54,11 +59,11 @@
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
-      <RequiredSkill identifier="medical" level="35" />
-      <RequiredItem identifier="incendium" mincondition="0.25" />
+    <Fabricate suitablefabricators="chemstation" requiredtime="30">
+      <RequiredSkill identifier="medical" level="55" />
+      <RequiredItem identifier="scp_replicatinglatex" mincondition="0.5" />
       <RequiredItem identifier="carbon" amount="2" />
-      <RequiredItem identifier="sulphuricacid" />
+      <RequiredItem identifier="sulphuricacid" amount="2" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="incendium" mincondition="0.1" outcondition="0.5" />
@@ -67,25 +72,31 @@
     <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="268,100,51,66" depth="0.6" origin="0.5,0.5" />
     <Body width="25" height="40" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="2.0" msg="ItemMsgPickUpSelect">
-      <RequiredSkill identifier="medical" level="55" />
+      <RequiredSkill identifier="medical" level="65" />
       <StatusEffect type="OnUse" target="This" Condition="-50" disabledeltatime="true" />
       <StatusEffect type="OnFailure" target="This" Condition="-100" disabledeltatime="true" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="30.0">
+      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="10.0">
         <Sound file="%ModDir%/Medical/Sounds/latex.ogg" type="OnUse" range="300" />
-        <Affliction identifier="burn" amount="3" />
-        <Affliction identifier="organdamage" amount="1" />
+        <Affliction identifier="burn" amount="4" />
+        <Affliction identifier="acidburn" amount="2" />
+        <Affliction identifier="organdamage" amount="3" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget">
         <Affliction identifier="scp_devilpoisoning" amount="1" probability="0.25" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="15.0">
+      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="5.0">
         <Sound file="%ModDir%/Medical/Sounds/latexfail.ogg" type="OnUse" range="1500" />
-        <Affliction identifier="nausea" amount="1.2" />
-        <Affliction identifier="burn" amount="1.75" />
-        <Affliction identifier="organdamage" amount="0.5" />
+        <Affliction identifier="burn" amount="2" />
+        <Affliction identifier="organdamage" amount="1" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="7.5">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="burn" amount="6" probability="0.01" />
+        <Affliction identifier="burn" amount="12" probability="0.01" />
+        <Affliction identifier="acidburn" amount="12" probability="0.01" />
       </StatusEffect>
     </MeleeWeapon>
   </Item>
@@ -158,7 +169,7 @@
   </Item>
   <Item name="" identifier="scp_riflekit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" minleveldifficulty="15" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.06" minleveldifficulty="15" />
     <Price baseprice="650" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
@@ -272,7 +283,7 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredSkill identifier="mechanical" level="55" />
-      <RequiredItem identifier="scp_durasteel" amount="2" />
+      <RequiredItem identifier="scp_durasteel" />
       <RequiredItem identifier="dementonite" amount="2" />
       <RequiredItem identifier="plastic" amount="4" />
     </Fabricate>
@@ -299,9 +310,9 @@
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="2" maxavailable="4" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2" />
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="2" maxavailable="4" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
     <Fabricate suitablefabricators="fabricator" requiredtime="20" amount="2">
       <RequiredSkill identifier="weapons" level="15" />
@@ -597,7 +608,7 @@
   </Item>
   <Item name="" identifier="scp_wreckexplosivescase" category="Material" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="12" chooserandom="true" amount="3">
@@ -628,7 +639,7 @@
   </Item>
   <Item name="" identifier="scp_durasteel" description="" category="Material" maxstacksize="8" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.03" minleveldifficulty="20" />
+    <PreferredContainer secondary="wreckengcab,wreckstoragecab" minamount="0" maxamount="3" spawnprobability="0.04" />
     <Price baseprice="300" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" />
@@ -656,8 +667,9 @@
   </Item>
   <Item name="" identifier="scp_prototypeusb" maxstacksize="4" description="" category="materials" tags="smallitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.2">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
-    <Price baseprice="1200" displaynonempty="true"></Price>
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.065" />
+    <PreferredContainer primary="abandonedsecarmcab,abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.08" />
+    <Price baseprice="1200" displaynonempty="true" sold="false"></Price>
     <Deconstruct time="25">
       <Item identifier="plastic" />
       <Item identifier="titanium" />
@@ -666,6 +678,132 @@
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="861,42,89,89" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="false" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect"></Holdable>
+    <AiTarget sightrange="1250" static="true" />
+  </Item>
+  <Item name="" identifier="scp_erlangshenium" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.075" />
+    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.05" />
+    <Price baseprice="500" soldeverywhere="false"></Price>
+    <Deconstruct time="15" chooserandom="true" amount="2">
+      <Item identifier="lead" copycondition="true" commonness="0.75" />
+      <Item identifier="copper" copycondition="true" commonness="0.6" />
+      <Item identifier="silicon" copycondition="true" commonness="0.6" />
+      <Item identifier="brockite" copycondition="true" commonness="0.15" />
+      <Item identifier="thorianite" copycondition="true" commonness="0.1" />
+      <Item identifier="uraniumore" copycondition="true" commonness="0.15" />
+      <Item identifier="galena" copycondition="true" commonness="0.3" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="661,296,91,77" depth="0.55" origin="0.5,0.5" />
+    <Body width="45" height="35" density="25" />
+    <LightComponent allowingameediting="false" lightcolor="60,200,150,150" canbeselected="false" range="200.0" ison="true" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="Always" target="This">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Sound file="%ModDir%/Sounds/schrabradiation.ogg" type="always" range="400" volume="1" loop="true" />
+        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="35" distancemax="75" velocitymin="100" velocitymax="1200" particlespersecond="50" scalemin="0.5" scalemax="0.75" />
+        <ParticleEmitter particle="faradayfx" anglemax="360" distancemax="10" particlespersecond="10" colourmultiplier="255,255,255,150" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="1">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="radiationsickness" amount="6" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  <Item name="" identifier="scp_durasteelmunitionscase" description="" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="wreckengcab,wreckstoragecab,wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
+    <Price baseprice="600" minleveldifficulty="30">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
+      <Price storeidentifier="merchantcity" multiplier="1.15" minavailable="2">
+        <Reputation faction="coalition" min="80" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="3">
+        <Reputation faction="coalition" min="80" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="0.9" sold="false" />
+    </Price>
+    <Deconstruct time="7.5">
+      <Item identifier="titanium" copycondition="true" />
+      <Item identifier="steel" copycondition="true" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="545,147,124,77" depth="0.55" origin="0.5,0.5" />
+    <Body width="50" height="25" density="30" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <AiTarget sightrange="1000" static="true" />
+  </Item>
+  <Item name="" identifier="scp_noxcium" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.04" />
+    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.04" />
+    <Price baseprice="500" sold="false"></Price>
+    <Deconstruct time="15" chooserandom="true" amount="2">
+      <Item identifier="lead" copycondition="true" commonness="0.75" />
+      <Item identifier="copper" copycondition="true" commonness="0.6" />
+      <Item identifier="silicon" copycondition="true" commonness="0.6" />
+      <Item identifier="brockite" copycondition="true" commonness="0.15" />
+      <Item identifier="thorianite" copycondition="true" commonness="0.1" />
+      <Item identifier="uraniumore" copycondition="true" commonness="0.15" />
+      <Item identifier="galena" copycondition="true" commonness="0.3" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="672,377,78,142" depth="0.55" origin="0.5,0.5" />
+    <Body width="45" height="35" density="25" />
+    <LightComponent allowingameediting="false" lightcolor="60,200,150,150" canbeselected="false" range="200.0" ison="true" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="Always" target="This">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Sound file="%ModDir%/Sounds/schrabradiation.ogg" type="always" range="400" volume="1" loop="true" />
+        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="50" distancemax="150" velocitymin="600" velocitymax="1500" particlespersecond="100" scalemin="0.3" scalemax="0.5" colourmultiplier="50,255,50,220" />
+        <ParticleEmitter particle="faradayfx" anglemax="360" distancemax="10" particlespersecond="10" colourmultiplier="50,255,50,150" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="300" interval="1">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="radiationsickness" amount="24" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="4">
+        <Conditional hastag="radiationshielding" targetcontainer="true" />
+        <Affliction identifier="radiationsickness" amount="4" />
+        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="50" distancemax="150" velocitymin="600" velocitymax="1500" particlespersecond="100" scalemin="0.3" scalemax="0.5" colourmultiplier="50,255,50,220" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="2">
+        <Conditional hastag="radiationshielding" targetcontainer="true" />
+        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="25" distancemax="50" velocitymin="10" velocitymax="15" particlespersecond="100" scalemin="0.5" scalemax="0.7" colourmultiplier="50,255,50,220" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  <Item name="" identifier="scp_hexanovagent" description="" maxstacksize="1" category="Weapon" subcategory="Chemical Weapons" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.5">
+    <PreferredContainer primary="toxcab" />
+    <PreferredContainer primary="wrecktoxcab,wreckmedcab" minamount="0" maxamount="2" spawnprobability="0.007" />
+    <Price baseprice="600" sold="false"></Price>
+    <Fabricate suitablefabricators="chemstation" requiredtime="45">
+      <RequiredSkill identifier="medical" level="80" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="scp_devilsblood" amount="2" />
+      <RequiredItem identifier="scp_firelatex" amount="2" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="plastic" copycondition="true" />
+      <Item identifier="scp_devilsblood" copycondition="true" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/medical/medical.png" sourcerect="370,205,46,46" origin="0.5,0.5" />
+    <Sprite name="novacompoundground" texture="%ModDir%/medical/medical.png" sourcerect="350,205,20,41" depth="0.55" origin="0.5,0.5" />
+    <Body width="50" height="25" density="50" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
     <AiTarget sightrange="1250" static="true" />
   </Item>
 </Items>

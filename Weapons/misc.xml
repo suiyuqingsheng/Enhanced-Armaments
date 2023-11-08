@@ -66,8 +66,8 @@
   <!--Meme horn-->
   <Item name="Bike Horn?" description="An object resembling a bike horn that appears to emit random noises when the ball is compressed." identifier="scp_memehorn" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.7" price="300" impactsoundtag="impact_metal_light" isshootable="true">
     <PreferredContainer primary="crewcab" spawnprobability="0.2" />
-    <PreferredContainer primary="abandonedcrewcab" spawnprobability="0.1" />
-    <PreferredContainer primary="armcab" spawnprobability="0.125" />
+    <PreferredContainer primary="abandonedcrewcab" spawnprobability="0.15" />
+    <PreferredContainer primary="armcab" spawnprobability="0.15" />
     <Price baseprice="50" soldeverywhere="false">
       <Price locationtype="outpost" multiplier="1" minavailable="1" />
       <Price locationtype="city" multiplier="1" minavailable="1" />
@@ -101,6 +101,13 @@
       <sound file="%ModDir%/Sounds/random18.ogg" type="OnUse" range="4000" />
       <sound file="%ModDir%/Sounds/random19.ogg" type="OnUse" range="4000" />
       <sound file="%ModDir%/Sounds/random20.ogg" type="OnUse" range="4000" />
+      <sound file="%ModDir%/Sounds/random21.ogg" type="OnUse" range="4000" volume="1.5" />
+      <sound file="%ModDir%/Sounds/random22.ogg" type="OnUse" range="4000" />
+      <sound file="%ModDir%/Sounds/random23.ogg" type="OnUse" range="4000" />
+      <sound file="%ModDir%/Sounds/random24.ogg" type="OnUse" range="4000" volume="1.5" />
+      <sound file="%ModDir%/Sounds/random25.ogg" type="OnUse" range="4000" />
+      <sound file="%ModDir%/Sounds/random26.ogg" type="OnUse" range="4000" />
+      <sound file="%ModDir%/Sounds/random27.ogg" type="OnUse" range="4000" />
     </RangedWeapon>
   </Item>
 </Items>

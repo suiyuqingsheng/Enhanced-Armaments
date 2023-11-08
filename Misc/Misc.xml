@@ -287,7 +287,7 @@
       <ProducedItem identifier="scp_ash12" probability="0.25" />
       <ProducedItem identifier="scp_ar50" probability="0.1" />
       <ProducedItem identifier="nitroglycerin" probability="0.025" />
-      <ProducedItem identifier="scp_devilgas" probability="0.1" />
+      <ProducedItem identifier="scp_devilgas" probability="0.25" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,0,1,1" />
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,0,1,1" />
