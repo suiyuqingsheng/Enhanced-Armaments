@@ -6,8 +6,8 @@
       <PreferredContainer primary="secarmcab" minamount="1" maxamount="1" spawnprobability="0.85" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.25" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="1" spawnprobability="0.4" />
-      <Price baseprice="150">
-        <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="2" />
+      <Price baseprice="125">
+        <Price storeidentifier="merchantoutpost" multiplier="1.25" minavailable="1" maxavailable="2" />
         <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" sold="false" />
         <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
         <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="2" />
@@ -63,13 +63,13 @@
       <PreferredContainer primary="secarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.25" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.4" />
-      <Price baseprice="75" displaynonempty="true">
-        <Price storeidentifier="merchantoutpost" minavailable="2" multiplier="1.5" />
-        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+      <Price baseprice="55" displaynonempty="true">
+        <Price storeidentifier="merchantoutpost" minavailable="3" multiplier="1.3" />
+        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="4" sold="false" />
         <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="4" />
+        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="6" />
         <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="4" />
+        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="6" />
       </Price>
       <Fabricate suitablefabricators="fabricator" requiredtime="15" amount="2">
         <RequiredSkill identifier="weapons" level="25" />
@@ -101,10 +101,11 @@
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
       <Projectile characterusable="false" hitscan="true" removeonhit="true">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-        <Attack structuredamage="5" targetforce="3" itemdamage="10" severlimbsprobability="0.05" penetration="0.05">
-          <Affliction identifier="bleeding" strength="15" />
-          <Affliction identifier="gunshotwound" strength="12.5" />
-          <Affliction identifier="gunshotwound" strength="8" probability="0.25" />
+        <Attack structuredamage="5" targetforce="3" itemdamage="0.5" severlimbsprobability="0.05" penetration="0.05">
+          <Affliction identifier="bleeding" strength="5" />
+          <Affliction identifier="bleeding" strength="10" probability="0.2" />
+          <Affliction identifier="gunshotwound" strength="10" />
+          <Affliction identifier="gunshotwound" strength="6" probability="0.2" />
           <Affliction identifier="stun" strength="0.1" />
         </Attack>
         <StatusEffect type="OnImpact" target="UseTarget">
@@ -123,7 +124,7 @@
       <PreferredContainer primary="secarmcab" minamount="1" maxamount="1" spawnprobability="0.8" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.25" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="1" spawnprobability="0.4" />
-      <Price baseprice="150">
+      <Price baseprice="90">
         <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" />
         <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" />
         <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -167,13 +168,13 @@
       <PreferredContainer primary="secarmcab" minamount="6" maxamount="12" spawnprobability="0.6" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.2" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="7" spawnprobability="0.25" />
-      <Price baseprice="25" minavailable="6">
-        <Price storeidentifier="merchantoutpost" multiplier="1.5" />
-        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="12" />
+      <Price baseprice="25">
+        <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="6" maxavailable="12" />
+        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="12" maxavailable="24" />
         <Price storeidentifier="merchantresearch" multiplier="1.25" />
-        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="24" />
-        <Price storeidentifier="merchantmine" multiplier="1.25" minavailable="12" />
-        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="24" />
+        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="12" maxavailable="48" />
+        <Price storeidentifier="merchantmine" multiplier="1.25" minavailable="6" maxavailable="12" />
+        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="6" maxavailable="32" />
       </Price>
       <Fabricate suitablefabricators="fabricator" requiredtime="15" amount="6">
         <RequiredSkill identifier="weapons" level="25" />
@@ -187,10 +188,11 @@
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
       <Projectile characterusable="false" hitscan="true" removeonhit="true">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-        <Attack structuredamage="5" targetforce="10" itemdamage="20" severlimbsprobability="0.1" penetration="0.1">
-          <Affliction identifier="bleeding" strength="30" />
+        <Attack structuredamage="5" targetforce="10" itemdamage="1" severlimbsprobability="0.1" penetration="0.1">
+          <Affliction identifier="bleeding" strength="20" />
+          <Affliction identifier="bleeding" strength="10" probability="0.35" />
           <Affliction identifier="gunshotwound" strength="25" />
-          <Affliction identifier="gunshotwound" strength="7.5" probability="0.35" />
+          <Affliction identifier="gunshotwound" strength="7.5" probability="0.25" />
           <Affliction identifier="stun" strength="0.4" />
         </Attack>
         <StatusEffect type="OnImpact" target="UseTarget">
@@ -208,13 +210,13 @@
       <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.85" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="1" spawnprobability="0.33" />
-      <Price baseprice="250">
-        <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="3" />
-        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="3" />
+      <Price baseprice="150">
+        <Price storeidentifier="merchantoutpost" multiplier="1.35" minavailable="1" maxavailable="2" />
+        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2" />
         <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" maxavailable="6" />
+        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="6" />
         <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" maxavailable="6" />
+        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="6" />
       </Price>
       <Deconstruct time="10">
         <Item identifier="steel" />
@@ -273,7 +275,7 @@
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="6" spawnprobability="0.2" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="8" spawnprobability="0.33" />
       <Price baseprice="40">
-        <Price storeidentifier="merchantoutpost" minavailable="4" maxavailable="8" multiplier="1.5" />
+        <Price storeidentifier="merchantoutpost" minavailable="4" maxavailable="12" multiplier="1.5" />
         <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="6" maxavailable="12" />
         <Price storeidentifier="merchantresearch" minavailable="6" maxavailable="9" multiplier="1.25" />
         <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="12" maxavailable="24" />
@@ -292,7 +294,7 @@
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
       <Projectile characterusable="false" hitscan="true" hitscancount="8" removeonhit="true" spread="15">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
-        <Attack structuredamage="0.5" targetforce="1" itemdamage="15" severlimbsprobability="0.2">
+        <Attack structuredamage="0.5" targetforce="1" itemdamage="0" severlimbsprobability="0.2">
           <Affliction identifier="bleeding" strength="6" />
           <Affliction identifier="bleeding" strength="6" probability="0.1" />
           <Affliction identifier="gunshotwound" strength="8" />
@@ -378,11 +380,11 @@
       <PreferredContainer secondary="abandonedarmcab" minamount="1" maxamount="1" spawnprobability="0.125" />
       <Price baseprice="100" minavailable="1">
         <Price storeidentifier="merchantoutpost" multiplier="1.5" />
-        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+        <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" />
         <Price storeidentifier="merchantresearch" multiplier="1.25" />
-        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="4" />
         <Price storeidentifier="merchantmine" multiplier="1.25" />
-        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="4" />
       </Price>
       <Deconstruct time="10">
         <Item identifier="steel" />
@@ -426,13 +428,7 @@
       <PreferredContainer secondary="wreckstoragecab" spawnprobability="0.01" />
       <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" spawnprobability="0.03" />
       <PreferredContainer secondary="abandonedsecarmcab" spawnprobability="0.02" />
-      <Price baseprice="1064" soldeverywhere="false" canbespecial="false">
-        <Price locationtype="outpost" sold="false" />
-        <Price locationtype="city" sold="false" />
-        <Price locationtype="research" sold="false" />
-        <Price locationtype="military" sold="false" />
-        <Price locationtype="mine" sold="false" />
-      </Price>
+      <Price baseprice="1064" sold="false"></Price>
       <Deconstruct time="10">
         <Item identifier="steel" />
         <Item identifier="plastic" />
@@ -476,7 +472,7 @@
       <PreferredContainer secondary="wreckstoragecab" spawnprobability="0.01" />
       <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" spawnprobability="0.03" />
       <PreferredContainer secondary="abandonedarmcab" spawnprobability="0.02" />
-      <Price baseprice="931" soldeverywhere="false" canbespecial="false"></Price>
+      <Price baseprice="931" sold="false"></Price>
       <Deconstruct time="10">
         <Item identifier="steel" />
         <Item identifier="titaniumaluminiumalloy" />
@@ -587,7 +583,7 @@
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
       <Projectile characterusable="false" hitscan="true" maxtargetstohit="3" removeonhit="true">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,115,200" scalemultiplier="1,1" />
-        <Attack structuredamage="30" targetforce="18" itemdamage="40" severlimbsprobability="1.0" penetration="0.6">
+        <Attack structuredamage="30" targetforce="18" itemdamage="5" severlimbsprobability="1.0" penetration="0.6">
           <Affliction identifier="bleeding" strength="60" />
           <Affliction identifier="gunshotwound" strength="70" />
           <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
@@ -616,7 +612,7 @@
         <Price locationtype="military" multiplier="0.9" sold="false" />
         <Price locationtype="mine" multiplier="1.25" sold="false" />
       </Price>
-      <Fabricate suitablefabricators="fabricator" requiredtime="75" requiresrecipe="true">
+      <Fabricate suitablefabricators="fabricator" requiredtime="50" requiresrecipe="true">
         <RequiredSkill identifier="weapons" level="65" />
         <RequiredItem identifier="steel" amount="3" />
         <RequiredItem identifier="titanium" amount="2" />
@@ -634,7 +630,7 @@
       <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
         <sprite name="Assault Rifle Worn" texture="%ModDir%/Weapons/vanillaweaponchanges.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="2,335,222,71" limb="Torso" scale="0.5" origin="0.5,0.8" />
       </Wearable>
-      <RangedWeapon reload="0.14" reloadnoskill="0.2" reloadskillrequirement="70" holdtrigger="true" barrelpos="100,20" spread="8" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <RangedWeapon reload="0.14" reloadnoskill="0.25" reloadskillrequirement="70" holdtrigger="true" barrelpos="100,20" spread="8" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
@@ -663,7 +659,7 @@
       <PreferredContainer primary="armcab" secondary="locker" />
       <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.005" minamount="1" maxamount="2" />
       <PreferredContainer primary="abandonedsecarmcab" spawnprobability="0.025" minamount="0" maxamount="4" />
-      <Price baseprice="350" minleveldifficulty="40" soldeverywhere="false">
+      <Price baseprice="350" minleveldifficulty="15" soldeverywhere="false">
         <Price locationtype="outpost" multiplier="1.4" sold="false" />
         <Price locationtype="city" multiplier="1.25" sold="false" />
         <Price locationtype="research" multiplier="1.25" sold="false" />
@@ -701,10 +697,10 @@
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
       <Projectile characterusable="false" hitscan="true" removeonhit="true">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,200,175" scalemultiplier="1,0.8" />
-        <Attack structuredamage="10" targetforce="7.5" itemdamage="20" severlimbsprobability="0.1" penetration="0.55">
+        <Attack structuredamage="10" targetforce="7.5" itemdamage="3" severlimbsprobability="0.1" penetration="0.55">
           <Affliction identifier="bleeding" strength="25" />
           <Affliction identifier="gunshotwound" strength="25" />
-          <Affliction identifier="gunshotwound" strength="15" probability="0.1" />
+          <Affliction identifier="gunshotwound" strength="15" probability="0.2" />
           <Affliction identifier="stun" strength="0.25" />
           <Affliction identifier="stun" strength="0.5" probability="0.2" />
         </Attack>
@@ -748,7 +744,7 @@
       <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
         <sprite name="Autoshotgun Worn" texture="%ModDir%/Weapons/vanillaweaponchanges.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="9,270,160,62" limb="Torso" ignorelimbscale="true" scale="0.62" origin="0.5,0.9" />
       </Wearable>
-      <RangedWeapon barrelpos="68,10" spread="3" unskilledspread="12" combatPriority="80" reload="0.5" holdtrigger="true" drawhudwhenequipped="true" crosshairscale="0.2">
+      <RangedWeapon barrelpos="68,10" spread="3" unskilledspread="12" combatPriority="80" reload="0.5" reloadnoskill="1.5" reloadskillrequirement="75" holdtrigger="true" drawhudwhenequipped="true" crosshairscale="0.2">
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -787,7 +783,7 @@
     <PreferredContainer secondary="abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.125" />
     <PreferredContainer primary="stungun" minamount="2" maxamount="2" spawnprobability="1" />
     <PreferredContainer secondary="locker" />
-    <Price baseprice="80" soldeverywhere="false">
+    <Price baseprice="70" soldeverywhere="false">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" minavailable="3" />
       <Price locationtype="research" multiplier="1.25" sold="false" />
@@ -812,6 +808,7 @@
         <Affliction identifier="stun" strength="0.1" />
         <Affliction identifier="stun" strength="3" probability="0.25" />
         <Affliction identifier="progressivestun" strength="4" />
+        <Affliction identifier="progressivestun" strength="8" probability="0.4" />
       </Attack>
       <StatusEffect type="OnImpact" target="This">
         <Sound file="Content/Items/Weapons/TaserHit1.ogg" type="OnUse" range="3000" selectionmode="Random" />
@@ -859,7 +856,7 @@
       </StatusEffect>
     </Rope>
     <Projectile characterusable="false" launchimpulse="20.0" sticktocharacters="true" sticktoitems="false" sticktostructures="false" stickpermanently="true">
-      <Attack structuredamage="20" itemdamage="40" targetforce="5" severlimbsprobability="0.1">
+      <Attack structuredamage="20" itemdamage="0" targetforce="5" severlimbsprobability="0.1">
         <Affliction identifier="bleeding" strength="30" />
         <Affliction identifier="lacerations" strength="30" />
         <Affliction identifier="stun" strength="0.3" />
@@ -894,11 +891,11 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer primary="armcab" secondary="locker" />
-    <Price baseprice="500" soldeverywhere="false">
+    <Price baseprice="300" soldeverywhere="false">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" sold="false" />
       <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="0.9" minavailable="1" />
+      <Price locationtype="military" multiplier="0.9" minavailable="2" />
       <Price locationtype="mine" multiplier="1.25" sold="false" />
     </Price>
     <Deconstruct time="10">
@@ -1025,13 +1022,14 @@
   </Item>
   <Item name="" identifier="lead" category="Material" maxstacksize="16" Tags="smallitem,petfood3" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab,mineralcab" minamount="0" maxamount="6" probability="0.75" />
-    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab,wrecksecarmcab" minamount="1" maxamount="8" spawnprobability="0.3" />
-    <Price baseprice="50">
-      <Price storeidentifier="merchantoutpost" multiplier="1.35" minavailable="1" maxavailable="4" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="6" />
+    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab,wrecksecarmcab" minamount="1" maxamount="12" spawnprobability="0.3" />
+    <Price baseprice="55">
+      <Price storeidentifier="merchantoutpost" multiplier="1.35" minavailable="1" maxavailable="6" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="2" maxavailable="4" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" maxavailable="8" />
       <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="4" maxavailable="12" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.1" minavailable="3" maxavailable="6" />
-      <Price storeidentifier="merchantmine" multiplier="0.8" minavailable="4" maxavailable="12" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="4" maxavailable="8" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" minavailable="8" maxavailable="24" />
     </Price>
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="768,192,64,64" />
     <Sprite texture="Content/Items/Materials/CraftingElements1.png" sourcerect="101,92,47,38" depth="0.55" origin="0.5,0.5" />
@@ -1143,7 +1141,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,200,175" scalemultiplier="1,0.8" />
-      <Attack structuredamage="10" targetforce="12" itemdamage="20" severlimbsprobability="0.5" penetration="0.35">
+      <Attack structuredamage="10" targetforce="12" itemdamage="2" severlimbsprobability="0.5" penetration="0.35">
         <Affliction identifier="gunshotwound" strength="55" />
         <Affliction identifier="explosiondamage" strength="25" probability="0.33" />
         <Affliction identifier="bleeding" strength="33" />
@@ -1253,15 +1251,15 @@
     </Price>
     <Fabricate suitablefabricators="fabricator" requiredtime="35" requiresrecipe="true">
       <RequiredSkill identifier="weapons" level="40" />
-      <RequiredItem identifier="magnesium" />
-      <RequiredItem identifier="lead" />
+      <RequiredItem identifier="magnesium" amount="3" />
+      <RequiredItem identifier="lead" amount="2" />
       <RequiredItem identifier="titaniumaluminiumalloy" />
     </Fabricate>
     <Fabricate suitablefabricators="fabricator" requiredtime="35" displayname="recycleitem" requiresrecipe="true">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="magnesium" />
       <RequiredItem identifier="lead" />
-      <RequiredItem identifier="hmgmagazine" mincondition="0.0" usecondition="false" />
+      <RequiredItem identifier="hmgmagazine" mincondition="0.0" maxcondition="0.0" />
     </Fabricate>
     <Deconstruct time="15">
       <Item identifier="lead" mincondition="0.95" />
@@ -1284,7 +1282,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,200,175" scalemultiplier="1,0.8" />
-      <Attack structuredamage="10" targetforce="7.5" itemdamage="20" severlimbsprobability="0.2" penetration="0.4">
+      <Attack structuredamage="10" targetforce="7.5" itemdamage="4" severlimbsprobability="0.2" penetration="0.4">
         <Affliction identifier="gunshotwound" strength="25" />
         <Affliction identifier="gunshotwound" strength="10" probability="0.25" />
         <Affliction identifier="bleeding" strength="15" />
@@ -1303,7 +1301,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="bodyarmor" category="Equipment" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
+  <Item name="" identifier="bodyarmor" category="Equipment" subcategory="Coalition" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <Upgrade gameversion="0.9.3.0" scale="0.35" />
     <PreferredContainer primary="secarmcab" spawnprobability="0.8" minamount="1" maxamount="2" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
@@ -1312,9 +1310,9 @@
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
       <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="1" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="2" />
       <Price storeidentifier="merchantmine" sold="false" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="2" />
     </Price>
     <Deconstruct time="40">
       <Item identifier="ballisticfiber" amount="2" />
@@ -1398,7 +1396,7 @@
     </Quality>
   </Item>
   <!--Ballistic Helmet-->
-  <Item name="" identifier="ballistichelmet1" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
+  <Item name="" identifier="ballistichelmet1" aliases="ballistichelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <Upgrade gameversion="0.9.6.0" scale="0.325" />
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
@@ -1431,7 +1429,7 @@
     </Wearable>
   </Item>
   <!--Gunners Helmet-->
-  <Item name="" identifier="ballistichelmet2" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
+  <Item name="" identifier="ballistichelmet2" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="armcab" />
@@ -1462,7 +1460,7 @@
     </Wearable>
   </Item>
   <!--Riot Helmet-->
-  <Item name="" identifier="ballistichelmet3" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
+  <Item name="" identifier="ballistichelmet3" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="armcab" />

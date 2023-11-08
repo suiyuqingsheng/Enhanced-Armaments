@@ -229,7 +229,7 @@
   <entityname.scp_m67>Depleted Uranium Fragmentation Grenade</entityname.scp_m67>
   <entitydescription.scp_m67>A baseball style fragmentation grenade with a DU shell, the resulting fragmentation being very effective against body armour.</entitydescription.scp_m67>
   <entityname.scp_latexgrenade>Preso Latex Grenade</entityname.scp_latexgrenade>
-  <entitydescription.scp_latexgrenade>An unconventional grenade designed to explode and coat nearby surfaces in Preso Latex and is outright banned for use by the Coalition. They are especially effective on submarines due to being able to seep through tiny seams between floors.</entitydescription.scp_latexgrenade>
+  <entitydescription.scp_latexgrenade>An unconventional chemical grenade, designed to explode and coat nearby surfaces in Preso Latex and is outright banned for use by the Coalition. They are especially effective on submarines due to being able to seep through tiny seams between floors.</entitydescription.scp_latexgrenade>
   <entityname.scp_rpg7>Rocket Propelled Grenade Launcher</entityname.scp_rpg7>
   <entitydescription.scp_rpg7>An 84mm recoilless weapon system designed for use against vehicles and static emplacements.</entitydescription.scp_rpg7>
   <entityname.scp_rpg7he>Rocket Propelled Fragmentation Grenade</entityname.scp_rpg7he>
@@ -239,7 +239,7 @@
   <entityname.scp_rpg7phys>Rocket Propelled Physicorium Grenade</entityname.scp_rpg7phys>
   <entitydescription.scp_rpg7phys>An 84mm HEAT warhead comprised mostly of Physicorium, allowing for significantly more damage against submarine hulls at the cost of explosive potential.</entitydescription.scp_rpg7phys>
   <entityname.scp_rpg7latex>Rocket Propelled Preso Latex Grenade</entityname.scp_rpg7latex>
-  <entitydescription.scp_rpg7latex>An 84mm warhead with a chemical payload containing Preso Latex, absolutely impractical and banned for use by the Coalition.</entitydescription.scp_rpg7latex>
+  <entitydescription.scp_rpg7latex>An 84mm warhead with a chemical payload containing Preso Latex, coating everything nearby.</entitydescription.scp_rpg7latex>
   <entityname.scp_rpg7devilblood>Rocket Propelled Devil's Blood Grenade</entityname.scp_rpg7devilblood>
   <entitydescription.scp_rpg7devilblood>An 84mm warhead with a chemical payload containing Devil's Blood, allowing for long distance horrific chemical warfare.</entitydescription.scp_rpg7devilblood>
   <entityname.scp_mgl>Revolving Grenade Launcher</entityname.scp_mgl>
@@ -559,9 +559,9 @@
   <afflictioncauseofdeath.scp_devilpoisoning>Liquefied from the inside.</afflictioncauseofdeath.scp_devilpoisoning>
   <afflictioncauseofdeathself.scp_devilpoisoning>Your internal organs have been liquefied by Devil's Blood.</afflictioncauseofdeathself.scp_devilpoisoning>
   <afflictionname.scp_wastingdisease>Submariner's Wasting Disease</afflictionname.scp_wastingdisease>
-  <afflictiondescription.scp_wastingdisease>The patient's Central Nervous System is showing signs of severe interference and atrophy from a rare but infamous Prion disease, the eyes fail to focus and are inflamed alongside their cognitive abilities beginning to rapidly deteriorate.</afflictiondescription.scp_wastingdisease>
-  <afflictioncauseofdeath.scp_wastingdisease>Died from nervous system atrophy caused by Submariner's Wasting Disease.</afflictioncauseofdeath.scp_wastingdisease>
-  <afflictioncauseofdeathself.scp_wastingdisease>Your central nervous system was compromised and atrophied by Submariner's Wasting Disease.</afflictioncauseofdeathself.scp_wastingdisease>
+  <afflictiondescription.scp_wastingdisease>The patient's CNS is showing signs of severe atrophy from a rare but infamous Prion disease. The eyes fail to focus and their cognition is beginning to rapidly deteriorate.</afflictiondescription.scp_wastingdisease>
+  <afflictioncauseofdeath.scp_wastingdisease>Died from CNS atrophy via Submariner's Wasting Disease.</afflictioncauseofdeath.scp_wastingdisease>
+  <afflictioncauseofdeathself.scp_wastingdisease>Your CNS was atrophied away by Submariner's Wasting Disease.</afflictioncauseofdeathself.scp_wastingdisease>
   <afflictionname.scp_lineavirus>Brunhes Lineavirus</afflictionname.scp_lineavirus>
   <afflictiondescription.scp_lineavirus>The patient is showing signs of infection with Brunhes Lineavirus, experiencing symptoms such as laboured breathing, extreme coughing fits and gastrointestinal inflammation. The epidermal tissue turning a horrifically vivid green is a significant indicator of this infection.</afflictiondescription.scp_lineavirus>
   <afflictioncauseofdeath.scp_lineavirus>Killed by the Brunhes Lineavirus.</afflictioncauseofdeath.scp_lineavirus>
@@ -574,10 +574,10 @@
   <afflictiondescription.scp_vomiting>The patient's GI tract is significantly disturbed by something, near constantly having to stop in order to vomit, the signs of hematemesis visible as blood is beginning to appear.</afflictiondescription.scp_vomiting>
   <afflictioncauseofdeath.scp_vomiting>Choked on vomit.</afflictioncauseofdeath.scp_vomiting>
   <afflictioncauseofdeathself.scp_vomiting>You have choked on your own vomit.</afflictioncauseofdeathself.scp_vomiting>
-  <afflictionname.scp_helmettunnelvision>Vision Obstruction</afflictionname.scp_helmettunnelvision>
-  <afflictiondescription.scp_helmettunnelvision>The person's vision is obstructed.</afflictiondescription.scp_helmettunnelvision>
-  <afflictioncauseofdeath.scp_helmettunnelvision>Needs a Medic Bag, htf did you die from this exactly?.</afflictioncauseofdeath.scp_helmettunnelvision>
-  <afflictioncauseofdeathself.scp_helmettunnelvision>Died,somehow.</afflictioncauseofdeathself.scp_helmettunnelvision>
+  <afflictionname.scp_vomitingblood>Hematemesis</afflictionname.scp_vomitingblood>
+  <afflictiondescription.scp_vomitingblood>The patient's GI tract is showing signs of rupturing, occasionally vomiting large volumes of blood.</afflictiondescription.scp_vomitingblood>
+  <afflictioncauseofdeath.scp_vomitingblood>Bled to death internally.</afflictioncauseofdeath.scp_vomitingblood>
+  <afflictioncauseofdeathself.scp_vomitingblood>You have bled to death internally.</afflictioncauseofdeathself.scp_vomitingblood>
   <afflictionname.scp_ae035curse>Strange Curse</afflictionname.scp_ae035curse>
   <afflictiondescription.scp_ae035curse>The patient is rapidly decomposing internally and externally, each individual tissue layer growing anoxic and necrotic. Their mind is delusional and obssessed with a specific object they refuse to elaborate on.</afflictiondescription.scp_ae035curse>
   <afflictioncauseofdeath.scp_ae035curse>Withered away into nothing.</afflictioncauseofdeath.scp_ae035curse>
@@ -670,10 +670,10 @@
   <entityname.scp_hardeneddivingmask>Hardened Diving Mask</entityname.scp_hardeneddivingmask>
   <entitydescription.scp_hardeneddivingmask>A heavy duty diving mask with steel inserts, thick rubber and plexiglass lenses for better protection against facial injuries.</entitydescription.scp_hardeneddivingmask>
   <!--materials_materials-->
-  <entityname.scp_replicatinglatex>Preso Latex Blob</entityname.scp_replicatinglatex>
-  <entitydescription.scp_replicatinglatex>a semi-organic carbon based material which has the inherent ability to replicate organic matter into more of itself through a poorly understood mutagenic process.</entitydescription.scp_replicatinglatex>
-  <entityname.scp_firelatex>Ignis Latex Blob</entityname.scp_firelatex>
-  <entitydescription.scp_firelatex>a semi-organic carbon based material which undergoes a highly energetic exothermic reaction when coming into contact with organic tissues.</entitydescription.scp_firelatex>
+  <entityname.scp_replicatinglatex>Preso Latex Globule</entityname.scp_replicatinglatex>
+  <entitydescription.scp_replicatinglatex>A semi-organic material which has the inherent ability to replicate organic matter into more of itself through a poorly understood mutagenic reaction with animal cells. This process as expected is highly toxic and invariably fatal.</entitydescription.scp_replicatinglatex>
+  <entityname.scp_firelatex>Ignis Latex Globule</entityname.scp_firelatex>
+  <entitydescription.scp_firelatex>A semi-organic material which undergoes a highly energetic exothermic reaction when coming into contact with organic tissues.</entitydescription.scp_firelatex>
   <entityname.scp_pistolkit>Pistol Parts Kit</entityname.scp_pistolkit>
   <entitydescription.scp_pistolkit>A weapon parts kit containing various parts for constructing firearms chambered in pistol calibers.</entitydescription.scp_pistolkit>
   <entityname.scp_shotgunkit>Shotgun Parts Kit</entityname.scp_shotgunkit>
@@ -697,29 +697,29 @@
   <entityname.scp_wreckglowingfuel>Glowing Fuel Rod Cases</entityname.scp_wreckglowingfuel>
   <entitydescription.scp_wreckglowingfuel>Old fuel rods that emit an eerie greenish-blue glow. It's evident they still have some life in them, with U-235 and Th-232 traces producing relatively high levels of alpha particles.</entitydescription.scp_wreckglowingfuel>
   <entityname.scp_wreckarmor>Ruined armour Parts</entityname.scp_wreckarmor>
-  <entitydescription.scp_wreckarmor>A collection of scraps from various clothing and armour pieces, the degradation from water damage has left most of the pieces useless.</entitydescription.scp_wreckarmor>
+  <entitydescription.scp_wreckarmor>A messy collection of scraps from various clothing and armour pieces, the degradation from water damage has left most of the pieces useless.</entitydescription.scp_wreckarmor>
   <entityname.scp_wreckweapons>Wrecked Weapon Parts</entityname.scp_wreckweapons>
-  <entitydescription.scp_wreckweapons>An assortment of heavily rusted weapon parts that are warped and corroded, likely made by separatist members long ago in an attempted uprising against onboard security. Some materials may be able to be salvaged.</entitydescription.scp_wreckweapons>
+  <entitydescription.scp_wreckweapons>An incoherent assortment of severely rusted weapon parts that are warped and corroded beyond any use, some materials may be able to be salvaged.</entitydescription.scp_wreckweapons>
   <entityname.scp_wreckammo>Ruined Ammunition Pile</entityname.scp_wreckammo>
-  <entitydescription.scp_wreckammo>A pile of random magazines and loose ammuntion that appear heavily corroded and unusable, most of the magazines missing followers and springs.</entitydescription.scp_wreckammo>
+  <entitydescription.scp_wreckammo>A dilapidated pile of random magazines and loose ammuntion, the magazines missing followers, springs or sections of the housing entirely and warped and corroded cartridges.</entitydescription.scp_wreckammo>
   <entityname.scp_wreckflashpowder>Old flashpowder bottle</entityname.scp_wreckflashpowder>
   <entitydescription.scp_wreckflashpowder>A very old powder bottle that is impossible to open normally as a result of the metal cap being rusted shut.</entitydescription.scp_wreckflashpowder>
   <entityname.scp_wreckfractal>Fractal Ruin Fragments</entityname.scp_wreckfractal>
-  <entitydescription.scp_wreckfractal>A pile of random materials from Fractal items and structures, deconstructing might produce some useful Fractal materials.</entitydescription.scp_wreckfractal>
+  <entitydescription.scp_wreckfractal>A pile of random pieces of rock and icy metals from Fractal items and structures, with some rare materials likely hiding within.</entitydescription.scp_wreckfractal>
   <entityname.scp_wreckfractalactive>Active Fractal Ruin Fragments</entityname.scp_wreckfractalactive>
   <entitydescription.scp_wreckfractalactive>A pile of vividly glowing fragments from Fractal ruins and materials, a strange purple miasma radiates off of this pile which makes the handler feel uneasy.</entitydescription.scp_wreckfractalactive>
   <entityname.scp_wreckchem>Abandoned Chemical Box</entityname.scp_wreckchem>
   <entitydescription.scp_wreckchem>A worn looking waterproof crate presumably containing various chemicals.</entitydescription.scp_wreckchem>
   <entityname.scp_wreckmetalpile>Abandoned Metal Pile</entityname.scp_wreckmetalpile>
-  <entitydescription.scp_wreckmetalpile>A pile of metal that has been left neglected for a very long period of time, the metal is rusting however some materials may be salvagable.</entitydescription.scp_wreckmetalpile>
+  <entitydescription.scp_wreckmetalpile>A pile of metal that has been left neglected for a very long period of time, the metal is heavily rust damaged however some materials may be salvagable.</entitydescription.scp_wreckmetalpile>
   <entityname.scp_effigium>Strange Metal</entityname.scp_effigium>
   <entitydescription.scp_effigium>A highly reflective and dense material, holding it feels strange as if the metal itself is binding with your skin.</entitydescription.scp_effigium>
   <entityname.scp_wreckorepile>Abandoned Ore Pile</entityname.scp_wreckorepile>
-  <entitydescription.scp_wreckorepile>A small pile of various pieces of Europan rock and fragments of ore, left over from a neglected storage cabinet or was simply discarded a long time ago, now only useful for scrapping</entitydescription.scp_wreckorepile>
+  <entitydescription.scp_wreckorepile>An unorganized pile of various pieces of Europan rock and fragments of ore, some of it may be worth salvaging.</entitydescription.scp_wreckorepile>
   <entityname.scp_smallweaponcase>Abandoned Small Weapons Case</entityname.scp_smallweaponcase>
   <entitydescription.scp_smallweaponcase>A very worn looking box potentially containing handguns or SMGs, however the locks have been rusted shut to the point of being impossible to open.</entitydescription.scp_smallweaponcase>
   <entityname.scp_largeweaponcase>Abandoned Large Weapons Case</entityname.scp_largeweaponcase>
-  <entitydescription.scp_largeweaponcase>A very worn looking box potentially containing long rifles or shotguns, the plastic case however has fused together and the lock is completely rusted shut.</entitydescription.scp_largeweaponcase>
+  <entitydescription.scp_largeweaponcase>A very worn looking box potentially containing rifles or shotguns, the polymer case however has fused together and the lock is completely rusted shut.</entitydescription.scp_largeweaponcase>
   <entityname.scp_durasteel>Durasteel Bar</entityname.scp_durasteel>
   <entitydescription.scp_durasteel>A superalloy of Steel and Titanium, providing significant tensile strength and durability against external forces. As a result of it's cost to manufacture, it is sparingly used across Europa unlike Titanium Aluminide.</entitydescription.scp_durasteel>
   <entityname.scp_wreckexplosivescase>Abandoned Explosives Box</entityname.scp_wreckexplosivescase>
@@ -821,6 +821,8 @@
   <entitydescription.scp_advportableweaponfabricator>A compact and top-of-the-line fabricator used in creating both high tier weaponry and ammunition. Can be placed using RMB + E.</entitydescription.scp_advportableweaponfabricator>
   <entityname.scp_reloadfabricator>Reloading Fabricator</entityname.scp_reloadfabricator>
   <entitydescription.scp_reloadfabricator>A fabricator for reloading spent magazines. Can be placed using RMB + E.</entitydescription.scp_reloadfabricator>
+  <entityname.scp_portablejunctionbox>Portable Junction Box</entityname.scp_portablejunctionbox>
+  <entitydescription.scp_portablejunctionbox>A smaller, hot-placeable junction box meant for extending submarine power grids. Due to it's size and non-miniaturized components, it's capabilities are limited and more susceptible to overvolting. Can be placed using RMB + E.</entitydescription.scp_portablejunctionbox>
   <!--misc_misc-->
   <entityname.scp_revolverammobox>Revolver Ammo Box</entityname.scp_revolverammobox>
   <entitydescription.scp_revolverammobox>A small and convenient means of keeping ammunition for revolvers of various calibres in one place, quite useful to carry around.</entitydescription.scp_revolverammobox>

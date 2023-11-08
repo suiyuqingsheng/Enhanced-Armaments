@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.103" gameversion="0.21.6.0" installtime="1678236332" expectedhash="950ECBFAF27781E94BF023075BA4EADF">
+<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.106" gameversion="1.0.7.0" installtime="1678915905" expectedhash="02ACA50348161899B32A808746B0939B">
   <Item file="%ModDir%/Weapons/Enhanced_Armaments.xml" />
   <Item file="%ModDir%/Weapons/alienweapons.xml" />
   <Item file="%ModDir%/Weapons/vintageweapons.xml" />
   <Item file="%ModDir%/Jobgear/armor.xml" />
   <Item file="%ModDir%/Medical/medical.xml" />
-  <NPCSets file="%ModDir%/NPCs/outpostnpcoverrides.xml" />
+  <NPCSets file="%ModDir%/NPCs/outpostnpcs.xml" />
   <Item file="%ModDir%/Materials/materials.xml" />
   <Afflictions file="%ModDir%/Afflictions/afflictions.xml" />
   <Item file="%ModDir%/Misc/Misc.xml" />
@@ -26,6 +26,7 @@
   <Other file="%ModDir%/Afflictions/devilsblood.png" />
   <Other file="%ModDir%/Afflictions/wastingdisease.png" />
   <Other file="%ModDir%/Afflictions/helmetoverlay1.png" />
+  <Other file="%ModDir%/Afflictions/curseoverlay.png" />
   <Other file="%ModDir%/Afflictions/afflictions.png" />
   <Other file="%ModDir%/Ammo/alienammo.png" />
   <Other file="%ModDir%/Ammo/ammo.png" />

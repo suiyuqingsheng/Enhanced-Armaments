@@ -12,13 +12,13 @@
       <Item identifier="physicorium" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="287,1,69,76" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="1,361,253,114" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="55,-10" handle1="-20,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.09" reloadnoskill="0.135" reloadskillrequirement="75" barrelpos="64,9" spread="6" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="3,375,249,85" depth="0.55" origin="0.5,0.5" />
+    <Body width="249" height="85" density="50" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="55,-3" handle1="-20,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.09" reloadnoskill="0.135" reloadskillrequirement="75" barrelpos="80,9" spread="6" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="0" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,200,100,50" scalemultiplier="1,0.5" />
       <Sound file="%ModDir%/Sounds/tar41.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/tar42.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/tar43.ogg" type="OnUse" range="3000" />
@@ -113,13 +113,13 @@
       <Item identifier="physicorium" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="144,2,69,75" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="2,208,274,78" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="55,-10" handle1="-30,-15" handle2="35,1" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.1" reloadnoskill="0.15" reloadskillrequirement="75" barrelpos="85,11" spread="8" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="2,208,274,83" depth="0.55" origin="0.5,0.5" />
+    <Body width="274" height="83" density="50" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-10" aimpos="60,-5" handle1="-30,-15" handle2="35,1" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.1" reloadnoskill="0.15" reloadskillrequirement="75" barrelpos="95,10" spread="8" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="255,25,200,255" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="50,255,50,255" />
       <Sound file="%ModDir%/Sounds/tbr61.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/tbr62.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/tbr63.ogg" type="OnUse" range="3000" />
@@ -214,7 +214,7 @@
       <Item identifier="physicorium" amount="1" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="1,2,68,76" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,1,186,119" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,1,212,119" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-30,-4" handle2="-50,-15" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.65" barrelpos="64,9" spread="8" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
@@ -424,16 +424,16 @@
       <Item identifier="physicorium" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="2,82,69,75" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="3,482,377,113" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="60,-15" aimpos="75,-5" handle1="-60,-17" handle2="15,-3" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="3,482,384,120" depth="0.55" origin="0.5,0.5" />
+    <Body width="384" height="121" density="50" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="70,-10" aimpos="75,-3" handle1="-100,-20" handle2="15,-3" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="TMG Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="3,482,377,113" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5,0.8" />
+      <sprite name="TMG Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="3,482,384,120" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5,0.8" />
     </Wearable>
-    <RangedWeapon reload="0.0925" reloadnoskill="0.175" reloadskillrequirement="65" barrelpos="95,10" spread="16" unskilledspread="27" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.0925" reloadnoskill="0.175" reloadskillrequirement="85" barrelpos="110,10" spread="16" unskilledspread="27" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,6.0" colormultiplier="255,25,200,255" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,6.0" colormultiplier="25,200,25,255" />
       <Sound file="%ModDir%/Sounds/tmg1.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/tmg2.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/tmg3.ogg" type="OnUse" range="3000" />
@@ -531,13 +531,13 @@
       <Item identifier="physicorium" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="215,1,70,75" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,290,289,71" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,291,288,79" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="60,-8" handle1="-45,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.55" reloadnoskill="1.5" reloadskillrequirement="75" barrelpos="64,9" spread="12.5" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,200,100,50" scalemultiplier="1,0.65" />
       <Sound file="%ModDir%/Sounds/tsg151.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/tsg152.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/tsg153.ogg" type="OnUse" range="3000" />
@@ -629,7 +629,6 @@
   <!--Scary Chaingun Thing-->
   <Item name="" identifier="scp_tm3" category="Alien" description="" cargocontaineridentifier="metalcrate" hideinmenus="true" tags="mediumitem,weapon,gun,alien,aliengun" Scale="0.35" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="scp_tm3" spawnprobability="0.15" />
     <Price baseprice="2000" sold="false"></Price>
     <Deconstruct time="20">
       <Item identifier="steel" />
@@ -639,16 +638,16 @@
       <Item identifier="physicorium" />
     </Deconstruct>
     <InventoryIcon name="tm3inv" texture="%ModDir%/Weapons/alieninv.png" sourcerect="215,79,73,76" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="321,3,436,138" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="319,1,450,173" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="55,-60" aimpos="55,-60" handle1="-200,5" handle2="-7,30" holdangle="-13" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="55,-60" aimpos="55,-60" handle1="-200,15" handle2="-7,30" holdangle="-13" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="TM3 Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="321,3,436,138" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5,0.9" />
+      <sprite name="TM3 Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="319,1,450,173" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5004919,0.7990847" />
     </Wearable>
     <RangedWeapon reload="0.04" reloadnoskill="0.075" reloadskillrequirement="75" barrelpos="180,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="7.0,7.0" colormultiplier="200,50,100,255" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="7.0,7.0" colormultiplier="50,200,50,255" />
       <StatusEffect type="OnUse" target="This" Condition="-50" />
       <StatusEffect type="Always" target="This" Condition="2">
         <Conditional condition="gt 0" />
@@ -725,7 +724,7 @@
     <Body width="40" height="15" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="200,50,100,255" scalemultiplier="1,0.6" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,200,100,50" scalemultiplier="1,0.6" />
       <Attack structuredamage="3" targetforce="2" itemdamage="20" severlimbsprobability="0.15" penetration="0.125">
         <Affliction identifier="bleeding" strength="15" />
         <Affliction identifier="gunshotwound" strength="15" />

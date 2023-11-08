@@ -132,12 +132,12 @@
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+    <Fabricate suitablefabricators="fabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredSkill identifier="mechanical" level="25" />
-      <RequiredItem identifier="plastic" amount="4" />
+      <RequiredItem identifier="plastic" amount="3" />
       <RequiredItem identifier="steel" amount="2" />
-      <RequiredItem identifier="aluminium" amount="4" />
+      <RequiredItem identifier="aluminium" amount="3" />
       <RequiredItem identifier="titaniumaluminiumalloy" />
     </Fabricate>
     <Deconstruct time="25">
@@ -168,11 +168,11 @@
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
     </Price>
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="45" />
-      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredSkill identifier="mechanical" level="35" />
       <RequiredItem identifier="plastic" amount="4" />
-      <RequiredItem identifier="steel" amount="4" />
-      <RequiredItem identifier="aluminium" amount="6" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="aluminium" amount="4" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
     <Deconstruct time="25">
@@ -346,7 +346,7 @@
   <!--Wreck Items-->
   <Item name="" identifier="scp_wrecktools" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.25" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="4" spawnprobability="0.25" />
     <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
@@ -375,7 +375,7 @@
   <Item name="" identifier="scp_wreckfuel" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.3" />
+    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="4" spawnprobability="0.3" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="1">
@@ -399,9 +399,8 @@
   <Item name="" identifier="scp_wreckarmor" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
     <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
+    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
@@ -425,7 +424,7 @@
   <Item name="" identifier="scp_wreckweapons" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
+    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
     <PreferredContainer secondary="abandonedsecarmcab,abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
@@ -450,8 +449,7 @@
   <Item name="" identifier="scp_wreckammo" category="Material" maxstacksize="6" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="3" spawnprobability="0.2" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.25" />
-    <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="3" spawnprobability="0.25" />
+    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="6" spawnprobability="0.25" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="6" chooserandom="true" amount="2">

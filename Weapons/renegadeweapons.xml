@@ -6,7 +6,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="400" sold="false" canbespecial="false"></Price>
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="scp_basicparts" />
       <Item identifier="scp_basicparts" />
@@ -56,8 +69,8 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
-      <QualityStat stattype="Condition" value="0.25" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
   <Item name="" identifier="scp_tabuk" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Renegade" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" impactsoundtag="impact_metal_light">
@@ -65,7 +78,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="400" sold="false" canbespecial="false"></Price>
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="scp_basicparts" />
       <Item identifier="scp_basicparts" />
@@ -114,7 +140,7 @@
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
-      <QualityStat stattype="Condition" value="0.25" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
   <!--AK-103 30 round mag-->
@@ -123,7 +149,20 @@
     <PreferredContainer primary="storagecab,engcab" minamount="1" maxamount="2" spawnprobability="0.04" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.075" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="6" spawnprobability="0.125" />
-    <Price baseprice="250" sold="false"></Price>
+    <Price baseprice="300" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+    </Price>
     <Deconstruct time="6">
       <Item identifier="plastic" outcondition="0.5" />
       <Item identifier="lead" copycondition="true" />
@@ -136,7 +175,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem tag="ak30mag" mincondition="0" />
+      <RequiredItem tag="ak30mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" />
       <RequiredItem identifier="flashpowder" />
     </Fabricate>
@@ -156,7 +195,20 @@
     <PreferredContainer primary="scp_ak103" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <Price baseprice="350" sold="false"></Price>
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="lead" copycondition="true" />
@@ -170,7 +222,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="25" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem identifier="scp_akdrummag" mincondition="0" />
+      <RequiredItem identifier="scp_akdrummag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" amount="4" />
       <RequiredItem identifier="flashpowder" amount="3" />
     </Fabricate>
@@ -190,7 +242,20 @@
     <PreferredContainer primary="scp_ak103" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.075" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="4" spawnprobability="0.075" />
-    <Price baseprice="400" sold="false"></Price>
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="8">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+    </Price>
     <Deconstruct time="7">
       <Item identifier="plastic" outcondition="0.33" />
       <Item identifier="lead" copycondition="true" />
@@ -204,7 +269,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem tag="ak30mag" mincondition="0" />
+      <RequiredItem tag="ak30mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="titanium" />
       <RequiredItem identifier="flashpowder" />
     </Fabricate>
@@ -223,7 +288,20 @@
   <Item name="" identifier="scp_akdumag" description="" tags="smallitem,akammo,ehaammo,ak30mag" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_ammocrate" maxstacksize="3" impactsoundtag="impact_metal_light" scale="0.45">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" />
-    <Price baseprice="500" displaynonempty="true"></Price>
+    <Price baseprice="450" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="plastic" outcondition="0.5" />
       <Item identifier="depletedfuel" copycondition="true" />
@@ -238,7 +316,7 @@
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredSkill identifier="electrical" level="25" />
-      <RequiredItem tag="ak30mag" mincondition="0" />
+      <RequiredItem tag="ak30mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="depletedfuel" mincondition="0.5" />
       <RequiredItem identifier="flashpowder" />
     </Fabricate>
@@ -261,10 +339,10 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="3" itemdamage="20" severlimbsprobability="0.05" penetration="0.05">
+      <Attack structuredamage="1.0" targetforce="3" itemdamage="3" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="20" />
         <Affliction identifier="gunshotwound" strength="17" />
-        <Affliction identifier="gunshotwound" strength="7" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="7" probability="0.2" />
         <Affliction identifier="stun" strength="0.07" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -284,10 +362,10 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="2" itemdamage="20" severlimbsprobability="0.05" penetration="0.1">
+      <Attack structuredamage="1.0" targetforce="2" itemdamage="4" severlimbsprobability="0.05" penetration="0.125">
         <Affliction identifier="bleeding" strength="15" />
         <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="explosiondamage" strength="10" probability="0.2" />
+        <Affliction identifier="explosiondamage" strength="7.5" probability="0.2" />
         <Affliction identifier="stun" strength="0.06" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -305,9 +383,9 @@
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,200,115,200" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1" itemdamage="20" maxtargetstohit="2" severlimbsprobability="0.05" penetration="0.3">
+      <Attack structuredamage="1.0" targetforce="1" itemdamage="5" severlimbsprobability="0.05" penetration="0.25">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="gunshotwound" strength="14" />
         <Affliction identifier="radiationsickness" strength="3" />
@@ -328,7 +406,22 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="350" sold="false" canbespecial="false"></Price>
+    <Price baseprice="275" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.25" minavailable="1" maxavailable="3">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="scp_basicparts" outcondition="0.75" />
       <Item identifier="steel" />
@@ -388,7 +481,22 @@
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="3" spawnprobability="0.06" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.075" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="8" spawnprobability="0.25" />
-    <Price baseprice="200" sold="false"></Price>
+    <Price baseprice="175" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" multiplier="1.2" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.1" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="8">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="8">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+    </Price>
     <Deconstruct time="6">
       <Item identifier="plastic" outcondition="0.25" />
     </Deconstruct>
@@ -400,7 +508,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem tag="ak7430mag" mincondition="0" />
+      <RequiredItem tag="ak7430mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" mincondition="0.5" />
       <RequiredItem identifier="magnesium" mincondition="0.5" />
     </Fabricate>
@@ -422,7 +530,20 @@
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.03" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.1" />
-    <Price baseprice="250" sold="false"></Price>
+    <Price baseprice="250" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="plastic" />
       <Item identifier="lead" />
@@ -435,7 +556,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem tag="ak7430mag" mincondition="0" />
+      <RequiredItem tag="ak7430mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="titanium" mincondition="0.6" />
       <RequiredItem identifier="magnesium" mincondition="0.6" />
     </Fabricate>
@@ -454,7 +575,20 @@
   <Item name="" identifier="scp_ak74dumag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,ak74ammo,ehaammo,ak7430mag" category="Weapon" subcategory="Renegade" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.45">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.02" />
-    <Price baseprice="500" soldeverywhere="false"></Price>
+    <Price baseprice="350" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="plastic" outcondition="0.33" />
     </Deconstruct>
@@ -467,7 +601,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem tag="ak7430mag" mincondition="0" />
+      <RequiredItem tag="ak7430mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="depletedfuel" mincondition="0.5" />
       <RequiredItem identifier="magnesium" />
     </Fabricate>
@@ -503,7 +637,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem identifier="scp_ak74extmag" mincondition="0" />
+      <RequiredItem identifier="scp_ak74extmag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" amount="3" />
       <RequiredItem identifier="magnesium" amount="3" />
     </Fabricate>
@@ -524,7 +658,22 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.32" />
-    <Price baseprice="400" sold="false" canbespecial="false"></Price>
+    <Price baseprice="250" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.25" sold="false" minamount="0" maxamount="2">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.15" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="20" />
+      </Price>
+    </Price>
     <Deconstruct time="12">
       <Item identifier="scp_basicparts" />
       <Item identifier="steel" />
@@ -585,7 +734,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="2.5" itemdamage="20" severlimbsprobability="0.05" penetration="0.1">
+      <Attack structuredamage="1.0" targetforce="2.5" itemdamage="2" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="17.5" />
         <Affliction identifier="bleeding" strength="5" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="12" />
@@ -609,7 +758,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="2" itemdamage="20" severlimbsprobability="0.05" penetration="0.25">
+      <Attack structuredamage="1.0" targetforce="2" itemdamage="3" severlimbsprobability="0.05" penetration="0.1">
         <Affliction identifier="bleeding" strength="14" />
         <Affliction identifier="gunshotwound" strength="10" />
         <Affliction identifier="gunshotwound" strength="5" probability="0.2" />
@@ -630,9 +779,9 @@
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="20" severlimbsprobability="0.05" penetration="0.4">
+      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="4" severlimbsprobability="0.05" penetration="0.2">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="gunshotwound" strength="10" />
         <Affliction identifier="radiationsickness" strength="2" />
@@ -652,7 +801,22 @@
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.06" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.4" />
-    <Price baseprice="125" sold="false" canbespecial="false"></Price>
+    <Price baseprice="100" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" multiplier="1.25" minamount="1" maxamount="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.15" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -700,7 +864,7 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.15" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
       <QualityStat stattype="Condition" value="0.15" />
     </Quality>
   </Item>
@@ -710,7 +874,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.03" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
-    <Price baseprice="450" sold="false" canbespecial="false"></Price>
+    <Price baseprice="565" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="50" />
+      </Price>
+    </Price>
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="40" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
@@ -760,8 +937,8 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
-      <QualityStat stattype="Condition" value="0.15" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
   <!--25 round 6.5mm bullpup caseless magazine-->
@@ -770,23 +947,29 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="6" spawnprobability="0.15" />
-    <Price baseprice="250" displaynonempty="true" minleveldifficulty="20">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+    <Price baseprice="300" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="50" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="35" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="50" />
+      </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="20" requiresrecipe="false" amount="3">
-      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredSkill identifier="weapons" level="50" />
       <RequiredItem identifier="steel" />
       <RequiredItem identifier="lead" amount="3" />
       <RequiredItem identifier="magnesium" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="30" />
-      <RequiredItem identifier="scp_65bullmag" mincondition="0" />
+      <RequiredItem identifier="scp_65bullmag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" />
       <RequiredItem identifier="magnesium" />
     </Fabricate>
@@ -811,7 +994,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.15" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="250" sold="false" canbespecial="false"></Price>
+    <Price baseprice="250" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+    </Price>
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="25" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="scp_basicparts" />
@@ -854,7 +1050,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
-    <Price baseprice="500" sold="false" canbespecial="false"></Price>
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="15">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+    </Price>
     <Deconstruct time="35">
       <Item identifier="scp_basicparts" />
       <Item identifier="scp_basicparts" />
@@ -906,7 +1115,7 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.12" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
@@ -916,7 +1125,20 @@
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="300" sold="false" canbespecial="false"></Price>
+    <Price baseprice="350" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+    </Price>
     <Fabricate suitablefabricators="fabricator,weaponfabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
@@ -979,7 +1201,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="8" removeonhit="true" spread="15">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
-      <Attack structuredamage="1.0" targetforce="1" itemdamage="20" severlimbsprobability="0.15">
+      <Attack structuredamage="1.0" targetforce="1" itemdamage="0.05" severlimbsprobability="0.15">
         <Affliction identifier="bleeding" strength="6" />
         <Affliction identifier="gunshotwound" strength="6" probability="0.1" />
         <Affliction identifier="gunshotwound" strength="8" />
@@ -1001,13 +1223,19 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.1" />
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="3" spawnprobability="0.035" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="8" spawnprobability="0.4" />
-    <Price baseprice="200" displaynonempty="true" minleveldifficulty="10">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+    <Price baseprice="200" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="2" maxavailable="4">
+        <Reputation faction="separatists" min="25" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="2" maxavailable="4">
+        <Reputation faction="separatists" min="25" />
+      </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="20" amount="4">
       <RequiredSkill identifier="weapons" level="35" />
@@ -1017,7 +1245,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="scp_saigamag" mincondition="0" />
+      <RequiredItem identifier="scp_saigamag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" />
       <RequiredItem identifier="magnesium" />
     </Fabricate>
@@ -1041,13 +1269,19 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.075" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="3" spawnprobability="0.15" />
-    <Price baseprice="450" displaynonempty="true" minleveldifficulty="20">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+    <Price baseprice="390" displaynonempty="true" minleveldifficulty="7">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="30" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="30" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="30" />
+      </Price>
     </Price>
     <Deconstruct time="10">
       <Item identifier="steel" outcondition="0.5" />
@@ -1060,7 +1294,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem identifier="scp_saigaextmag" mincondition="0" />
+      <RequiredItem identifier="scp_saigaextmag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" amount="2" />
       <RequiredItem identifier="magnesium" amount="2" />
     </Fabricate>
@@ -1081,13 +1315,19 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="650" displaynonempty="true" minleveldifficulty="30">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+    <Price baseprice="550" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="45" />
@@ -1097,7 +1337,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="25" amount="1">
       <RequiredSkill identifier="weapons" level="40" />
-      <RequiredItem identifier="scp_saigadrummag" mincondition="0" />
+      <RequiredItem identifier="scp_saigadrummag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" amount="4" />
       <RequiredItem identifier="magnesium" amount="4" />
     </Fabricate>
@@ -1123,7 +1363,20 @@
     <PreferredContainer primary="wrecksecarmcab,storagecab,engcab,reactorcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.35" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="150" sold="false" canbespecial="false"></Price>
+    <Price baseprice="150" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="8">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="6">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+    </Price>
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="25">
       <RequiredSkill identifier="weapons" level="20" />
       <RequiredItem identifier="scp_basicparts" />
@@ -1173,13 +1426,22 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.06" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.15" />
-    <Price baseprice="500" displaynonempty="true" minleveldifficulty="25">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+    <Price baseprice="250" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+        <Reputation faction="coalition" min="25" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+        <Reputation faction="coalition" min="25" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="3" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+        <Reputation faction="coalition" min="25" />
+      </Price>
     </Price>
     <Fabricate suitablefabricators="fabricator,ammofabricator" requiredtime="27">
       <RequiredSkill identifier="weapons" level="30" />
@@ -1189,7 +1451,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem identifier="scp_pkpsmallboxmag" mincondition="0" />
+      <RequiredItem identifier="scp_pkpsmallboxmag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="titanium" amount="2" />
       <RequiredItem identifier="flashpowder" amount="3" />
     </Fabricate>
@@ -1260,7 +1522,8 @@
       </SubContainer>
     </ItemContainer>
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.12" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
   <!--OSV-96-->
@@ -1268,7 +1531,20 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
-    <Price baseprice="600" sold="false" canbespecial="false"></Price>
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="65" />
+      </Price>
+    </Price>
     <Deconstruct time="30">
       <Item identifier="steel" />
       <Item identifier="steel" />
@@ -1332,7 +1608,8 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
   <!--SR2-->
@@ -1341,7 +1618,20 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
     <PreferredContainer primary="wreckstoragecab,storagecab,reactorcab,engcab" minamount="0" maxamount="1" spawnprobability="0.04" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
-    <Price baseprice="350" displaynonempty="true" sold="false"></Price>
+    <Price baseprice="200" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="15" />
+      </Price>
+    </Price>
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="27">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="scp_basicparts" />
@@ -1389,7 +1679,8 @@
       </SubContainer>
     </ItemContainer>
     <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Condition" value="0.1" />
     </Quality>
   </Item>
 </Items>

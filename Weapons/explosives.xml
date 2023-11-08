@@ -729,7 +729,7 @@
         <Sound file="Content/Items/Tools/Sprayer.ogg" range="300" volume="0.1" loop="true" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters" range="300" delay="0.5" stackable="false" disabledeltatime="true" targetlimbs="Torso,Head">
-        <Affliction identifier="scp_devilsbreathexposure" strength="3" />
+        <Affliction identifier="scp_devilsbreathexposure" strength="2.5" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />

@@ -601,6 +601,7 @@
         <ReduceAffliction identifier="poison" amount="8" />
         <ReduceAffliction identifier="radiationsickness" amount="2" />
         <ReduceAffliction identifier="damage" amount="0.2" />
+        <ReduceAffliction identifier="scp_ae035curse" amount="4" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="200" />
@@ -609,6 +610,7 @@
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction identifier="poison" amount="4" />
         <ReduceAffliction identifier="radiationsickness" amount="1" />
+        <ReduceAffliction identifier="scp_ae035curse" amount="2" />
         <Affliction identifier="organdamage" amount="1.5" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" disabledeltatime="true">
@@ -705,6 +707,7 @@
       <RequiredSkill identifier="medical" level="45" />
       <RequiredItem identifier="sulphuricacid" />
       <RequiredItem identifier="scp_firelatex" mincondition="0.5" />
+      <RequiredItem identifier="scp_replicatinglatex" mincondition="0.5" />
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="sulphuricacid" />
@@ -786,7 +789,7 @@
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="45">
-        <ReduceAffliction type="scp_wastingdisease" amount="5" />
+        <ReduceAffliction type="scp_wastingdisease" amount="3" />
         <ReduceAffliction type="paralysis" amount="5" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">

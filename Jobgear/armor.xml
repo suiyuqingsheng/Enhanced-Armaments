@@ -138,7 +138,22 @@
   <Item name="" identifier="scp_renegadespecialrig" category="Equipment" subcategory="Renegade" tags="mediumitem,clothing,vest" scale="0.55" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <Price baseprice="675" soldeverywhere="false"></Price>
+    <Price baseprice="600" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5">
+        <Reputation faction="separatists" min="55" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false">
+        <Reputation faction="separatists" min="55" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="55" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="55" />
+      </Price>
+    </Price>
     <Deconstruct time="30">
       <Item identifier="ballisticfiber" />
       <Item identifier="titaniumaluminiumalloy" />
@@ -155,10 +170,10 @@
     <Body radius="45" height="30" density="40" />
     <Wearable slots="OuterClothes+Bag" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.8" />
-      <damagemodifier afflictionidentifiers="lacerations,gunshotwound,bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
-      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.4" damagesound="LimbArmor" deflectprojectiles="true" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="LimbArmor" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.8" damagesound="LimbArmor" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound,bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.4" damagesound="armourheavyimpact" deflectprojectiles="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="armourheavyimpact" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.8" damagesound="armourheavyimpact" />
       <SkillModifier skillidentifier="weapons" skillvalue="-15" />
       <sprite name="Special Rig Wearable" texture="%ModDir%/Jobgear/renegadespecialrig.png" sound="footstep_armor_heavy" limb="Torso" hidelimb="false" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Right Protector" texture="%ModDir%/Jobgear/renegadespecialrig.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
@@ -277,7 +292,22 @@
   <Item name="" identifier="scp_renegadeheavyhelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="700" displaynonempty="true"></Price>
+    <Price baseprice="500" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="45" />
+      </Price>
+    </Price>
     <Deconstruct time="20">
       <Item identifier="steel" />
       <Item identifier="titaniumaluminiumalloy" />
@@ -305,7 +335,22 @@
   <Item name="" description="" identifier="scp_renegadecaptainhat" subcategory="Renegade" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" scale="0.4">
     <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer secondary="locker" />
-    <Price baseprice="175"></Price>
+    <Price baseprice="100" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+    </Price>
     <Deconstruct time="6">
       <Item identifier="ballisticfiber" />
       <Item identifier="organicfiber" />
@@ -359,7 +404,7 @@
   <Item name="" identifier="scp_heavypack" scale="0.6" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="750" displaynonempty="true" minleveldifficulty="25">
+    <Price baseprice="750" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -399,7 +444,7 @@
   <Item name="" identifier="scp_tacpack" scale="0.7" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="500" displaynonempty="true" minleveldifficulty="15">
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -434,7 +479,7 @@
   <Item name="" identifier="scp_fieldpack" scale="0.366" category="Equipment" subcategory="Coalition" tags="mediumitem,toolbelt,toolbox,mobilecontainer" waterproof="true" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="600" displaynonempty="true" minleveldifficulty="20">
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -471,7 +516,22 @@
   <Item name="" identifier="scp_renegadevest" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="1" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <Price baseprice="300" soldeverywhere="false"></Price>
+    <Price baseprice="250" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -552,7 +612,22 @@
     <PreferredContainer primary="outpostcrewcabinet" minamount="1" maxamount="1" spawnprobability="0.03" />
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.03" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="350" soldeverywhere="false"></Price>
+    <Price baseprice="350" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="3">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="3">
+        <Reputation faction="separatists" min="35" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -597,7 +672,22 @@
     <PreferredContainer primary="engcab" minamount="0" maxamount="1" spawnprobability="0.075" />
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="450" soldeverywhere="false"></Price>
+    <Price baseprice="350" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="separatists" min="25" />
+      </Price>
+    </Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="ballisticfiber" />
@@ -807,13 +897,21 @@
     <PreferredContainer primary="outpostcrewcabinet" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="medcab,armcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="wreckmedcab" minamount="1" maxamount="1" spawnprobability="0.15" />
-    <Price baseprice="500" displaynonempty="true" minleveldifficulty="15">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+    <Price baseprice="400" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="1">
+        <Reputation faction="coalition" min="30" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
+        <Reputation faction="coalition" min="30" />
+      </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="2">
+        <Reputation faction="coalition" min="30" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="coalition" min="30" />
+      </Price>
     </Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" />
@@ -859,7 +957,22 @@
     <PreferredContainer primary="outpostcrewcabinet" minamount="1" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <Price baseprice="300" soldeverywhere="false"></Price>
+    <Price baseprice="150" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="3">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="6">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="6">
+        <Reputation faction="separatists" min="5" />
+      </Price>
+    </Price>
     <Deconstruct time="20">
       <Item identifier="organicfiber" />
     </Deconstruct>
@@ -901,7 +1014,22 @@
   <Item name="" identifier="scp_renegadehelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab,engcab,storagecab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.325" />
-    <Price baseprice="400" soldeverywhere="false"></Price>
+    <Price baseprice="300" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="4">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+      <Price storeidentifier="merchantmine" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="4">
+        <Reputation faction="separatists" min="10" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -1603,5 +1731,81 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
       <Containable items="oxygensource,weldingtoolfuel" />
     </ItemContainer>
+  </Item>
+  <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
+    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.008" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.01" />
+    <Price baseprice="4500" sold="false"></Price>
+    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
+    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
+    <Body radius="30" density="50" />
+    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
+      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="740,31,118,106" origin="0.43316093,0.55733234" />
+      <StatusEffect type="OnWearing" target="Character" duration="1" ObstructVision="true">
+        <Affliction identifier="scp_presolatexinfection" amount="0.25" probability="0.2" />
+        <Affliction identifier="scp_ae035curse" amount="0.01" />
+      </StatusEffect>
+      <StatusEffect type="always" target="this">
+        <sound file="%ModDir%/Sounds/whispers.ogg" volume="0.25" loop="true" range="600" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="300">
+        <Affliction identifier="psychosis" amount="2.5" />
+        <Affliction identifier="watchersgaze" amount="5" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" comparison="and">
+        <Conditional IsLocalPlayer="True" />
+        <Conditional IsDead="False" />
+        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="300" disabledeltatime="true" targetlimbs="Torso">
+        <Affliction identifier="scp_ae035curse" amount="1" probability="0.002" />
+      </StatusEffect>
+      <StatusEffect type="OnPicked" target="Character">
+        <Affliction identifier="organdamage" amount="5" probability="0.5" />
+        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.1" />
+        <Affliction identifier="scp_ae035curse" amount="1" probability="0.65" />
+      </StatusEffect>
+    </Wearable>
+  </Item>
+  <Item name="" identifier="scp_ae035tragedy" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
+    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,abandonedarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.008" />
+    <Price baseprice="4500" sold="false"></Price>
+    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="677,183,66,82" origin="0.5,0.5" />
+    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="745,177,118,106" depth="0.6" origin="0.5,0.5" />
+    <Body radius="30" density="50" />
+    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
+      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="745,177,118,106" origin="0.43316093,0.55733234" />
+      <StatusEffect type="OnWearing" target="Character" duration="1" ObstructVision="true">
+        <Affliction identifier="scp_presolatexinfection" amount="5" probability="0.2" />
+        <Affliction identifier="scp_ae035curse" amount="2" />
+      </StatusEffect>
+      <StatusEffect type="always" target="this">
+        <sound file="%ModDir%/Sounds/tragedy.ogg" volume="1" dontmuffle="true" loop="true" range="3000" />
+      </StatusEffect>
+      <StatusEffect type="always" target="this">
+        <sound file="%ModDir%/Sounds/whispers.ogg" volume="1" loop="true" range="1200" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="600">
+        <Affliction identifier="psychosis" amount="2.5" />
+        <Affliction identifier="watchersgaze" amount="6" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="350" disabledeltatime="true" targetlimbs="Torso">
+        <Affliction identifier="internaldamage" amount="3.25" probability="0.04" />
+        <Affliction identifier="scp_vomiting" amount="15" probability="0.03" />
+        <Affliction identifier="scp_ae035curse" amount="2.5" probability="0.01" />
+        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.006" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Character" comparison="and">
+        <Conditional IsLocalPlayer="True" />
+        <Conditional IsDead="False" />
+        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
+      </StatusEffect>
+      <StatusEffect type="OnPicked" target="Character" targetlimbs="LeftHand,RightHand">
+        <Affliction identifier="internaldamage" amount="2" probability="0.9" />
+        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.8" />
+        <Affliction identifier="scp_ae035curse" amount="1" probability="1" />
+      </StatusEffect>
+    </Wearable>
   </Item>
 </Items>
