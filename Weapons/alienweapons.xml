@@ -15,7 +15,7 @@
     <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="3,375,249,85" depth="0.55" origin="0.5,0.5" />
     <Body width="249" height="85" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="55,-3" handle1="-20,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.09" reloadnoskill="0.175" reloadskillrequirement="75" weapondamagemodifier="1.2" penetrationmultiplier="0.1" barrelpos="80,9" spread="6" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.09" reloadnoskill="0.175" reloadskillrequirement="75" weapondamagemodifier="1.1" penetrationmultiplier="0.1" barrelpos="80,9" spread="6" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,200,100,50" scalemultiplier="1,0.5" />
@@ -71,17 +71,16 @@
     <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="144,2,69,75" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="2,208,274,83" depth="0.55" origin="0.5,0.5" />
     <Body width="274" height="83" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-10" aimpos="60,-5" handle1="-30,-15" handle2="35,1" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.1" reloadnoskill="0.175" weapondamagemodifier="1.5" penetrationmultiplier="0.15" reloadskillrequirement="85" barrelpos="95,10" spread="8" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="75,-10" aimpos="75,-2" handle1="-55,-18" handle2="35,1" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.1" reloadnoskill="0.175" weapondamagemodifier="1.2" penetrationmultiplier="0.15" reloadskillrequirement="85" barrelpos="95,10" spread="8" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="50,255,50,255" />
-      <Sound file="%ModDir%/Sounds/tbr61.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/tbr62.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/tbr63.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/tbr64.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/tbr6.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.15" />
+      <Sound file="%ModDir%/Sounds/tbr6.ogg" type="OnUse" range="3000" volume="1.15" frequencymultiplier="0.9" />
+      <Sound file="%ModDir%/Sounds/tbr6.ogg" type="OnUse" range="3000" volume="1.15" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
+        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -103,7 +102,7 @@
         <Affliction identifier="nausea" strength="2" probability="0.75" />
         <Affliction identifier="radiationsickness" strength="2.5" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained" Condition="-6.6" disabledeltatime="true">
+      <StatusEffect type="OnUse" target="Contained" Condition="-3.3" disabledeltatime="true">
         <RequiredItem items="scp_fractalbatterycell" type="Contained" msg="ItemMsgBatteryCellRequired" />
       </StatusEffect>
     </RangedWeapon>
@@ -258,9 +257,9 @@
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,6.0" colormultiplier="25,200,25,255" />
-      <Sound file="%ModDir%/Sounds/tmg1.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/tmg2.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/tmg3.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/tmg.ogg" type="OnUse" range="3000" selectionmode="Random" />
+      <Sound file="%ModDir%/Sounds/tmg.ogg" type="OnUse" range="3000" frequencymultiplier="0.9" />
+      <Sound file="%ModDir%/Sounds/tmg.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="16" />
       </StatusEffect>

@@ -925,7 +925,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="0,169,70,74" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="202,0,224,62" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,-5" handle1="-20,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,3" handle1="-18,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.095" reloadnoskill="0.145" weapondamagemodifier="0.9" reloadskillrequirement="60" barrelpos="85,3" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />

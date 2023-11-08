@@ -602,6 +602,8 @@
   <entitydescription.scp_pkm>A very old looking 7.62x51mm GPMG, with a custom lightweight bolt carrier and expanded gas tube allowing for a significantly higher fire rate.</entitydescription.scp_pkm>
   <entityname.scp_g17>Gaston</entityname.scp_g17>
   <entitydescription.scp_g17>A rather blocky but reliable 9x19mm pistol, evidently being an older design of self-loading pistol. It has kept surprisingly intact despite it's apparent age.</entitydescription.scp_g17>
+  <entityname.scp_rsh50>Hand Breaker</entityname.scp_rsh50>
+  <entitydescription.scp_rsh50>A 12.7x99mm Assault Revolver that has been modified to take Anti-Materiel Cartridges, who did this and why is unknown given the immense recoil.</entitydescription.scp_rsh50>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
