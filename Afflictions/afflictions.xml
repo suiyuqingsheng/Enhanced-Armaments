@@ -72,24 +72,23 @@
         <Conditional scp_devilpoisoning="gte 100" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="1.5" dontmuffle="True" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="1.5" dontmuffle="True" loop="true" frequencymultiplier="1.1" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="150" maxstrength="200" minvitalitydecrease="60" maxvitalitydecrease="150" strengthchange="3" minscreenblur="0.8" maxscreenblur="2" minchromaticaberration="4" maxchromaticaberration="5" minfacetint="100,0,0,150" maxfacetint="200,0,0,220" minbodytint="100,0,0,100" maxbodytint="175,0,0,220" minafflictionoverlayalphamultiplier="0.6" maxafflictionoverlayalphamultiplier="1.0" screeneffectfluctuationfrequency="2">
       <StatusEffect target="Character" SpeedMultiplier="0.6" setvalue="true" />
       <StatusEffect target="Character" interval="1">
-        <Affliction identifier="bleeding" amount="6" />
-        <Affliction identifier="scp_vomitingblood" amount="75" />
-        <Affliction identifier="organdamage" amount="0.5" />
+        <Affliction identifier="bleeding" amount="12" />
+        <Affliction identifier="organdamage" amount="4" />
       </StatusEffect>
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_devilpoisoning="gte 150" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="2" dontmuffle="True" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="2" dontmuffle="True" loop="true" frequencymultiplier="1.2" />
       </StatusEffect>
     </Effect>
-    <PeriodicEffect mininterval="2" maxinterval="4">
+    <PeriodicEffect mininterval="1" maxinterval="3">
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_devilpoisoning="gte 50" />
         <Conditional IsLocalPlayer="True" />
@@ -362,13 +361,13 @@
     <Effect minstrength="0" maxstrength="20" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-5" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,25,0,25" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0">
       <StatusEffect target="Character">
         <Conditional HasStatusTag="!equals cbrnsuit" />
-        <Affliction identifier="organdamage" amount="1" />
+        <Affliction identifier="organdamage" amount="2" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="20" maxstrength="40" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-5" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,25,0,25" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0">
       <StatusEffect target="Character">
         <Conditional HasStatusTag="!equals cbrnsuit" />
-        <Affliction identifier="organdamage" amount="1" />
+        <Affliction identifier="organdamage" amount="3.5" />
         <Affliction identifier="scp_vomiting" amount="2" />
         <Affliction identifier="scp_presolatexinfection" amount="0.1" />
       </StatusEffect>
@@ -524,7 +523,7 @@
     </Effect>
   </Affliction>
   <Affliction name="" identifier="scp_ae035scare" description="" type="psiscare" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Head" showinhealthscannerthreshold="11" showiconthreshold="11" maxstrength="10">
-    <Effect minstrength="0" maxstrength="10" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-25" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="1" minchromaticaberration="0.0" maxchromaticaberration="0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="1">
+    <Effect minstrength="0" maxstrength="10" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-17.5" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="1" minchromaticaberration="0.0" maxchromaticaberration="0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="1">
       <StatusEffect target="Character">
         <Conditional IsLocalPlayer="True" />
         <Affliction identifier="psychosis" amount="25" />
@@ -540,10 +539,9 @@
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="910,0,128,128" color="0,200,0,255" origin="0,0" />
   </Affliction>
   <Affliction name="" identifier="scp_ae035tragscare" description="" type="psiscare" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Head" showinhealthscannerthreshold="11" showiconthreshold="11" maxstrength="10">
-    <Effect minstrength="0" maxstrength="10" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-25" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="1" minchromaticaberration="0.0" maxchromaticaberration="0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="1">
+    <Effect minstrength="0" maxstrength="10" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-15" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="1" minchromaticaberration="0.0" maxchromaticaberration="0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="1">
       <StatusEffect target="Character">
         <Conditional IsLocalPlayer="True" />
-        <Affliction identifier="psychosis" amount="300" />
         <Affliction identifier="stun" amount="1" />
         <Affliction identifier="scp_psidamage" amount="25" />
         <sound file="%ModDir%/Sounds/horrortrag.ogg" volume="3" dontmuffle="True" />
@@ -560,6 +558,8 @@
         <Affliction identifier="nausea" amount="100" probability="0.05" />
         <Affliction identifier="psychosis" amount="3" />
         <Affliction identifier="stun" amount="2" probability="0.05" />
+        <Affliction identifier="scp_psidamagechronic" amount="20" probability="0.3" />
+        <Affliction identifier="scp_psidamagechronic" amount="10" probability="0.1" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="50" maxstrength="100" minvitalitydecrease="25" dialogflag="psimid" maxvitalitydecrease="50" minscreenblur="0.5" maxscreenblur="0.75" screeneffectfluctuationfrequency="1" minskillmultiplier="0.9" maxskillmultiplier="0.6" minchromaticaberration="0.5" maxchromaticaberration="0.75" minafflictionoverlayalphamultiplier="0.15" maxafflictionoverlayalphamultiplier="0.5">
@@ -570,6 +570,8 @@
         <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.005" />
         <Affliction identifier="stun" amount="3" probability="0.2" />
         <Affliction identifier="stun" amount="5" probability="0.25" />
+        <Affliction identifier="scp_psidamagechronic" amount="40" probability="0.4" />
+        <Affliction identifier="scp_psidamagechronic" amount="20" probability="0.2" />
       </StatusEffect>
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_psidamage="gte 75" />
@@ -587,6 +589,8 @@
         <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.005" />
         <Affliction identifier="stun" amount="5" probability="0.5" />
         <Affliction identifier="stun" amount="10" probability="0.35" />
+        <Affliction identifier="scp_psidamagechronic" amount="65" probability="0.65" />
+        <Affliction identifier="scp_psidamagechronic" amount="35" probability="0.3" />
       </StatusEffect>
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_psidamage="gte 100" />
@@ -645,6 +649,87 @@
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="1040,0,128,128" color="0,200,0,255" origin="0,0" />
     <AfflictionOverlay texture="%ModDir%/Afflictions/psiblindness.png" sourcerect="0,0,1024,680" color="255,255,255,255" origin="0,0" />
   </Affliction>
+  <Affliction identifier="scp_psidamagechronic" description="" type="psiradiationchronic" causeofdeathdescription="" selfcauseofdeathdescription="" showinhealthscannerthreshold="5" showiconthreshold="40" limbspecific="false" karmachangeonapplied="-100" maxstrength="200" indicatorlimb="Head">
+    <Description textidentifier="descscppsichronmin" minstrength="0" maxstrength="50" />
+    <Description textidentifier="descscppsichronmod" minstrength="50" maxstrength="100" />
+    <Description textidentifier="descscppsichronsev" minstrength="100" maxstrength="200" />
+    <Effect minstrength="0" maxstrength="50" minvitalitydecrease="0" maxvitalitydecrease="10" minscreenblur="0" strengthchange="-0.02" maxscreenblur="0.2" minskillmultiplier="1" maxskillmultiplier="0.8" minchromaticaberration="0" maxchromaticaberration="0.5" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.2">
+      <StatusEffect target="Character" interval="8">
+        <Affliction identifier="psychosis" amount="3" />
+        <Affliction identifier="stun" amount="2" probability="0.1" />
+        <Affliction identifier="stun" amount="10" probability="0.1" />
+      </StatusEffect>
+    </Effect>
+    <Effect minstrength="50" maxstrength="100" minvitalitydecrease="10" maxvitalitydecrease="20" minscreenblur="0.2" maxscreenblur="0.5" screeneffectfluctuationfrequency="0.2" minskillmultiplier="0.8" maxskillmultiplier="0.6" minchromaticaberration="0.5" maxchromaticaberration="0.75" minafflictionoverlayalphamultiplier="0.2" maxafflictionoverlayalphamultiplier="0.6">
+      <StatusEffect target="Character" SpeedMultiplier="0.8" setvalue="true" />
+      <StatusEffect target="Character" interval="4">
+        <Affliction identifier="psychosis" amount="3" />
+        <Affliction identifier="organdamage" amount="15" probability="0.1" />
+        <Affliction identifier="stun" amount="3" probability="0.1" />
+        <Affliction identifier="stun" amount="5" probability="0.1" />
+        <Affliction identifier="stun" amount="10" probability="0.1" />
+      </StatusEffect>
+    </Effect>
+    <Effect minstrength="100" maxstrength="200" minvitalitydecrease="20" maxvitalitydecrease="50" minscreenblur="0.5" strengthchange="0" maxscreenblur="0.75" screeneffectfluctuationfrequency="0.3" minskillmultiplier="0.6" maxskillmultiplier="0.4" minchromaticaberration="0.75" maxchromaticaberration="1.5" minafflictionoverlayalphamultiplier="0.6" maxafflictionoverlayalphamultiplier="0.9">
+      <StatusEffect target="Character" SpeedMultiplier="0.5" setvalue="true" />
+      <StatusEffect target="Character" interval="1">
+        <Affliction identifier="psychosis" amount="4" />
+        <Affliction identifier="organdamage" amount="30" probability="0.25" />
+        <Affliction identifier="stun" amount="5" probability="0.25" />
+        <Affliction identifier="stun" amount="10" probability="0.2" />
+        <Affliction identifier="stun" amount="30" probability="0.1" />
+      </StatusEffect>
+    </Effect>
+    <PeriodicEffect mininterval="15" maxinterval="25">
+      <StatusEffect target="Character" comparison="and">
+        <Conditional scp_psidamagechronic="gte 25" />
+        <Conditional scp_psidamagechronic="lt 65" />
+        <Conditional IsLocalPlayer="True" />
+        <Conditional IsDead="False" />
+        <sound file="%ModDir%/Sounds/strangenoise1.ogg" volume="1" selectionmode="Random" dontmuffle="True" frequencymultiplier="0.75" />
+        <sound file="%ModDir%/Sounds/strangenoise2.ogg" volume="1.1" dontmuffle="True" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.6" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.8" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Characters/Bonethresher/TIGERTRESHERb_attack1.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Bonethresher/TIGERTRESHERb_attack2.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_emp.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle1.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle2.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle4.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+      </StatusEffect>
+    </PeriodicEffect>
+    <PeriodicEffect mininterval="5" maxinterval="8">
+      <StatusEffect target="Character" comparison="and">
+        <Conditional scp_psidamagechronic="gte 65" />
+        <Conditional IsLocalPlayer="True" />
+        <Conditional IsDead="False" />
+        <sound file="%ModDir%/Sounds/strangenoise1.ogg" volume="1.5" selectionmode="Random" dontmuffle="True" frequencymultiplier="0.75" />
+        <sound file="%ModDir%/Sounds/strangenoise2.ogg" volume="1.5" dontmuffle="True" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.6" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.8" />
+        <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />
+        <sound file="Content/Characters/Bonethresher/TIGERTRESHERb_attack1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Bonethresher/TIGERTRESHERb_attack2.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_emp.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle2.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Jove/JOVE_idle4.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+      </StatusEffect>
+    </PeriodicEffect>
+    <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="1299,0,128,128" color="0,200,0,255" origin="0,0" />
+    <AfflictionOverlay texture="%ModDir%/Afflictions/psiblindness2.png" sourcerect="0,0,1024,680" colormultiplier="0,0,0,255" origin="0,0" />
+  </Affliction>
   <Affliction name="" identifier="scp_psiresistance" description="" type="psibuff" isbuff="true" limbspecific="false" indicatorlimb="Head" maxstrength="100">
     <Effect minstrength="0" maxstrength="100" strengthchange="-0.2" resistancefor="psiradiation" minresistance="0" maxresistance="0.6"></Effect>
     <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="256,896,128,128" color="10,193,114,255" origin="0,0" />
@@ -655,5 +740,13 @@
     <Description textidentifier="scpfirelatexburnsev" minstrength="60" maxstrength="200" />
     <Effect minstrength="0" maxstrength="200" multiplybymaxvitality="true" minvitalitydecrease="0" maxvitalitydecrease="3" />
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="1170,0,128,128" color="195,104,60,255" origin="0,0" />
+  </Affliction>
+  <Affliction name="" identifier="scp_wastingdiseasecontagion" description="" type="airborneinfection" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Head" showinhealthscannerthreshold="20" showiconthreshold="715" karmachangeonapplied="-100" maxstrength="300">
+    <Effect minstrength="0" maxstrength="3" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="-1" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,25,0,25" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0">
+      <StatusEffect target="Character">
+        <Conditional HasStatusTag="!equals cbrnsuit" />
+        <Affliction identifier="scp_wastingdisease" amount="1" />
+      </StatusEffect>
+    </Effect>
   </Affliction>
 </Afflictions>

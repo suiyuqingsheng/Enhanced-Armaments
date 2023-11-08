@@ -8,15 +8,21 @@
       <Characters>
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="crewmodule" />
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" multiplayeronly="true" />
         <Character identifier="pirateoperatorwanderer" from="piratescavnpcs" moduleflags="engineeringmodule" />
-        <Character identifier="pirateoperatorwanderer" from="piratescavnpcs" moduleflags="engineeringmodule" />
+        <Character identifier="pirateoperatorwanderer" from="piratescavnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
+        <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
+        <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
         <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
         <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="securitymodule" />
         <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
         <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
         <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
-        <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
+        <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="seccrewmodule" />
         <Character identifier="banditleader" from="abandonedoutpostnpcs" spawnpointtags="banditleader" />
         <Character identifier="pirateoperatorleader" from="piratescavnpcs" spawnpointtags="banditleader" />
@@ -33,6 +39,8 @@
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
         <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
+        <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" multiplayeronly="true" />
         <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
         <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
         <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
@@ -87,12 +95,16 @@
       <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
       <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
       <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
-      <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" />
+      <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="pirateoperatorwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
+      <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="pirateprivate" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
+      <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" />
+      <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
+      <Character identifier="pirateprivatewanderer" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="pirateoperatorwanderer" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="pirateoperatorleader" from="piratescavnpcs" asfaraspossible="true" requirekill="true" />
     </Characters>

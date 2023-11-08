@@ -21,12 +21,12 @@
         <Item identifier="captainsuniform1" equip="true" outfit="true" />
         <Item identifier="headset" equip="true" showpreview="false" />
         <Item identifier="scp_python" equip="false">
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
         </Item>
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
@@ -55,12 +55,12 @@
         <Item identifier="captainsuniform1" equip="true" outfit="true" />
         <Item identifier="headset" equip="true" showpreview="false" />
         <Item identifier="scp_anaconda" equip="false">
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
+          <Item identifier="scp_44round" showpreview="false" />
+          <Item identifier="scp_44round" showpreview="false" />
+          <Item identifier="scp_44round" showpreview="false" />
+          <Item identifier="scp_44round" showpreview="false" />
+          <Item identifier="scp_44round" showpreview="false" />
+          <Item identifier="scp_44round" showpreview="false" />
         </Item>
         <Item identifier="scp_44round" />
         <Item identifier="scp_44round" />
@@ -163,7 +163,7 @@
           <Item identifier="scp_umpmag" showpreview="false" />
         </Item>
         <Item identifier="scp_p226">
-          <Item identifier="scp_9mmmag" />
+          <Item identifier="scp_9mmmag" showpreview="false" />
         </Item>
         <Item identifier="scp_umpmag" />
         <Item identifier="scp_m9bayonet" />
@@ -188,12 +188,12 @@
           <Item identifier="smgmagazine" showpreview="false" />
         </Item>
         <Item identifier="scp_meusoc">
-          <Item identifier="scp_45mag" />
+          <Item identifier="scp_45mag" showpreview="false" />
         </Item>
         <Item identifier="smgmagazine" />
         <Item identifier="smgmagazine" />
         <Item identifier="scp_45mag" />
-        <Item identifier="scp_armykit" />
+        <Item identifier="scp_smallcivkit" />
         <Item identifier="handcuffs" />
         <Item identifier="scp_baton" />
         <Item identifier="scp_softvest" equip="true" />
@@ -211,12 +211,12 @@
           <Item identifier="batterycell" showpreview="false" />
         </Item>
         <Item identifier="shotgun">
-          <Item identifier="shotgunshellblunt" />
-          <Item identifier="shotgunshellblunt" />
-          <Item identifier="shotgunshellblunt" />
-          <Item identifier="shotgunshellblunt" />
-          <Item identifier="shotgunshellblunt" />
-          <Item identifier="shotgunshellblunt" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
+          <Item identifier="shotgunshellblunt" showpreview="false" />
         </Item>
         <Item identifier="scp_p226">
           <Item identifier="scp_9mmmag" showpreview="false" />
@@ -228,12 +228,6 @@
         <Item identifier="shotgunshell" />
         <Item identifier="shotgunshell" />
         <Item identifier="shotgunshell" />
-        <Item identifier="shotgunshellblunt" />
-        <Item identifier="shotgunshellblunt" />
-        <Item identifier="shotgunshellblunt" />
-        <Item identifier="shotgunshellblunt" />
-        <Item identifier="shotgunshellblunt" />
-        <Item identifier="shotgunshellblunt" />
         <Item identifier="shotgunshellblunt" />
         <Item identifier="shotgunshellblunt" />
         <Item identifier="shotgunshellblunt" />
@@ -258,12 +252,12 @@
         <Item identifier="securityuniform3" equip="true" outfit="true" />
         <Item identifier="idcard" equip="true" showpreview="false" />
         <Item identifier="scp_python" equip="false">
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
+          <Item identifier="scp_357round" showpreview="false" />
         </Item>
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
@@ -342,14 +336,6 @@
           <Item identifier="antidama1" />
         </Item>
         <Item identifier="scp_softvest" equip="true" />
-        <Item identifier="revolver">
-          <Item identifier="revolverround" />
-          <Item identifier="revolverround" />
-          <Item identifier="revolverround" />
-          <Item identifier="revolverround" />
-          <Item identifier="revolverround" />
-          <Item identifier="revolverround" />
-        </Item>
         <Item identifier="healthscanner" />
         <Item identifier="headset" equip="true" showpreview="false" />
         <Item identifier="syringegun" />
@@ -369,22 +355,44 @@
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="opium" />
+          <Item identifier="opium" />
+          <Item identifier="opium" />
           <Item identifier="opium" />
           <Item identifier="antinarc" />
           <Item identifier="antinarc" />
           <Item identifier="tonicliquid" />
           <Item identifier="tonicliquid" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
         </Item>
         <Item identifier="healthscanner" />
         <Item identifier="headset" equip="true" showpreview="false" />
-        <Item identifier="syringegun" />
         <Item identifier="scp_smallcivkit" />
         <PreviewSprites dims="120,109">
           <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_2.png" sourcerect="2,38,120,109" offset="0,0" />
           <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_2.png" sourcerect="121,0,76,80" offset="-20,15" />
+        </PreviewSprites>
+      </ItemSet>
+      <ItemSet>
+        <Item identifier="idcard" equip="true" showpreview="false" />
+        <Item identifier="doctorsuniform1" equip="true" outfit="true">
+          <Item identifier="antinarc" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antidama1" />
+          <Item identifier="antidama1" />
+        </Item>
+        <Item identifier="scp_softvest" equip="true">
+          <Item identifier="scp_meusoc" equip="false">
+            <Item identifier="scp_45mag" showpreview="false" />
+          </Item>
+        </Item>
+        <Item identifier="scp_simplehelmet" equip="true" />
+        <Item identifier="healthscanner" />
+        <Item identifier="headset" equip="true" showpreview="false" />
+        <PreviewSprites dims="120,109">
+          <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="2,38,120,109" offset="0,0" />
+          <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="121,0,76,80" offset="-20,15" />
         </PreviewSprites>
       </ItemSet>
       <PortraitClothing>
@@ -415,94 +423,6 @@
           <Item identifier="revolverround" />
         </Item>
       </ItemSet>
-    </Job>
-  </Override>
-  <Override>
-    <Job identifier="mechanic" minkarma="30" initialcount="1" uicolor="0.5,0.86,0.9" vitalitymodifier="0" pricemultiplier="1" idlebehavior="Active">
-      <Jobicon>
-        <sprite texture="Content/UI/MainIconsAtlas.png" sourcerect="896,256,128,128" origin="0.5,0.5" />
-      </Jobicon>
-      <JobiconSmall>
-        <sprite texture="Content/UI/CommandUIAtlas.png" sourcerect="641,640,28,28" origin="0.5,0.5" />
-      </JobiconSmall>
-      <Skills>
-        <Skill identifier="mechanical" level="40,50" primary="true" />
-        <Skill identifier="electrical" level="25,35" />
-        <Skill identifier="weapons" level="15,25" />
-        <Skill identifier="medical" level="15,25" />
-        <Skill identifier="helm" level="5,10" />
-      </Skills>
-      <ItemSet>
-        <Item identifier="idcard" equip="true" showpreview="false" />
-        <Item identifier="screwdriver" />
-        <Item identifier="wrench" />
-        <Item identifier="toolbelt" equip="true">
-          <Item identifier="weldingtool">
-            <Item identifier="weldingfueltank" showpreview="false" />
-          </Item>
-          <Item identifier="weldingfueltank" />
-          <Item identifier="weldingfueltank" />
-          <Item identifier="plasmacutter">
-            <Item identifier="oxygentank" showpreview="false" />
-          </Item>
-          <Item identifier="scp_p226">
-            <Item identifier="scp_9mmmag" showpreview="false" />
-          </Item>
-        </Item>
-        <Item identifier="baseballcap" equip="true" />
-        <Item identifier="bluejumpsuit1" equip="true" outfit="true" />
-        <Item identifier="headset" equip="true" showpreview="false" />
-        <PreviewSprites dims="120,109">
-          <sprite texture="Content/Items/Jobgear/Mechanic/mechanic_torso_[GENDER]_1.png" sourcerect="2,38,120,109" offset="0,0" />
-          <sprite texture="Content/Items/Jobgear/Mechanic/mechanic_torso_[GENDER]_1.png" sourcerect="121,0,76,80" offset="-20,15" />
-        </PreviewSprites>
-      </ItemSet>
-      <ItemSet>
-        <Item identifier="idcard" equip="true" showpreview="false" />
-        <Item identifier="toolbelt" equip="true">
-          <Item identifier="wrench" />
-          <Item identifier="screwdriver" />
-          <Item identifier="weldingtool">
-            <Item identifier="weldingfueltank" showpreview="false" />
-          </Item>
-          <Item identifier="plastic" />
-          <Item identifier="plastic" />
-          <Item identifier="plastic" />
-          <Item identifier="plastic" />
-          <Item identifier="steel" />
-          <Item identifier="steel" />
-          <Item identifier="aluminium" />
-          <Item identifier="aluminium" />
-          <Item identifier="aluminium" />
-          <Item identifier="aluminium" />
-        </Item>
-        <Item identifier="crowbar" />
-        <Item identifier="baseballcap" equip="true" />
-        <Item identifier="bluejumpsuit2" equip="true" outfit="true" />
-        <Item identifier="headset" equip="true" showpreview="false" />
-        <PreviewSprites dims="120,109">
-          <sprite texture="Content/Items/Jobgear/Mechanic/mechanic_torso_[GENDER]_2.png" sourcerect="2,38,120,109" offset="0,0" />
-          <sprite texture="Content/Items/Jobgear/Mechanic/mechanic_torso_[GENDER]_2.png" sourcerect="121,0,76,80" offset="-20,15" />
-        </PreviewSprites>
-      </ItemSet>
-      <PortraitClothing>
-        <sprite name="Portrait Clothing Mechanic" texture="Content/Items/Jobgear/PortraitClothing.png" sheetindex="1,0" />
-      </PortraitClothing>
-      <AutonomousObjectives>
-        <Order identifier="fixleaks" prioritymodifier="1" />
-        <Order identifier="repairmechanical" prioritymodifier="1" />
-        <Order identifier="extinguishfires" prioritymodifier="1" />
-        <Order identifier="rescue" prioritymodifier="1" />
-        <Order identifier="repairsystems" prioritymodifier="0.5" />
-        <Order identifier="pumpwater" option="pumpout" prioritymodifier="0.5" />
-        <Order identifier="operatereactor" option="powerup" prioritymodifier="0.3" />
-      </AutonomousObjectives>
-      <AppropriateOrders>
-        <Order identifier="fixleaks" />
-        <Order identifier="pumpwater" />
-        <Order identifier="repairmechanical" />
-        <Order identifier="reportbrokendevices" />
-      </AppropriateOrders>
     </Job>
   </Override>
 </Jobs>
