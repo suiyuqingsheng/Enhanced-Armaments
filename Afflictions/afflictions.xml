@@ -191,7 +191,6 @@
         <sound file="%ModDir%/Medical/Sounds/wastingdisease4.ogg" volume="1.65" dontmuffle="True" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease5.ogg" volume="1.5" dontmuffle="True" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease6.ogg" volume="1.5" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="1.5" dontmuffle="True" />
       </StatusEffect>
     </PeriodicEffect>
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="262,1,128,128" color="106,106,106,255" origin="0,1.2100878E-09" />
@@ -275,7 +274,7 @@
     </Effect>
   </Affliction>
   <Affliction name="" identifier="scp_vomiting" description="" type="nausea" causeofdeathdescription="Choked on vomit." selfcauseofdeathdescription="" limbspecific="false" maxstrength="100" treatmentthreshold="1000" karmachangeonapplied="-0.1" damageoverlayalpha="0" healcostmultiplier="2.25">
-    <Effect minstrength="0" maxstrength="100" strengthchange="-0.5" minfacetint="255,255,255,0" maxfacetint="255,255,255,100">
+    <Effect minstrength="0" maxstrength="100" strengthchange="-1" minfacetint="255,255,255,0" maxfacetint="255,255,255,100">
       <StatusEffect target="Character" SpeedMultiplier="0.6" setvalue="true" />
     </Effect>
     <PeriodicEffect mininterval="2" maxinterval="6">
@@ -610,7 +609,6 @@
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.6" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.8" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />
@@ -633,7 +631,6 @@
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.6" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.8" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />
@@ -691,7 +688,6 @@
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.6" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.8" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="0.5" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />
@@ -714,7 +710,6 @@
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.6" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.8" />
         <sound file="%ModDir%/Sounds/strangenoise3.ogg" volume="1" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="3.5" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull5.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="Content/Sounds/Hull/Hull3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.5" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="2.5" dontmuffle="True" frequencymultiplier="0.5" />

@@ -179,62 +179,6 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="I want Liv's thick cheeks to sandwich me~" speaker="0" speakertags="crazy,joker">
-    <Conversation line="What the fucking christ did I just hear from you-are you high who the fuck are you even talking about?!" speaker="1">
-      <Conversation line="Oh, you're missing out real time bud~" speaker="0">
-        <Conversation line="I'm not even gonna respond to that you need help right now, Captain where's the medic?" speaker="1">
-          <Conversation line="No weirdos on my submarine please." speaker="2" allowedjobs="captain">
-            <Conversation line="Can you at least try to drill some sense into them?" speaker="1">
-              <Conversation line="I didn't sign up to deal with Nymphomanic people." speaker="2" />
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="I'm sorry? Bro you alright? You've never been the same since you saw that helmet." speaker="1">
-      <Conversation line="Oh I've seen more than that, trust me~" speaker="0">
-        <Conversation line="You need Jesus in your life, please stop." speaker="1">
-          <Conversation line="That skintight suit though~" speaker="0">
-            <Conversation line="Oh my fucking god please stop before I get security to shut your demented ass up." speaker="1">
-              <Conversation line="Yeah no thanks I didn't sign up for dealing with perverts." speaker="2" allowedjobs="securityofficer">
-                <Conversation line="This is too funny." speaker="0" />
-              </Conversation>
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="The hell? Jesus Christ that has to be one of the worst things I've heard someone say." speaker="1">
-      <Conversation line="Oh you want more? I want my head to be right in between those fine ass thighs and stay there for an eternity~" speaker="0">
-        <Conversation line="Alright I stand corrected it got fucking worse. Holy fuck." speaker="1">
-          <Conversation line="WHAT THE FUCK MAN?! THAT MIGHT BE THE MOST FUCKED UP THING I'VE HEARD SOMEONE SAY! I swear to god if these convos are being recorded we're fucked!" speaker="2">
-            <Conversation line="Holy shit you guys are so easy to get a raise out of, you make my attempts so easy." speaker="0">
-              <Conversation line="You take this way too far that's the issue, now never say anything like that ever again." speaker="1">
-                <Conversation line="Anything for you darling~" speaker="0">
-                  <Conversation line="Jove help me why am I fucking stuck in this tin can with someone like you?" speaker="1">
-                    <Conversation line="This is just too much fun to do, holy fuck you lot get bent out of shape so quick." speaker="0" />
-                  </Conversation>
-                </Conversation>
-              </Conversation>
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="Watch out crew we got a furry on board, don't let this saucy ass near anyone ever." speaker="1" speakertags="laid-back,joker">
-      <Conversation line="This crew never fails to make me question everything about my ambitions." speaker="2">
-        <Conversation line="You'll feel right at home here then." speaker="1">
-          <Conversation line="You're just not as cultured as me." speaker="0">
-            <Conversation line="If this is the new culture standard then I think I'll stay uncultured thanks." speaker="1">
-              <Conversation line="Keep your goofy 'culture' ideas away from me." speaker="1">
-                <Conversation line="You make this shit way too easy fellas." speaker="0" />
-              </Conversation>
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-  </Conversation>
   <Conversation line="Does anyone else find it weird how the Separatists use the G3 and G36? Given both those guns don't even use their standard issue cartridges." speaker="0" allowedjobs="securityofficer">
     <Conversation line="You sure? The Separatists have been using .308 for some time now and I doubt they're not making it themselves." speaker="1">
       <Conversation line="Eh, I suppose but what about the G36? it's in 5.56x45 yet their standard intermediate cartridge is 5.45x39." speaker="0">
@@ -446,17 +390,6 @@
         <Conversation line="Well let's go find one then, I'm all in on getting one too." speaker="1" />
       </Conversation>
     </Conversation>
-    <Conversation line="Whatever you fucking furry, I know exactly why you want it." speaker="1" speakertags="rude,joker">
-      <Conversation line="For starter's that's uncalled for, second of all how the fuck is it a furry?" speaker="0">
-        <Conversation line="Is it not obvious? It's got the ears and muzzle of a canine you blind ass." speaker="1">
-          <Conversation line="You'd be shit out of luck back in the Middle Ages then, I read they used animals as a symbol of war, do you call that a furry?" speaker="0">
-            <Conversation line="Uh..." speaker="1">
-              <Conversation line="Exactly, now shut the fuck up and keep your mind out of the gutter, I dare you to say that to an actual Vanguard's face." speaker="0" />
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
     <Conversation line="I can tell you right now that just isn't happening, you are aware of just how dangerous they are right?" speaker="1">
       <Conversation line="That's just gonna make it all the more rewarding." speaker="0">
         <Conversation line="They'll steamroll over us and take over the submarine dude." speaker="1">
@@ -475,19 +408,6 @@
         <Conversation line="I'm not so sure about that, you do know what you're going up against right? Those people aren't exactly ragtag scavs in some rundown outpost." speaker="1">
           <Conversation line="Dude I'm security my whole job is around fighting people that's what I got in this for, I'm not gonna let the idea of fighting someone scare me." speaker="0">
             <Conversation line="That's an... interesting way to view your job but different strokes for different folks I guess." speaker="1" />
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="Stop fantasizing about a fucking cat helmet holy hell that is some furry shit if I've heard it." speaker="1" speakertags="rude,joker">
-      <Conversation line="Fuck off dude." speaker="0">
-        <Conversation line="What do you mean fuck off? Your weird ass is wanting a helmet from someone who's clearly a deranged individual." speaker="1">
-          <Conversation line="They're Separatist special forces jagoff they've got some cool shit, just because furries are rent free in your head doesn't make it deranged." speaker="0">
-            <Conversation line="That doesn't tell me jackshit aside from you being horrible at coping." speaker="1">
-              <Conversation line="I'm gonna shove my rifle barrel so far up your ass you'll be eating from the fucking flash hider if you don't stop this shit right now." speaker="0">
-                <Conversation line="Holy shit the both of you get a grip, you're worse than those forsaken clowns at times." speaker="2" />
-              </Conversation>
-            </Conversation>
           </Conversation>
         </Conversation>
       </Conversation>

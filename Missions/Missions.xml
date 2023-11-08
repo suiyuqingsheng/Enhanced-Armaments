@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Missions>
-  <OutpostDestroyMission name="Vanguard Assassination" identifier="abandonedoutpostassassinateliv" tags="abandonedoutpost" textidentifier="abandonedoutpostassassinateliv" type="OutpostDestroy" reward="12000" difficulty="5" commonness="30" allowretry="true" sonarlabel="target" unhideentitysubcategories="abandonedhuman" achievementidentifier="abandonedoutpostassassinate">
+  <OutpostDestroyMission name="Vanguard Assassination" identifier="abandonedoutpostassassinateliv" tags="abandonedoutpost" textidentifier="abandonedoutpostassassinateliv" type="OutpostDestroy" reward="12000" difficulty="5" commonness="25" allowretry="true" sonarlabel="target" unhideentitysubcategories="abandonedhuman" achievementidentifier="abandonedoutpostassassinate">
     <Icon texture="Content/UI/MissionIcons.png" sourcerect="0,512,256,256" color="214,50,48" />
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />

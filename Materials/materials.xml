@@ -803,39 +803,6 @@
     <Holdable canBeCombined="false" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect"></Holdable>
     <AiTarget sightrange="1250" static="true" />
   </Item>
-  <Item name="" identifier="scp_erlangshenium" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <Price baseprice="500" soldeverywhere="false"></Price>
-    <Deconstruct time="15" chooserandom="true" amount="2">
-      <Item identifier="lead" commonness="0.75" />
-      <Item identifier="copper" commonness="0.6" />
-      <Item identifier="silicon" commonness="0.6" />
-      <Item identifier="brockite" commonness="0.15" />
-      <Item identifier="thorianite" commonness="0.1" />
-      <Item identifier="uraniumore" commonness="0.15" />
-      <Item identifier="galena" commonness="0.3" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="661,296,91,77" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="35" density="25" />
-    <LightComponent allowingameediting="false" lightcolor="60,200,150,150" canbeselected="false" range="200.0" ison="true" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Sound file="%ModDir%/Sounds/schrabradiation.ogg" type="always" range="400" volume="1" loop="true" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="35" distancemax="75" velocitymin="100" velocitymax="1200" particlespersecond="50" scalemin="0.5" scalemax="0.75" />
-        <ParticleEmitter particle="faradayfx" anglemax="360" distancemax="10" particlespersecond="10" colourmultiplier="255,255,255,150" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="1">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="radiationsickness" amount="6" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
-  </Item>
   <Item name="" identifier="scp_durasteelmunitionscase" description="" category="material" maxstacksize="2" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckengcab,wreckstoragecab,wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
@@ -862,48 +829,6 @@
       </StatusEffect>
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
-  </Item>
-  <Item name="" identifier="scp_noxcium" category="material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <Price baseprice="500" sold="false"></Price>
-    <Deconstruct time="15" chooserandom="true" amount="2">
-      <Item identifier="lead" commonness="0.75" />
-      <Item identifier="copper" commonness="0.6" />
-      <Item identifier="silicon" commonness="0.6" />
-      <Item identifier="brockite" commonness="0.15" />
-      <Item identifier="thorianite" commonness="0.1" />
-      <Item identifier="uraniumore" commonness="0.15" />
-      <Item identifier="galena" commonness="0.3" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="672,377,78,142" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="35" density="25" />
-    <LightComponent allowingameediting="false" lightcolor="60,200,150,150" canbeselected="false" range="200.0" ison="true" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Sound file="%ModDir%/Sounds/schrabradiation.ogg" type="always" range="400" volume="1" loop="true" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="50" distancemax="150" velocitymin="600" velocitymax="1500" particlespersecond="100" scalemin="0.3" scalemax="0.5" colourmultiplier="50,255,50,220" />
-        <ParticleEmitter particle="faradayfx" anglemax="360" distancemax="10" particlespersecond="10" colourmultiplier="50,255,50,150" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="300" interval="1">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="radiationsickness" amount="12" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="4">
-        <Conditional hastag="radiationshielding" targetcontainer="true" />
-        <Affliction identifier="radiationsickness" amount="4" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="50" distancemax="150" velocitymin="600" velocitymax="1500" particlespersecond="100" scalemin="0.3" scalemax="0.5" colourmultiplier="50,255,50,220" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="2">
-        <Conditional hastag="radiationshielding" targetcontainer="true" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="25" distancemax="50" velocitymin="10" velocitymax="15" particlespersecond="100" scalemin="0.5" scalemax="0.7" colourmultiplier="50,255,50,220" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
   </Item>
   <Item name="" identifier="scp_hexanovagent" description="" maxstacksize="1" category="Weapon" subcategory="Chemical Weapons" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="toxcab" />

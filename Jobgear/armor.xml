@@ -1430,7 +1430,6 @@
       <sprite name="scp_riotwear" texture="%ModDir%/jobgear/riotvest.png" limb="Torso" hidelimb="false" inheritscale="true" scale="0.74" inheritorigin="false" origin="0.5,0.5" inheritsourcerect="false" sourcerect="2,3,103,180" />
     </Wearable>
   </Item>
-  <!--https://sketchfab.com/3d-models/yui-specops-cat-0bf094216bfd4279a8ce8139e91b1147-->
   <Item name="" identifier="scp_yuihelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="secarmcab,armcab" />
     <Price baseprice="1200" displaynonempty="true" sold="false" />
@@ -1439,8 +1438,8 @@
       <Item identifier="titaniumaluminiumalloy" amount="4" />
       <Item identifier="carbon" amount="2" />
     </Deconstruct>
-    <Sprite name="Spec Ops Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="520,1,87,107" depth="0.6" origin="0.5,0.5" />
-    <InventoryIcon name="specopsinv" texture="%ModDir%/Jobgear/helmets.png" sourcerect="611,49,61,66" origin="0.5,0.5" />
+    <Sprite name="Spec Ops Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="429,668,99,89" depth="0.6" origin="0.5,0.5" />
+    <InventoryIcon name="specopsinv" texture="%ModDir%/Jobgear/helmets.png" sourcerect="549,662,60,60" origin="0.5,0.5" />
     <Body radius="30" density="50" />
     <Wearable slots="Any,Head" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="armourmedimpact" deflectprojectiles="true" />
@@ -1452,7 +1451,7 @@
       <SkillModifier skillidentifier="electrical" skillvalue="-10" />
       <StatValue stattype="WalkingSpeed" value="0.075" />
       <StatValue stattype="SwimmingSpeed" value="0.025" />
-      <sprite name="Yui Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.68" hidewearablesoftype="hair,moustache,beard" sourcerect="520,1,87,106" origin="0.5325714,0.6" />
+      <sprite name="Yui Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.68" hidewearablesoftype="hair,moustache,beard" sourcerect="429,668,99,89" origin="0.5325714,0.6" />
       <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true"></StatusEffect>
       <StatusEffect type="OnWearing" target="Character" disabledeltatime="true">
         <Affliction identifier="haste" amount="0.1" />
@@ -1596,7 +1595,6 @@
       <Containable items="smallitem" excludeditems="toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
     </ItemContainer>
   </Item>
-  <!--https://sketchfab.com/3d-models/liv-specops-wolf-6a3312f50fab4e5a8fa6fd9c15e11ce4-->
   <Item name="" identifier="scp_livhelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="secarmcab,armcab" />
     <Price baseprice="2500" displaynonempty="true" sold="false" />
@@ -1605,8 +1603,8 @@
       <Item identifier="titaniumaluminiumalloy" />
       <Item identifier="physicorium" amount="2" />
     </Deconstruct>
-    <Sprite name="Vanguard Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="428,341,96,102" depth="0.6" origin="0.5,0.5" />
-    <InventoryIcon name="vanguardinv" texture="%ModDir%/Jobgear/helmets.png" sourcerect="536,391,56,56" origin="0.5,0.5" />
+    <Sprite name="Vanguard Helmet" texture="%ModDir%/Jobgear/helmets.png" sourcerect="430,561,97,98" depth="0.6" origin="0.5,0.5" />
+    <InventoryIcon name="vanguardinv" texture="%ModDir%/Jobgear/helmets.png" sourcerect="549,599,60,60" origin="0.5,0.5" />
     <Body radius="30" density="50" />
     <Wearable slots="Any,Head" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="lacerations,gunshotwound,explosiondamage,bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
@@ -1615,7 +1613,7 @@
       <SkillModifier skillidentifier="weapons" skillvalue="15" />
       <SkillModifier skillidentifier="mechanical" skillvalue="-20" />
       <SkillModifier skillidentifier="electrical" skillvalue="-20" />
-      <sprite name="Van Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.7" hidewearablesoftype="hair,moustache,beard" sourcerect="428,341,96,102" origin="0.5325714,0.6" />
+      <sprite name="Van Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.62" hidewearablesoftype="hair,moustache,beard" sourcerect="430,561,97,98" origin="0.55,0.6" />
       <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true"></StatusEffect>
       <StatusEffect type="OnWearing" target="Character" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="0.05" />

@@ -766,9 +766,9 @@
   <entityname.scp_bulldozerhelm>Dozer Helmet</entityname.scp_bulldozerhelm>
   <entitydescription.scp_bulldozerhelm>An extremely heavy and bulky helmet with a large plate in front, providing near inpenetrable protection against small arms fire. As a result of the front plate's small eyeholes it dramatically reduces the wearer's field of vision and ability to equip items.</entitydescription.scp_bulldozerhelm>
   <entityname.scp_yuihelmet>Infiltrator Helmet</entityname.scp_yuihelmet>
-  <entitydescription.scp_yuihelmet>A helmet with a feline appearance composed of Prototype composite materials, making it an incredibly light yet protective helmet, the "ears" housing a sophisticated targeting system.</entitydescription.scp_yuihelmet>
+  <entitydescription.scp_yuihelmet>A low profile helmet composed of Prototype composite materials, making it a light yet protective helmet, the visor housing an augmented reality headset for significantly increasing the wearer's combat capabilities.</entitydescription.scp_yuihelmet>
   <entityname.scp_livhelmet>Vanguard Helmet</entityname.scp_livhelmet>
-  <entitydescription.scp_livhelmet>A highly sophisticated composite helmet with a canid appearance, the "ears" housing an experimental targeting system.</entitydescription.scp_livhelmet>
+  <entitydescription.scp_livhelmet>A heavy duty Phyisicorium helmet housing an experimental augmented reality headset, for significantly increasing the wearer's combat capabilities.</entitydescription.scp_livhelmet>
   <entityname.scp_yuirig>Infiltrator Vest</entityname.scp_yuirig>
   <entitydescription.scp_yuirig>A low profile vest that uses intricate Durasteel-Titanium Dragon Skin plating, making it respectively protective whilst staying incredibly light.</entitydescription.scp_yuirig>
   <entityname.scp_livrig>Vanguard Rig</entityname.scp_livrig>
@@ -788,7 +788,7 @@
   <entityname.scp_veronrig>Protectorate Rig</entityname.scp_veronrig>
   <entitydescription.scp_veronrig>A pristine and hefty looking plate carrier with protection and storage in mind, made for taking heavy hits whilst having plenty of ammunition to stay in the fight. </entitydescription.scp_veronrig>
   <entityname.scp_veronhelmet>Protectorate Helmet</entityname.scp_veronhelmet>
-  <entitydescription.scp_veronhelmet>A large helmet that encompasses the entire head in rifle rated armour, using Durasteel alloys to siginficantly reduce weight. The earpiece on top of the helmet houses an experimental targeting system, increasing weapon accuracy. </entitydescription.scp_veronhelmet>
+  <entitydescription.scp_veronhelmet>A large helmet that encompasses the entire head in rifle rated armour, using Durasteel alloys to significantly reduce weight. </entitydescription.scp_veronhelmet>
   <entityname.scp_ae035>Strange Mask</entityname.scp_ae035>
   <entitydescription.scp_ae035>A mildly disturbing and uncanny looking mask, with a substance similar to Preso-Latex constantly secreting from both the eye and mouth parts with no apparent mechanism to do so. Who made it, why, how and when is a mystery, though researchers in outposts will definitely want their hands on such a mysterious artefact.</entitydescription.scp_ae035>
   <entityname.scp_ae035tragedy>Tragic Mask</entityname.scp_ae035tragedy>

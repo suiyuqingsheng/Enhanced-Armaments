@@ -1189,10 +1189,10 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="8" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer secondary="wrecksecarmcab,abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.05" />
+  <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wrecksecarmcab,abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.02" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="250" sold="false" minleveldifficulty="15">
+    <Price baseprice="500" sold="false" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" />
       <Price storeidentifier="merchantresearch" multiplier="1.15" minavailable="0" maxavailable="2" />
@@ -1233,58 +1233,6 @@
       </StatusEffect>
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-  </Item>
-  <Item name="" description="" identifier="scp_psigrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" hideinmenus="true" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="ruinstoragelarge,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.007" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="15" />
-    <Price baseprice="400" sold="false"></Price>
-    <Deconstruct time="10">
-      <Item identifier="iron" />
-      <Item identifier="dementonite" outcondition="0.25" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Weapons/grenades.png" sourcerect="193,193,34,75" depth="0.55" origin="0.5,0.5" />
-    <Body radius="20" height="10" density="30" />
-    <ItemComponent characterusable="false">
-      <StatusEffect type="OnUse" target="This" Condition="-100.0" setvalue="true"></StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </ItemComponent>
-    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="4.0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" Condition="-100.0" delay="2" setvalue="true" />
-      <StatusEffect type="OnBroken" target="This">
-        <sound file="%ModDir%/Sounds/latexgrenadebang.ogg" type="OnUse" volume="1.75" range="8000" selectionmode="All" />
-        <sound file="Content/Items/Weapons/ExplosionDebris2.ogg" type="OnUse" range="8000" />
-        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="25" velocitymin="500" velocitymax="1000" scalemin="1.0" scalemax="1.5" colormultiplier="0,0,0,0" />
-        <Explosion range="400.0" structuredamage="5" ballastfloradamage="240" itemdamage="25" force="20" severlimbsprobability="0.5" decal="explosion" decalsize="1">
-          <Affliction identifier="bleeding" strength="25" />
-          <Affliction identifier="scp_psidamage" strength="35" />
-          <Affliction identifier="stun" strength="1" />
-        </Explosion>
-      </StatusEffect>
-      <StatusEffect type="OnSecondaryUse" delay="2">
-        <SpawnItem identifiers="scp_psiemitter" spawnposition="This" />
-      </StatusEffect>
-    </Throwable>
-    <Quality>
-      <QualityStat stattype="ExplosionRadius" value="0.1" />
-      <QualityStat stattype="ExplosionDamage" value="0.1" />
-    </Quality>
-  </Item>
-  <Item name="psiemission" identifier="scp_psiemitter" Scale="0.5" tags="" hideinmenus="true" health="20">
-    <AiTarget sightrange="3000.0" soundrange="1000" sonardisruption="10" static="True" />
-    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
-    <ItemComponent>
-      <StatusEffect type="Always" target="This" condition="-1">
-        <Sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" type="always" range="1100" volume="2" loop="true" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="1000" interval="0.5">
-        <Affliction identifier="scp_psidamage" strength="200" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </ItemComponent>
   </Item>
   <Item name="" identifier="scp_at4" description="" category="Weapon" health="100" subcategory="Grenades and Explosives" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate" tags="mediumitem,weapon,explosive,demolitionsexpert,bulkyweapon" scale="0.57">
     <PreferredContainer primary="secarmcab" spawnprobability="0.05" notcampaign="true" />
