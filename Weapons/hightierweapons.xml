@@ -145,7 +145,7 @@
     <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <!--RPT-93 9.3x64 Belt Mag-->
-  <Item name="" identifier="scp_rpt93mag" description="" tags="smallitem,rpt93ammo,ehaammo" cargocontaineridentifier="metalcrate" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.2">
+  <Item name="" identifier="scp_rpt93mag" description="" tags="smallitem,rpt93ammo,ehaammo" maxstacksize="2" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.2">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="575" sold="false"></Price>
     <Deconstruct time="15">
@@ -357,7 +357,7 @@
     <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <!--23x75mm Shrapnel-25 Shell-->
-  <Item name="" description="" identifier="scp_4gshell" category="Weapon" subcategory="Prototype" maxstacksize="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_4gshell" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="1500" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="15" requiresrecipe="false" amount="5">
@@ -395,7 +395,7 @@
     </Projectile>
   </Item>
   <!--23x75mm Slug Shell-->
-  <Item name="" description="" identifier="scp_4gslug" category="Weapon" subcategory="Prototype" maxstacksize="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_4gslug" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="250" sold="false" />
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="15" requiresrecipe="false" amount="5">
@@ -1005,7 +1005,7 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <SkillRequirementHint identifier="weapons" level="100" />
   </Item>
-  <Item name="Microgun Box" identifier="scp_microgunmag" description="A very heavy 200 round 5.56x45mm box of FMJ cartridges." tags="mediumitem,microgunammo,ehaammo" maxstacksize="1" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_microgunmag" description="" tags="mediumitem,microgunammo,ehaammo" maxstacksize="1" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="950" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="45" requiresrecipe="false">
@@ -1335,7 +1335,7 @@
     <aitarget sightrange="2000" soundrange="7000" fadeouttime="3" />
     <SkillRequirementHint identifier="electrical" level="90" />
   </Item>
-  <Item name="" identifier="scp_coilgunclip" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,handheldcoilgunammo" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_coilgunclip" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,handheldcoilgunammo" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="2" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.005" minleveldifficulty="35" />
     <Price baseprice="600" displaynonempty="true" sold="false" />

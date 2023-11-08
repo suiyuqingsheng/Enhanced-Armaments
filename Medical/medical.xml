@@ -31,7 +31,7 @@
       <StatusEffect type="OnUse" target="This" Condition="-20.0" disabledeltatime="true">
         <Sound file="%ModDir%/Medical/Sounds/Bandage1.ogg" type="OnUse" range="800" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="This, Limb" duration="7.0" delay="1.75">
+      <StatusEffect tags="medical" type="OnSuccess" target="This, Limb" duration="7.0" delay="1.75">
         <ReduceAffliction type="bleeding" amount="3.25" />
         <ReduceAffliction type="lacerations" amount="2" />
         <ReduceAffliction type="blunttrauma" amount="1.5" />
@@ -83,7 +83,7 @@
         <Sound file="%ModDir%/Medical/Sounds/Bandage1.ogg" type="OnUse" range="800" />
         <Sound file="%ModDir%/Medical/Sounds/Bandage2.ogg" type="OnUse" range="800" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="This, Limb" duration="8.0" delay="2">
+      <StatusEffect tags="medical" type="OnSuccess" target="This, Limb" duration="8.0" delay="2">
         <ReduceAffliction type="bleeding" amount="7.5" />
         <ReduceAffliction type="lacerations" amount="4" />
         <ReduceAffliction type="gunshotwound" amount="4" />
@@ -144,7 +144,7 @@
       <StatusEffect type="OnFailure" target="This">
         <Sound file="%ModDir%/Medical/Sounds/surgkit.ogg" type="OnUse" range="800" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="This, Limb" delay="3" duration="5.0" interval="0.2">
+      <StatusEffect tags="medical" type="OnSuccess" target="This, Limb" delay="3" duration="5.0" interval="0.2">
         <ReduceAffliction type="bleeding" amount="24" />
         <ReduceAffliction type="lacerations" amount="16" />
         <ReduceAffliction type="gunshotwound" amount="24" />
@@ -209,7 +209,7 @@
       <StatusEffect type="OnFailure" target="This">
         <Sound file="%ModDir%/Medical/Sounds/tourniquet.ogg" type="OnUse" range="800" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="This, Limb" delay="3" duration="2.0" interval="0.2">
+      <StatusEffect tags="medical" type="OnSuccess" target="This, Limb" delay="3" duration="2.0" interval="0.2">
         <ReduceAffliction type="bleeding" amount="64" />
         <ReduceAffliction type="damage" amount="4" />
         <Affliction identifier="blunttrauma" amount="5" />
@@ -355,7 +355,7 @@
       <StatusEffect type="OnFailure" target="This" Condition="-50.0" disabledeltatime="true" />
       <StatusEffect type="OnUse" target="This" Condition="-25.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="70" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="15">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
         <Sound file="%ModDir%/Medical/Sounds/Syringelatex.ogg" range="500" />
         <ReduceAffliction type="nausea" amount="5" />
         <ReduceAffliction type="burn" amount="8" />
@@ -428,7 +428,7 @@
       <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="75" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="10">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="10">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction type="damage" amount="20" />
         <ReduceAffliction type="burn" amount="5" />
@@ -582,13 +582,13 @@
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="65" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="360.0">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="360.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction identifier="oxygenlow" amount="3" />
         <ReduceAffliction identifier="bleeding" amount="1.5" />
         <ReduceAffliction identifier="damage" amount="0.75" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="200" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="120.0">
@@ -632,15 +632,12 @@
       <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
       <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="65" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="35.0">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="35.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction identifier="poison" amount="8" />
         <ReduceAffliction identifier="huskinfection" amount="4" />
         <ReduceAffliction identifier="radiationsickness" amount="2" />
         <ReduceAffliction identifier="damage" amount="0.2" />
-      </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
-        <Affliction identifier="strengthen" amount="200" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="25.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
@@ -648,7 +645,7 @@
         <ReduceAffliction identifier="radiationsickness" amount="1" />
         <Affliction identifier="organdamage" amount="1.5" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="50" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
@@ -679,7 +676,7 @@
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="35" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="20.0">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="20.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction identifier="oxygenlow" amount="6" />
         <ReduceAffliction identifier="bleeding" amount="0.25" />
@@ -911,7 +908,7 @@
         <ReduceAffliction identifier="psychosis" amount="6" />
         <Affliction identifier="scp_psiresistance" amount="5" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="15">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
         <Conditional scp_ae035curse="lt 100" />
         <ReduceAffliction identifier="scp_ae035curse" amount="1" />
       </StatusEffect>
@@ -919,7 +916,7 @@
         <Conditional scp_ae035curse="lt 100" />
         <ReduceAffliction identifier="scp_ae035curse" amount="0.25" />
       </StatusEffect>
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="15">
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
         <Conditional scp_psidamagechronic="lt 15" />
         <ReduceAffliction identifier="scp_psidamagechronic" amount="0.2" />
       </StatusEffect>

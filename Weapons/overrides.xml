@@ -294,7 +294,7 @@
       <Upgrade gameversion="0.10.0.0" scale="0.5" />
       <SkillRequirementHint identifier="weapons" level="45" />
     </Item>
-    <Item name="" description="" identifier="shotgunshell" category="Weapon" maxstacksize="20" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,shotgunammo" Scale="0.5" impactsoundtag="impact_metal_light">
+    <Item name="" description="" identifier="shotgunshell" category="Weapon" maxstacksize="40" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,shotgunammo" Scale="0.5" impactsoundtag="impact_metal_light">
       <PreferredContainer primary="shotgun" minamount="6" maxamount="6" spawnprobability="1" />
       <PreferredContainer primary="scp_rm93" minamount="4" maxamount="6" spawnprobability="0.2" />
       <PreferredContainer primary="scp_m4s90" minamount="9" maxamount="9" spawnprobability="1" />
@@ -305,13 +305,13 @@
       <PreferredContainer primary="secarmcab" minamount="8" maxamount="16" spawnprobability="0.6" />
       <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="6" spawnprobability="0.2" />
       <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="8" spawnprobability="0.33" />
-      <Price baseprice="40">
+      <Price baseprice="55">
         <Price storeidentifier="merchantoutpost" minavailable="4" maxavailable="12" multiplier="1.5" />
         <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="6" maxavailable="12" />
         <Price storeidentifier="merchantresearch" minavailable="6" maxavailable="9" multiplier="1.25" />
-        <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="12" maxavailable="24" />
+        <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="12" maxavailable="24" />
         <Price storeidentifier="merchantmine" minavailable="3" maxavailable="6" multiplier="1.25" />
-        <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="12" maxavailable="24" />
+        <Price storeidentifier="merchantarmory" multiplier="1" minavailable="12" maxavailable="24" />
       </Price>
       <Fabricate suitablefabricators="fabricator,ammofabricator" requiredtime="15" amount="8">
         <RequiredSkill identifier="weapons" level="25" />
@@ -540,7 +540,7 @@
       </Quality>
       <SkillRequirementHint identifier="weapons" level="90" />
     </Item>
-    <Item name="" description="" identifier="handcannonround" category="Weapon" subcategory="Surplus" maxstacksize="6" interactthroughwalls="true" cargocontaineridentifier="metalcrate" Scale="0.5" tags="smallitem,handcannonammo,pistolammoitem" impactsoundtag="impact_metal_light">
+    <Item name="" description="" identifier="handcannonround" category="Weapon" subcategory="Surplus" maxstacksize="12" maxstacksizecharacterinventory="6" interactthroughwalls="true" cargocontaineridentifier="metalcrate" Scale="0.5" tags="smallitem,handcannonammo,pistolammoitem" impactsoundtag="impact_metal_light">
       <PreferredContainer primary="secarmcab" />
       <PreferredContainer secondary="handcannon" minamount="6" spawnprobability="0.15" />
       <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.008" minamount="0" maxamount="3" minleveldifficulty="25" />
@@ -629,7 +629,7 @@
       </Quality>
       <SkillRequirementHint identifier="weapons" level="70" />
     </Item>
-    <Item name="" description="" identifier="assaultriflemagazine" scale="0.5" maxstacksize="4" category="Weapon" subcategory="Surplus" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,assaultrifleammo" impactsoundtag="impact_metal_light">
+    <Item name="" description="" identifier="assaultriflemagazine" scale="0.5" maxstacksize="8" maxstacksizecharacterinventory="4" category="Weapon" subcategory="Surplus" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,assaultrifleammo" impactsoundtag="impact_metal_light">
       <PreferredContainer primary="secarmcab" />
       <PreferredContainer primary="armcab" secondary="locker" />
       <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.005" minamount="1" maxamount="2" />
@@ -847,7 +847,7 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="" identifier="magnesium" category="Material" maxstacksize="16" Tags="smallitem,munition_propulsion" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="magnesium" category="Material" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,munition_propulsion" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" minamount="2" maxamount="6" spawnprobability="0.4" />
     <PreferredContainer primary="medfabcab" minamount="2" maxamount="6" spawnprobability="0.5" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="6" spawnprobability="0.15" />
@@ -920,7 +920,7 @@
     </Quality>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="" identifier="stungrenade" description="" category="Weapon" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="stungrenade" description="" category="Weapon" maxstacksize="16" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="1" maxamount="4" spawnprobability="1" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.15" />
@@ -976,7 +976,7 @@
       <QualityStat stattype="ExplosionDamage" value="0.1" />
     </Quality>
   </Item>
-  <Item name="" description="" identifier="shotgunshellblunt" category="Weapon" maxstacksize="16" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,shotgunammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="shotgunshellblunt" category="Weapon" maxstacksize="64" maxstacksizecharacterinventory="16" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,shotgunammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="shotgun,autoshotgun,shotgununique" />
     <PreferredContainer primary="armcab" minamount="6" maxamount="16" spawnprobability="1" notcampaign="true" />
     <PreferredContainer secondary="outpostsecarmcab" minamount="1" maxamount="6" spawnprobability="0.5" />
@@ -1098,7 +1098,7 @@
     </Quality>
     <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
-  <Item name="" identifier="riflebullet" category="Weapon" subcategory="Surplus" maxstacksize="12" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rifleammo,riflemanbonus" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="riflebullet" category="Weapon" subcategory="Surplus" maxstacksize="48" maxstacksizecharacterinventory="12" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rifleammo,riflemanbonus" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="rifle" amount="6" spawnprobability="1" />
     <PreferredContainer primary="armcab" minamount="6" maxamount="12" spawnprobability="0.5" />
     <PreferredContainer secondary="outpostsecarmcab" minamount="1" maxamount="6" spawnprobability="0.5" />
@@ -1232,7 +1232,7 @@
     </Quality>
     <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
-  <Item name="" identifier="hmgmagazine" maxstacksize="2" scale="0.5" category="Weapon" subcategory="Surplus" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,hmgammo" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="hmgmagazine" maxstacksize="2" maxstacksizecharacterinventory="1" scale="0.5" category="Weapon" subcategory="Surplus" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,hmgammo" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="hmg" minamount="1" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="armcab" secondary="secarmcab" />
     <Price baseprice="600" sold="true" minleveldifficulty="65" displaynonempty="true">
@@ -1491,7 +1491,7 @@
       <sprite name="Ballistic Helmet 3 Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" hidewearablesoftype="Hair" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" sourcerect="209,320,98,98" origin="0.5418486,0.51519233" />
     </Wearable>
   </Item>
-  <Item name="" identifier="flashpowder" category="Material" maxstacksize="8" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,explosive" impacttolerance="8" useinhealthinterface="true" scale="0.4" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="flashpowder" category="Material" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,explosive" impacttolerance="8" useinhealthinterface="true" scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="1" maxamount="5" spawnprobability="0.075" />
     <Price baseprice="125">
@@ -1533,8 +1533,7 @@
       </StatusEffect>
     </Throwable>
   </Item>
-  <Item name="" identifier="40mmnuke" category="Weapon" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade,separatists" Scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="grenadelauncher" amount="1" />
+  <Item name="" identifier="40mmnuke" category="Weapon" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade,separatists" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <Price baseprice="500" sold="false">
@@ -1592,5 +1591,61 @@
         <Remove />
       </StatusEffect>
     </Projectile>
+  </Item>
+  <Item name="" identifier="fraggrenade" category="Weapon" maxstacksize="8" maxstacksizecharacterinventory="4" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="secarmcab" minamount="1" maxamount="3" spawnprobability="0.5" />
+    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.1" />
+    <PreferredContainer secondary="armcab" />
+    <Upgrade gameversion="0.9.3.0" scale="0.5" />
+    <Price baseprice="150">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.35" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+      <Item identifier="sodium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="60" />
+      <RequiredItem identifier="iron" amount="2" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="327,255,37,52" depth="0.55" origin="0.5,0.5" />
+    <Body radius="20" height="10" density="30" />
+    <ItemComponent characterusable="false">
+      <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="%ModDir%/Sounds/bang1.ogg" range="5000" frequencymultiplier="1.03" />
+        <Explosion range="600.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="5" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5">
+          <Affliction identifier="explosiondamage" strength="150" />
+          <Affliction identifier="bleeding" strength="100" />
+          <Affliction identifier="bleeding" strength="50" probability="0.1" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="4" />
+        </Explosion>
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="3500" />
+        <sound file="Content/Items/Weapons/ExplosionDebris2.ogg" range="3500" />
+      </StatusEffect>
+    </ItemComponent>
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-100.0" delay="3.0" disabledeltatime="true" checkconditionalalways="true" />
+      <StatusEffect type="OnSecondaryUse" target="This" disabledeltatime="true" checkconditionalalways="true">
+        <sound file="%ModDir%/Sounds/grenadethrow.ogg" range="1000" />
+        <ParticleEmitter particle="scp_grenadepin" particleamount="1" velocitymin="35" velocitymax="75" scalemin="0.5" scalemax="0.5" anglemin="-35" anglemax="35" colormultiplier="255,255,255,255" />
+      </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" delay="0.2" disabledeltatime="true" checkconditionalalways="true">
+        <ParticleEmitter particle="scp_grenadespoon" particleamount="1" velocitymin="175" velocitymax="300" scalemin="0.55" scalemax="0.55" anglemin="-35" anglemax="35" />
+      </StatusEffect>
+    </Throwable>
+    <Quality>
+      <QualityStat stattype="ExplosionRadius" value="0.1" />
+      <QualityStat stattype="ExplosionDamage" value="0.1" />
+    </Quality>
   </Item>
 </Override>

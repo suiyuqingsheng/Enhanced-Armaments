@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--5.56x45 mag-->
-  <Item identifier="scp_556mag" impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="8" linkable="true" interactthroughwall="true">
+  <Item identifier="scp_556mag" impactsoundtag="impact_metal_light" scale="0.48" maxstacksize="12" maxstacksizecharacterinventory="4" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" name="" tags="smallitem,556ammo,ehaammo,55630mag" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="1" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer spawnprobability="1" maxamount="8" minamount="2" primary="secarmcab" />
     <PreferredContainer spawnprobability="0.06" maxamount="4" minamount="0" primary="wrecksecarmcab" />
@@ -46,7 +46,7 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--5.56x45 extended mag-->
-  <Item impactsoundtag="impact_metal_light" scale="0.5" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556extmag" name="" tags="smallitem,556ammo,ehaammo" linkable="true" interactthroughwall="true">
+  <Item impactsoundtag="impact_metal_light" scale="0.5" maxstacksize="4" maxstacksizecharacterinventory="1" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556extmag" name="" tags="smallitem,556ammo,ehaammo" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="0.1" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer spawnprobability="0.1" maxamount="1" minamount="0" primary="secarmcab" />
     <PreferredContainer spawnprobability="0.01" maxamount="1" minamount="0" primary="wrecksecarmcab" />
@@ -336,7 +336,7 @@
     <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--12.7x55mm Round-->
-  <Item name="" identifier="scp_arevolverround" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo,arevolverround" scale="0.5" maxstacksize="5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_arevolverround" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo,arevolverround" scale="0.5" maxstacksize="10" maxstacksizecharacterinventory="5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rsh12" minamount="5" maxamount="5" spawnprobability="0.85" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.03" minleveldifficulty="20" />
@@ -388,7 +388,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_arevolverduraround" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo,arevolverround" scale="0.5" maxstacksize="5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_arevolverduraround" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo,arevolverround" scale="0.5" maxstacksize="10" maxstacksizecharacterinventory="5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.006" minleveldifficulty="35" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="35">
@@ -510,7 +510,7 @@
     <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--Deagle magazine-->
-  <Item name="" identifier="scp_deaglemag" description="" tags="smallitem,deagleammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_deaglemag" description="" tags="smallitem,deagleammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="4" maxstacksizecharacterinventory="2" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_deagle" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.03" minleveldifficulty="10" />
@@ -642,7 +642,7 @@
     <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--9x33mmR round-->
-  <Item name="" identifier="scp_357round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="12" cargocontaineridentifier="scp_ammocrate" tags="smallitem,357ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_357round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="24" maxstacksizecharacterinventory="12" cargocontaineridentifier="scp_ammocrate" tags="smallitem,357ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_python" minamount="6" maxamount="6" spawnprobability="0.75" />
     <PreferredContainer primary="secarmcab" minamount="6" maxamount="12" spawnprobability="0.45" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="12" spawnprobability="0.05" minleveldifficulty="5" />
@@ -843,7 +843,7 @@
     <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--AS Val 20 round mag-->
-  <Item name="" identifier="scp_valmag" description="" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Renegade" maxstacksize="4" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_valmag" description="" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Renegade" maxstacksize="12" maxstacksizecharacterinventory="4" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.1" maxamount="1" minamount="0" primary="scp_val" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.03" maxamount="3" minamount="0" primary="wrecksecarmcab,abandonedsecarmcab" minleveldifficulty="15" />
@@ -937,7 +937,7 @@
     </Projectile>
   </Item>
   <!--SR-3 30 round mag-->
-  <Item name="" identifier="scp_valextmag" description="" tags="smallitem,valammo,ehaammo" cargocontaineridentifier="scp_ammocrate" Scale="0.5" category="Weapon" subcategory="Renegade" maxstacksize="3" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_valextmag" description="" tags="smallitem,valammo,ehaammo" cargocontaineridentifier="scp_ammocrate" Scale="0.5" category="Weapon" subcategory="Renegade" maxstacksize="6" maxstacksizecharacterinventory="3" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.5" maxamount="1" minamount="0" primary="scp_val" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.04" maxamount="3" minamount="0" primary="wrecksecarmcab,abandonedsecarmcab" minleveldifficulty="5" />
@@ -1080,7 +1080,7 @@
     <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
   <!--10 round 12.7x55 magazine-->
-  <Item name="" identifier="scp_ash12mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,ashammo,ehaammo" maxstacksize="4" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.35">
+  <Item name="" identifier="scp_ash12mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,ashammo,ehaammo" maxstacksize="4" maxstacksizecharacterinventory="2" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.35">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.006" minleveldifficulty="35" />
     <Price baseprice="1000" displaynonempty="true" />
@@ -1112,7 +1112,7 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--20 round 12.7x55 magazine-->
-  <Item name="" identifier="scp_ash12extmag" description="" tags="smallitem,ashammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" maxstacksize="2" impactsoundtag="impact_metal_light" scale="0.35">
+  <Item name="" identifier="scp_ash12extmag" description="" tags="smallitem,ashammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" maxstacksize="2" maxstacksizecharacterinventory="1" impactsoundtag="impact_metal_light" scale="0.35">
     <PreferredContainer primary="scp_ash12" minamount="0" maxamount="1" spawnprobability="0.4" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="25" />
@@ -1205,7 +1205,7 @@
     </Projectile>
   </Item>
   <!--9x19 16 round magazine-->
-  <Item name="" identifier="scp_9mmmag" description="" tags="smallitem,9mmpistolammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="10" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_9mmmag" description="" tags="smallitem,9mmpistolammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="10" maxstacksizecharacterinventory="5" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_p226" minamount="0" maxamount="1" spawnprobability="1" />
     <PreferredContainer primary="scp_mp443" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" minamount="5" maxamount="10" spawnprobability="1" />
@@ -1355,7 +1355,7 @@
     <SkillRequirementHint identifier="weapons" level="40" />
   </Item>
   <!--11.43x23 10 round magazine-->
-  <Item name="" identifier="scp_45mag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_45mag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_meusoc" minamount="0" maxamount="1" spawnprobability="0.65" />
     <PreferredContainer primary="scp_sr1" minamount="0" maxamount="1" spawnprobability="0.65" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="4" spawnprobability="0.35" />
@@ -1588,7 +1588,7 @@
     <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <!--30 round 6.5mm caseless magazine-->
-  <Item name="" identifier="scp_65mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,65ammo,ehaammo,mx30mag" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_65mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,65ammo,ehaammo,mx30mag" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_mxa1" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.03" minleveldifficulty="10" />
@@ -1659,7 +1659,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_65incendmag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,65ammo,ehaammo,mx30mag" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_65incendmag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,65ammo,ehaammo,mx30mag" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_mxa1" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="10" />
@@ -1829,7 +1829,7 @@
     <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--100 Round box mag-->
-  <Item name="" identifier="scp_pkpboxmag" description="" tags="mediumitem,gpmgammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_pkpboxmag" description="" tags="mediumitem,gpmgammo,ehaammo" maxstacksize="2" maxstacksizecharacterinventory="1" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_pkp,scp_pkm,scp_mag" minamount="0" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.03" minleveldifficulty="15" />
@@ -1858,7 +1858,7 @@
     <Deconstruct time="15">
       <Item identifier="steel" amount="2" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Ammo/ammo.png" sourcerect="0,203,108,75" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Ammo/renegadeammo.png" sourcerect="155,11,75,48" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="79,219,27,42" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
     <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_762natoprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
@@ -2093,7 +2093,7 @@
     <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--20 Round 7.62x51 box mag-->
-  <Item name="" identifier="scp_scarmag" description="" tags="smallitem,762ammo,ehaammo,76251mag" maxstacksize="4" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_scarmag" description="" tags="smallitem,762ammo,ehaammo,76251mag" maxstacksize="6" maxstacksizecharacterinventory="2" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_scar17" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
@@ -2137,7 +2137,7 @@
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
-  <Item name="" identifier="scp_scarextmag" description="" tags="smallitem,762ammo,ehaammo" maxstacksize="1" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_scarextmag" description="" tags="smallitem,762ammo,ehaammo" maxstacksize="2" maxstacksizecharacterinventory="1" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_scar17" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.025" minleveldifficulty="25" />
@@ -2272,7 +2272,7 @@
     <SkillRequirementHint identifier="weapons" level="30" />
   </Item>
   <!--9x19 30 round magazine-->
-  <Item name="" identifier="scp_9mmsmgmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_9mmsmgmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="12" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_smg9,scp_uzi,scp_vector" minamount="0" maxamount="2" spawnprobability="1" />
     <PreferredContainer primary="secarmcab" minamount="2" maxamount="6" spawnprobability="1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.1" />
@@ -2418,7 +2418,7 @@
     <SkillRequirementHint identifier="weapons" level="45" />
   </Item>
   <!--25 round 11.43 box magazine-->
-  <Item name="" identifier="scp_umpmag" description="" tags="smallitem,45ammo,ehaammo" category="Weapon" subcategory="Coalition" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_umpmag" description="" tags="smallitem,45ammo,ehaammo" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_ump45" minamount="0" maxamount="1" spawnprobability="1" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="6" spawnprobability="0.55" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.06" />
@@ -2559,7 +2559,7 @@
     <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--.50 BMG FMJ-->
-  <Item name="" identifier="scp_50bmgfmj" interactthroughwalls="true" description="" tags="smallitem,127ammo,ehaammo" maxstacksize="5" cargocontaineridentifier="scp_ammocrate" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
+  <Item name="" identifier="scp_50bmgfmj" interactthroughwalls="true" description="" tags="smallitem,127ammo,ehaammo" maxstacksize="15" maxstacksizecharacterinventory="5" cargocontaineridentifier="scp_ammocrate" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
     <Price baseprice="500" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -2608,7 +2608,7 @@
     </Projectile>
   </Item>
   <!--.50 BMG AP-I-->
-  <Item name="" identifier="scp_50bmgapi" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,127ammo,ehaammo" maxstacksize="5" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
+  <Item name="" identifier="scp_50bmgapi" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,127ammo,ehaammo" maxstacksize="10" maxstacksizecharacterinventory="5" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.01" minleveldifficulty="25" />
     <PreferredContainer secondary="weaponholder" />
@@ -2697,7 +2697,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_12gslug" category="Weapon" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_12gslug" category="Weapon" maxstacksize="40" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="shotgun" minamount="6" maxamount="6" spawnprobability="0.2" />
     <PreferredContainer primary="scp_m590" minamount="7" maxamount="7" spawnprobability="0.2" />
     <PreferredContainer primary="scp_m4s90" minamount="9" maxamount="9" spawnprobability="0.2" />
@@ -2747,7 +2747,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_12gbreachslug" category="Weapon" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_12gbreachslug" category="Weapon" maxstacksize="40" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="55" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" minavailable="2" maxavailable="6" multiplier="1.5" />
@@ -2788,7 +2788,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_12gapslug" category="Weapon" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_12gapslug" category="Weapon" maxstacksize="20" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="shotgun" minamount="6" maxamount="6" spawnprobability="0.075" />
     <PreferredContainer primary="scp_m590" minamount="7" maxamount="7" spawnprobability="0.1" />
     <PreferredContainer primary="scp_m4s90" minamount="9" maxamount="9" spawnprobability="0.1" />
@@ -2838,7 +2838,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_12gmagbuck" category="Weapon" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_12gmagbuck" category="Weapon" maxstacksize="30" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="shotgun" minamount="6" maxamount="6" spawnprobability="0.3" />
     <PreferredContainer primary="scp_m590" minamount="7" maxamount="7" spawnprobability="0.3" />
     <PreferredContainer primary="scp_m4s90" minamount="9" maxamount="9" spawnprobability="0.3" />
@@ -2886,7 +2886,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_12devilslug" category="Weapon" subcategory="Chemical Weapons" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_12devilslug" category="Weapon" subcategory="Chemical Weapons" maxstacksize="20" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="toxcab" minamount="0" maxamount="10" spawnprobability="0.06" />
     <PreferredContainer primary="abandonedsecarmcab,wreckmedcab" minamount="0" maxamount="10" spawnprobability="0.05" minleveldifficulty="20" />
@@ -2934,7 +2934,7 @@
     </Projectile>
   </Item>
   <!--5.56x45 M995 mag-->
-  <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556apmag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="6" linkable="true" interactthroughwall="true">
+  <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556apmag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="12" maxstacksizecharacterinventory="4" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="0.2" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.08" maxamount="3" minamount="0" primary="wrecksecarmcab" minleveldifficulty="10" />
@@ -2999,7 +2999,7 @@
     </Projectile>
   </Item>
   <!--9x19 16 round magazine-->
-  <Item name="" identifier="scp_9mmapmag" description="" tags="smallitem,9mmpistolammo,ehaammo,9mm16mag" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="5" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_9mmapmag" description="" tags="smallitem,9mmpistolammo,ehaammo,9mm16mag" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="10" maxstacksizecharacterinventory="5" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_p226" minamount="0" maxamount="1" spawnprobability="0.2" />
     <PreferredContainer primary="scp_mp443" minamount="0" maxamount="1" spawnprobability="0.2" />
     <PreferredContainer primary="secarmcab" />
@@ -3090,7 +3090,7 @@
     </Projectile>
   </Item>
   <!--9x19 30 round magazine-->
-  <Item name="" identifier="scp_9mmsmgapmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="4" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_9mmsmgapmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="12" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.075" />
     <PreferredContainer primary="scp_smg9,scp_uzi,scp_vector" minamount="0" maxamount="2" spawnprobability="0.1" />
@@ -3131,7 +3131,7 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--11.43x23 10 round magazine-->
-  <Item name="" identifier="scp_45apmag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="4" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_45apmag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_meusoc" minamount="0" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="4" spawnprobability="0.2" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.09" />
@@ -3196,7 +3196,7 @@
     </Projectile>
   </Item>
   <!--9x33mmR AP round-->
-  <Item name="" identifier="scp_357apround" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="12" cargocontaineridentifier="scp_ammocrate" tags="smallitem,357ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_357apround" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="24" maxstacksizecharacterinventory="12" cargocontaineridentifier="scp_ammocrate" tags="smallitem,357ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_python" minamount="6" maxamount="6" spawnprobability="0.2" />
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="175" displaynonempty="true" minleveldifficulty="5">
@@ -3323,7 +3323,7 @@
     <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <!--10.9x33mmR round-->
-  <Item name="" identifier="scp_44round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" tags="smallitem,44ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_44round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="12" maxstacksizecharacterinventory="6" cargocontaineridentifier="scp_ammocrate" tags="smallitem,44ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_anaconda" minamount="6" maxamount="6" spawnprobability="0.35" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="6" spawnprobability="0.15" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="6" spawnprobability="0.06" minleveldifficulty="5" />
@@ -3374,7 +3374,7 @@
     </Projectile>
   </Item>
   <!--10.9x33mmR AP round-->
-  <Item name="" identifier="scp_44apround" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" tags="smallitem,44ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_44apround" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="12" maxstacksizecharacterinventory="6" cargocontaineridentifier="scp_ammocrate" tags="smallitem,44ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_anaconda" minamount="6" maxamount="6" spawnprobability="0.1" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="6" spawnprobability="0.01" minleveldifficulty="15" />
@@ -3498,7 +3498,7 @@
     <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--100 round 5.56x45 box mag-->
-  <Item name="" identifier="scp_m249mag" description="" tags="mediumitem,m249ammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_m249mag" description="" tags="mediumitem,m249ammo,ehaammo" maxstacksize="4" maxstacksizecharacterinventory="1" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_m249" minamount="0" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
@@ -3603,7 +3603,7 @@
     <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--5.56x45 Ds mag-->
-  <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556duramag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="6" linkable="true" interactthroughwall="true">
+  <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556duramag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="6" maxstacksizecharacterinventory="3" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="0.05" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.01" maxamount="3" minamount="0" primary="wrecksecarmcab" minleveldifficulty="25" />
@@ -3660,7 +3660,7 @@
     </Projectile>
   </Item>
   <!--7.62x51 Ds mag-->
-  <Item name="" identifier="scp_scarduramag" description="" tags="smallitem,762ammo,ehaammo,76251mag" maxstacksize="4" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_scarduramag" description="" tags="smallitem,762ammo,ehaammo,76251mag" maxstacksize="4" maxstacksizecharacterinventory="2" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_scar17" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="30" />
@@ -4499,83 +4499,5 @@
         <Remove />
       </StatusEffect>
     </Projectile>
-  </Item>
-  <!--Coalition Unique Weapons-->
-  <Item name="" description="" identifier="scp_customrifle" category="Weapon" subcategory="Coalition" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.525" impactsoundtag="weaponheavydrop">
-    <PreferredContainer primary="secarmcab" />
-    <PreferredContainer secondary="wrecksecarmcab" amount="1" spawnprobability="0.003" minleveldifficulty="25" />
-    <PreferredContainer secondary="weaponholder" />
-    <Price baseprice="890">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" sold="false" />
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="95" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="95" />
-      </Price>
-    </Price>
-    <Deconstruct time="10">
-      <Item identifier="steel" />
-      <Item identifier="titaniumaluminiumalloy" amount="3" />
-      <Item identifier="plastic" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Weapons/coalitionuniqueweapons.png" sourcerect="0,235,248,62" depth="0.55" origin="0.5,0.25" />
-    <InventoryIcon name="rifleinv" texture="%ModDir%/Weapons/coalitionuniqueweapons.png" sourcerect="577,0,92,92" origin="0.5,0.5" />
-    <Body width="190" height="50" density="25" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-10" aimpos="65,8" handle1="-35,-27" handle2="26,-5" holdangle="-40" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon barrelpos="110,0" unskilledspread="20" spread="4" combatPriority="70" reload="1.75" reloadnoskill="3" weapondamagemodifier="1.75" reloadskillrequirement="90" drawhudwhenequipped="true" crosshairscale="0.15">
-      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="18.0,6.0" colormultiplier="255,200,200,200" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.75,20.0" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/pacifier.ogg" type="OnUse" range="4000" volume="1.75" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="65.0" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" delay="0.5" target="Character">
-        <Conditional skillrequirement="true" weapons="gte 75" />
-        <Sound file="%ModDir%/Sounds/riflebolt50.ogg" type="OnUse" range="1000" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" delay="0.5" target="Character" comparison="and">
-        <Conditional skillrequirement="true" weapons="lt 75" />
-        <Conditional skillrequirement="true" weapons="gte 50" />
-        <Sound file="%ModDir%/Sounds/riflebolt2050.ogg" type="OnUse" range="1000" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" delay="0.5" target="Character">
-        <Conditional skillrequirement="true" weapons="lt 50" />
-        <Sound file="%ModDir%/Sounds/riflebolt20.ogg" type="OnUse" range="1000" />
-      </StatusEffect>
-      <RequiredItems items="arevolverround,grenade" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="weapons" level="90" />
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="lefthand,righthand">
-        <Conditional skillrequirement="true" weapons="lt 95" />
-        <Conditional skillrequirement="true" weapons="gte 85" />
-        <Affliction identifier="blunttrauma" strength="2.5" probability="0.25" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="lefthand,righthand">
-        <Conditional skillrequirement="true" weapons="lt 85" />
-        <Conditional skillrequirement="true" weapons="gte 65" />
-        <Affliction identifier="stun" strength="0.2" probability="0.5" />
-        <Affliction identifier="blunttrauma" strength="5" probability="0.5" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="lefthand,righthand">
-        <Conditional skillrequirement="true" weapons="lt 65" />
-        <Affliction identifier="stun" strength="0.5" />
-        <Affliction identifier="blunttrauma" strength="8" />
-      </StatusEffect>
-    </RangedWeapon>
-    <ItemContainer capacity="1" maxstacksize="5" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0" containedspritedepth="0.56">
-      <Containable items="arevolverround" hide="true" itempos="50,0" />
-      <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,62,120,29" origin="0.5,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
-      <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="30,-8" containedspritedepth="0.5" setactive="true" />
-      </SubContainer>
-    </ItemContainer>
-    <aitarget sightrange="3000" soundrange="6000" fadeouttime="5" />
-    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
 </Items>

@@ -2457,8 +2457,8 @@
         <Item identifier="divingmask">
           <Item identifier="oxygentank" />
         </Item>
-        <Item identifier="scp_customrifle">
-          <Item identifier="scp_arevolverround" amount="5" />
+        <Item identifier="scp_rsh12">
+          <Item identifier="scp_arevolverduraround" amount="5" />
         </Item>
         <Item identifier="scp_arevolverround" amount="5" />
         <Item identifier="scp_dementonitemachete" />
@@ -2651,10 +2651,10 @@
         <Item identifier="divingmask">
           <Item identifier="oxygentank" />
         </Item>
-        <Item identifier="scp_customrifle">
-          <Item identifier="scp_arevolverround" amount="5" />
+        <Item identifier="scp_mxa1">
+          <Item identifier="scp_65incendmag" />
         </Item>
-        <Item identifier="scp_arevolverround" amount="5" />
+        <Item identifier="scp_65incendmag" amount="3" />
         <Item identifier="scp_dementonitemachete" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>

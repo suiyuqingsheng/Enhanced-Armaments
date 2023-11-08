@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--F1 Defensive Grenade-->
-  <Item name="" description="" identifier="scp_f1" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" description="" identifier="scp_f1" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.35" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.1" minleveldifficulty="10" />
     <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" minleveldifficulty="10" />
@@ -59,7 +59,7 @@
       </StatusEffect>
     </Throwable>
   </Item>
-  <Item name="" description="" identifier="scp_dm51" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="3" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" description="" identifier="scp_dm51" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="6" maxstacksizecharacterinventory="3" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="3" spawnprobability="0.05" minleveldifficulty="20" />
     <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="3" spawnprobability="0.075" minleveldifficulty="20" />
@@ -112,7 +112,7 @@
       </StatusEffect>
     </Throwable>
   </Item>
-  <Item name="" description="" identifier="scp_m67" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" description="" identifier="scp_m67" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="675" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" multiplier="1.35" sold="false" />
@@ -167,7 +167,7 @@
     </Throwable>
   </Item>
   <!--Latex Grenade-->
-  <Item name="" description="" identifier="scp_latexgrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" description="" identifier="scp_latexgrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="toxcab" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="20" />
     <Price baseprice="500" sold="false"></Price>
@@ -290,7 +290,7 @@
     </ItemContainer>
     <aitarget sightrange="500" soundrange="500" fadeouttime="3" />
   </Item>
-  <Item name="" description="" identifier="scp_rpg7he" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7he" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="10" />
@@ -347,7 +347,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7phys" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7phys" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="20" />
@@ -400,7 +400,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7du" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7du" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="20" />
@@ -453,7 +453,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7latex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7latex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.02" minleveldifficulty="25" />
@@ -494,7 +494,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7devilblood" category="Weapon" subcategory="Chemical Weapons" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7devilblood" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.02" minleveldifficulty="15" />
@@ -534,7 +534,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7incend" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7incend" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" maxstacksizecharacterinventory="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="10" />
@@ -629,10 +629,10 @@
     </ItemContainer>
     <aitarget sightrange="2500" soundrange="3000" fadeouttime="3" />
   </Item>
-  <Item name="" identifier="scp_pipebomb" description="" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" identifier="scp_pipebomb" description="" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="8" maxstacksizecharacterinventory="4" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer secondary="wreckarmcab,wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.175" />
-    <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.15" />
     <PreferredContainer secondary="storagecab,reactorcab" minamount="0" maxamount="2" spawnprobability="0.035" />
     <PreferredContainer primary="armcab" secondary="locker" />
     <Upgrade gameversion="0.9.3.0" scale="0.5" />
@@ -645,13 +645,13 @@
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
     </Price>
     <Deconstruct time="7">
-      <Item identifier="plastic" outcondition="0.25" />
-      <Item identifier="uex" outcondition="0.25" />
+      <Item identifier="plastic" outcondition="0.5" />
+      <Item identifier="magnesium" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator,ammofabricator" requiredtime="14" amount="2">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="magnesium" amount="2" />
     </Fabricate>
     <InventoryIcon name="pipebombinv" texture="%ModDir%/Weapons/grenades.png" sourcerect="65,263,48,62" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/grenades.png" sourcerect="164,192,22,63" depth="0.55" origin="0.5,0.5" />
@@ -672,8 +672,8 @@
       </StatusEffect>
     </ItemComponent>
     <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="2.5" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" Condition="-100.0" delay="2.75" disabledeltatime="true" checkconditionalalways="true" />
-      <StatusEffect type="OnSecondaryUse" target="This" duration="2.75">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-100.0" delay="2.5" disabledeltatime="true" checkconditionalalways="true" />
+      <StatusEffect type="OnSecondaryUse" target="This" duration="2.5">
         <ParticleEmitter particle="weldspark" emitinterval="0.1" particlespersecond="50" scalemin="0.5" scalemax="0.7" velocitymin="250" velocitymax="500" anglemin="0" anglemax="360" colormultiplier="255,175,50,150" copyentityangle="false" />
         <ParticleEmitter particle="steamspray" particlespersecond="10" particleamount="5" velocitymin="5" velocitymax="15" scalemin="0.5" scalemax="0.65" anglemin="-5" anglemax="5" colormultiplier="100,100,100,180" />
       </StatusEffect>
@@ -823,7 +823,7 @@
       <QualityStat stattype="ExplosionDamage" value="0.1" />
     </Quality>
   </Item>
-  <Item name="devil Emitter" identifier="scp_devilgas" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="15" depth="0.1" isdangerous="true" noninteractable="true">
+  <Item name="devil Emitter" identifier="scp_devilgas" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="25" depth="0.1" isdangerous="true" noninteractable="true">
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <Body width="38" height="15" bodytype="kinematic" />
     <ItemComponent>
@@ -865,7 +865,7 @@
       </StatusEffect>
     </ItemComponent>
   </Item>
-  <Item name="Preso Emitter" identifier="scp_presoliquid" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="20" depth="0.1" isdangerous="true" noninteractable="true">
+  <Item name="Preso Emitter" identifier="scp_presoliquid" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="30" depth="0.1" isdangerous="true" noninteractable="true">
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <Body width="38" height="15" bodytype="kinematic" />
     <ItemComponent>
@@ -1025,7 +1025,7 @@
       <QualityStat stattype="ExplosionDamage" value="0.1" />
     </Quality>
   </Item>
-  <Item name="Hex Emitter" identifier="scp_hexgas" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="20" depth="0.1" isdangerous="true" noninteractable="true">
+  <Item name="Hex Emitter" identifier="scp_hexgas" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="30" depth="0.1" isdangerous="true" noninteractable="true">
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <Body width="38" height="15" bodytype="kinematic" />
     <ItemComponent>
@@ -1036,17 +1036,17 @@
         <ParticleEmitter particle="smoke" particleburstamount="3" particleburstinterval="0.5" particlespersecond="2" scalemin="8" scalemax="10" anglemin="0" anglemax="360" colormultiplier="255,175,50,150" copyentityangle="false" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" disabledeltatime="false" condition="-1">
-        <Sound file="Content/Items/Tools/Sprayer.ogg" range="300" volume="0" loop="true" />
+        <Sound file="Content/Items/Tools/Sprayer.ogg" range="500" volume="1" frequencymultiplier="0.75" loop="true" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters" range="400" interval="1" stackable="false" disabledeltatime="true" targetlimbs="Torso">
-        <Affliction identifier="scp_hexgasexposure" strength="1" />
+        <Affliction identifier="scp_hexgasexposure" strength="1.5" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
     </ItemComponent>
   </Item>
-  <Item name="" identifier="scp_40mmgrenadelatex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_40mmgrenadelatex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.03" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
@@ -1083,7 +1083,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmgrenadedevil" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_40mmgrenadedevil" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.03" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
@@ -1120,7 +1120,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmgrenadehex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_40mmgrenadehex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.01" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
@@ -1157,7 +1157,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmdugrenade" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_40mmdugrenade" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="16" maxstacksizecharacterinventory="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.02" minleveldifficulty="15" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
@@ -1189,7 +1189,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="8" maxstacksizecharacterinventory="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wrecksecarmcab,abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.02" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <Price baseprice="500" sold="false" minleveldifficulty="15">

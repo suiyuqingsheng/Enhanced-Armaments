@@ -44,7 +44,7 @@
     <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
   </Item>
   <!--AS Val 40 round mag-->
-  <Item name="" identifier="scp_valbigmag" description="" maxstacksize="2" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_valbigmag" description="" maxstacksize="2" maxstacksizecharacterinventory="1" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.025" maxamount="1" minamount="0" primary="scp_val" />
     <PreferredContainer spawnprobability="0.25" maxamount="1" minamount="0" primary="scp_sr3" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.008" minleveldifficulty="20" />

@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" description="" maxstacksize="2" identifier="scp_replicatinglatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.15" />
-    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+  <Item name="" description="" maxstacksize="4" maxstacksizecharacterinventory="2" identifier="scp_replicatinglatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.15" notcampaign="true" />
+    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2" />
@@ -39,18 +39,16 @@
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="5">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="organdamage" amount="6" probability="0.05" />
-        <Affliction identifier="scp_ae035damage" amount="55" probability="0.15" />
-        <Affliction identifier="scp_ae035damage" amount="75" probability="0.05" />
+        <Affliction identifier="scp_latexcontamination" amount="50" probability="0.4" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
     </MeleeWeapon>
   </Item>
-  <Item name="" description="" maxstacksize="2" identifier="scp_firelatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.25" />
-    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+  <Item name="" description="" maxstacksize="4" maxstacksizecharacterinventory="2" identifier="scp_firelatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" />
+    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2" />
@@ -292,7 +290,7 @@
     </Holdable>
     <AiTarget sightrange="1250" static="true" />
   </Item>
-  <Item name="" identifier="scp_basicparts" description="" maxstacksize="3" category="material" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.27">
+  <Item name="" identifier="scp_basicparts" description="" maxstacksize="12" maxstacksizecharacterinventory="2" category="material" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.27">
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="3" spawnprobability="0.15" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.2" />
     <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="2" spawnprobability="0.1" />
@@ -506,12 +504,12 @@
         <Affliction identifier="nausea" amount="300" probability="0.1" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This" Condition="-1.0" />
-      <StatusEffect type="OnSecondaryUse" target="This,Character" disabledeltatime="true" interval="1">
+      <StatusEffect type="OnSecondaryUse" target="This,Character" disabledeltatime="true" interval="2">
         <Affliction identifier="scp_wastingdisease" amount="1" probability="0.01" />
         <Affliction identifier="scp_lineavirus" amount="1" probability="0.01" />
-        <Affliction identifier="scp_vomitingblood" amount="300" probability="0.05" />
-        <Affliction identifier="scp_vomiting" amount="150" probability="0.05" />
-        <Affliction identifier="spaceherpes" amount="50" probability="0.05" />
+        <Affliction identifier="scp_ae1025disease1" amount="100" probability="0.05" />
+        <Affliction identifier="scp_ae1025disease2" amount="100" probability="0.05" />
+        <Affliction identifier="scp_ae1025disease3" amount="100" probability="0.05" />
         <Affliction identifier="nausea" amount="150" probability="0.05" />
         <Affliction identifier="huskinfection" amount="1" probability="0.005" />
       </StatusEffect>
@@ -759,7 +757,7 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_durasteel" description="" category="material" maxstacksize="8" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="scp_durasteel" description="" category="material" maxstacksize="12" maxstacksizecharacterinventory="4" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckengcab,wreckstoragecab" minamount="0" maxamount="3" spawnprobability="0.04" minleveldifficulty="10" />
     <Price baseprice="650" displaynonempty="true" minleveldifficulty="10">
@@ -789,7 +787,7 @@
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
   </Item>
-  <Item name="" identifier="scp_prototypeusb" maxstacksize="4" description="" category="material" tags="smallitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.2">
+  <Item name="" identifier="scp_prototypeusb" maxstacksize="4" maxstacksizecharacterinventory="1" description="" category="material" tags="smallitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.2">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,abandonedsecarmcab,abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.03" minleveldifficulty="20" />
     <Price baseprice="1200" displaynonempty="true" sold="false"></Price>
@@ -830,14 +828,14 @@
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
   </Item>
-  <Item name="" identifier="scp_hexanovagent" description="" maxstacksize="1" category="Weapon" subcategory="Chemical Weapons" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_hexanovagent" description="" maxstacksize="2" maxstacksizecharacterinventory="1" category="Weapon" subcategory="Chemical Weapons" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="toxcab" />
     <PreferredContainer primary="wrecktoxcab,wreckmedcab" minamount="0" maxamount="1" spawnprobability="0.007" minleveldifficulty="25" />
     <Price baseprice="600" sold="false"></Price>
     <Fabricate suitablefabricators="chemstation" requiredtime="45">
       <RequiredSkill identifier="medical" level="80" />
       <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="scp_devilsblood" amount="2" />
+      <RequiredItem identifier="scp_devilsblood" />
       <RequiredItem identifier="scp_firelatex" amount="2" />
     </Fabricate>
     <Deconstruct time="10">
@@ -1021,7 +1019,6 @@
     <PreferredContainer primary="ruintreasure" amount="1" spawnprobability="0.01" />
     <Sprite texture="%ModDir%/Materials/wreckitems.png" depth="0.6" sourcerect="860,385,88,108" origin="0.5,0.5" />
     <Deconstruct time="30">
-      <Item identifier="scp_noxcium" />
       <Item identifier="uranium" amount="4" />
     </Deconstruct>
     <Body radius="45" density="40" friction="0.95" />
