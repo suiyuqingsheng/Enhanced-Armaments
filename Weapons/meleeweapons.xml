@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--Bayonet-->
-  <Item name="" description="" identifier="scp_m9bayonet" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_m9bayonet" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.35" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer secondary="wreckarmcab,storagecab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
@@ -17,8 +17,8 @@
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="12">
       <RequiredSkill identifier="weapons" level="40" />
-      <RequiredItem identifier="steel" minamount="0.5" />
-      <RequiredItem identifier="plastic" minamount="0.5" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="plastic" />
     </Fabricate>
     <InventoryIcon texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="0,0,164,38" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="0,0,164,38" depth="0.55" origin="0.5,0.5" />
@@ -72,7 +72,7 @@
       </Attack>
     </MeleeWeapon>
   </Item>
-  <Item name="" description="" identifier="scp_improvmachete" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_improvmachete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
@@ -112,7 +112,7 @@
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
-  <Item name="" description="" identifier="scp_machete" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_machete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.5" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
@@ -149,7 +149,7 @@
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
-  <Item name="" description="" identifier="scp_dementonitemachete" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_dementonitemachete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.05" />
@@ -188,7 +188,7 @@
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
-  <Item name="" description="" identifier="scp_dementonitemachetelatex" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_dementonitemachetelatex" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.075" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.075" />
@@ -244,7 +244,7 @@
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
-  <Item name="" identifier="scp_baton" description="" category="Weapon" Tags="smallitem,weapon,stunner,gunsmith" Scale="0.45" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" identifier="scp_baton" description="" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith" Scale="0.45" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="armcab" minamount="0" maxamount="2" spawnprobability="1" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab" minamount="1" maxamount="3" spawnprobability="0.33" />
@@ -279,7 +279,7 @@
       <QualityStat stattype="StrikingSpeedMultiplier" value="0.1" />
     </Quality>
   </Item>
-  <Item name="" description="" identifier="scp_sledge" category="Weapon" Tags="mediumitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_sledge" category="Weapon" subcategory="Melee" Tags="mediumitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer secondary="storagecab" minamount="0" maxamount="1" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedstoragecab" minamount="0" maxamount="1" spawnprobability="0.2" />
     <Price baseprice="150">
@@ -340,7 +340,7 @@
       </Attack>
     </MeleeWeapon>
   </Item>
-  <Item name="Submission Baton" identifier="scp_submissionbaton" category="Weapon" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="Submission Baton" identifier="scp_submissionbaton" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer secondary="outpostsecarmcab" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.1" />
     <PreferredContainer primary="secarmcab,armcab" minamount="1" maxamount="2" spawnprobability="0.5" />

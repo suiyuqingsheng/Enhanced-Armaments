@@ -1,11 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="" description="" maxstacksize="2" identifier="scp_replicatinglatex" category="equipment" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="medcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.15" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer primary="outpostmedcompartment" minamount="0" maxamount="2" spawnprobability="0.15" />
-    <Price baseprice="600" displaynonempty="true" minleveldifficulty="15">
+    <Price baseprice="300" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -46,11 +44,9 @@
     </MeleeWeapon>
   </Item>
   <Item name="" description="" maxstacksize="2" identifier="scp_firelatex" category="equipment" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="medcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer primary="outpostmedcompartment" minamount="0" maxamount="2" spawnprobability="0.15" />
-    <Price baseprice="600" displaynonempty="true" minleveldifficulty="15">
+    <Price baseprice="400" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" maxavailable="2" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -95,8 +91,7 @@
   </Item>
   <Item name="" identifier="scp_pistolkit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.25" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" minleveldifficulty="5" />
     <Price baseprice="400" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
@@ -129,7 +124,6 @@
   <Item name="" identifier="scp_shotgunkit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
     <Price baseprice="550" displaynonempty="true" minleveldifficulty="8">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
@@ -141,9 +135,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="25">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredSkill identifier="mechanical" level="25" />
-      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="plastic" amount="4" />
       <RequiredItem identifier="steel" amount="2" />
-      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="aluminium" amount="4" />
       <RequiredItem identifier="titaniumaluminiumalloy" />
     </Fabricate>
     <Deconstruct time="25">
@@ -163,10 +157,9 @@
     <AiTarget sightrange="1250" static="true" />
   </Item>
   <Item name="" identifier="scp_riflekit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.055" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="650" displaynonempty="true" minleveldifficulty="15">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" minleveldifficulty="15" />
+    <Price baseprice="650" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -177,9 +170,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredSkill identifier="mechanical" level="30" />
-      <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="steel" amount="3" />
-      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="plastic" amount="4" />
+      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="aluminium" amount="6" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
     <Deconstruct time="25">
@@ -199,11 +192,9 @@
     <AiTarget sightrange="1250" static="true" />
   </Item>
   <Item name="" identifier="scp_sniperkit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0" />
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="750" displaynonempty="true" minleveldifficulty="20">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="20" />
+    <Price baseprice="750" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -216,7 +207,7 @@
       <RequiredSkill identifier="mechanical" level="40" />
       <RequiredItem identifier="steel" amount="4" />
       <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
       <RequiredItem identifier="copper" amount="2" />
     </Fabricate>
     <Deconstruct time="25">
@@ -235,9 +226,8 @@
     <AiTarget sightrange="1250" static="true" />
   </Item>
   <Item name="" identifier="scp_machinegunkit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="25" />
     <Price baseprice="900" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -269,10 +259,9 @@
     <AiTarget sightrange="1250" static="true" />
   </Item>
   <Item name="" identifier="scp_explosiveskit" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.025" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <Price baseprice="1000" displaynonempty="true" minleveldifficulty="28">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="30" />
+    <Price baseprice="1000" displaynonempty="true" minleveldifficulty="40">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -283,13 +272,13 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredSkill identifier="mechanical" level="55" />
-      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="scp_durasteel" amount="2" />
       <RequiredItem identifier="dementonite" amount="2" />
       <RequiredItem identifier="plastic" amount="4" />
     </Fabricate>
     <Deconstruct time="25">
       <Item identifier="plastic" copycondition="true" />
-      <Item identifier="steel" copycondition="true" />
+      <Item identifier="scp_durasteel" copycondition="true" />
       <Item identifier="dementonite" copycondition="true" />
       <Item identifier="dementonite" copycondition="true" />
     </Deconstruct>
@@ -304,7 +293,7 @@
   </Item>
   <Item name="" identifier="scp_basicparts" description="" maxstacksize="3" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.27">
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="3" spawnprobability="0.15" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.3" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.2" />
     <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="2" spawnprobability="0.1" />
     <Price baseprice="175" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
@@ -317,7 +306,7 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="20" amount="2">
       <RequiredSkill identifier="weapons" level="15" />
       <RequiredSkill identifier="mechanical" level="20" />
-      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="aluminium" amount="3" />
       <RequiredItem identifier="steel" amount="2" />
       <RequiredItem identifier="copper" />
     </Fabricate>
@@ -337,21 +326,12 @@
   </Item>
   <Item name="" identifier="scp_taucannonparts" description="" category="materials" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,wreckengcab" minamount="0" maxamount="1" spawnprobability="0.01" />
-    <PreferredContainer primary="outpostcompartment" minamount="0" maxamount="1" spawnprobability="0.001" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,wreckengcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
     <Price baseprice="2000"></Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="50">
-      <RequiredSkill identifier="weapons" level="50" />
-      <RequiredSkill identifier="electrical" level="75" />
-      <RequiredItem identifier="fpgacircuit" amount="2" />
-      <RequiredItem identifier="lead" amount="4" />
-      <RequiredItem identifier="fulgurium" amount="2" />
-      <RequiredItem identifier="rubber" amount="2" />
-    </Fabricate>
     <Deconstruct time="25">
       <Item identifier="lead" />
       <Item identifier="copper" />
-      <Item identifier="fulgurium" />
+      <Item identifier="fulgurium" amount="4" />
     </Deconstruct>
     <InventoryIcon name="taupartsinv" texture="%ModDir%/Materials/materials.png" sourcerect="681,542,219,90" depth="0.55" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="8,729,361,155" depth="0.55" origin="0.5,0.5" />
@@ -366,21 +346,20 @@
   <!--Wreck Items-->
   <Item name="" identifier="scp_wrecktools" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="4" spawnprobability="0.2" />
-    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.25" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.25" />
+    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="5" chooserandom="true" amount="2">
-      <Item identifier="iron" copycondition="true" commonness="0.7" />
-      <Item identifier="uranium" copycondition="true" commonness="0.125" />
+      <Item identifier="iron" copycondition="true" commonness="0.75" />
       <Item identifier="steel" copycondition="true" commonness="0.6" />
       <Item identifier="aluminium" copycondition="true" commonness="0.7" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" commonness="0.2" />
       <Item identifier="copper" copycondition="true" commonness="0.75" />
-      <Item identifier="rubber" copycondition="true" commonness="0.75" />
+      <Item identifier="rubber" copycondition="true" commonness="0.7" />
       <Item identifier="zinc" copycondition="true" commonness="0.5" />
       <Item identifier="silicon" copycondition="true" commonness="0.5" />
-      <Item identifier="carbon" copycondition="true" commonness="0.55" />
+      <Item identifier="carbon" copycondition="true" commonness="0.6" />
       <Item identifier="plastic" copycondition="true" commonness="0.5" />
       <Item identifier="lead" copycondition="true" commonness="0.5" />
       <Item identifier="scrap" copycondition="true" commonness="0.3" />
@@ -395,19 +374,19 @@
   </Item>
   <Item name="" identifier="scp_wreckfuel" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.25" />
-    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="4" spawnprobability="0.55" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.3" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="1">
-      <Item identifier="iron" copycondition="true" commonness="0.5" />
+      <Item identifier="iron" copycondition="true" commonness="0.6" />
       <Item identifier="thorium" outcondition="0.25" commonness="0.15" />
       <Item identifier="depletedfuel" outcondition="0.25" commonness="0.1" />
       <Item identifier="uranium" outcondition="0.25" commonness="0.2" />
       <Item identifier="fulgurium" outcondition="0.25" commonness="0.075" />
-      <Item identifier="steel" copycondition="true" commonness="0.55" />
+      <Item identifier="steel" copycondition="true" commonness="0.5" />
       <Item identifier="carbon" copycondition="true" commonness="0.45" />
-      <Item identifier="lead" copycondition="true" commonness="0.5" />
+      <Item identifier="lead" copycondition="true" commonness="0.55" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="389,59,93,69" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="37" density="25" />
@@ -417,47 +396,12 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_wreckglowingfuel" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.175" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="5" soldeverywhere="false"></Price>
-    <Deconstruct time="6" chooserandom="true" amount="2">
-      <Item identifier="iron" copycondition="true" commonness="0.5" />
-      <Item identifier="thorium" outcondition="0.5" commonness="0.25" />
-      <Item identifier="depletedfuel" outcondition="0.25" commonness="0.2" />
-      <Item identifier="uranium" outcondition="0.75" commonness="0.35" />
-      <Item identifier="fulgurium" outcondition="0.25" commonness="0.15" />
-      <Item identifier="steel" copycondition="true" commonness="0.65" />
-      <Item identifier="carbon" copycondition="true" commonness="0.6" />
-      <Item identifier="lead" outcondition="0.25" commonness="0.2" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="493,53,131,93" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="37" density="25" />
-    <LightComponent allowingameediting="false" lightcolor="100,255,100,150" canbeselected="false" range="150.0" ison="true" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <sound file="%ModDir%/Sounds/geigerloop.ogg" range="200.0" loop="true" volume="1" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="100">
-        <Affliction identifier="radiationsickness" strength="0.1" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="70">
-        <Affliction identifier="radiationsickness" strength="0.3" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
-  </Item>
   <Item name="" identifier="scp_wreckarmor" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.3" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
-    <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="4" spawnprobability="0.35" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="2" spawnprobability="0.075" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
+    <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
@@ -481,21 +425,19 @@
   <Item name="" identifier="scp_wreckweapons" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.3" />
-    <PreferredContainer secondary="abandonedsecarmcab,abandonedarmcab" minamount="0" maxamount="4" spawnprobability="0.25" />
+    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
+    <PreferredContainer secondary="abandonedsecarmcab,abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
       <Item identifier="iron" copycondition="true" commonness="0.75" />
-      <Item identifier="scp_basicparts" copycondition="true" commonness="0.25" />
-      <Item identifier="steel" copycondition="true" commonness="0.5" />
+      <Item identifier="scp_basicparts" copycondition="true" commonness="0.2" />
+      <Item identifier="steel" copycondition="true" commonness="0.4" />
       <Item identifier="aluminium" copycondition="true" commonness="0.65" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" commonness="0.2" />
-      <Item identifier="copper" copycondition="true" commonness="0.65" />
       <Item identifier="rubber" copycondition="true" commonness="0.5" />
       <Item identifier="carbon" copycondition="true" commonness="0.65" />
       <Item identifier="plastic" copycondition="true" commonness="0.6" />
-      <Item identifier="lead" copycondition="true" commonness="0.35" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="71,76,129,48" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="35" density="25" />
@@ -508,8 +450,8 @@
   <Item name="" identifier="scp_wreckammo" category="Material" maxstacksize="6" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="3" spawnprobability="0.2" />
-    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.3" />
-    <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="6" spawnprobability="0.25" />
+    <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.25" />
+    <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="3" spawnprobability="0.25" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="6" chooserandom="true" amount="2">
@@ -532,47 +474,25 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_wreckflashpowder" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.27" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="4" spawnprobability="0.25" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="5" soldeverywhere="false"></Price>
-    <Deconstruct time="8" chooserandom="true" amount="2">
-      <Item identifier="iron" outcondition="0.5" commonness="0.1" />
-      <Item identifier="magnesium" outcondition="0.5" commonness="0.3" />
-      <Item identifier="flashpowder" commonness="0.6" copycondition="true" />
-      <Item identifier="plastic" copycondition="true" commonness="0.6" />
-      <Item identifier="lead" outcondition="0.1" commonness="0.1" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="0,1,70,122" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="55" density="25" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
-  </Item>
   <Item name="" identifier="scp_wreckfractal" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="4" spawnprobability="0.15" />
-    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="4" spawnprobability="0.2" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="4" spawnprobability="0.1" />
+    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.15" />
+    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="250" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
       <Item identifier="iron" outcondition="0.5" commonness="0.5" />
-      <Item identifier="fulgurium" outcondition="0.5" commonness="0.3" />
-      <Item identifier="incendium" outcondition="0.5" commonness="0.3" />
-      <Item identifier="dementonite" outcondition="0.5" commonness="0.3" />
-      <Item identifier="physicorium" outcondition="0.25" commonness="0.3" />
-      <Item identifier="oxygeniteshard" commonness="0.2" />
+      <Item identifier="fulgurium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="incendium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="dementonite" outcondition="0.5" commonness="0.15" />
+      <Item identifier="physicorium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="oxygeniteshard" commonness="0.1" />
       <Item identifier="aluminium" copycondition="true" commonness="0.6" />
       <Item identifier="silicon" copycondition="true" commonness="0.6" />
-      <Item identifier="lead" commonness="0.5" />
-      <Item identifier="steel" commonness="0.5" />
-      <Item identifier="uranium" commonness="0.4" />
-      <Item identifier="thorium" outcondition="0.5" commonness="0.3" />
+      <Item identifier="lead" commonness="0.4" />
+      <Item identifier="uranium" commonness="0.3" />
+      <Item identifier="thorium" outcondition="0.5" commonness="0.2" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="358,131,124,78" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="40" density="25" />
@@ -582,49 +502,10 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_wreckfractalactive" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.15" />
-    <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.125" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="9" soldeverywhere="false"></Price>
-    <Deconstruct time="5" chooserandom="true" amount="3">
-      <Item identifier="iron" outcondition="0.5" commonness="0.5" />
-      <Item identifier="fulgurium" commonness="0.5" />
-      <Item identifier="incendium" outcondition="0.5" commonness="0.5" />
-      <Item identifier="physicorium" outcondition="0.5" commonness="0.5" />
-      <Item identifier="dementonite" outcondition="0.5" commonness="0.5" />
-      <Item identifier="oxygeniteshard" commonness="0.3" />
-      <Item identifier="lead" commonness="0.5" />
-      <Item identifier="steel" commonness="0.5" />
-      <Item identifier="uranium" commonness="0.45" />
-      <Item identifier="thorium" outcondition="0.55" commonness="0.35" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="361,220,125,81" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="40" density="25" />
-    <LightComponent allowingameediting="false" lightcolor="175,100,255,150" canbeselected="false" range="250.0" ison="true" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <sound file="%ModDir%/Sounds/fractalloop.ogg" range="300.0" loop="true" volume="1" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="450">
-        <Affliction identifier="radiationsickness" strength="0.025" />
-        <Affliction identifier="psychosis" strength="0.15" />
-        <Affliction identifier="organdamage" strength="0.025" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="150">
-        <Affliction identifier="radiationsickness" strength="0.05" />
-        <Affliction identifier="psychosis" strength="0.3" />
-        <Affliction identifier="organdamage" strength="0.05" />
-      </StatusEffect>
-    </Holdable>
-  </Item>
   <Item name="" identifier="scp_wreckchem" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckmedcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.125" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="wreckmedcab" minamount="0" maxamount="1" spawnprobability="0.15" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="50" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
@@ -650,17 +531,16 @@
   </Item>
   <Item name="" identifier="scp_wreckmetalpile" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab,wreckengcab,wreckreactorcab" minamount="0" maxamount="4" spawnprobability="0.25" />
+    <PreferredContainer secondary="wreckstoragecab,wreckengcab,wreckreactorcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="3">
-      <Item identifier="iron" copycondition="true" commonness="0.75" />
-      <Item identifier="steel" copycondition="true" commonness="0.55" outcondition="0.5" />
+      <Item identifier="iron" copycondition="true" commonness="0.65" />
+      <Item identifier="steel" copycondition="true" commonness="0.4" outcondition="0.5" />
       <Item identifier="aluminium" copycondition="true" commonness="0.65" outcondition="0.5" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" commonness="0.2" />
-      <Item identifier="copper" copycondition="true" commonness="0.35" />
+      <Item identifier="copper" copycondition="true" commonness="0.4" />
       <Item identifier="carbon" copycondition="true" commonness="0.5" />
       <Item identifier="lead" copycondition="true" commonness="0.3" />
       <Item identifier="scrap" copycondition="true" commonness="0.2" />
@@ -674,10 +554,8 @@
     </Holdable>
   </Item>
   <Item name="" identifier="scp_wreckorepile" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="2" spawnprobability="0.25" />
+    <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab,wreckengcab" minamount="0" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="abandonedarmcab" minamount="0" maxamount="4" spawnprobability="0.15" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="8" chooserandom="true" amount="2">
@@ -688,9 +566,9 @@
       <Item identifier="amblygonite" copycondition="true" commonness="0.35" />
       <Item identifier="titanite" copycondition="true" commonness="0.2" />
       <Item identifier="ilmenite" copycondition="true" commonness="0.2" />
-      <Item identifier="brockite" copycondition="true" commonness="0.2" />
-      <Item identifier="thorianite" copycondition="true" commonness="0.15" />
-      <Item identifier="uraniumore" copycondition="true" commonness="0.2" />
+      <Item identifier="brockite" copycondition="true" commonness="0.15" />
+      <Item identifier="thorianite" copycondition="true" commonness="0.1" />
+      <Item identifier="uraniumore" copycondition="true" commonness="0.15" />
       <Item identifier="stannite" copycondition="true" commonness="0.4" />
       <Item identifier="chalcopyrite" copycondition="true" commonness="0.35" />
       <Item identifier="galena" copycondition="true" commonness="0.3" />
@@ -707,27 +585,27 @@
     </Holdable>
   </Item>
   <Item name="" identifier="scp_largeweaponcase" category="Material" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.16" />
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="12" chooserandom="true" amount="1">
       <Item identifier="scp_sg550" copycondition="true" commonness="0.5" />
       <Item identifier="scp_m590" copycondition="true" commonness="0.5" />
       <Item identifier="scp_m4s90" copycondition="true" commonness="0.3" />
-      <Item identifier="scp_ak103" copycondition="true" commonness="0.5" />
+      <Item identifier="scp_ak103" copycondition="true" commonness="0.3" />
+      <Item identifier="scp_tabuk" copycondition="true" commonness="0.3" />
       <Item identifier="scp_mdr" copycondition="true" commonness="0.45" />
       <Item identifier="scp_val" copycondition="true" commonness="0.3" />
-      <Item identifier="scp_mxa1" copycondition="true" commonness="0.25" />
-      <Item identifier="scp_scar17" copycondition="true" commonness="0.15" />
-      <Item identifier="scp_ash12" copycondition="true" commonness="0.1" />
+      <Item identifier="scp_mxa1" copycondition="true" commonness="0.2" />
+      <Item identifier="scp_scar17" copycondition="true" commonness="0.1" />
+      <Item identifier="scp_ash12" copycondition="true" commonness="0.05" />
       <Item identifier="scp_saiga12" copycondition="true" commonness="0.2" />
-      <Item identifier="shotgun" copycondition="true" commonness="0.35" />
-      <Item identifier="shotgununique" copycondition="true" commonness="0.1" />
-      <Item identifier="scp_ksg" copycondition="true" commonness="0.175" />
-      <Item identifier="scp_t5000" copycondition="true" commonness="0.2" />
+      <Item identifier="shotgun" copycondition="true" commonness="0.5" />
+      <Item identifier="shotgununique" copycondition="true" commonness="0.15" />
+      <Item identifier="scp_ksg" copycondition="true" commonness="0.1" />
+      <Item identifier="scp_t5000" copycondition="true" commonness="0.15" />
       <Item identifier="scp_scar20" copycondition="true" commonness="0.2" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="302,332,216,94" depth="0.55" origin="0.5,0.5" />
@@ -739,7 +617,7 @@
     </Holdable>
   </Item>
   <Item name="" identifier="scp_smallweaponcase" category="Material" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.075" />
+    <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="2" spawnprobability="0.06" />
@@ -752,19 +630,20 @@
       <Item identifier="scp_python" copycondition="true" commonness="0.45" />
       <Item identifier="scp_anaconda" copycondition="true" commonness="0.35" />
       <Item identifier="scp_rhino" copycondition="true" commonness="0.45" />
-      <Item identifier="scp_deagle" copycondition="true" commonness="0.2" />
+      <Item identifier="scp_deagle" copycondition="true" commonness="0.15" />
       <Item identifier="scp_rsh12" copycondition="true" commonness="0.1" />
-      <Item identifier="scp_ruger9" copycondition="true" commonness="0.075" />
-      <Item identifier="scp_fnx45" copycondition="true" commonness="0.075" />
+      <Item identifier="scp_ruger9" copycondition="true" commonness="0.05" />
+      <Item identifier="scp_fnx45" copycondition="true" commonness="0.05" />
+      <Item identifier="scp_vector" copycondition="true" commonness="0.05" />
       <Item identifier="scp_sr1" copycondition="true" commonness="0.55" />
       <Item identifier="scp_m29" copycondition="true" commonness="0.1" />
       <Item identifier="scp_r8" copycondition="true" commonness="0.1" />
       <Item identifier="scp_smg9" copycondition="true" commonness="0.35" />
       <Item identifier="smg" copycondition="true" commonness="0.5" />
       <Item identifier="smgunique" copycondition="true" commonness="0.2" />
-      <Item identifier="scp_ump45" copycondition="true" commonness="0.25" />
+      <Item identifier="scp_ump45" copycondition="true" commonness="0.3" />
       <Item identifier="scp_uzi" copycondition="true" commonness="0.35" />
-      <Item identifier="scp_aks74u" copycondition="true" commonness="0.1" />
+      <Item identifier="scp_aks74u" copycondition="true" commonness="0.2" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="305,429,89,75" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="35" density="25" />
@@ -775,10 +654,9 @@
     </Holdable>
   </Item>
   <Item name="" identifier="scp_wreckexplosivescase" category="Material" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
-    <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer secondary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="outpostcrewcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="12" chooserandom="true" amount="3">
@@ -797,7 +675,7 @@
       <Item identifier="scp_rpg7he" copycondition="true" commonness="0.175" />
       <Item identifier="scp_rpg7" copycondition="true" commonness="0.1" />
       <Item identifier="scp_mgl" copycondition="true" commonness="0.1" />
-      <Item identifier="scp_railgunlauncher" copycondition="true" commonness="0.05" />
+      <Item identifier="scp_railgunlauncher" copycondition="true" commonness="0.025" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="304,508,185,95" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="35" density="25" />
@@ -807,49 +685,21 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_effigium" category="Material" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_durasteel" description="" category="Material" maxstacksize="8" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="2" spawnprobability="0.015" />
-    <PreferredContainer secondary="abandonedarmcab" minamount="0" maxamount="2" spawnprobability="0.015" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.035" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="600" sold="false"></Price>
-    <Deconstruct time="12" chooserandom="true" amount="4">
-      <Item identifier="steel" commonness="0.55" />
-      <Item identifier="steel" commonness="0.55" />
-      <Item identifier="aluminium" commonness="0.65" />
-      <Item identifier="titaniumaluminiumalloy" commonness="0.25" />
-      <Item identifier="copper" copycondition="true" commonness="0.35" />
-      <Item identifier="titanium" copycondition="true" commonness="0.35" />
-      <Item identifier="fulgurium" copycondition="true" commonness="0.35" />
-      <Item identifier="lead" copycondition="true" commonness="0.3" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="683,131,54,38" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="35" density="25" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-      <StatusEffect type="OnPicked" target="UseTarget" delay="15" duration="10" probability="0.25">
-        <Affliction identifier="radiationsickness" amount="2" probability="0.25" />
-      </StatusEffect>
-    </Holdable>
-  </Item>
-  <Item name="" identifier="scp_durasteel" description="" category="Material" maxstacksize="8" Tags="smallitem,petfood3" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="storagecab" minamount="1" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="1" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer secondary="wreckengcab,wreckreactorcab" minamount="1" maxamount="2" spawnprobability="0.075" />
-    <Price baseprice="300" minleveldifficulty="20">
+    <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="1" maxamount="2" spawnprobability="0.1" minleveldifficulty="20" />
+    <PreferredContainer secondary="wreckengcab,wreckreactorcab" minamount="1" maxamount="2" spawnprobability="0.075" minleveldifficulty="20" />
+    <Price baseprice="300" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" />
       <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="2" />
       <Price storeidentifier="merchantmine" multiplier="0.9" minavailable="3" />
     </Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="10">
-      <RequiredSkill identifier="mechanical" level="40" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+      <RequiredSkill identifier="mechanical" level="45" />
       <RequiredItem identifier="titanium" amount="2" />
-      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="steel" amount="2" />
     </Fabricate>
     <Deconstruct time="7.5">
       <Item identifier="titanium" copycondition="true" />
@@ -863,5 +713,19 @@
       </StatusEffect>
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
+  </Item>
+  <Item name="" identifier="scp_prototypeusb" maxstacksize="4" description="" category="materials" tags="smallitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.2">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
+    <Price baseprice="1200" displaynonempty="true"></Price>
+    <Deconstruct time="25">
+      <Item identifier="plastic" />
+      <Item identifier="titanium" />
+      <Item identifier="fpgacircuit" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="861,42,89,89" depth="0.55" origin="0.5,0.5" />
+    <Body width="50" height="25" density="50" />
+    <Holdable canBeCombined="false" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect"></Holdable>
+    <AiTarget sightrange="1250" static="true" />
   </Item>
 </Items>

@@ -5,13 +5,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.015" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
-    <Price baseprice="1000" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1000" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
       <Item identifier="rubber" />
@@ -64,13 +58,7 @@
   <Item name="" identifier="scp_tar4mag" description="" tags="smallitem,tar4ammo,alien,alienammo,ehaammo" category="Alien" maxstacksize="5" impactsoundtag="impact_metal_light" scale="0.4">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="8" spawnprobability="0.07" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="5" spawnprobability="0.05" />
-    <Price baseprice="500" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="3" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="500" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="physicorium" />
@@ -117,13 +105,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
-    <Price baseprice="1250" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1250" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
       <Item identifier="rubber" />
@@ -178,13 +160,7 @@
   <Item name="" identifier="scp_tbr6mag" description="" tags="smallitem,tbr6ammo,alien,alienammo,ehaammo" category="Alien" maxstacksize="3" impactsoundtag="impact_metal_light" scale="0.4">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="6" spawnprobability="0.1" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="3" spawnprobability="0.1" />
-    <Price baseprice="600" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="600" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="physicorium" />
@@ -231,13 +207,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.075" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
-    <Price baseprice="1100" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1100" sold="false"></Price>
     <Deconstruct time="25">
       <Item identifier="steel" />
       <Item identifier="dementonite" />
@@ -291,13 +261,7 @@
     <PreferredContainer primary="scp_tb1" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="6" spawnprobability="0.035" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="3" spawnprobability="0.01" />
-    <Price baseprice="450" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="3" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="450" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="lead" copycondition="true" />
@@ -344,13 +308,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer primary="ruinstorage" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
-    <Price baseprice="1600" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1600" sold="false"></Price>
     <Deconstruct time="45">
       <Item identifier="steel" />
       <Item identifier="dementonite" />
@@ -410,13 +368,7 @@
   <Item name="" identifier="scp_tbsr7mag" description="" tags="smallitem,tbsr7ammo,alien,alienammo,ehaammo" category="Alien" maxstacksize="2" impactsoundtag="impact_metal_light" scale="0.4">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="4" spawnprobability="0.05" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <Price baseprice="600" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1.1" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="600" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="physicorium" />
@@ -464,13 +416,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.0125" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.005" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.01" />
-    <Price baseprice="1450" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1.12" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1450" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
       <Item identifier="steel" />
@@ -531,13 +477,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="scp_tmg12" spawnprobability="0.15" />
-    <Price baseprice="550" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1.1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="550" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="physicorium" copycondition="true" />
@@ -583,13 +523,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.005" />
     <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
-    <Price baseprice="1300" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="1300" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -648,13 +582,7 @@
     <PreferredContainer primary="scp_tsg15" minamount="0" maxamount="1" spawnprobability="0.2" />
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.01" />
-    <Price baseprice="500" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="500" sold="false"></Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="lead" />
@@ -702,13 +630,7 @@
   <Item name="" identifier="scp_tm3" category="Alien" description="" cargocontaineridentifier="metalcrate" hideinmenus="true" tags="mediumitem,weapon,gun,alien,aliengun" Scale="0.35" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
     <PreferredContainer primary="scp_tm3" spawnprobability="0.15" />
-    <Price baseprice="2000" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="2000" sold="false"></Price>
     <Deconstruct time="20">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -780,13 +702,7 @@
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.02" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer primary="scp_tm3" spawnprobability="0.15" />
-    <Price baseprice="950" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
+    <Price baseprice="950" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="plastic" />
       <Item identifier="physicorium" />

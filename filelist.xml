@@ -1,12 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.96" gameversion="0.21.6.0" installtime="1677286928" expectedhash="9335435696AFF54A7A03A5257299B54F">
+<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.103" gameversion="0.21.6.0" installtime="1678236332" expectedhash="950ECBFAF27781E94BF023075BA4EADF">
   <Item file="%ModDir%/Weapons/Enhanced_Armaments.xml" />
   <Item file="%ModDir%/Weapons/alienweapons.xml" />
-  <Item file="%ModDir%/Weapons/harpoons.xml" />
   <Item file="%ModDir%/Weapons/vintageweapons.xml" />
   <Item file="%ModDir%/Jobgear/armor.xml" />
   <Item file="%ModDir%/Medical/medical.xml" />
-  <Item file="%ModDir%/Misc/containers.xml" />
   <NPCSets file="%ModDir%/NPCs/outpostnpcoverrides.xml" />
   <Item file="%ModDir%/Materials/materials.xml" />
   <Afflictions file="%ModDir%/Afflictions/afflictions.xml" />
@@ -20,13 +18,14 @@
   <Item file="%ModDir%/Weapons/overrides.xml" />
   <Jobs file="%ModDir%/Jobs/joboverrides.xml" />
   <Item file="%ModDir%/Turrets/turrets.xml" />
+  <Item file="%ModDir%/Misc/containers.xml" />
+  <Sounds file="%ModDir%/Sounds/sounds.xml" />
   <Particles file="%ModDir%/Particles/Particles.xml" />
   <Other file="%ModDir%/logo.png" />
   <Other file="%ModDir%/Afflictions/presolatexoverlay.png" />
   <Other file="%ModDir%/Afflictions/devilsblood.png" />
   <Other file="%ModDir%/Afflictions/wastingdisease.png" />
   <Other file="%ModDir%/Afflictions/helmetoverlay1.png" />
-  <Other file="%ModDir%/Afflictions/curseoverlay.png" />
   <Other file="%ModDir%/Afflictions/afflictions.png" />
   <Other file="%ModDir%/Ammo/alienammo.png" />
   <Other file="%ModDir%/Ammo/ammo.png" />
@@ -94,9 +93,8 @@
   <Other file="%ModDir%/Misc/portablefabricators.png" />
   <Other file="%ModDir%/Ammo/harpoons.png" />
   <Other file="%ModDir%/Weapons/vanillaweaponchanges.png" />
-  <Other file="%ModDir%/Misc/corpses.png" />
-  <Other file="%ModDir%/Misc/containers.png" />
   <Other file="%ModDir%/Jobgear/riotvest.png" />
   <Other file="%ModDir%/Jobgear/softvest.png" />
+  <Other file="%ModDir%/Misc/containers.png" />
   <Text file="%ModDir%/Text/english.xml" />
 </contentpackage>

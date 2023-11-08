@@ -53,8 +53,8 @@
   <!--weapons_Enhanced_Armanents-->
   <entityname.scp_556mag>Assault Rifle Magazine</entityname.scp_556mag>
   <entitydescription.scp_556mag>A common polymer 30 round 5.56x45mm magazine found all across Europa, the cartridge being battle proven over the past 400 years for its reliability against soft targets.</entitydescription.scp_556mag>
-  <entityname.scp_556extmag>Assault Rifle Extended Magazine</entityname.scp_556extmag>
-  <entitydescription.scp_556extmag>A steel 60 round high capacity 5.56x45mm magazine to provide further sustained fire against multiple targets.</entitydescription.scp_556extmag>
+  <entityname.scp_556extmag>Assault Rifle Drum Magazine</entityname.scp_556extmag>
+  <entitydescription.scp_556extmag>A Polymer 100 round high capacity 5.56x45mm magazine to provide further sustained fire against multiple targets.</entitydescription.scp_556extmag>
   <!--entityname.scp_556projectile>5.56 Round</entityname.scp_556projectile>
     <entitydescription.scp_556projectile></entitydescription.scp_556projectile>-->
   <entityname.scp_m4s90>Coalition Combat Shotgun</entityname.scp_m4s90>
@@ -147,7 +147,7 @@
   <entitydescription.scp_86projectile></entitydescription.scp_86projectile>
   <entityname.scp_smg9>Submachine Gun</entityname.scp_smg9>
   <entitydescription.scp_smg9>A sleek, compact and easy to operate 9x19mm Sub Machine Gun designed to provide better accuracy and controllability than a pistol offers. It is a very common weapon in use by civilians and security officers alike.</entitydescription.scp_smg9>
-  <entityname.scp_9mmsmgmag>9mm Sub Machine Gun Magazine</entityname.scp_9mmsmgmag>
+  <entityname.scp_9mmsmgmag>Sub Machine Gun Magazine</entityname.scp_9mmsmgmag>
   <entitydescription.scp_9mmsmgmag>A 30 round 9x19mm SMG magazine for use in SMGs, providing a decent capacity despite the inherent poor armour defeating capabilities.</entitydescription.scp_9mmsmgmag>
   <entityname.scp_ump45>Heavy Submachine Gun</entityname.scp_ump45>
   <entitydescription.scp_ump45>A somewhat boxy 11.43x23mm Sub Machine Gun suited for close quarters. It uses a bigger cartridge than it's lighter counterpart, but the heavier bolt carrier used reduces firerate in order to accomodate for the higher recoil impulses.</entitydescription.scp_ump45>
@@ -167,7 +167,7 @@
   <entitydescription.scp_86normaprojectile></entitydescription.scp_86normaprojectile>
   <entityname.scp_12gslug>12 Gauge Shotgun Slug</entityname.scp_12gslug>
   <entitydescription.scp_12gslug>A 12 gauge shotgun shell containing a single, high mass lead projectile, capable of crushing through armour.</entitydescription.scp_12gslug>
-  <entityname.scp_12gapslug>12 Gauge Shotgun Armour-Piercing Slug</entityname.scp_12gapslug>
+  <entityname.scp_12gapslug>12 Gauge Shotgun AP Slug</entityname.scp_12gapslug>
   <entitydescription.scp_12gapslug>A 12 gauge shotgun shell containing a single, titanium kinetic penetrator capable of going through heavier armours.</entitydescription.scp_12gapslug>
   <entityname.scp_12ghpbtslug>12 Gauge HPBT Shotgun Slug</entityname.scp_12ghpbtslug>
   <entitydescription.scp_12ghpbtslug>A 12 gauge shotgun shell containing a single, high mass copper jacketed lead projectile designed to expand upon hitting a target. They are much more accurate than standard slugs due to having an areodynamic plastic cone on each projectile, but do nothing against armour.</entitydescription.scp_12ghpbtslug>
@@ -175,18 +175,18 @@
   <entitydescription.scp_12gmagbuck>A 12 gauge shotgun shell containing larger shot with a greater powder load, increasing per pellet power but reducing accuracy and has minimal effect against armour.</entitydescription.scp_12gmagbuck>
   <entityname.scp_12devilslug>12 Gauge Shotgun Devil's Blood Slug</entityname.scp_12devilslug>
   <entitydescription.scp_12devilslug>A 12 gauge shotgun shell containing a small payload of Devil's Blood, dispersing in a small area.</entitydescription.scp_12devilslug>
-  <entityname.scp_556apmag>Assault Rifle Armour-Piercing Magazine</entityname.scp_556apmag>
-  <entitydescription.scp_556apmag>A common stamped steel 30 round 5.56x45mm magazine containing Armour-Piercing ammunition to enhance its abilities against armoured belligerents on board the submarine or out in the deeper Europan waters.</entitydescription.scp_556apmag>
+  <entityname.scp_556apmag>Assault Rifle AP Magazine</entityname.scp_556apmag>
+  <entitydescription.scp_556apmag>A common stamped steel 30 round 5.56x45mm magazine containing AP ammunition to enhance its abilities against armoured belligerents on board the submarine or out in the deeper Europan waters.</entitydescription.scp_556apmag>
   <entityname.scp_556approjectile>5.56 Round</entityname.scp_556approjectile>
   <entitydescription.scp_556approjectile></entitydescription.scp_556approjectile>
   <entityname.scp_9mmapmag>Pistol AP Magazine</entityname.scp_9mmapmag>
-  <entitydescription.scp_9mmapmag>A 16 round 9x19mm pistol magazine containing Armour-Piercing ammunition for a compact means of defending against tougher individuals, is generally considered a superior ammunition choice over JHP as a result of the widespread nature of body armour on Europa.</entitydescription.scp_9mmapmag>
+  <entitydescription.scp_9mmapmag>A 16 round 9x19mm pistol magazine containing AP ammunition for a compact means of defending against tougher individuals, is generally considered a superior ammunition choice over JHP as a result of the widespread nature of body armour on Europa.</entitydescription.scp_9mmapmag>
   <entityname.scp_9x19capprojectile>9mm AP round</entityname.scp_9x19capprojectile>
   <entitydescription.scp_9x19capprojectile></entitydescription.scp_9x19capprojectile>
   <entityname.scp_9x19cappprojectile>9mm AP round</entityname.scp_9x19cappprojectile>
   <entitydescription.scp_9x19cappprojectile></entitydescription.scp_9x19cappprojectile>
   <entityname.scp_9mmsmgapmag>Sub Machine Gun AP Magazine</entityname.scp_9mmsmgapmag>
-  <entitydescription.scp_9mmsmgapmag>A 30 round 9x19mm SMG magazine containing Armour-Piercing ammunition, providing better effectiveness against armoured targets.</entitydescription.scp_9mmsmgapmag>
+  <entitydescription.scp_9mmsmgapmag>A 30 round 9x19mm SMG magazine containing AP ammunition, providing better effectiveness against armoured targets.</entitydescription.scp_9mmsmgapmag>
   <entityname.scp_45apmag>Heavy Pistol AP Magazine</entityname.scp_45apmag>
   <entitydescription.scp_45apmag>A 10 round 11.43x23mm pistol magazine containing AP ammunition for use against traitors and armoured creatures alike, however due to the lower velocity compared to 9x19, it has lower penetration characteristics.</entitydescription.scp_45apmag>
   <entityname.scp_45approjectile>11.43mm round</entityname.scp_45approjectile>
@@ -225,7 +225,7 @@
   <entityname.scp_f1>Defensive Fragmentation Grenade</entityname.scp_f1>
   <entitydescription.scp_f1>A very weighty grenade with a thick fragmentation sleeve and large explosive payload, making it hard to throw but has a very large explosive radius.</entitydescription.scp_f1>
   <entityname.scp_dm51>Durasteel Fragmentation Grenade</entityname.scp_dm51>
-  <entitydescription.scp_dm51>A fragmentation grenade with a Durasteel exterior, creating high velocity, Armour-Piercing fragmentation and as a result is ideal against armoured opponents.</entitydescription.scp_dm51>
+  <entitydescription.scp_dm51>A fragmentation grenade with a Durasteel exterior, creating high velocity, AP fragmentation and as a result is ideal against armoured opponents.</entitydescription.scp_dm51>
   <entityname.scp_m67>Depleted Uranium Fragmentation Grenade</entityname.scp_m67>
   <entitydescription.scp_m67>A baseball style fragmentation grenade with a DU shell, the resulting fragmentation being very effective against body armour.</entitydescription.scp_m67>
   <entityname.scp_latexgrenade>Preso Latex Grenade</entityname.scp_latexgrenade>
@@ -311,7 +311,11 @@
   <entityname.scp_taufulgshot>taufulgshot</entityname.scp_taufulgshot>
   <entitydescription.scp_taufulgshot></entitydescription.scp_taufulgshot>
   <entityname.scp_hk433>Prototype Assault Rifle</entityname.scp_hk433>
-  <entitydescription.scp_hk433>A lightweight 5.56x45mm Assault Rifle with excellent cyclic rate and accuracy without producing significant recoil due to its calibre and muzzle brake.</entitydescription.scp_hk433>
+  <entitydescription.scp_hk433>A lightweight 5.56x45mm Assault Rifle with excellent cyclic rate and accuracy without producing significant recoil due to its calibre and muzzle brake. Comes with a 40mm UGL.</entitydescription.scp_hk433>
+  <entityname.scp_ak15zlobin>Prototype Renegade Oppressor Assault Rifle</entityname.scp_ak15zlobin>
+  <entitydescription.scp_ak15zlobin>A modernized Renegade Oppressor Assault Rifle, featuring heavily updated furniture and an unconventional magwell and auto-regulating gas system, able to feed both 7.62x39mm and 5.45x39mm cartridges. Comes with a 40mm UGL.</entitydescription.scp_ak15zlobin>
+  <entityname.scp_mxa3>Prototype Caseless Assault Rifle</entityname.scp_mxa3>
+  <entitydescription.scp_mxa3>A heavy revised Caseless Assault Rifle designed to overcome the flaws of the previous design, utilizing lighter and tougher durasteel recoil springs and a 40mm Grenade Launcher for greater offensive capabilities.</entitydescription.scp_mxa3>
   <entityname.scp_smaw>Shoulder Mounted Assault Weapon</entityname.scp_smaw>
   <entitydescription.scp_smaw>An 83mm rocket lanching system that remains a formidable weapon against submarines.</entitydescription.scp_smaw>
   <entityname.scp_smawrocketcontainer>HEDP SMAW Rocket</entityname.scp_smawrocketcontainer>
@@ -425,9 +429,9 @@
   <entityname.scp_akmag>Renegade Oppressor Assault Rifle Magazine</entityname.scp_akmag>
   <entitydescription.scp_akmag>A polymer 30 round 7.62x39mm magazine.</entitydescription.scp_akmag>
   <entityname.scp_akdrummag>Renegade Oppressor Assault Rifle Drum Magazine</entityname.scp_akdrummag>
-  <entitydescription.scp_akdrummag>A 75 round 7.62x39mm Drum Magazine predominantly containing FMJ cartrdiges used within RPK style rifles, however can fit in any magwell designed for 7.62x39 AK magazines.</entitydescription.scp_akdrummag>
-  <entityname.scp_akapmag>Renegade Oppressor Assault Rifle Armour-Piercing Magazine</entityname.scp_akapmag>
-  <entitydescription.scp_akapmag>A polymer 30 round 7.62x39mm magazine containing Armour-Piercing titanium kinetic penetrator ammunition, providing greater penetration at the cost of terminal ballistics.</entitydescription.scp_akapmag>
+  <entitydescription.scp_akdrummag>A 75 round 7.62x39mm Drum Magazine predominantly containing FMJ cartridges used within RPK style rifles, however can fit in any magwell designed for 7.62x39 AK magazines.</entitydescription.scp_akdrummag>
+  <entityname.scp_akapmag>Renegade Oppressor Assault Rifle AP Magazine</entityname.scp_akapmag>
+  <entitydescription.scp_akapmag>A polymer 30 round 7.62x39mm magazine containing AP titanium kinetic penetrator ammunition, providing greater penetration at the cost of terminal ballistics.</entitydescription.scp_akapmag>
   <entityname.scp_akdumag>Renegade Oppressor Assault Rifle Depleted Uranium Magazine</entityname.scp_akdumag>
   <entitydescription.scp_akdumag>A polymer 30 round 7.62x39mm magazine containing Depleted Uranium ammunition, which can zip straight through hulls, doors and people as a result of the round's sheer hardness and density. As a result terminal ballistics are atrocious.</entitydescription.scp_akdumag>
   <entityname.scp_762x39projectile>7.62x39 round</entityname.scp_762x39projectile>
@@ -440,8 +444,8 @@
   <entitydescription.scp_aks74u>A rugged 5.45x39mm Assault Carbine for use in confined spaces. It is easily concealable alongside having a high fire rate, however is very inaccurate and has a significantly higher gas intake.</entitydescription.scp_aks74u>
   <entityname.scp_ak74mag>Renegade Assault Rifle Magazine</entityname.scp_ak74mag>
   <entitydescription.scp_ak74mag>A polymer 30 round 5.45x39mm magazine</entitydescription.scp_ak74mag>
-  <entityname.scp_ak74apmag>Renegade Assault Rifle Armour-Piercing Magazine</entityname.scp_ak74apmag>
-  <entitydescription.scp_ak74apmag>A polymer 30 round 5.45x39mm magazine containing Armour-Piercing ammunition for use against armour.</entitydescription.scp_ak74apmag>
+  <entityname.scp_ak74apmag>Renegade Assault Rifle AP Magazine</entityname.scp_ak74apmag>
+  <entitydescription.scp_ak74apmag>A polymer 30 round 5.45x39mm magazine containing AP ammunition for use against armour.</entitydescription.scp_ak74apmag>
   <entityname.scp_ak74dumag>Renegade Assault Rifle Depleted Uranium Magazine</entityname.scp_ak74dumag>
   <entitydescription.scp_ak74dumag>A polymer 30 round 5.45x39mm magazine containing Depleted Uranium ammunition, the rounds capable of zipping straight through doors and hulls due to their sheer hardness, velocity and density. It's terminal ballistics are horrendous however.</entitydescription.scp_ak74dumag>
   <entityname.scp_ak74extmag>Renegade Assault Rifle Extended Magazine</entityname.scp_ak74extmag>
@@ -614,7 +618,7 @@
   <entityname.scp_heavyuniform>Coalition Fragmentation Suit</entityname.scp_heavyuniform>
   <entitydescription.scp_heavyuniform>A low profile, standard issue suit designed for CQC operations where explosives are a factor. It provides minor protection against small arms fire and other external penetrating trauma, however does have some bulk and weight to it.</entitydescription.scp_heavyuniform>
   <entityname.scp_heavyrenuniform>Renegade Fragmentation Suit</entityname.scp_heavyrenuniform>
-  <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit as a result of less specialised materials, its thickness keeping the person comfortably warm and overall more protected but impedes movement and firearm handling more.</entitydescription.scp_heavyrenuniform>
+  <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit. Featuring mostly thin steel armour inserts, it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
   <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
   <entitydescription.scp_renegadeplatecarrier>A body armour vest using steel plates to provide protection against small arms fire, whilst significantly more protective against the lighter, soft armour variant it does mean it is significantly heavier.</entitydescription.scp_renegadeplatecarrier>
   <entityname.scp_heavyhazmatuniform>Heavy HAZMAT suit</entityname.scp_heavyhazmatuniform>
@@ -720,6 +724,8 @@
   <entitydescription.scp_durasteel>A superalloy of Steel and Titanium, providing significant tensile strength and durability against external forces. As a result of it's cost to manufacture, it is sparingly used across Europa unlike Titanium Aluminide.</entitydescription.scp_durasteel>
   <entityname.scp_wreckexplosivescase>Abandoned Explosives Box</entityname.scp_wreckexplosivescase>
   <entitydescription.scp_wreckexplosivescase>An old and ruined shipment of explosive items, which are hopefully still somewhat intact.</entitydescription.scp_wreckexplosivescase>
+  <entityname.scp_prototypeusb>Prototype Authenticator Storage Stick</entityname.scp_prototypeusb>
+  <entitydescription.scp_prototypeusb>A reinforced storage stick containing 2 fabricator authentication keys, providing the ability to fabricate prototype weapons. They are no longer produced however and as a result are only found within wrecks or abandoned outposts.</entitydescription.scp_prototypeusb>
   <!--medical_medical-->
   <entityname.scp_smallcivkit>First Aid Kit</entityname.scp_smallcivkit>
   <entitydescription.scp_smallcivkit>A compact first aid kit designed for non-life threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
@@ -843,7 +849,7 @@
   <entitydescription.scp_tankgunbox>A large and bulky box containing 20 80mm High Explosive shells for use in the Heavy Coilgun, using a specialised feeding system to allow for the same parts to be used from the coilgun loader.</entitydescription.scp_tankgunbox>
   <entityname.scp_tankheatproj>tankprojheat</entityname.scp_tankheatproj>
   <entitydescription.scp_tankheatproj></entitydescription.scp_tankheatproj>
-  <entityname.scp_tankgunapbox>Heavy Coilgun Armour-Piercing Ammo Box</entityname.scp_tankgunapbox>
+  <entityname.scp_tankgunapbox>Heavy Coilgun AP Ammo Box</entityname.scp_tankgunapbox>
   <entitydescription.scp_tankgunapbox>A large and bulky box containing 20 80mm High Explosive shells for use in the Heavy Coilgun, using a specialised feeding system to allow for the same parts to be used from the coilgun loader.</entitydescription.scp_tankgunapbox>
   <entityname.scp_tankapproj>tankprojap</entityname.scp_tankapproj>
   <entitydescription.scp_tankapproj></entitydescription.scp_tankapproj>

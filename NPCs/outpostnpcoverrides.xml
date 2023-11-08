@@ -701,7 +701,7 @@
       </npc>
     </npcset>
     <npcset identifier="abandonedoutpostnpcs">
-      <npc identifier="bandit" commonness="0" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="0.7" healthmultiplierinmultiplayer="0.85" aimspeed="1.5" aimaccuracy="0.65" reportrange="2500">
+      <npc identifier="bandit" commonness="0" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="0.7" healthmultiplierinmultiplayer="0.85" aimspeed="2" aimaccuracy="0.65" reportrange="2500">
         <ItemSet commonness="0.95">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_renegadeuniform" equip="true" />
@@ -799,7 +799,6 @@
           <Item identifier="scp_renegadeuniform" equip="true" />
           <Item identifier="scp_softvest" equip="true" />
           <Item identifier="baseballcap" equip="true" />
-          <Item identifier="scp_m9bayonet" equip="false" />
           <Item identifier="wrench" equip="false" />
           <Item identifier="scp_rhino">
             <Item identifier="scp_357round" />
@@ -809,27 +808,13 @@
             <Item identifier="scp_357round" />
             <Item identifier="scp_357round" />
           </Item>
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
-          <Item identifier="scp_357round" />
+          <Item identifier="scp_m9bayonet" equip="false" />
         </ItemSet>
         <ItemSet commonness="0.85">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_renegadeuniform" equip="true" />
           <Item identifier="ballistichelmet2" equip="true" />
-          <Item identifier="scp_renegadevest" equip="true">
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-            <Item identifier="scp_12gmagbuck" />
-          </Item>
+          <Item identifier="scp_renegadevest" equip="true"></Item>
           <Item identifier="divingmask">
             <Item identifier="oxygentank" />
           </Item>
@@ -931,18 +916,9 @@
             <Item identifier="shotgunshell" />
             <Item identifier="shotgunshell" />
           </Item>
-          <Item identifier="toolbelt" equip="true">
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-            <Item identifier="shotgunshell" />
-          </Item>
+          <Item identifier="toolbelt" equip="true"></Item>
           <Item identifier="scp_armykit" />
+          <Item identifier="scp_machete" />
         </ItemSet>
         <ItemSet commonness="0.8">
           <Item identifier="idcard" equip="true" />
@@ -966,7 +942,6 @@
           <Item identifier="ballistichelmet1" equip="true" />
           <Item identifier="scp_renegadeplatecarrier" equip="true">
             <Item identifier="scp_65bullmag" />
-            <Item identifier="scp_65bullmag" />
           </Item>
           <Item identifier="divingmask">
             <Item identifier="oxygentank" />
@@ -985,8 +960,6 @@
           <Item identifier="scp_renegadevest" equip="true">
             <Item identifier="scp_9mmsmgmag" />
             <Item identifier="scp_9mmsmgmag" />
-            <Item identifier="scp_9mmsmgmag" />
-            <Item identifier="scp_9mmsmgmag" />
           </Item>
           <Item identifier="scp_simplehelmet" equip="true" />
           <Item identifier="scp_assaultpack" equip="true" />
@@ -1001,7 +974,6 @@
         <ItemSet commonness="0.4">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_heavyrenuniform" equip="true">
-            <Item identifier="scp_65bullmag" />
             <Item identifier="scp_65bullmag" />
             <Item identifier="scp_armykit" />
           </Item>
@@ -1020,8 +992,6 @@
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_heavyrenuniform" equip="true">
             <Item identifier="scp_valmag" />
-            <Item identifier="scp_valmag" />
-            <Item identifier="scp_valmag" />
             <Item identifier="scp_armykit" />
           </Item>
           <Item identifier="scp_softvest" equip="true" />
@@ -1032,7 +1002,7 @@
           </Item>
           <Item identifier="scp_m9bayonet" />
           <Item identifier="scp_val" equip="true">
-            <Item identifier="scp_valmag" />
+            <Item identifier="scp_valextmag" />
           </Item>
         </ItemSet>
         <ItemSet commonness="0.45">
@@ -1102,12 +1072,6 @@
             <Item identifier="scp_44round" />
             <Item identifier="scp_44round" />
           </Item>
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
-          <Item identifier="scp_44round" />
           <Item identifier="scp_m9bayonet" equip="false" />
         </ItemSet>
       </npc>
@@ -1143,7 +1107,6 @@
           <Item identifier="scp_ak103">
             <Item identifier="scp_akdumag" />
           </Item>
-          <Item identifier="scp_akdumag" />
           <Item identifier="scp_akdumag" />
           <Item identifier="scp_machete" equip="false" />
         </ItemSet>
@@ -1181,24 +1144,6 @@
           </Item>
           <Item identifier="scp_dementonitemachete" equip="false" />
         </ItemSet>
-        <ItemSet commonness="0.6">
-          <Item identifier="idcard" equip="true" />
-          <Item identifier="scp_renegadecaptainhat" equip="true" />
-          <Item identifier="scp_renegadecaptainuniform" equip="true" />
-          <Item identifier="scp_renegadeplatecarrier" equip="true">
-            <Item identifier="scp_smallcivkit" />
-            <Item identifier="steroids" />
-            <Item identifier="scp_ash12extmag" />
-          </Item>
-          <Item identifier="toolbelt" equip="true" />
-          <Item identifier="divingmask">
-            <Item identifier="oxygentank" />
-          </Item>
-          <Item identifier="scp_ash12">
-            <Item identifier="scp_ash12extmag" />
-          </Item>
-          <Item identifier="scp_dementonitemachete" equip="false" />
-        </ItemSet>
         <ItemSet commonness="0.5">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_renegadehelmet" equip="true" />
@@ -1206,11 +1151,6 @@
           <Item identifier="scp_renegadeplatecarrier" equip="true">
             <Item identifier="scp_smallcivkit" />
             <Item identifier="steroids" />
-            <Item identifier="scp_arevolverround" />
-            <Item identifier="scp_arevolverround" />
-            <Item identifier="scp_arevolverround" />
-            <Item identifier="scp_arevolverround" />
-            <Item identifier="scp_arevolverround" />
           </Item>
           <Item identifier="divingmask">
             <Item identifier="oxygentank" />
@@ -1224,46 +1164,8 @@
           </Item>
           <Item identifier="scp_dementonitemachete" />
         </ItemSet>
-        <ItemSet commonness="0.25">
-          <Item identifier="idcard" equip="true" />
-          <Item identifier="scp_specopsuniform" equip="true" />
-          <Item identifier="scp_yuihelmet" equip="true" />
-          <Item identifier="scp_assaultpack" equip="true" />
-          <Item identifier="scp_yuirig" equip="true">
-            <Item identifier="scp_armykit" />
-            <Item identifier="scp_556extmag" />
-            <Item identifier="scp_556extmag" />
-          </Item>
-          <Item identifier="scp_armykit" />
-          <Item identifier="divingmask">
-            <Item identifier="oxygentank" />
-          </Item>
-          <Item identifier="scp_hk433" equip="true">
-            <Item identifier="scp_556extmag" />
-          </Item>
-          <Item identifier="scp_dementonitemachete" />
-        </ItemSet>
-        <ItemSet commonness="0.25">
-          <Item identifier="idcard" equip="true" />
-          <Item identifier="scp_specopsuniform" equip="true" />
-          <Item identifier="scp_livhelmet" equip="true" />
-          <Item identifier="scp_assaultpack" equip="true" />
-          <Item identifier="scp_livrig" equip="true">
-            <Item identifier="scp_armykit" />
-            <Item identifier="scp_ma37mag" />
-            <Item identifier="scp_ma37mag" />
-          </Item>
-          <Item identifier="scp_armykit" />
-          <Item identifier="divingmask">
-            <Item identifier="oxygentank" />
-          </Item>
-          <Item identifier="scp_ma37" equip="true">
-            <Item identifier="scp_ma37mag" />
-          </Item>
-          <Item identifier="scp_dementonitemachete" />
-        </ItemSet>
       </npc>
-      <npc identifier="banditleader_heavy" commonness="0" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="0.9" healthmultiplierinmultiplayer="1.1" aimspeed="2.5" aimaccuracy="0.65" reportrange="20000">
+      <npc identifier="banditleader_heavy" commonness="0" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="0.9" healthmultiplierinmultiplayer="1.1" aimspeed="2.75" aimaccuracy="0.65" reportrange="20000">
         <ItemSet commonness="0.75">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_heavyrenuniform" equip="true" />
@@ -1305,13 +1207,7 @@
           <Item identifier="wrench" />
           <Item identifier="scp_renegadecaptainuniform" equip="true" />
           <Item identifier="scp_renegadehelmet" equip="true" />
-          <Item identifier="scp_renegadeplatecarrier" equip="true">
-            <Item identifier="scp_4gshell" />
-            <Item identifier="scp_4gshell" />
-            <Item identifier="scp_4gshell" />
-            <Item identifier="scp_4gshell" />
-            <Item identifier="scp_4gshell" />
-          </Item>
+          <Item identifier="scp_renegadeplatecarrier" equip="true"></Item>
           <Item identifier="scp_armykit" />
           <Item identifier="divingmask">
             <Item identifier="oxygentank" />
@@ -1325,33 +1221,33 @@
           </Item>
           <Item identifier="scp_m9bayonet" />
         </ItemSet>
-        <ItemSet commonness="0.3">
+        <ItemSet commonness="0.5">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_specopsuniform" equip="true" />
           <Item identifier="scp_yuihelmet" equip="true" />
           <Item identifier="scp_assaultpack" equip="true" />
           <Item identifier="scp_yuirig" equip="true">
             <Item identifier="scp_armykit" />
-            <Item identifier="scp_ma37mag" />
-            <Item identifier="scp_ma37mag" />
+            <Item identifier="scp_akdumag" />
           </Item>
           <Item identifier="scp_armykit" />
           <Item identifier="divingmask">
             <Item identifier="oxygentank" />
           </Item>
-          <Item identifier="scp_ma37" equip="true">
-            <Item identifier="scp_ma37mag" />
+          <Item identifier="scp_ak15zlobin" equip="true">
+            <Item identifier="scp_akdumag" />
           </Item>
+          <Item identifier="40mmgrenade" />
+          <Item identifier="40mmgrenade" />
           <Item identifier="scp_dementonitemachete" />
         </ItemSet>
-        <ItemSet commonness="0.3">
+        <ItemSet commonness="0.5">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_specopsuniform" equip="true" />
           <Item identifier="scp_livhelmet" equip="true" />
           <Item identifier="scp_assaultpack" equip="true" />
           <Item identifier="scp_livrig" equip="true">
             <Item identifier="scp_armykit" />
-            <Item identifier="scp_ash12extmag" />
             <Item identifier="scp_ash12extmag" />
           </Item>
           <Item identifier="scp_armykit" />
@@ -1360,9 +1256,6 @@
           </Item>
           <Item identifier="scp_ash12veron" equip="true">
             <Item identifier="scp_ash12extmag" />
-          </Item>
-          <Item identifier="scp_m6">
-            <Item identifier="scp_deaglemag" />
           </Item>
           <Item identifier="scp_dementonitemachete" />
         </ItemSet>
@@ -1389,8 +1282,6 @@
           <Item identifier="scp_renegadeheavyhelmet" equip="true" />
           <Item identifier="scp_renegadespecialrig" equip="true">
             <Item identifier="scp_ash12extmag" />
-            <Item identifier="scp_ash12extmag" />
-            <Item identifier="scp_armykit" />
             <Item identifier="scp_armykit" />
           </Item>
           <Item identifier="divingmask">
@@ -1401,12 +1292,10 @@
           </Item>
           <Item identifier="scp_dementonitemachete" />
         </ItemSet>
-        <ItemSet commonness="0.35">
+        <ItemSet commonness="0.5">
           <Item identifier="idcard" equip="true" />
           <Item identifier="scp_renegadecaptainuniform" equip="true" />
           <Item identifier="bodyarmor" equip="true">
-            <Item identifier="assaultriflemagazine" />
-            <Item identifier="assaultriflemagazine" />
             <Item identifier="assaultriflemagazine" />
           </Item>
           <Item identifier="scp_renegadecaptainhat" equip="true" />
@@ -1417,39 +1306,6 @@
           </Item>
           <Item identifier="assaultrifle">
             <Item identifier="assaultriflemagazine" />
-          </Item>
-          <Item identifier="scp_anaconda">
-            <Item identifier="scp_44round" />
-            <Item identifier="scp_44round" />
-            <Item identifier="scp_44round" />
-            <Item identifier="scp_44round" />
-            <Item identifier="scp_44round" />
-            <Item identifier="scp_44round" />
-          </Item>
-        </ItemSet>
-        <ItemSet commonness="0.4">
-          <Item identifier="idcard" equip="true" />
-          <Item identifier="scp_m9bayonet" equip="false" />
-          <Item identifier="scp_renegadecaptainuniform" equip="true" />
-          <Item identifier="bodyarmor" equip="true">
-            <Item identifier="scp_kirmag" />
-          </Item>
-          <Item identifier="scp_renegadecaptainhat" equip="true" />
-          <Item identifier="scp_armykit" />
-          <Item identifier="steroids" />
-          <Item identifier="divingmask">
-            <Item identifier="oxygentank" />
-          </Item>
-          <Item identifier="scp_kir">
-            <Item identifier="scp_kirmag" />
-          </Item>
-          <Item identifier="scp_rhino">
-            <Item identifier="scp_357apround" />
-            <Item identifier="scp_357apround" />
-            <Item identifier="scp_357apround" />
-            <Item identifier="scp_357apround" />
-            <Item identifier="scp_357apround" />
-            <Item identifier="scp_357apround" />
           </Item>
         </ItemSet>
       </npc>

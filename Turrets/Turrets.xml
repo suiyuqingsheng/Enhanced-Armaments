@@ -89,16 +89,16 @@
       <Item identifier="steel" mincondition="0.95" />
       <Item identifier="aluminium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="20">
-      <RequiredSkill identifier="weapons" level="30" />
-      <RequiredItem identifier="lead" amount="2" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="aluminium" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="20">
       <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="lead" amount="2" />
-      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="steel" amount="2" />
       <RequiredItem identifier="scp_tankgunbox" mincondition="0.0" maxcondition="0.0" usecondition="false" />
     </Fabricate>
     <Sprite name="tankammobox" texture="%ModDir%/Turrets/turretitems.png" depth="0.54" sourcerect="188,1,129,176" origin="0.5,0.5" />
@@ -123,7 +123,7 @@
       <Attack structuredamage="75" itemdamage="10" severlimbsprobability="0.25" penetration="0.2">
         <Affliction identifier="lacerations" strength="50" />
         <Affliction identifier="explosiondamage" strength="75" />
-        <Affliction identifier="explosiondamage" strength="50" probability="0.25" />
+        <Affliction identifier="explosiondamage" strength="25" probability="0.25" />
         <Affliction identifier="bleeding" strength="75" />
         <Affliction identifier="stun" strength="0.025" />
       </Attack>
@@ -136,6 +136,7 @@
       <StatusEffect type="OnImpact" target="This">
         <Explosion range="750.0" structuredamage="20" force="10.0" itemdamage="15" severlimbsprobability="0.1" decal="explosion" decalsize="0.5">
           <Affliction identifier="explosiondamage" strength="100" />
+          <Affliction identifier="lacerations" strength="50" probability="0.33" />
         </Explosion>
         <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5" />
         <Remove />
@@ -162,20 +163,20 @@
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="6" />
     </Price>
     <Deconstruct time="10">
-      <Item identifier="lead" mincondition="0.95" />
+      <Item identifier="uex" mincondition="0.95" />
       <Item identifier="steel" mincondition="0.95" />
       <Item identifier="aluminium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="25">
-      <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem identifier="lead" amount="2" />
-      <RequiredItem identifier="titanium" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="35">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="titanium" amount="2" />
       <RequiredItem identifier="aluminium" />
     </Fabricate>
     <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="20">
       <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem identifier="titanium" />
-      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="titanium" amount="2" />
       <RequiredItem identifier="scp_tankgunapbox" mincondition="0.0" maxcondition="0.0" usecondition="false" />
     </Fabricate>
     <Sprite name="tankapammobox" texture="%ModDir%/Turrets/turretitems.png" depth="0.54" sourcerect="188,181,129,176" origin="0.5,0.5" />
@@ -197,8 +198,9 @@
     <Body width="170" height="10" density="20" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" />
     <Projectile characterusable="false" launchimpulse="90.0">
-      <Attack structuredamage="75" itemdamage="10" severlimbsprobability="0.25" maxtargetstohit="2" penetration="0.4">
+      <Attack structuredamage="75" itemdamage="10" severlimbsprobability="0.25" maxtargetstohit="2" penetration="0.5">
         <Affliction identifier="lacerations" strength="80" />
+        <Affliction identifier="explosiondamage" strength="20" probability="0.3" />
         <Affliction identifier="bleeding" strength="75" />
         <Affliction identifier="stun" strength="0.025" />
       </Attack>
@@ -237,19 +239,19 @@
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
     </Price>
     <Deconstruct time="10">
-      <Item identifier="lead" mincondition="0.95" />
-      <Item identifier="steel" mincondition="0.95" />
+      <Item identifier="physicorium" mincondition="0.95" />
+      <Item identifier="uex" mincondition="0.95" />
       <Item identifier="aluminium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="20">
-      <RequiredSkill identifier="weapons" level="30" />
-      <RequiredItem identifier="lead" />
-      <RequiredItem identifier="physicorium" amount="2" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="40">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="uex" />
+      <RequiredItem identifier="physicorium" />
       <RequiredItem identifier="aluminium" />
     </Fabricate>
-    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="15">
-      <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="lead" />
+    <Fabricate suitablefabricators="fabricator" displayname="recycleitem" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="30" />
+      <RequiredItem identifier="uex" />
       <RequiredItem identifier="physicorium" />
       <RequiredItem identifier="scp_tankgunphysbox" mincondition="0.0" maxcondition="0.0" usecondition="false" />
     </Fabricate>
@@ -272,9 +274,9 @@
     <Body width="170" height="10" density="20" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" />
     <Projectile characterusable="false" launchimpulse="110.0">
-      <Attack structuredamage="105" itemdamage="10" severlimbsprobability="0.25" maxtargetstohit="2" penetration="0.65">
+      <Attack structuredamage="105" itemdamage="10" severlimbsprobability="0.25" maxtargetstohit="2" penetration="0.75">
         <Affliction identifier="lacerations" strength="100" />
-        <Affliction identifier="explosiondamage" strength="75" />
+        <Affliction identifier="explosiondamage" strength="75" probability="0.3" />
         <Affliction identifier="bleeding" strength="75" />
         <Affliction identifier="stun" strength="0.025" />
       </Attack>
@@ -285,7 +287,7 @@
         <Remove />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="This">
-        <Explosion range="250.0" structuredamage="20" force="10.0" itemdamage="15" severlimbsprobability="0.1" decal="explosion" decalsize="0.5">
+        <Explosion range="300.0" structuredamage="20" force="10.0" itemdamage="15" severlimbsprobability="0.1" decal="explosion" decalsize="0.5">
           <Affliction identifier="explosiondamage" strength="75" />
         </Explosion>
         <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5" />
@@ -304,14 +306,14 @@
   <Item name="" description="" identifier="scp_miniguncoilgun" Tags="turret" category="Machine,Weapon" interactthroughwalls="true" Scale="0.5" interactdistance="10" spritecolor="1.0,1.0,1.0,1.0" focusonselected="true" offsetonselected="750" linkable="true" allowedlinks="coilgunequipment">
     <Sprite name="base" texture="%ModDir%/Turrets/minigunturret.png" depth="0.01" sourcerect="8,123,242,247" canflipy="false" origin="0.5,0.5" />
     <MinimapIcon name="Command_Weapons_Coilgun" texture="Content/UI/CommandUIAtlas.png" sourcerect="768,0,128,128" />
-    <SwappableItem price="12500" replacementonuninstall="turrethardpoint" origin="128,215" swapidentifier="basicturret">
+    <SwappableItem price="15000" replacementonuninstall="turrethardpoint" origin="128,215" swapidentifier="basicturret">
       <SchematicSprite texture="%ModDir%/Turrets/turretschematics.png" sourcerect="459,59,227,423" origin="0.5,0.5" />
       <SwapConnectedItem tag="periscope" swapto="periscope" />
       <SwapConnectedItem tag="turretammosource" swapto="coilgunloader" />
     </SwappableItem>
     <UpgradePreviewSprite scale="3.0" texture="Content/UI/WeaponUI.png" sourcerect="7,810,109,65" origin="0.5,0.5" />
     <StaticBody width="80" radius="80" />
-    <Turret canbeselected="false" launchimpulse="80.0" characterusable="false" linkable="true" barrelpos="128,88" rotationlimits="180,360" powerconsumption="1750.0" showchargeindicator="true" showprojectileindicator="true" recoildistance="25" reload="0.07" springstiffnesslowskill="2" springstiffnesshighskill="40" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="1" rotationspeedhighskill="8">
+    <Turret canbeselected="false" launchimpulse="80.0" characterusable="false" linkable="true" barrelpos="128,88" rotationlimits="180,360" powerconsumption="1750.0" showchargeindicator="true" showprojectileindicator="true" recoildistance="25" reload="0.09" springstiffnesslowskill="2" springstiffnesshighskill="40" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="1" rotationspeedhighskill="8">
       <sound file="%ModDir%/Sounds/coilgunminigun.ogg" range="10000" type="OnUse" volume="1.35" />
       <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="425,913,66,36" origin="0.24, 0.472" />
       <RailSprite name="rail" texture="%ModDir%/Turrets/minigunturret.png" depth="0.011" sourcerect="365,120,121,240" origin="0.4963203,0.6816194" />
@@ -344,7 +346,7 @@
   <Item name="" description="" identifier="scp_mgturret" tags="turret" category="Machine,Weapon" interactthroughwalls="true" Scale="0.5" interactdistance="10" spritecolor="1.0,1.0,1.0,1.0" focusonselected="true" offsetonselected="750" linkable="true" allowedlinks="scp_mgturretequipment">
     <Sprite name="mgturretbase" texture="%ModDir%/Turrets/mgturret.png" depth="0.01" sourcerect="0,190,256,256" canflipy="false" origin="0.5,0.5" />
     <MinimapIcon name="Command_Weapons_Coilgun" texture="Content/UI/CommandUIAtlas.png" sourcerect="768,0,128,128" />
-    <SwappableItem price="6500" replacementonuninstall="turrethardpoint" origin="128,215" swapidentifier="basicturret">
+    <SwappableItem price="2000" replacementonuninstall="turrethardpoint" origin="128,215" swapidentifier="basicturret">
       <SchematicSprite name="mgturretschematic" texture="%ModDir%/Turrets/turretschematics.png" sourcerect="686,0,223,481" origin="0.5,0.5" />
       <SwapConnectedItem tag="periscope" swapto="periscope" />
       <SwapConnectedItem tag="turretammosource" swapto="scp_machinegunturretloader" />
