@@ -3,7 +3,7 @@
   <!--Bayonet-->
   <Item name="" description="" identifier="scp_m9bayonet" category="Weapon" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer secondary="wreckarmcab,storagecab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
     <Price baseprice="75">
       <Price locationtype="outpost" multiplier="1.5" minavailable="6" />
@@ -26,10 +26,11 @@
     <MeleeWeapon slots="Any,RightHand,LeftHand" aimpos="50,0" handle1="-15,0" holdangle="30" reload="0.9" range="150" combatPriority="25" msg="ItemMsgPickUpSelect">
       <Attack targetimpulse="2" severlimbsprobability="0.1" itemdamage="10" structuredamage="0.1" structuresoundtype="StructureSlash">
         <Affliction identifier="lacerations" strength="10" />
-        <Affliction identifier="lacerations" strength="10" probability="0.1" />
+        <Affliction identifier="lacerations" strength="10" probability="0.3" />
         <Affliction identifier="bleeding" strength="20" />
+        <Affliction identifier="bleeding" strength="10" probability="0.25" />
         <Affliction identifier="stun" strength="0.1" />
-        <StatusEffect type="OnUse" target="Character">
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="Content/Sounds/Damage/LimbSlash1.ogg" selectionmode="random" range="700" />
           <Sound file="Content/Sounds/Damage/LimbSlash2.ogg" range="700" />
           <Sound file="Content/Sounds/Damage/LimbSlash3.ogg" range="700" />
@@ -102,7 +103,7 @@
         <Affliction identifier="bleeding" strength="25" />
         <Affliction identifier="blunttrauma" strength="5" />
         <Affliction identifier="stun" strength="0.125" />
-        <StatusEffect type="OnUse" target="Character">
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="%ModDir%/Sounds/slash1.ogg" selectionmode="random" range="1000" />
           <Sound file="%ModDir%/Sounds/slash2.ogg" range="1000" />
           <Sound file="%ModDir%/Sounds/slash3.ogg" range="1000" />
@@ -139,7 +140,7 @@
         <Affliction identifier="lacerations" strength="20" />
         <Affliction identifier="bleeding" strength="30" />
         <Affliction identifier="stun" strength="0.1" />
-        <StatusEffect type="OnUse" target="Character">
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="%ModDir%/Sounds/slash1.ogg" selectionmode="random" range="1000" />
           <Sound file="%ModDir%/Sounds/slash2.ogg" range="1000" />
           <Sound file="%ModDir%/Sounds/slash3.ogg" range="1000" />
@@ -178,7 +179,7 @@
         <Affliction identifier="bleeding" strength="25" />
         <Affliction identifier="bleeding" strength="25" probability="0.25" />
         <Affliction identifier="stun" strength="0.125" />
-        <StatusEffect type="OnUse" target="Character">
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="%ModDir%/Sounds/slash1.ogg" selectionmode="random" range="1000" />
           <Sound file="%ModDir%/Sounds/slash2.ogg" range="1000" />
           <Sound file="%ModDir%/Sounds/slash3.ogg" range="1000" />
@@ -217,11 +218,27 @@
         <Affliction identifier="explosiondamage" strength="2.5" />
         <Affliction identifier="bleeding" strength="25" />
         <Affliction identifier="stun" strength="0.125" />
-        <Affliction identifier="scp_presolatexinfection" strength="0.125" probability="0.25" />
-        <StatusEffect type="OnUse" target="Character">
+        <Affliction identifier="scp_presolatexinfection" strength="1" probability="0.5" />
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="%ModDir%/Sounds/slash1.ogg" selectionmode="random" range="1000" />
           <Sound file="%ModDir%/Sounds/slash2.ogg" range="1000" />
           <Sound file="%ModDir%/Sounds/slash3.ogg" range="1000" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" weapons="lt 60" />
+          <Conditional skillrequirement="true" weapons="gte 45" />
+          <Affliction identifier="blunttrauma" strength="2" probability="0.1" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" weapons="lt 45" />
+          <Conditional skillrequirement="true" weapons="gte 35" />
+          <Affliction identifier="stun" strength="0.1" probability="0.5" />
+          <Affliction identifier="scp_presolatexinfection" strength="3" probability="0.1" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" weapons="lt 35" />
+          <Affliction identifier="stun" strength="0.1" probability="0.5" />
+          <Affliction identifier="scp_presolatexinfection" strength="3" probability="0.5" />
         </StatusEffect>
       </Attack>
     </MeleeWeapon>
@@ -232,17 +249,14 @@
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab" minamount="1" maxamount="3" spawnprobability="0.33" />
     <PreferredContainer secondary="locker" />
-    <Price baseprice="120" soldeverywhere="false">
+    <Price baseprice="100" soldeverywhere="false">
       <Price locationtype="outpost" multiplier="1.35" sold="false" />
       <Price locationtype="city" multiplier="1.25" minavailable="2" />
       <Price locationtype="research" multiplier="1.25" sold="false" />
       <Price locationtype="military" multiplier="0.9" minavailable="6" />
       <Price locationtype="mine" multiplier="1.25" sold="false" />
     </Price>
-    <Deconstruct time="10">
-      <Item identifier="steel" />
-      <Item identifier="rubber" />
-    </Deconstruct>
+    <Deconstruct time="5"></Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="10">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="steel" />
@@ -287,12 +301,12 @@
     <Sprite texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="3,261,467,129" depth="0.55" origin="0.5,0.5" />
     <Body width="370" height="60" density="50" />
     <MeleeWeapon slots="Any,RightHand+LeftHand" controlpose="true" holdpos="15,-60" aimpos="45,-20" reload="2" handle1="-30,0" handle2="15,5" holdangle="45">
-      <Attack targetimpulse="5" severlimbsprobability="0.35" ballastfloradamage="50" itemdamage="75" structuredamage="15" structuresoundtype="StructureSlash" penetration="0.1">
+      <Attack targetimpulse="10" severlimbsprobability="0.35" ballastfloradamage="50" itemdamage="75" structuredamage="15" structuresoundtype="StructureSlash" penetration="0.1">
         <Affliction identifier="blunttrauma" strength="35" />
         <Affliction identifier="blunttrauma" strength="35" probability="0.2" />
         <Affliction identifier="bleeding" strength="5" />
         <Affliction identifier="stun" strength="0.75" />
-        <StatusEffect type="OnUse" target="Character">
+        <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="Content/Items/Weapons/Smack1.ogg" range="1200" volume="2" />
         </StatusEffect>
       </Attack>
@@ -357,7 +371,7 @@
         <Affliction identifier="blunttrauma" strength="4" />
         <Affliction identifier="stun" strength="0.25" />
       </Attack>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true">
+      <StatusEffect type="OnUse" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="stun" strength="1" />
         <Affliction identifier="burn" strength="0.5" />
         <Affliction identifier="nausea" strength="5" />
@@ -367,7 +381,7 @@
         <Explosion range="100.0" force="0.5" shockwave="false" flames="false" smoke="false" underwaterbubble="false" camerashake="10.0" />
         <Conditional mass="lt 100" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true">
+      <StatusEffect type="OnUse" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="stun" strength="1.5" />
         <Affliction identifier="burn" strength="1" />
         <Affliction identifier="nausea" strength="10" />

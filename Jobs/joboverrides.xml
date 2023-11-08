@@ -148,7 +148,7 @@
       <ItemSet>
         <Item identifier="securityuniform1" equip="true" outfit="true" />
         <Item identifier="idcard" equip="true" showpreview="false" />
-        <Item identifier="scp_ump45" equip="false">
+        <Item identifier="scp_ump45">
           <Item identifier="scp_umpmag" showpreview="false" />
         </Item>
         <Item identifier="scp_p226">
@@ -322,20 +322,23 @@
       <ItemSet>
         <Item identifier="idcard" equip="true" showpreview="false" />
         <Item identifier="doctorsuniform1" equip="true" outfit="true">
-          <Item identifier="antibloodloss2" />
+          <Item identifier="antinarc" />
         </Item>
         <Item identifier="scp_softvest" equip="true">
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antidama1" />
+          <Item identifier="antidama1" />
           <Item identifier="antidama1" />
           <Item identifier="antidama1" />
         </Item>
         <Item identifier="healthscanner" />
         <Item identifier="headset" equip="true" showpreview="false" />
         <Item identifier="syringegun" />
-        <Item identifier="scp_largecivkit" />
         <PreviewSprites dims="120,109">
           <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="2,38,120,109" offset="0,0" />
           <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="121,0,76,80" offset="-20,15" />

@@ -21,13 +21,12 @@
     <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="1,361,253,114" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="55,-10" handle1="-20,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.09" barrelpos="64,9" spread="6" unskilledspread="12" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.09" reloadnoskill="0.135" reloadskillrequirement="75" barrelpos="64,9" spread="6" unskilledspread="18" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="0" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/tar41.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/tar42.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/tar43.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/tar43.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="6.0" />
@@ -36,7 +35,22 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="tar4ammo" />
-      <RequiredSkill identifier="weapons" level="69" />
+      <RequiredSkill identifier="weapons" level="80" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 80" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="radiationsickness" strength="0.75" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Conditional skillrequirement="true" weapons="gte 55" />
+        <Affliction identifier="radiationsickness" strength="1.5" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 55" />
+        <Affliction identifier="nausea" strength="2" probability="0.5" />
+        <Affliction identifier="radiationsickness" strength="2" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="tar4ammo" />
@@ -120,7 +134,7 @@
     <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="2,208,274,78" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="55,-10" handle1="-30,-15" handle2="35,1" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.1" barrelpos="85,11" spread="8" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.1" reloadnoskill="0.15" reloadskillrequirement="75" barrelpos="85,11" spread="8" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="255,25,200,255" />
@@ -136,6 +150,21 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="tbr6ammo" />
       <RequiredSkill identifier="weapons" level="80" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 80" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="radiationsickness" strength="1" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Conditional skillrequirement="true" weapons="gte 55" />
+        <Affliction identifier="radiationsickness" strength="2" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 55" />
+        <Affliction identifier="nausea" strength="2" probability="0.75" />
+        <Affliction identifier="radiationsickness" strength="2.5" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="tbr6ammo" />
@@ -232,6 +261,22 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="tb1ammo" />
       <RequiredSkill identifier="weapons" level="65" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 80" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="radiationsickness" strength="2" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Conditional skillrequirement="true" weapons="gte 55" />
+        <Affliction identifier="radiationsickness" strength="2.5" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 55" />
+        <Affliction identifier="nausea" strength="2" probability="0.75" />
+        <Affliction identifier="organdamage" strength="2" />
+        <Affliction identifier="radiationsickness" strength="4" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="tb1ammo" />
@@ -333,6 +378,25 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="tbsr7ammo" />
       <RequiredSkill identifier="weapons" level="90" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 100" />
+        <Conditional skillrequirement="true" weapons="gte 85" />
+        <Affliction identifier="radiationsickness" strength="4" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 85" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="organdamage" strength="6" probability="0.5" />
+        <Affliction identifier="stun" strength="0.5" probability="0.5" />
+        <Affliction identifier="radiationsickness" strength="8" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Affliction identifier="nausea" strength="5" probability="0.75" />
+        <Affliction identifier="stun" strength="0.5" />
+        <Affliction identifier="organdamage" strength="6" />
+        <Affliction identifier="radiationsickness" strength="12" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="tbsr7ammo" />
@@ -420,7 +484,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="TMG Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="3,482,377,113" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5,0.8" />
     </Wearable>
-    <RangedWeapon reload="0.0925" barrelpos="95,10" spread="16" unskilledspread="27" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.0925" reloadnoskill="0.175" reloadskillrequirement="65" barrelpos="95,10" spread="16" unskilledspread="27" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,6.0" colormultiplier="255,25,200,255" />
@@ -434,7 +498,25 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="95ammo" />
-      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredSkill identifier="weapons" level="75" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 80" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="radiationsickness" strength="1" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Conditional skillrequirement="true" weapons="gte 45" />
+        <Affliction identifier="organdamage" strength="2" probability="0.5" />
+        <Affliction identifier="stun" strength="0.5" probability="0.1" />
+        <Affliction identifier="radiationsickness" strength="2" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 45" />
+        <Affliction identifier="nausea" strength="2" probability="0.3" />
+        <Affliction identifier="organdamage" strength="1.5" />
+        <Affliction identifier="radiationsickness" strength="1" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="95ammo" />
@@ -518,7 +600,7 @@
     <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,290,289,71" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="60,-8" handle1="-45,-15" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.55" barrelpos="64,9" spread="12.5" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.55" reloadnoskill="1.5" reloadskillrequirement="75" barrelpos="64,9" spread="12.5" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -533,6 +615,25 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="tsg15ammo" />
       <RequiredSkill identifier="weapons" level="65" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 80" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="radiationsickness" strength="4" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Conditional skillrequirement="true" weapons="gte 45" />
+        <Affliction identifier="organdamage" strength="1.5" probability="0.5" />
+        <Affliction identifier="stun" strength="0.5" probability="0.5" />
+        <Affliction identifier="radiationsickness" strength="3" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 45" />
+        <Affliction identifier="nausea" strength="5" probability="0.75" />
+        <Affliction identifier="stun" strength="0.5" />
+        <Affliction identifier="organdamage" strength="3" />
+        <Affliction identifier="radiationsickness" strength="6" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="tsg15ammo" />
@@ -597,102 +698,6 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <!--TPDW-57-->
-  <Item name="" identifier="scp_tpdw57" description="" category="Alien" tags="smallitem,weapon,gun,gunsmith,aliengun" Scale="0.35" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="2" spawnprobability="0.02" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.01" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.01" />
-    <Price baseprice="1000" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
-    <Deconstruct time="12">
-      <Item identifier="steel" />
-      <Item identifier="physicorium" />
-      <Item identifier="physicorium" />
-    </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Weapons/alieninv.png" sourcerect="71,5,70,73" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/alienweapons.png" sourcerect="0,122,218,79" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-15" aimpos="43,-4" handle1="10,-4" handle2="20,-4" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.0875" barrelpos="64,9" spread="10" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
-      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-      <Sound file="%ModDir%/Sounds/tpdw571.ogg" type="OnUse" range="2500" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/tpdw572.ogg" type="OnUse" range="2500" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="6.3" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained">
-        <Use />
-      </StatusEffect>
-      <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="57aammo" />
-      <RequiredSkill identifier="weapons" level="65" />
-    </RangedWeapon>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
-      <Containable items="57aammo" />
-    </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
-    <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
-    </Quality>
-  </Item>
-  <!--50 Round 5.7x35mm mag-->
-  <Item name="" identifier="scp_tpdw57mag" description="" tags="smallitem,57aammo,alien,alienammo,ehaammo" maxstacksize="3" category="Alien" impactsoundtag="impact_metal_light" scale="0.6">
-    <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="3" spawnprobability="0.02" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="3" spawnprobability="0.01" />
-    <PreferredContainer primary="scp_tpdw57" spawnprobability="0.15" />
-    <Price baseprice="400" soldeverywhere="false">
-      <Price locationtype="outpost" multiplier="1.5" sold="false" />
-      <Price locationtype="city" multiplier="1.25" sold="false" />
-      <Price locationtype="research" multiplier="1" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" sold="false" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
-    <Deconstruct time="15">
-      <Item identifier="plastic" />
-      <Item identifier="physicorium" />
-      <Item identifier="lead" />
-    </Deconstruct>
-    <InventoryIcon name="tpdw57maginv" texture="%ModDir%/Ammo/alienammo.png" sourcerect="286,80,57,46" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/alienammo.png" depth="0.54" sourcerect="215,32,58,9" origin="0.5,0.5" />
-    <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_a57projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_a57projectile" />
-      <StatusEffect type="OnUse" target="This" condition="-2" disabledeltatime="true">
-        <SpawnItem identifier="scp_a57projectile" spawnposition="ThisInventory" />
-      </StatusEffect>
-    </ItemContainer>
-    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
-  </Item>
-  <!--5.7x35mm TPDW57 round-->
-  <Item name="" identifier="scp_a57projectile" tags="smallitem,57ammo" Scale="0.3" category="Alien" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
-    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Body width="40" height="15" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,255,50,150" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="0.8" itemdamage="20" severlimbsprobability="0.15" penetration="0.125">
-        <Affliction identifier="bleeding" strength="25" />
-        <Affliction identifier="gunshotwound" strength="20" />
-        <Affliction identifier="radiationsickness" strength="12.5" />
-        <Affliction identifier="burn" strength="8" />
-        <Affliction identifier="stun" strength="0.05" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-      </StatusEffect>
-    </Projectile>
-  </Item>
   <!--Scary Chaingun Thing-->
   <Item name="" identifier="scp_tm3" category="Alien" description="" cargocontaineridentifier="metalcrate" hideinmenus="true" tags="mediumitem,weapon,gun,alien,aliengun" Scale="0.35" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
@@ -718,7 +723,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="TM3 Worn" texture="%ModDir%/Weapons/alienweapons.png" canbehiddenbyotherwearables="false" sourcerect="321,3,436,138" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.35" origin="0.5,0.9" />
     </Wearable>
-    <RangedWeapon reload="0.04" barrelpos="180,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.04" reloadnoskill="0.075" reloadskillrequirement="75" barrelpos="180,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="7.0,7.0" colormultiplier="200,50,100,255" />
@@ -741,6 +746,25 @@
       </StatusEffect>
       <RequiredItems items="scp_tm3mag" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="95" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 100" />
+        <Conditional skillrequirement="true" weapons="gte 85" />
+        <Affliction identifier="radiationsickness" strength="1" probability="0.1" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 85" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="organdamage" strength="0.5" probability="0.25" />
+        <Affliction identifier="stun" strength="0.5" probability="0.5" />
+        <Affliction identifier="radiationsickness" strength="1" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Affliction identifier="nausea" strength="5" probability="0.75" />
+        <Affliction identifier="stun" strength="0.5" probability="0.5" />
+        <Affliction identifier="organdamage" strength="1" />
+        <Affliction identifier="radiationsickness" strength="2.5" />
+      </StatusEffect>
     </RangedWeapon>
     <RepairTool firedamage="0.0" structurefixamount="0.0" range="0" barrelpos="100,35" combatpriority="10" spread="0" unskilledspread="0">
       <sound file="%ModDir%/Sounds/minigun.ogg" type="OnUse" range="3500.0" loop="true" volume="1.65" />
