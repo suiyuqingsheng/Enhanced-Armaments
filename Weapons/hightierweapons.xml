@@ -1555,12 +1555,12 @@
     <InventoryIcon texture="%ModDir%/Weapons/hightierweaponsinv.png" sourcerect="669,110,60,60" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="248,1007,149,64" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-52,-4" handle2="-63,-15" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="150,0" aimpos="90,10" handle1="-55,-4" handle2="-55,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="1" reloadnoskill="5" reloadskillrequirement="85" barrelpos="45,11" spread="5" unskilledspread="25" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.2" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/rsh12.ogg" type="OnUse" range="3000" volume="1.5" selectionmode="all" />
-      <Sound file="%ModDir%/Sounds/tsg152.ogg" type="OnUse" range="3000" volume="0.75" frequencymultiplier="0.9" />
+      <Sound file="%ModDir%/Sounds/t5000.ogg" type="OnUse" range="3000" volume="0.75" frequencymultiplier="0.9" />
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.25" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="15.0,7.0" colormultiplier="255,150,150,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,14.0" colormultiplier="255,150,150,200" />

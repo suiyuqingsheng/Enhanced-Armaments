@@ -3,31 +3,31 @@
   <!--Made by Esirprus, this should make language patches significantly easier-->
   <!--weapons_alienweapons-->
   <entityname.scp_tar4a3>Fractal Assault Rifle</entityname.scp_tar4a3>
-  <entitydescription.scp_tar4a3>A strange bullpup style 4x48mm Assault Rifle with odd looking markings all over it.</entitydescription.scp_tar4a3>
+  <entitydescription.scp_tar4a3>A strange looking weapon with unorthodox furniture and ergonomics, evidently not being all that suited for human hands, a slot behind the grip is used to house some sort of battery cell.</entitydescription.scp_tar4a3>
   <entityname.scp_tar4mag>Fractal Assault Rifle Magazine</entityname.scp_tar4mag>
   <entitydescription.scp_tar4mag>A strangely textured 65 round 4x48mm Fractal Box Magazine.</entitydescription.scp_tar4mag>
   <!--entityname.scp_tar4projectile>4x48mm Alien round</entityname.scp_tar4projectile>
     <entitydescription.scp_tar4projectile></entitydescription.scp_tar4projectile>-->
   <entityname.scp_tbr6a4>Fractal Battle Rifle</entityname.scp_tbr6a4>
-  <entitydescription.scp_tbr6a4>A strange bullpup style 7.5x42mm Battle Rifle that was very likely at one point in time the Fractal's main service weapon, if they had some form of military organisation.</entitydescription.scp_tbr6a4>
+  <entitydescription.scp_tbr6a4>An incredibly weird looking weapon that vaguely resembles some sort of rifle, a slot below the handguard used to house some form of battery cell.</entitydescription.scp_tbr6a4>
   <entityname.scp_tbr6mag>Fractal Battle Rifle Magazine</entityname.scp_tbr6mag>
   <entitydescription.scp_tbr6mag>A heavy 50 round 7.5mm Fractal Box Magazine.</entitydescription.scp_tbr6mag>
   <!--entityname.scp_tbr6projectile>7.5x42mm Alien round</entityname.scp_tbr6projectile>
     <entitydescription.scp_tbr6projectile></entitydescription.scp_tbr6projectile>-->
   <entityname.scp_tb1>Fractal Hand Cannon</entityname.scp_tb1>
-  <entitydescription.scp_tb1>A odd looking 14.5x41mm handgun that is awkward to hold due to the grips being ill-suited for human hands.</entitydescription.scp_tb1>
+  <entitydescription.scp_tb1>A large and unwieldy Pistol that presumably served as a sidearm for the long gone Fractals, a slot behind where the slide is is used to house some sort of battery cell.</entitydescription.scp_tb1>
   <entityname.scp_tb1mag>Fractal Hand Cannon Magazine</entityname.scp_tb1mag>
   <entitydescription.scp_tb1mag>A hefty 9 round 14.5x41mm magazine of Fractal origin.</entitydescription.scp_tb1mag>
   <!--entityname.scp_tb1projectile>14.5x41mm Alien round</entityname.scp_tb1projectile>
     <entitydescription.scp_tb1projectile></entitydescription.scp_tb1projectile>-->
   <entityname.scp_tbsr7>Fractal Anti Materiel Rifle</entityname.scp_tbsr7>
-  <entitydescription.scp_tbsr7>A mysterious and incredibly unusual looking bullpup 15x120mm Anti-Materiel Rifle, how this is capable of functioning is a complete mystery.</entitydescription.scp_tbsr7>
+  <entitydescription.scp_tbsr7>A weirdly designed Rifle that is almost impossible to hold correctly due to it's size and weight, a slot behind the grip is used to house some sort of battery cell.</entitydescription.scp_tbsr7>
   <entityname.scp_tbsr7mag>Fractal Anti-Materiel Rifle Magazine</entityname.scp_tbsr7mag>
   <entitydescription.scp_tbsr7mag>A heavy 5 round 15x120mm Fractal Box Magazine.</entitydescription.scp_tbsr7mag>
   <!--entityname.scp_tbsr7projectile>15x120mm Alien round</entityname.scp_tbsr7projectile>
     <entitydescription.scp_tbsr7projectile></entitydescription.scp_tbsr7projectile>-->
   <entityname.scp_tmg12>Fractal General Purpose Machine Gun</entityname.scp_tmg12>
-  <entitydescription.scp_tmg12>An old and odd looking 9.5x71mm GPMG, appearing to be made out of various parts and held together by a strange chitin.</entitydescription.scp_tmg12>
+  <entitydescription.scp_tmg12>A massive and very unwieldy weapon with a remarkably unique looking feeding system, which also appears to be the housing point of some form of battery cell.</entitydescription.scp_tmg12>
   <entityname.scp_tmgboxmag>Fractal General Purpose Machine Gun Box Magazine</entityname.scp_tmgboxmag>
   <entitydescription.scp_tmgboxmag>A bulky 100 round 9.5mm belt fed box magazine that looks strangely terrestrial.</entitydescription.scp_tmgboxmag>
   <!--entityname.scp_95tmgprojectile>9.5x71mm TMG12 round</entityname.scp_95tmgprojectile>
@@ -48,6 +48,8 @@
   <entitydescription.scp_tm3>An uttery gigantic and incredibly heavy weapon using multiple barrels. The internals are impossible to access thus making its inner workings very difficult to work out.</entitydescription.scp_tm3>
   <entityname.scp_tm3mag>Fractal Rotary Cannon Drum</entityname.scp_tm3mag>
   <entitydescription.scp_tm3mag>A very heavy 200 round 4x48mm drum magazine that inserts into the size of the Rotary Cannon.</entitydescription.scp_tm3mag>
+  <entityname.scp_fractalbatterycell>Fractal Battery Cell</entityname.scp_fractalbatterycell>
+  <entitydescription.scp_fractalbatterycell>A large, very energy dense Battery Cell used to power energy demanding weaponry, using a poorly understood capacitor matrix to contain several megawatts of power inside. Due to their complexity it is impossible to disassemble without destroying the components.</entitydescription.scp_fractalbatterycell>
   <!--entityname.scp_tm3proj>TM3 Projectile</entityname.scp_tm3proj>
     <entitydescription.scp_tm3proj></entitydescription.scp_tm3proj>-->
   <!--weapons_Enhanced_Armanents-->
@@ -69,9 +71,9 @@
   <entitydescription.scp_arevolverround>A large 12.7x55mm cartridge with a supersonic load, significantly increasing recoil whilst making it able to stop almost anything.</entitydescription.scp_arevolverround>
   <entityname.scp_arevolverduraround>Assault Revolver Durasteel Cartridge</entityname.scp_arevolverduraround>
   <entitydescription.scp_arevolverduraround>A large 12.7x55mm cartridge using immense amounts of powder and a substantially tough projectile, capable of penetrating through multiple objects.</entitydescription.scp_arevolverduraround>
-  <entityname.scp_deagle>Hand Cannon</entityname.scp_deagle>
+  <entityname.scp_deagle>Oppressor Heavy Pistol</entityname.scp_deagle>
   <entitydescription.scp_deagle>A large and unweidly 12.7x33mm pistol. It is carried around by individuals to show superiority as a result of its intimidating profile and price tag.</entitydescription.scp_deagle>
-  <entityname.scp_deaglemag>Hand Cannon Magazine</entityname.scp_deaglemag>
+  <entityname.scp_deaglemag>Oppressor Heavy Pistol Magazine</entityname.scp_deaglemag>
   <entitydescription.scp_deaglemag>A 7 round 12.7x33mm pistol magazine containing large cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
   <!--entityname.scp_deagleprojectile>12.7x33mmRB Round</entityname.scp_deagleprojectile>
     <entitydescription.scp_deagleprojectile></entitydescription.scp_deagleprojectile>-->

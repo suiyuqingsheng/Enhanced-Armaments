@@ -334,62 +334,6 @@
       </Projectile>
       <Upgrade gameversion="0.10.0.0" scale="0.5" />
     </Item>
-    <Item name="" identifier="ancientweapon" description="" category="Alien" Tags="alien,mediumitem,weapon" scale="0.5" impactsoundtag="impact_metal_light">
-      <Price baseprice="1000" sold="false"></Price>
-      <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" />
-      <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.05" />
-      <Deconstruct time="20">
-        <Item identifier="dementonite" />
-        <Item identifier="dementonite" />
-        <Item identifier="fulgurium" />
-      </Deconstruct>
-      <Sprite texture="Content/Items/Alien/AlienRuins_Items.png" depth="0.55" sourcerect="0,1776,185,96" origin="0.5,0.4" scale="0.5" />
-      <Body width="85" height="40" density="15" />
-      <Holdable slots="Any,RightHand+LeftHand" aimpos="100,0" handle1="0,11" handle2="2,11" msg="ItemMsgPickUpSelect" />
-      <RepairTool structurefixamount="-0.8" range="600" barrelpos="75,0" targetforce="50" combatpriority="20" repairthroughholes="true">
-        <RequiredItems items="alienpowercell" type="Contained" />
-        <Fixable identifier="structure" />
-        <ParticleEmitter particle="largeplasma" particlespersecond="50" copyentityangle="true" />
-        <ParticleEmitterHitStructure particle="plasmaspark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
-        <ParticleEmitterHitItem particle="plasmaspark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
-        <ParticleEmitterHitStructure particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="20" />
-        <ParticleEmitterHitItem particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
-        <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
-        <StatusEffect type="OnUse" target="This" Condition="-0.5" />
-        <StatusEffect type="OnUse" target="Contained" Condition="-5.0" />
-        <StatusEffect type="OnUse" target="UseTarget">
-          <Affliction identifier="burn" amount="1.75" />
-          <Affliction identifier="radiationsickness" strength="22" />
-        </StatusEffect>
-        <sound file="%ModDir%/Sounds/alienweapon.ogg" type="OnUse" range="1000.0" loop="true" volume="1.5" />
-        <LightComponent AllowInGameEditing="false" LightColor="0.8,0.7,1.0,1.0" Flicker="0.5" range="500">
-          <sprite texture="Content/Items/Electricity/lightsprite.png" origin="0.5,0.5" />
-        </LightComponent>
-      </RepairTool>
-      <Propulsion force="-40" usablein="both">
-        <RequiredItems items="alienpowercell" type="Contained" />
-      </Propulsion>
-      <Projectile characterusable="false" launchimpulse="80.0">
-        <Attack structuredamage="500" damagetype="Blunt">
-          <Affliction identifier="burn" strength="1" />
-          <Affliction identifier="radiationsickness" strength="15" />
-        </Attack>
-        <StatusEffect type="OnUse" Condition="-100.0" stun="10.0" disabledeltatime="true">
-          <sound file="%ModDir%/Sounds/alienweapon.ogg" />
-          <Explosion range="1000.0" structuredamage="5000" force="50.0">
-            <Affliction identifier="burn" strength="60" />
-            <Affliction identifier="stun" strength="10" />
-          </Explosion>
-        </StatusEffect>
-        <StatusEffect type="OnActive" target="This">
-          <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="10" velocitymin="0" velocitymax="50" scalemin="2" scalemax="5" />
-        </StatusEffect>
-      </Projectile>
-      <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="9,-15">
-        <Containable items="alienpowercell" />
-      </ItemContainer>
-      <Upgrade gameversion="0.1500.5.0" scale="0.5" />
-    </Item>
     <Item name="" identifier="harpoongun" description="" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gunsmith,mountableweapon" Scale="0.5" impactsoundtag="impact_metal_light">
       <PreferredContainer secondary="weaponholder" />
       <PreferredContainer primary="armcab" minamount="1" maxamount="2" spawnprobability="1" />

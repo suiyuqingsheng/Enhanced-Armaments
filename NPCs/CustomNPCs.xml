@@ -524,6 +524,20 @@
         <Item identifier="shotgunshell" amount="9" />
         <Item identifier="scp_m9bayonet" equip="false" />
       </ItemSet>
+      <ItemSet commonness="0.7">
+        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
+        <Item identifier="scp_lightuniform" equip="true" />
+        <Item identifier="bodyarmor" equip="true" />
+        <Item identifier="ballistichelmet1" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="scp_deagle">
+          <Item identifier="scp_deaglemag" />
+        </Item>
+        <Item identifier="scp_deaglemag" amount="3" />
+        <Item identifier="scp_m9bayonet" equip="false" />
+      </ItemSet>
       <ItemSet commonness="0.75">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_lightuniform" equip="true" />

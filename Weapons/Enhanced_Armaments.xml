@@ -281,7 +281,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="277,0,54,80" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="101,153,144,62" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-50,-4" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="150,0" aimpos="90,10" handle1="-55,-4" handle2="-55,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="1.5" reloadnoskill="3.5" reloadskillrequirement="85" barrelpos="45,11" spread="5" unskilledspread="25" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.3" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -358,7 +358,7 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,125,125,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="15" targetforce="17" itemdamage="5" severlimbsprobability="0.25" penetration="0.4">
         <Affliction identifier="bleeding" strength="60" />
-        <Affliction identifier="bleeding" strength="30" probability="0.4" />
+        <Affliction identifier="bleeding" strength="30" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="75" />
         <Affliction identifier="explosiondamage" strength="25" probability="0.5" />
         <Affliction identifier="stun" strength="0.5" />
@@ -406,10 +406,10 @@
     <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,125,125,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="15" targetforce="12" itemdamage="5" severlimbsprobability="0.25" penetration="0.6">
-        <Affliction identifier="bleeding" strength="50" />
-        <Affliction identifier="bleeding" strength="15" probability="0.4" />
-        <Affliction identifier="gunshotwound" strength="60" />
-        <Affliction identifier="explosiondamage" strength="25" probability="0.25" />
+        <Affliction identifier="bleeding" strength="35" />
+        <Affliction identifier="bleeding" strength="25" probability="0.33" />
+        <Affliction identifier="gunshotwound" strength="65" />
+        <Affliction identifier="explosiondamage" strength="35" probability="0.3" />
         <Affliction identifier="stun" strength="0.5" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -454,7 +454,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="332,0,49,71" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="221,70,130,75" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="73,5" handle1="-34,-7" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="150,0" holdangle="-45" aimpos="73,5" handle1="-40,-8" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.8" reloadnoskill="3.5" reloadskillrequirement="75" barrelpos="30,11" spread="6" unskilledspread="16" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -554,10 +554,11 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,150,150,240" scalemultiplier="0.7,0.7" />
       <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.05" penetration="0.1">
         <Affliction identifier="bleeding" strength="30" />
-        <Affliction identifier="bleeding" strength="30" probability="0.5" />
+        <Affliction identifier="bleeding" strength="30" probability="0.3" />
+        <Affliction identifier="bleeding" strength="30" probability="0.1" />
         <Affliction identifier="gunshotwound" strength="50" />
-        <Affliction identifier="gunshotwound" strength="25" probability="0.35" />
-        <Affliction identifier="stun" strength="0.4" />
+        <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
+        <Affliction identifier="stun" strength="0.35" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -597,7 +598,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="383,0,45,72" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="220,0,135,67" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-42,-6" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="110,0" aimpos="90,10" handle1="-42,-6" handle2="-60,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.95" reloadnoskill="1.75" reloadskillrequirement="55" barrelpos="30,11" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.15" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -889,7 +890,7 @@
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="15" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="stun" strength="0.1" probability="0.33" />
+        <Affliction identifier="stun" strength="0.1" probability="0.3" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1262,7 +1263,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.1" severlimbsprobability="0.05">
+      <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.1" severlimbsprobability="0.05" penetration="0.025">
         <Affliction identifier="bleeding" strength="15" />
         <Affliction identifier="bleeding" strength="9" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="12.5" />
@@ -3218,7 +3219,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="430,0,47,69" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="0,222,136,62" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-44,-6" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="115,5" aimpos="90,10" handle1="-44,-6" handle2="-60,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="1.15" reloadnoskill="1.75" reloadskillrequirement="60" barrelpos="30,11" spread="2.5" unskilledspread="7" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.2" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
