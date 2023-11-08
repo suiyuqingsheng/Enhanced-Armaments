@@ -3,7 +3,7 @@
   <!--F1 Defensive Grenade-->
   <Item name="" description="" identifier="scp_f1" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.35" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.125" minleveldifficulty="10" />
+    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.1" minleveldifficulty="10" />
     <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" minleveldifficulty="10" />
     <Price baseprice="450" soldeverywhere="false" minleveldifficulty="15">
       <Price locationtype="outpost" multiplier="1.35" sold="false" />
@@ -92,8 +92,6 @@
   </Item>
   <Item name="" description="" identifier="scp_m67" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer secondary="wreckstoragecab,storagecab,engcab" minamount="0" maxamount="4" spawnprobability="0.05" minleveldifficulty="25" />
-    <PreferredContainer secondary="abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.075" minleveldifficulty="25" />
     <Price baseprice="450" soldeverywhere="false" minleveldifficulty="15">
       <Price locationtype="outpost" multiplier="1.35" sold="false" />
       <Price locationtype="city" multiplier="1.25" minavailable="2" />
@@ -102,8 +100,8 @@
       <Price locationtype="mine" multiplier="1.25" sold="false" />
     </Price>
     <Deconstruct time="10">
-      <Item identifier="scp_durasteel" />
-      <Item identifier="uex" copycondition="true" />
+      <Item identifier="depletedfuel" outcondition="0.5" />
+      <Item identifier="uex" outcondition="0.5" />
     </Deconstruct>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="25" amount="2">
       <RequiredSkill identifier="weapons" level="50" />
@@ -615,37 +613,6 @@
     </Quality>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="" description="" identifier="scp_devilsbloodexplosive" category="Weapon" subcategory="Grenades and Explosives" Tags="smallitem,explosive,demolitionsexpert" maxstacksize="2" Scale="0.5" cargocontaineridentifier="explosivecrate" impactsoundtag="impact_soft">
-    <Upgrade gameversion="0.9.3.0" scale="0.5" />
-    <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab" amount="2" spawnprobability="0.025" />
-    <Price baseprice="250" sold="false"></Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="15">
-      <RequiredSkill identifier="medical" level="50" />
-      <RequiredItem identifier="compoundn" />
-      <RequiredItem identifier="scp_devilsblood" />
-    </Fabricate>
-    <Sprite texture="%ModDir%/Weapons/grenades.png" depth="0.8" sourcerect="27,221,47,32" origin="0.5,0.5" />
-    <Body width="45" height="30" density="20" />
-    <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="4.0" canbecombined="true" removeoncombined="true" aimpos="35,-10" msg="ItemMsgPickUpSelect">
-      <sound file="%ModDir%/Sounds/devilbang.ogg" type="OnBroken" range="10000" selectionmode="All" />
-      <sound file="Content/Items/Weapons/ExplosionDebris2.ogg" type="OnBroken" range="10000" />
-      <StatusEffect type="OnFire" target="This" Condition="-50.0" />
-      <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
-      <StatusEffect type="OnBroken" target="This">
-        <Explosion range="750.0" ballastfloradamage="60" structuredamage="75" levelwalldamage="150" itemdamage="1000" stun="5" force="20.0" severlimbsprobability="0.6" decal="explosion" decalsize="0.5">
-          <Affliction identifier="burn" strength="150" />
-          <Affliction identifier="explosiondamage" strength="30" />
-          <Affliction identifier="scp_devilpoisoning" strength="1" probability="0.75" />
-        </Explosion>
-        <Remove />
-      </StatusEffect>
-    </Throwable>
-    <Quality>
-      <QualityStat stattype="ExplosionRadius" value="0.1" />
-      <QualityStat stattype="ExplosionDamage" value="0.1" />
-    </Quality>
-  </Item>
   <!--Latex Grenade-->
   <Item name="" description="" identifier="scp_devilsgrenade" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="toxcab" minamount="0" maxamount="1" spawnprobability="0.075" />
@@ -728,7 +695,7 @@
       <StatusEffect type="Always" target="This" disabledeltatime="false" condition="-1">
         <Sound file="Content/Items/Tools/Sprayer.ogg" range="300" volume="0.1" loop="true" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="300" delay="0.5" stackable="false" disabledeltatime="true" targetlimbs="Torso,Head">
+      <StatusEffect type="Always" target="NearbyCharacters" range="300" delay="0.1" stackable="false" disabledeltatime="true" targetlimbs="Torso,Head">
         <Affliction identifier="scp_devilsbreathexposure" strength="2.5" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">

@@ -6,4 +6,5 @@
   <damagesound file="%ModDir%/Sounds/armourheavydeflect1.ogg" damagesoundtype="armourheavyimpact" />
   <damagesound file="%ModDir%/Sounds/armourheavydeflect2.ogg" damagesoundtype="armourheavyimpact" />
   <damagesound file="%ModDir%/Sounds/armourheavydeflect3.ogg" damagesoundtype="armourheavyimpact" />
+  <heavysuitfootstep file="%ModDir%/Sounds/heavyfootstep.ogg" />
 </sounds>

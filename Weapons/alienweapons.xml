@@ -4,7 +4,7 @@
   <Item name="" identifier="scp_tar4a3" description="" tags="mediumitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.4" category="Alien" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.015" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1000" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
@@ -104,7 +104,7 @@
   <Item name="" identifier="scp_tbr6a4" description="" tags="mediumitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.45" category="Alien" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.025" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1250" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
@@ -206,7 +206,7 @@
   <Item name="" identifier="scp_tb1" description="" tags="smallitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.25" category="Alien" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1100" sold="false"></Price>
     <Deconstruct time="25">
       <Item identifier="steel" />
@@ -307,7 +307,7 @@
   <Item name="" identifier="scp_tbsr7" description="" tags="mediumitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.38" category="Alien" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.01" />
     <PreferredContainer primary="ruinstorage" minamount="0" maxamount="1" spawnprobability="0.01" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1600" sold="false"></Price>
     <Deconstruct time="45">
       <Item identifier="steel" />
@@ -415,7 +415,7 @@
   <Item name="" description="" identifier="scp_tmg12" category="Alien" tags="mediumitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.35" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.0125" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.01" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1450" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" />
@@ -522,7 +522,7 @@
   <Item name="" identifier="scp_tsg15" description="" category="Alien" tags="mediumitem,weapon,gun,gunsmith,alien,aliengun" Scale="0.39" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.025" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.001" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1300" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />

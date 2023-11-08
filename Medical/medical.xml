@@ -104,77 +104,6 @@
       </StatusEffect>
     </MeleeWeapon>
   </Item>
-  <Item name="" description="" identifier="scp_healthpills" category="Medical" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="medcab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer primary="supplycab" minamount="0" maxamount="1" spawnprobability="0.025" />
-    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="outpostmedcompartment" minamount="0" maxamount="2" spawnprobability="0.15" />
-    <Price baseprice="850">
-      <Price storeidentifier="merchantoutpost" multiplier="1.5" sold="false" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="1" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" sold="false" />
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" sold="false" />
-    </Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="30">
-      <RequiredSkill identifier="medical" level="60" />
-      <RequiredItem identifier="dementonite" />
-      <RequiredItem identifier="stabilozine" />
-      <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="scp_replicatinglatexrefined" />
-    </Fabricate>
-    <Deconstruct time="15">
-      <Item identifier="plastic" mincondition="0.1" outcondition="0.5" />
-      <Item identifier="dementonite" copycondition="true" />
-      <Item identifier="stabilozine" copycondition="true" />
-    </Deconstruct>
-    <SuitableTreatment type="blunttrauma" suitability="10" />
-    <SuitableTreatment type="gunshotwound" suitability="10" />
-    <SuitableTreatment type="bitewounds" suitability="10" />
-    <SuitableTreatment type="lacerations" suitability="10" />
-    <InventoryIcon texture="%ModDir%/Medical/medical.png" sourcerect="240,28,24,40" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="240,28,24,40" depth="0.6" origin="0.5,0.5" />
-    <Body width="25" height="40" density="20" />
-    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect">
-      <RequiredSkill identifier="medical" level="50" />
-      <StatusEffect type="OnUse" target="This" Condition="-12.5" disabledeltatime="true" />
-      <StatusEffect type="OnFailure" target="This" Condition="-12.5" disabledeltatime="true" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="45.0">
-        <Sound file="%ModDir%/Medical/Sounds/Pill.ogg" type="OnUse" range="700" />
-        <ReduceAffliction type="huskinfection" amount="1" />
-        <ReduceAffliction type="gunshotwound" amount="3" />
-        <ReduceAffliction type="lacerations" amount="3" />
-        <ReduceAffliction type="bloodloss" amount="1" />
-        <ReduceAffliction type="blunttrauma" amount="2" />
-        <ReduceAffliction type="bitewounds" amount="2.75" />
-        <ReduceAffliction type="explosiondamage" amount="1" />
-        <ReduceAffliction type="bleeding" amount="2" />
-        <ReduceAffliction type="burn" amount="21.5" />
-        <ReduceAffliction type="organdamage" amount="2" />
-        <ReduceAffliction type="radiationsickness" amount="1.5" />
-        <ReduceAffliction type="explosiondamage" amount="1" />
-        <Affliction identifier="oxygenlow" amount="4" />
-      </StatusEffect>
-      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="25.0">
-        <Sound file="%ModDir%/Medical/Sounds/Pillfail.ogg" type="OnUse" range="1500" />
-        <ReduceAffliction type="huskinfection" amount="0.4" />
-        <ReduceAffliction type="gunshotwound" amount="1" />
-        <ReduceAffliction type="bloodloss" amount="0.5" />
-        <ReduceAffliction type="blunttrauma" amount="2" />
-        <ReduceAffliction type="bitewounds" amount="1" />
-        <ReduceAffliction type="explosiondamage" amount="0.75" />
-        <ReduceAffliction type="bleeding" amount="1.5" />
-        <ReduceAffliction type="radiationsickness" amount="1" />
-        <Affliction identifier="nausea" amount="3" />
-        <Affliction identifier="organdamage" amount="1.25" />
-        <Affliction identifier="oxygenlow" amount="8" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </MeleeWeapon>
-  </Item>
   <Item name="" description="" identifier="scp_painkillers" category="Medical" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
     <PreferredContainer primary="medcab" minamount="1" maxamount="2" spawnprobability="0.5" />
     <PreferredContainer primary="supplycab" minamount="0" maxamount="1" spawnprobability="0.5" />
@@ -530,9 +459,9 @@
     <PreferredContainer secondary="abandonedcrewcab" minamount="0" maxamount="2" spawnprobability="0.02" />
     <Price baseprice="350" sold="false"></Price>
     <Fabricate suitablefabricators="medicalfabricator" requiredtime="30">
-      <RequiredSkill identifier="medical" level="50" />
+      <RequiredSkill identifier="medical" level="65" />
       <RequiredItem identifier="antidama1" />
-      <RequiredItem identifier="scp_vodka" mincondition="0.25" />
+      <RequiredItem identifier="scp_vodka" mincondition="0.5" />
       <RequiredItem identifier="steroids" />
       <RequiredItem identifier="plastic" />
     </Fabricate>
@@ -545,19 +474,19 @@
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
-      <RequiredSkill identifier="medical" level="45" />
+      <RequiredSkill identifier="medical" level="65" />
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="360.0">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
-        <ReduceAffliction identifier="oxygenlow" amount="1.5" />
-        <ReduceAffliction identifier="bleeding" amount="1" />
-        <ReduceAffliction identifier="damage" amount="0.45" />
+        <ReduceAffliction identifier="oxygenlow" amount="3" />
+        <ReduceAffliction identifier="bleeding" amount="1.5" />
+        <ReduceAffliction identifier="damage" amount="0.5" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="200" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="120.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
-        <ReduceAffliction identifier="oxygenlow" amount="1" />
+        <ReduceAffliction identifier="oxygenlow" amount="1.5" />
         <ReduceAffliction identifier="bleeding" amount="0.5" />
         <ReduceAffliction identifier="damage" amount="0.25" />
       </StatusEffect>
@@ -601,7 +530,6 @@
         <ReduceAffliction identifier="poison" amount="8" />
         <ReduceAffliction identifier="radiationsickness" amount="2" />
         <ReduceAffliction identifier="damage" amount="0.2" />
-        <ReduceAffliction identifier="scp_ae035curse" amount="4" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" disabledeltatime="true">
         <Affliction identifier="strengthen" amount="200" />
@@ -610,7 +538,6 @@
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
         <ReduceAffliction identifier="poison" amount="4" />
         <ReduceAffliction identifier="radiationsickness" amount="1" />
-        <ReduceAffliction identifier="scp_ae035curse" amount="2" />
         <Affliction identifier="organdamage" amount="1.5" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" disabledeltatime="true">
@@ -645,7 +572,7 @@
       <RequiredSkill identifier="medical" level="20" />
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="20.0">
         <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
-        <ReduceAffliction identifier="oxygenlow" amount="4" />
+        <ReduceAffliction identifier="oxygenlow" amount="6" />
         <ReduceAffliction identifier="bleeding" amount="0.25" />
         <ReduceAffliction identifier="damage" amount="0.1" />
         <Affliction identifier="haste" amount="18" />

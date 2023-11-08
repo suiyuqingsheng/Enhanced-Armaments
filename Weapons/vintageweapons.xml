@@ -3,7 +3,7 @@
   <!--SR-3 Vihkr-->
   <Item name="" identifier="scp_sr3" description="" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.025" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="500" sold="false" canbespecial="false"></Price>
     <Deconstruct time="15">
       <Item identifier="steel" />
@@ -88,7 +88,7 @@
   <!--ASP-1 Kir-->
   <Item name="" identifier="scp_kir" description="" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0075" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.05" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="600" sold="false" canbespecial="false"></Price>
     <Deconstruct time="12">
       <Item identifier="steel" />
@@ -99,27 +99,25 @@
     <InventoryIcon name="kirinv" texture="%ModDir%/Weapons/vintageinv.png" sourcerect="269,1,65,77" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="0,150,284,59" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="60,-5" handle1="-50,-10" handle2="30,6" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.175" barrelpos="64,9" spread="13" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-10" aimpos="65,-2" handle1="-50,-10" handle2="30,6" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.175" barrelpos="90,9" spread="13" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="0" velocitymin="0" velocitymax="0" />
-      <Sound file="%ModDir%/Sounds/kir1.ogg" type="OnUse" range="2000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/kir2.ogg" type="OnUse" range="2000" />
-      <Sound file="%ModDir%/Sounds/kir3.ogg" type="OnUse" range="2000" />
+      <Sound file="%ModDir%/Sounds/kir.ogg" type="OnUse" range="1500" volume="1.5" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="3" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="10.0" />
+        <Explosion range="150.0" force="2" flash="false" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="kirammo,ashammo" />
-      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredSkill identifier="weapons" level="75" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="kirammo,ashammo" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <aitarget sightrange="1000" soundrange="1000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
@@ -176,7 +174,7 @@
   <Item name="" identifier="scp_gm6" description="" tags="mediumitem,weapon,gun,gunsmith,specialgun,mountableweapon" Scale="0.39" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0065" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.025" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1200" sold="false" canbespecial="false"></Price>
     <Deconstruct time="40">
       <Item identifier="steel" />
@@ -285,7 +283,7 @@
   <Item name="" identifier="scp_dmr540" description="" category="Weapon" subcategory="Vintage" tags="mediumitem,gun,weapon,gunsmith" scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="650" sold="false" canbespecial="false"></Price>
     <Deconstruct time="12">
       <Item identifier="steel" />
@@ -297,11 +295,11 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="269,245,313,81" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="65,-6" handle1="-50,-15" handle2="38,3" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.45" barrelpos="125,9" spread="3" unskilledspread="10" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.45" reloadnoskill="1.5" reloadskillrequirement="75" barrelpos="125,9" spread="3" unskilledspread="10" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-      <Sound file="%ModDir%/Sounds/dmr540.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/dmr540.ogg" type="OnUse" range="3000" volume="1.2" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="3" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="7.0" />
       </StatusEffect>
@@ -371,9 +369,9 @@
   </Item>
   <!--Kel-Tec M35A2-->
   <Item name="" identifier="scp_m35a2" description="" category="Weapon" subcategory="Vintage" tags="mediumitem,gun,weapon,gunsmith" scale="0.48" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="400" sold="false" canbespecial="false"></Price>
     <Deconstruct time="12">
       <Item identifier="steel" />
@@ -459,7 +457,7 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0075" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.0085" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.01" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1050" sold="false" canbespecial="false"></Price>
     <Deconstruct time="12">
       <Item identifier="steel" />
@@ -470,13 +468,13 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="587,173,235,111" depth="0.55" origin="0.5,0.5" />
     <Body width="227" height="90" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-6" aimpos="42,-3" handle1="5,-10" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.135" reloadnoskill="0.2" weapondamagemodifier="0.9" reloadskillrequirement="70" barrelpos="100,15" spread="6" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.135" reloadnoskill="0.25" weapondamagemodifier="0.9" reloadskillrequirement="80" barrelpos="100,15" spread="6" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="5,5.2" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/ash122.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/ash123.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.3" />
+      <Sound file="%ModDir%/Sounds/ash122.ogg" type="OnUse" range="3000" volume="1.3" />
+      <Sound file="%ModDir%/Sounds/ash123.ogg" type="OnUse" range="3000" volume="1.3" />
       <StatusEffect type="OnUse" target="This" Condition="-200" />
       <StatusEffect type="Always" target="This" Condition="6">
         <Conditional condition="gt 0" />
@@ -495,7 +493,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="ashammo,kirammo" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="80" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 75" />
         <Conditional skillrequirement="true" weapons="gte 60" />
@@ -503,14 +501,14 @@
       </StatusEffect>
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 60" />
-        <Conditional skillrequirement="true" weapons="gte 35" />
+        <Conditional skillrequirement="true" weapons="gte 45" />
         <Affliction identifier="stun" strength="0.1" probability="0.3" />
-        <Affliction identifier="blunttrauma" strength="4" probability="0.25" />
+        <Affliction identifier="blunttrauma" strength="6.5" probability="0.3" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
-        <Conditional skillrequirement="true" weapons="lt 35" />
-        <Affliction identifier="stun" strength="0.1" />
-        <Affliction identifier="blunttrauma" strength="6" />
+        <Conditional skillrequirement="true" weapons="lt 45" />
+        <Affliction identifier="stun" strength="0.15" />
+        <Affliction identifier="blunttrauma" strength="12" />
       </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-30,-8" containedspritedepth="0.56" containedstateindicatorstyle="bullet">
@@ -522,68 +520,13 @@
       <QualityStat stattype="Condition" value="0.15" />
     </Quality>
   </Item>
-  <!--HK21-->
-  <Item name="" description="" identifier="scp_hk21" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.55" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0065" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.02" />
-    <Price baseprice="900" sold="false"></Price>
-    <Deconstruct time="35">
-      <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="titaniumaluminiumalloy" />
-      <Item identifier="plastic" />
-    </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Weapons/vintageinv.png" sourcerect="819,2,70,77" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="587,287,270,63" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="68,-10" aimpos="72,-10" handle1="-45,-10" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="HK21 Worn" texture="%ModDir%/Weapons/vintageweapons.png" canbehiddenbyotherwearables="false" sourcerect="587,287,270,63" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
-    </Wearable>
-    <RangedWeapon reload="0.13" weapondamagemodifier="1.25" reloadnoskill="0.175" reloadskillrequirement="65" barrelpos="100,12" spread="6" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
-      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/hk211.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/hk212.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse" target="This" Condition="-100" />
-      <StatusEffect type="Always" target="This" Condition="5">
-        <Conditional condition="gt 0" />
-      </StatusEffect>
-      <StatusEffect type="InWater" target="This" Condition="8">
-        <Conditional condition="gt 0" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <sound file="%ModDir%/Sounds/machinegunjam.ogg" type="OnUse" range="900.0" loop="false" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="4" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.75" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" SpeedMultiplier="0.8" setvalue="true" disabledeltatime="true" />
-      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
-      <StatusEffect type="OnUse" target="Contained">
-        <Use />
-      </StatusEffect>
-      <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="gpmgammo" />
-      <RequiredSkill identifier="weapons" level="75" />
-    </RangedWeapon>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
-      <Containable items="gpmgammo" />
-    </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
-    <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.12" />
-    </Quality>
-  </Item>
   <!--G3KA4 (Polarfuchs moment)-->
   <Item name="" description="" identifier="scp_g3ka4" category="Weapon" subcategory="Vintage" cargocontaineridentifier="scp_weaponcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.52" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.0085" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.0085" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.0085" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.02" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="800" sold="false"></Price>
     <Deconstruct time="35">
       <Item identifier="steel" amount="2" />

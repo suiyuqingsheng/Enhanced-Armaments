@@ -288,7 +288,6 @@
       <ProducedItem identifier="scp_ar50" probability="0.1" />
       <ProducedItem identifier="nitroglycerin" probability="0.025" />
       <ProducedItem identifier="scp_devilgas" probability="0.1" />
-      <ProducedItem identifier="scp_morbusinegas" probability="0.1" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,0,1,1" />
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,0,1,1" />
@@ -331,7 +330,6 @@
       <ProducedItem identifier="scp_replicatinglatex" probability="0.65" />
       <ProducedItem identifier="scp_firelatex" probability="0.45" />
       <ProducedItem identifier="scp_devilgas" probability="0.6" />
-      <ProducedItem identifier="scp_morbusinegas" probability="0.6" />
       <ProducedItem identifier="scp_volatilereplicatinglatex" probability="0.2" />
       <ProducedItem identifier="scp_volatilereplicatinglatexplant" probability="0.35" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">

@@ -4,7 +4,7 @@
   <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556mag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="8" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="1" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer spawnprobability="1" maxamount="8" minamount="2" primary="secarmcab" />
-    <PreferredContainer spawnprobability="0.125" maxamount="4" minamount="0" primary="wrecksecarmcab" />
+    <PreferredContainer spawnprobability="0.1" maxamount="4" minamount="0" primary="wrecksecarmcab" />
     <Price baseprice="200" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="3" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="3" />
@@ -120,9 +120,8 @@
   <!--M4 Super 90-->
   <Item name="" description="" identifier="scp_m4s90" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" scale="0.49" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.3" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" minleveldifficulty="10" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="10" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" minleveldifficulty="10" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" minleveldifficulty="10" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -149,9 +148,9 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="0,247,68,76" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/shotguns.png" sourcerect="1,422,259,60" depth="0.55" origin="0.5,0.5" />
-    <Body width="180" height="45" density="50" />
+    <Body width="247" height="68" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-7" aimpos="64,-3" handle1="-40,-6" handle2="38,10" holdangle="-40" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon barrelpos="85,13" spread="7.5" unskilledspread="30" combatPriority="80" reload="0.4" reloadnoskill="1.25" reloadskillrequirement="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon barrelpos="100,13" spread="7.5" unskilledspread="30" combatPriority="80" reload="0.4" reloadnoskill="1.25" reloadskillrequirement="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -166,15 +165,16 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="20.5" />
+        <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="28" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="65" />
-      <ItemContainer capacity="1" maxstacksize="8" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
+      <ItemContainer capacity="1" maxstacksize="9" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
         <Containable items="shotgunammo" hide="true" />
-        <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
-        <SubContainer capacity="1" maxstacksize="9" containedspritedepth="0.5">
-          <Containable items="flashlight" hide="false" itempos="27,2" setactive="true" />
+        <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="256,448,64,64" origin="0.5,0.5" />
+        <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
+        <SubContainer capacity="1" maxstacksize="1">
+          <Containable items="flashlight" hide="false" itempos="26,-3" setactive="true" />
         </SubContainer>
       </ItemContainer>
     </RangedWeapon>
@@ -183,26 +183,24 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <!--Mossberg 590-->
   <Item name="" identifier="scp_m590" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" scale="0.55" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.8" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.8" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="300" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="15" />
         <Reputation faction="coalition" min="5" />
       </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="4">
-        <Reputation faction="separatists" min="15" />
         <Reputation faction="coalition" min="5" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="4">
-        <Reputation faction="separatists" min="15" />
         <Reputation faction="coalition" min="5" />
       </Price>
     </Price>
@@ -239,14 +237,14 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.12" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.8" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="25.0" />
+        <Explosion range="150.0" force="2.8" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="50" />
       <ItemContainer capacity="1" maxstacksize="7" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
         <Containable items="shotgunammo" hide="true" />
         <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
-        <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <SubContainer capacity="1" containedspritedepth="0.5">
           <Containable items="flashlight" hide="false" itempos="32,3" setactive="true" />
         </SubContainer>
       </ItemContainer>
@@ -256,23 +254,22 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="50" />
   </Item>
   <!--RSh-12.7-->
   <Item name="" identifier="scp_rsh12" description="" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" scale="0.445" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.025" minleveldifficulty="15" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="65" />
-        <Reputation faction="coalition" min="55" />
+        <Reputation faction="coalition" min="60" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="1">
-        <Reputation faction="separatists" min="65" />
-        <Reputation faction="coalition" min="55" />
+        <Reputation faction="coalition" min="60" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="35">
@@ -298,7 +295,7 @@
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.25" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="14.0,14.0" colormultiplier="255,200,200,200" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="50.0" />
+        <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="60.0" />
       </StatusEffect>
       <RequiredItems items="scp_arevolverround" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="85" />
@@ -326,26 +323,24 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--12.7x55mm Round-->
   <Item name="" identifier="scp_arevolverround" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,ammo,pistolammoitem,gunsmith,ehaammo" scale="0.2" maxstacksize="5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rsh12" minamount="5" maxamount="5" spawnprobability="0.85" />
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.06" minleveldifficulty="15" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.03" minleveldifficulty="15" />
     <Price baseprice="400" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="4" multiplier="1.5">
-        <Reputation faction="separatists" min="50" />
         <Reputation faction="coalition" min="60" />
       </Price>
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="10">
-        <Reputation faction="separatists" min="60" />
         <Reputation faction="coalition" min="50" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5">
-        <Reputation faction="separatists" min="60" />
         <Reputation faction="coalition" min="50" />
       </Price>
     </Price>
@@ -385,20 +380,17 @@
   <!--Desert Eagle-->
   <Item name="" identifier="scp_deagle" description="" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.35" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.065" minleveldifficulty="10" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.065" minleveldifficulty="10" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" minleveldifficulty="10" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="10" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="60" />
         <Reputation faction="coalition" min="50" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="60" />
         <Reputation faction="coalition" min="50" />
       </Price>
     </Price>
@@ -425,7 +417,7 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/deagle.ogg" type="OnUse" volume="1.1" range="3000" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="4.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="50.0" />
+        <Explosion range="150.0" force="4.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="55.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -456,13 +448,13 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--Deagle magazine-->
   <Item name="" identifier="scp_deaglemag" description="" tags="smallitem,deagleammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.3">
     <PreferredContainer primary="scp_deagle" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.05" minleveldifficulty="10" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.075" minleveldifficulty="10" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.05" minleveldifficulty="10" />
     <Price baseprice="500" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="1" multiplier="1.5">
         <Reputation faction="coalition" min="50" />
@@ -535,19 +527,16 @@
   <!--Colt Python-->
   <Item name="" identifier="scp_python" description="" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.34">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.5" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.07" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.07" />
     <Price baseprice="500" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="2">
-        <Reputation faction="separatists" min="30" />
         <Reputation faction="coalition" min="15" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="2">
-        <Reputation faction="separatists" min="30" />
         <Reputation faction="coalition" min="15" />
       </Price>
     </Price>
@@ -574,7 +563,7 @@
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.05" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="255,200,200,200" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15.0" />
+        <Explosion range="150.0" force="5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20.0" />
       </StatusEffect>
       <RequiredItems items="357ammo,revolverround" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="60" />
@@ -590,24 +579,22 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--9x33mmR round-->
   <Item name="" identifier="scp_357round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="12" cargocontaineridentifier="scp_ammocrate" tags="smallitem,357ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_python" minamount="6" maxamount="6" spawnprobability="0.75" />
     <PreferredContainer primary="secarmcab" minamount="6" maxamount="12" spawnprobability="0.45" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="12" spawnprobability="0.08" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="6" spawnprobability="0.125" />
     <Price baseprice="100" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="6" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="6" maxavailable="2" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="6" maxavailable="12">
-        <Reputation faction="separatists" min="20" />
         <Reputation faction="coalition" min="10" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" maxavailable="12">
-        <Reputation faction="separatists" min="20" />
         <Reputation faction="coalition" min="10" />
       </Price>
     </Price>
@@ -646,7 +633,7 @@
   <Item name="" identifier="scp_sg550" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.8" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="475" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="1" multiplier="1.5">
         <Reputation faction="coalition" min="35" />
@@ -694,13 +681,13 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
+        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="9.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" items="556ammo" />
-      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredSkill identifier="weapons" level="55" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="556ammo" hide="false" itempos="2.5,-7" />
@@ -714,13 +701,12 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="55" />
   </Item>
   <!--AS Val-->
   <Item name="" identifier="scp_val" description="" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.25" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.06" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="1" spawnprobability="0.06" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <Price baseprice="550" displaynonempty="true" minleveldifficulty="8">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
@@ -780,18 +766,18 @@
         <Containable items="flashlight" hide="false" itempos="15,3" setactive="true" />
       </SubContainer>
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
+    <aitarget sightrange="500" soundrange="1000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="70" />
   </Item>
   <!--AS Val 20 round mag-->
   <Item name="" identifier="scp_valmag" description="" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Coalition" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.5" maxamount="1" minamount="0" primary="scp_val" />
-    <PreferredContainer spawnprobability="0.2" maxamount="6" minamount="0" primary="secarmcab" />
-    <PreferredContainer spawnprobability="0.1" maxamount="3" minamount="0" primary="wrecksecarmcab" />
-    <PreferredContainer spawnprobability="0.075" maxamount="6" minamount="0" primary="abandonedsecarmcab" />
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer spawnprobability="0.1" maxamount="3" minamount="0" primary="wrecksecarmcab,abandonedsecarmcab" />
     <Price baseprice="300" displaynonempty="true" minleveldifficulty="8">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
@@ -860,7 +846,7 @@
   <Item name="" identifier="scp_valextmag" description="" tags="smallitem,valammo,ehaammo" cargocontaineridentifier="scp_ammocrate" Scale="0.5" category="Weapon" subcategory="Coalition" maxstacksize="3" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.25" maxamount="1" minamount="0" primary="scp_val" />
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer spawnprobability="0.025" maxamount="2" minamount="0" primary="wrecksecarmcab" />
+    <PreferredContainer spawnprobability="0.025" maxamount="2" minamount="0" primary="wrecksecarmcab,abandonedsecarmcab" />
     <Price baseprice="550" displaynonempty="true" minleveldifficulty="12">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -904,19 +890,19 @@
   <!--ASh-12.7-->
   <Item name="" identifier="scp_ash12" description="" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.06" minleveldifficulty="20" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="20" />
     <PreferredContainer primary="wrecksecarmcab" maxamount="1" minamount="0" spawnprobability="0.03" minleveldifficulty="20" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.1" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="900" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="65" />
+        <Reputation faction="coalition" min="85" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="65" />
+        <Reputation faction="coalition" min="85" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="40">
@@ -935,13 +921,13 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="491,320,227,109" depth="0.55" origin="0.5,0.5" />
     <Body width="227" height="75" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-6" aimpos="42,-3" handle1="5,-10" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.175" reloadnoskill="0.25" reloadskillrequirement="70" barrelpos="105,15" spread="10" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.175" reloadnoskill="0.5" reloadskillrequirement="70" barrelpos="105,15" spread="10" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.8,4.9" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.1" />
-      <Sound file="%ModDir%/Sounds/ash122.ogg" type="OnUse" range="3000" volume="1.1" />
-      <Sound file="%ModDir%/Sounds/ash123.ogg" type="OnUse" range="3000" volume="1.1" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.25" />
+      <Sound file="%ModDir%/Sounds/ash122.ogg" type="OnUse" range="3000" volume="1.25" />
+      <Sound file="%ModDir%/Sounds/ash123.ogg" type="OnUse" range="3000" volume="1.25" />
       <StatusEffect type="OnUse" target="This" Condition="-250" />
       <StatusEffect type="Always" target="This" Condition="6">
         <Conditional condition="gt 0" />
@@ -951,13 +937,13 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="4.1" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="250.0" force="1.65" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25.0" />
+        <Explosion range="250.0" force="1.65" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="ashammo,kirammo" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="80" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 75" />
         <Conditional skillrequirement="true" weapons="gte 60" />
@@ -971,8 +957,9 @@
       </StatusEffect>
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 35" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.12" />
         <Affliction identifier="blunttrauma" strength="6" />
+        <Affliction identifier="blunttrauma" strength="6" probability="0.2" />
       </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
@@ -982,15 +969,17 @@
         <Containable items="flashlight" hide="false" itempos="30,-2" setactive="true" />
       </SubContainer>
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <aitarget sightrange="3000" soundrange="6500" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
   <!--10 round 12.7x55 magazine-->
   <Item name="" identifier="scp_ash12mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,ashammo,ehaammo" maxstacksize="4" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.35">
-    <PreferredContainer primary="scp_ash12" minamount="0" maxamount="1" spawnprobability="0.9" />
+    <PreferredContainer primary="scp_ash12" minamount="1" spawnprobability="0.9" />
+    <PreferredContainer primary="scp_malyuk12" minamount="1" spawnprobability="1" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="20" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="4" spawnprobability="0.05" minleveldifficulty="20" />
@@ -999,11 +988,11 @@
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="6">
-        <Reputation faction="coalition" min="50" />
+        <Reputation faction="separatists" min="65" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="6">
-        <Reputation faction="coalition" min="50" />
+        <Reputation faction="separatists" min="65" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="20" amount="2">
@@ -1045,11 +1034,11 @@
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="4">
-        <Reputation faction="coalition" min="65" />
+        <Reputation faction="coalition" min="85" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="4">
-        <Reputation faction="coalition" min="65" />
+        <Reputation faction="coalition" min="85" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="30">
@@ -1090,11 +1079,11 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="210,255,115,100" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="5" itemdamage="5" severlimbsprobability="0.05" penetration="0.2">
+      <Attack structuredamage="1.0" targetforce="5" itemdamage="4" severlimbsprobability="0.05" penetration="0.2">
         <Affliction identifier="bleeding" strength="30" />
-        <Affliction identifier="bleeding" strength="10" probability="0.25" />
+        <Affliction identifier="bleeding" strength="15" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="40" />
-        <Affliction identifier="gunshotwound" strength="15" probability="0.2" />
+        <Affliction identifier="gunshotwound" strength="25" probability="0.2" />
         <Affliction identifier="stun" strength="0.125" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1200,7 +1189,7 @@
   <Item name="" identifier="scp_meusoc" description="" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.34" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.4" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="200" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
@@ -1253,6 +1242,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="40" />
   </Item>
   <!--11.43x23 10 round magazine-->
   <Item name="" identifier="scp_45mag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
@@ -1348,7 +1338,7 @@
     <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.13" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.4" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.4" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="100" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5">
         <Reputation faction="coalition" min="10" />
@@ -1405,12 +1395,13 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="35" />
   </Item>
   <!--CMMG MXA1-->
   <Item name="" identifier="scp_mxa1" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" minleveldifficulty="5" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" minleveldifficulty="5" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="550" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -1475,6 +1466,7 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <!--30 round 6.5mm caseless magazine-->
   <Item name="" identifier="scp_65mag" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,65ammo,ehaammo" category="Weapon" subcategory="Coalition" maxstacksize="4" impactsoundtag="impact_metal_light" scale="0.5">
@@ -1501,7 +1493,7 @@
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="lead" amount="2" />
-      <RequiredItem identifier="magnesium" amount="4" />
+      <RequiredItem identifier="magnesium" amount="3" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="38" />
@@ -1552,7 +1544,7 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.025" minleveldifficulty="15" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" minleveldifficulty="15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="700" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -1618,6 +1610,7 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--100 Round box mag-->
   <Item name="" identifier="scp_pkpboxmag" description="" tags="mediumitem,gpmgammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
@@ -1630,15 +1623,9 @@
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="55" />
-        <Reputation faction="separatists" min="55" />
-      </Price>
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2"></Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="55" />
-        <Reputation faction="separatists" min="55" />
-      </Price>
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2"></Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="40" />
@@ -1695,17 +1682,17 @@
   <Item name="" identifier="scp_ksg" description="" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="700" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="55" />
+        <Reputation faction="coalition" min="60" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="55" />
+        <Reputation faction="coalition" min="60" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="35">
@@ -1759,22 +1746,23 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="70" />
   </Item>
   <!--SCAR-H-->
   <Item name="" description="" identifier="scp_scar17" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.49" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="2">
-        <Reputation faction="coalition" min="50" />
+        <Reputation faction="coalition" min="55" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="50" />
+        <Reputation faction="coalition" min="55" />
       </Price>
     </Price>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="35">
@@ -1830,11 +1818,12 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <Item name="" description="" identifier="scp_scar20" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.49" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.04" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="875" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -1888,11 +1877,12 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="762ammo" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <aitarget sightrange="3000" soundrange="6000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <!--20 Round 7.62x51 box mag-->
   <Item name="" identifier="scp_scarmag" description="" tags="smallitem,762ammo,ehaammo" maxstacksize="4" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
@@ -1969,7 +1959,7 @@
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="700" displaynonempty="true" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -2102,7 +2092,7 @@
   <Item name="" identifier="scp_smg9" description="" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="250" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5">
         <Reputation faction="coalition" min="10" />
@@ -2136,7 +2126,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="0,81,169,82" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="48,-2" handle1="-20,-10" handle2="26,9" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.093" barrelpos="64,9" spread="11" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.095" reloadnoskill="0.1" reloadskillrequirement="30" barrelpos="64,9" spread="11" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -2163,6 +2153,7 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
       <QualityStat stattype="FiringRateMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="30" />
   </Item>
   <!--9x19 30 round magazine-->
   <Item name="" identifier="scp_9mmsmgmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
@@ -2210,7 +2201,7 @@
   <Item name="" identifier="scp_ump45" description="" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,gunsmith,mountableweapon" Scale="0.49" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.55" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="400" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1">
@@ -2240,7 +2231,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="250,469,182,91" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="49,-7" handle1="-17,-5" handle2="28,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.1" reloadnoskill="0.175" reloadskillrequirement="50" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.11" reloadnoskill="0.175" weapondamagemodifier="1.15" reloadskillrequirement="45" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -2254,7 +2245,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="45pistolammo,45ammo" />
-      <RequiredSkill identifier="weapons" level="60" />
+      <RequiredSkill identifier="weapons" level="45" />
     </RangedWeapon>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
@@ -2267,6 +2258,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="45" />
   </Item>
   <!--25 round 11.43 box magazine-->
   <Item name="" identifier="scp_umpmag" description="" tags="smallitem,45ammo,ehaammo" category="Weapon" subcategory="Coalition" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
@@ -2312,7 +2304,7 @@
   <Item name="" identifier="scp_ar50" description="" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.02" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="900" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -2380,10 +2372,11 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="127ammo" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
+    <aitarget sightrange="5000" soundrange="10000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--.50 BMG FMJ-->
   <Item name="" identifier="scp_50bmgfmj" interactthroughwalls="true" description="" tags="smallitem,127ammo,ehaammo" maxstacksize="5" cargocontaineridentifier="scp_ammocrate" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
@@ -2438,7 +2431,7 @@
   <Item name="" identifier="scp_50bmgapi" interactthroughwalls="true" description="" cargocontaineridentifier="scp_ammocrate" tags="smallitem,127ammo,ehaammo" maxstacksize="5" Scale="0.3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.4">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="5" spawnprobability="0.04" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="650" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -2519,6 +2512,51 @@
         <Affliction identifier="bleeding" strength="25" />
         <Affliction identifier="bleeding" strength="15" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="35" />
+        <Affliction identifier="explosiondamage" strength="10" probability="0.25" />
+        <Affliction identifier="stun" strength="0.2" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item name="" description="" identifier="scp_12gbreachslug" category="Weapon" maxstacksize="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="secarmcab" minamount="5" maxamount="10" spawnprobability="0.3" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="10" spawnprobability="0.1" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="10" spawnprobability="0.15" />
+    <Price baseprice="75" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" minavailable="2" maxavailable="6" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" maxavailable="4" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="5" maxavailable="10" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="5" maxavailable="10" />
+    </Price>
+    <Deconstruct time="3">
+      <Item identifier="plastic" outcondition="0.2" />
+      <Item identifier="lead" outcondition="0.1" />
+      <Item identifier="magnesium" outcondition="0.25" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="ammofabricator" requiredtime="20" amount="10">
+      <RequiredSkill identifier="weapons" level="25" />
+      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem identifier="iron" />
+      <RequiredItem identifier="plastic" />
+    </Fabricate>
+    <InventoryIcon name="12gsluginv" texture="%ModDir%/Ammo/shotgunshells.png" sourcerect="98,48,45,46" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/shotgunshells.png" sourcerect="0,134,22,10" depth="0.55" origin="0.5,0.5" />
+    <Body width="23" height="10" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="15">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
+      <Attack structuredamage="0.5" targetforce="9" itemdamage="30" severlimbsprobability="0.2" penetration="0.1">
+        <Affliction identifier="bleeding" strength="15" />
+        <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="explosiondamage" strength="10" probability="0.25" />
         <Affliction identifier="stun" strength="0.2" />
       </Attack>
@@ -3023,7 +3061,7 @@
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="0,222,136,62" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-44,-6" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="1.15" reloadnoskill="1.95" reloadskillrequirement="60" barrelpos="30,11" spread="2.5" unskilledspread="7" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.2" holdtrigger="true">
+    <RangedWeapon reload="1.15" reloadnoskill="1.75" reloadskillrequirement="60" barrelpos="30,11" spread="2.5" unskilledspread="7" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.2" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/441.ogg" type="OnUse" range="3500" selectionmode="Random" />
@@ -3059,6 +3097,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <!--10.9x33mmR round-->
   <Item name="" identifier="scp_44round" description="" category="Weapon" subcategory="Coalition" interactthroughwalls="true" maxstacksize="6" cargocontaineridentifier="scp_ammocrate" tags="smallitem,44ammo,ehaammo,pistolammoitem" impactsoundtag="impact_metal_light" scale="0.5">
@@ -3165,7 +3204,7 @@
   <Item name="" description="" cargocontaineridentifier="scp_weaponcrate" identifier="scp_m249" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.2" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.15" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="9">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -3232,6 +3271,7 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--100 round 5.56x45 box mag-->
   <Item name="" identifier="scp_m249mag" description="" tags="mediumitem,m249ammo,ehaammo" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
@@ -3306,7 +3346,7 @@
   <Item name="" identifier="scp_mdr" description="" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.425" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.3" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" />
-    <PreferredContainer primary="weaponholder" spawnprobability="0.2" />
+    <PreferredContainer secondary="weaponholder" />
     <Price baseprice="400" displaynonempty="true" minleveldifficulty="9">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -3334,7 +3374,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="212,160,232,103" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="50,-6" handle1="-15,-15" handle2="35,7" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.125" barrelpos="79,11" weapondamagemodifier="1.25" spread="2" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.125" barrelpos="79,11" weapondamagemodifier="1.6" spread="2" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -3342,15 +3382,15 @@
       <Sound file="%ModDir%/Sounds/5.562.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/5.563.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" target="This" reload="0.6" setvalue="true" delay="0.1" />
-      <StatusEffect type="OnUse" target="This" reload="0.095" setvalue="true" delay="0.4" />
+      <StatusEffect type="OnUse" target="This" reload="0.09" setvalue="true" delay="0.3" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="0.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="7.0" />
+        <Explosion range="150.0" force="0.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="9" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="556ammo" />
-      <RequiredSkill identifier="weapons" level="65" />
+      <RequiredSkill identifier="weapons" level="60" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-43.5,-25" containedspritedepth="0.56" containedstateindicatorstyle="bullet">
       <Containable items="556ammo" />
@@ -3359,6 +3399,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="60" />
   </Item>
   <!--Railgun Shells-->
   <Item name="" identifier="scp_railgunpiercingshell" description="" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
@@ -3439,13 +3480,13 @@
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="2" />
     </Price>
     <Deconstruct time="10">
-      <Item identifier="scp_devilsbloodexplosive" />
+      <Item identifier="scp_devilsblood" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="25">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredSkill identifier="medical" level="35" />
       <RequiredItem identifier="steel" amount="2" />
-      <RequiredItem identifier="scp_devilsbloodexplosive" />
+      <RequiredItem identifier="scp_devilsblood" />
     </Fabricate>
     <InventoryIcon name="devilshellinv" texture="%ModDir%/Ammo/railgunshells.png" sourcerect="296,3,42,43" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/railgunshells.png" sourcerect="5,40,216,31" depth="0.55" origin="0.5,0.5" />

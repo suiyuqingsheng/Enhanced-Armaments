@@ -39,7 +39,7 @@
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" disabledeltatime="true" />
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.6" setvalue="true" />
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="m107ammo" />
-      <RequiredSkill identifier="weapons" level="80" />
+      <RequiredSkill identifier="weapons" level="95" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 100" />
         <Conditional skillrequirement="true" weapons="gte 85" />
@@ -60,10 +60,11 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="m107ammo" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
+    <aitarget sightrange="4000" soundrange="10000" fadeouttime="7.5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="95" />
   </Item>
   <!--M107 10 round 12.7x99 FMJ mag-->
   <Item name="" identifier="scp_m107fmjmag" description="" tags="smallitem,m107ammo,ehaammo" maxstacksize="2" category="Weapon" subcategory="Prototype" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
@@ -100,7 +101,6 @@
   </Item>
   <!--RPT-93-->
   <Item name="" description="" identifier="scp_rpt93" category="Weapon" subcategory="Prototype" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.47" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.002" minleveldifficulty="50" />
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="1500" sold="false"></Price>
     <Deconstruct time="35">
@@ -145,7 +145,7 @@
       </StatusEffect>
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" disabledeltatime="true" />
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="rpt93ammo,hmgmagazine" />
-      <RequiredSkill identifier="weapons" level="80" />
+      <RequiredSkill identifier="weapons" level="90" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 85" />
         <Conditional skillrequirement="true" weapons="gte 65" />
@@ -166,15 +166,16 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="rpt93ammo,hmgmagazine" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <aitarget sightrange="3000" soundrange="6000" fadeouttime="5" />
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <!--RPT-93 9.3x64 Belt Mag-->
   <Item name="" identifier="scp_rpt93mag" description="" tags="smallitem,rpt93ammo,ehaammo" cargocontaineridentifier="metalcrate" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.2">
-    <PreferredContainer primary="wrecksecarmcab,abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="50" />
+    <PreferredContainer primary="secarmcab" />
     <Price baseprice="575" sold="false"></Price>
     <Deconstruct time="15">
       <Item identifier="titanium" />
@@ -233,7 +234,6 @@
   <!--UTS-15-->
   <Item name="" identifier="scp_uts15" description="" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.39" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" minleveldifficulty="40" />
     <Price baseprice="1500" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="40" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="85" />
@@ -273,7 +273,7 @@
         <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="9.0" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="weapons" level="65" />
+      <RequiredSkill identifier="weapons" level="80" />
       <ItemContainer capacity="2" maxstacksize="9" itempos="27,10" iteminterval="0,-4" hideitems="true" containedstateindicatorstyle="bullet">
         <Containable items="shotgunammo" />
       </ItemContainer>
@@ -296,11 +296,11 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
   <!--KS-23-->
   <Item name="" identifier="scp_ks23" description="" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.46" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.004" minleveldifficulty="40" />
     <Price baseprice="1500" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="40" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="85" />
@@ -331,7 +331,7 @@
         <Explosion range="150.0" force="6" shockwave="true" smoke="false" flash="true" sparks="true" flames="false" underwaterbubble="false" camerashake="50.0" />
       </StatusEffect>
       <RequiredItems items="ks23ammo" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="weapons" level="60" />
+      <RequiredSkill identifier="weapons" level="90" />
       <ItemContainer capacity="1" maxstacksize="5" itempos="27,10" iteminterval="0,-4" hideitems="true" containedstateindicatorstyle="bullet">
         <Containable items="ks23ammo" />
       </ItemContainer>
@@ -352,7 +352,7 @@
         <Affliction identifier="blunttrauma" strength="12" />
       </StatusEffect>
     </RangedWeapon>
-    <aitarget sightrange="3000" soundrange="5000" fadeouttime="5" />
+    <aitarget sightrange="3000" soundrange="6000" fadeouttime="5" />
     <LightComponent range="400.0" LightColor="0.5,0.5,0.5,1.0" powerconsumption="4" IsOn="true" Flicker="0.2">
       <StatusEffect type="Always" target="This,Character" Voltage="1.0" setvalue="true">
         <Conditional IsDead="false" />
@@ -369,11 +369,11 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <!--23x75mm Shrapnel-25 Shell-->
   <Item name="" description="" identifier="scp_4gshell" category="Weapon" subcategory="Prototype" maxstacksize="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="4" spawnprobability="0.005" minleveldifficulty="40" />
     <Price baseprice="1500" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="15" requiresrecipe="false" amount="5">
       <RequiredSkill identifier="weapons" level="75" />
@@ -448,7 +448,7 @@
   </Item>
   <!--MA-37-->
   <Item name="" identifier="scp_ma37" description="" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.37" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.004" minleveldifficulty="45" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" minleveldifficulty="45" />
     <Price baseprice="1200" soldeverywhere="false">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" sold="false" />
@@ -494,12 +494,12 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="ma37ammo" />
-      <RequiredSkill identifier="weapons" level="80" />
+      <RequiredSkill identifier="weapons" level="85" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="ma37ammo" />
     </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <aitarget sightrange="2500" soundrange="5500" fadeouttime="5" />
     <LightComponent range="400.0" LightColor="0.5,0.5,0.5,1.0" powerconsumption="4" IsOn="true" Flicker="0.2">
       <StatusEffect type="Always" target="This,Character" Voltage="1.0" setvalue="true">
         <Conditional IsDead="false" />
@@ -517,6 +517,7 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
       <QualityStat stattype="Condition" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="85" />
   </Item>
   <!--20 Round 7.62x51 box mag-->
   <Item name="" identifier="scp_ma37mag" description="" tags="smallitem,ma37ammo,ehaammo" maxstacksize="2" category="Weapon" subcategory="Prototype" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.2">
@@ -595,12 +596,12 @@
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="60">
-      <RequiredSkill identifier="electrical" level="75" />
-      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredSkill identifier="electrical" level="95" />
+      <RequiredSkill identifier="weapons" level="55" />
       <RequiredItem identifier="scp_prototypeusb" />
       <RequiredItem identifier="nucleargun" />
       <RequiredItem identifier="scp_taucannonparts" />
-      <RequiredItem identifier="fulgurium" amount="5" />
+      <RequiredItem identifier="fulgurium" amount="8" />
     </Fabricate>
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,675,360,121" depth="0.55" origin="0.5,0.5" />
     <InventoryIcon name="taucannoninv" texture="%ModDir%/Weapons/hightierweaponsinv.png" sourcerect="495,2,70,80" depth="0.55" origin="0.5,0.5" />
@@ -609,7 +610,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="taucannonbag" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" rotation="90" inheritlimbdepth="false" depth="0.6" sourcerect="0,675,360,120" limb="Torso" scale="0.3" origin="0.4992217,0.86976707" />
     </Wearable>
-    <RangedWeapon reload="1.5" holdtrigger="true" barrelpos="120,18" spread="0" unskilledspread="12" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="1.25">
+    <RangedWeapon reload="1.5" reloadnoskill="2.5" reloadskillrequirement="85" holdtrigger="true" barrelpos="120,18" spread="0" unskilledspread="12" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="1.25">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="FlareBubbles" scalemin="1.4" scalemax="1.8" particleamount="14" anglemin="0" anglemax="360" velocitymin="0" velocitymax="50" />
@@ -624,20 +625,20 @@
         <Use />
       </StatusEffect>
       <RequiredItems items="tauammo" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="electrical" level="85" />
+      <RequiredSkill identifier="electrical" level="125" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
-        <Conditional skillrequirement="true" electrical="lt 80" />
-        <Conditional skillrequirement="true" electrical="gte 65" />
-        <Affliction identifier="radiationsickness" strength="6" probability="0.25" />
+        <Conditional skillrequirement="true" electrical="lt 125" />
+        <Conditional skillrequirement="true" electrical="gte 95" />
+        <Affliction identifier="radiationsickness" strength="6" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
-        <Conditional skillrequirement="true" electrical="lt 65" />
-        <Conditional skillrequirement="true" electrical="gte 45" />
+        <Conditional skillrequirement="true" electrical="lt 95" />
+        <Conditional skillrequirement="true" electrical="gte 75" />
         <Affliction identifier="stun" strength="0.2" />
-        <Affliction identifier="radiationsickness" strength="15" probability="0.5" />
+        <Affliction identifier="radiationsickness" strength="15" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Torso">
-        <Conditional skillrequirement="true" electrical="lt 45" />
+        <Conditional skillrequirement="true" electrical="lt 75" />
         <Affliction identifier="stun" strength="0.25" />
         <Affliction identifier="organdamage" strength="10" />
         <Affliction identifier="organdamage" strength="15" probability="0.5" />
@@ -647,7 +648,9 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
       <Containable items="tauammo" />
     </ItemContainer>
-    <aitarget sightrange="3000" soundrange="5000" fadeouttime="5" />
+    <aitarget sightrange="6000" soundrange="12000" fadeouttime="5" />
+    <SkillRequirementHint identifier="weapons" level="65" />
+    <SkillRequirementHint identifier="electrical" level="125" />
   </Item>
   <Item name="" identifier="scp_taucannonuranium" description="" tags="smallitem,tauammo,ehaammo" category="Weapon" subcategory="Prototype" cargocontaineridentifier="metalcrate" maxstacksize="2" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="secarmcab" />
@@ -662,7 +665,6 @@
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="10" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredSkill identifier="electrical" level="45" />
-      <RequiredItem identifier="plastic" />
       <RequiredItem identifier="lead" />
       <RequiredItem identifier="copper" />
       <RequiredItem identifier="fuelrod" amount="3" />
@@ -729,9 +731,8 @@
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="25" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredSkill identifier="electrical" level="60" />
-      <RequiredItem identifier="plastic" />
       <RequiredItem identifier="lead" />
-      <RequiredItem identifier="flashpowder" />
+      <RequiredItem identifier="flashpowder" amount="6" />
       <RequiredItem identifier="thoriumfuelrod" amount="3" />
     </Fabricate>
     <Deconstruct time="15">
@@ -773,7 +774,7 @@
         <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
-        <Explosion range="150.0" structuredamage="30" itemdamage="20" force="7.0" flames="false" smoke="false" sparks="false" underwaterbubble="false" flashcolor="0,0,255,255">
+        <Explosion range="175.0" structuredamage="30" itemdamage="20" force="7.0" flames="false" smoke="false" sparks="false" underwaterbubble="false" flashcolor="0,0,255,255">
           <Affliction identifier="burn" strength="40" />
           <Affliction identifier="radiationsickness" strength="50" />
         </Explosion>
@@ -792,10 +793,9 @@
       <Price locationtype="military" multiplier="0.9" sold="false" />
       <Price locationtype="mine" multiplier="1.25" sold="false" />
     </Price>
-    <Fabricate suitablefabricators="advweaponfabricator" requiredtime="35" requiresrecipe="false">
+    <Fabricate suitablefabricators="advweaponfabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredSkill identifier="electrical" level="75" />
-      <RequiredItem identifier="plastic" />
       <RequiredItem identifier="physicorium" />
       <RequiredItem identifier="scp_taucannonthorium" />
       <RequiredItem identifier="fulguriumfuelrod" />
@@ -814,7 +814,7 @@
         <SpawnItem identifier="scp_taufulgshot" spawnposition="ThisInventory" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="NearbyCharacters" disabledeltatime="true" range="700">
-        <Explosion range="1000.0" structuredamage="0" itemdamage="55" ballastfloradamage="0" force="0.0" severlimbsprobability="0" flames="false" smoke="false" camerashake="50" camerashakerange="2000" flashrange="2000" flashduration="2" screencolor="255,255,255,255" screencolorrange="2000" screencolorduration="2.0">
+        <Explosion range="1000.0" structuredamage="0" itemdamage="0" ballastfloradamage="0" force="0.0" severlimbsprobability="0" flames="false" smoke="false" camerashake="50" camerashakerange="2000" flashrange="2000" flashduration="2" screencolor="255,255,255,255" screencolorrange="2000" screencolorduration="2.0">
           <Affliction identifier="explosiondamage" strength="5" />
         </Explosion>
         <Affliction identifier="radiationsickness" amount="75" />
@@ -859,7 +859,7 @@
   <!--HK433-->
   <Item name="" identifier="scp_hk433" description="" cargocontaineridentifier="metalcrate" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.365" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="30" />
+    <PreferredContainer primary="abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" minleveldifficulty="30" />
     <Price baseprice="900" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="40" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="70" />
@@ -890,7 +890,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" items="556ammo,grenade" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="80" />
       <StatusEffect type="Always" target="This" reload="2.5" reloadnoskill="3.5" stackable="false" setvalue="true">
         <Conditional HasStatusTag="grenadeloaded" />
       </StatusEffect>
@@ -937,11 +937,11 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
   <!--Ruger-9-->
   <Item name="" identifier="scp_ruger9" description="" category="Weapon" subcategory="Prototype" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.32" impactsoundtag="impact_metal_light">
     <PreferredContainer spawnprobability="0.005" maxamount="1" minamount="0" primary="wrecksecarmcab" minleveldifficulty="20" />
-    <PreferredContainer spawnprobability="0.005" maxamount="1" minamount="0" primary="abandonedsecarmcab" minleveldifficulty="20" />
     <Price baseprice="350" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="55" />
@@ -959,7 +959,7 @@
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="1,1005,115,79" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimpos="70,5" handle1="-40,-7" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.14" reloadnoskill="0.25" reloadskillrequirement="65" barrelpos="30,11" spread="3" unskilledspread="12" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.14" reloadnoskill="0.25" reloadskillrequirement="65" weapondamagemodifier="1.3" barrelpos="30,11" spread="3" unskilledspread="12" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -994,6 +994,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
   <Item name="" identifier="scp_microgun" category="Weapon" subcategory="Prototype" description="" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun" Scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" />
@@ -1019,7 +1020,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="microgun Worn" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="489,268,303,91" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.9" />
     </Wearable>
-    <RangedWeapon reload="0.05" reloadnoskill="0.075" reloadskillrequirement="85" barrelpos="190,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.05" reloadnoskill="0.075" reloadskillrequirement="90" barrelpos="190,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,3.0" colormultiplier="255,220,115,255" />
@@ -1039,7 +1040,7 @@
       </StatusEffect>
       <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.75" setvalue="true" disabledeltatime="true" />
       <RequiredItems items="scp_microgunmag" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="weapons" level="95" />
+      <RequiredSkill identifier="weapons" level="100" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 85" />
         <Conditional skillrequirement="true" weapons="gte 75" />
@@ -1066,6 +1067,7 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <SkillRequirementHint identifier="weapons" level="100" />
   </Item>
   <Item name="Microgun Box" identifier="scp_microgunmag" description="A very heavy 200 round 5.56x45mm box of FMJ cartridges." tags="mediumitem,microgunammo,ehaammo" maxstacksize="1" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="secarmcab" />
@@ -1158,12 +1160,13 @@
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.8" disabledeltatime="true" />
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.8" setvalue="true" />
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="xm25ammo" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="90" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-49,-24" containedspritedepth="0.56" containedstateindicatorstyle="bullet">
       <Containable items="xm25ammo" />
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="1000" fadeouttime="5" />
+    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <Item name="" identifier="scp_xm25mag" description="" tags="smallitem,xm25ammo,ehaammo" maxstacksize="2" category="Weapon" subcategory="Prototype" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="secarmcab" />
@@ -1226,7 +1229,7 @@
   </Item>
   <Item name="" identifier="scp_fnx45" description="" category="Weapon" subcategory="Prototype" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.34" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="30" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" minleveldifficulty="30" />
     <Price baseprice="650"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="45" />
@@ -1243,7 +1246,7 @@
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="122,1007,113,77" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimpos="70,5" handle1="-37,-7" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.3" reloadnoskill="0.5" reloadskillrequirement="65" weapondamagemodifier="1.1" barrelpos="30,11" spread="9" unskilledspread="18" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.275" reloadnoskill="0.5" reloadskillrequirement="65" weapondamagemodifier="1.25" barrelpos="30,11" spread="9" unskilledspread="18" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1277,10 +1280,10 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="75" />
   </Item>
   <Item name="" identifier="scp_m6" description="" category="Weapon" subcategory="Prototype" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.325" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="40" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="55">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -1305,7 +1308,7 @@
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,1091,162,109" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="76,5" handle1="-37,-5" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.65" reloadnoskill="2" reloadskillrequirement="75" barrelpos="30,11" weapondamagemodifier="1.05" spread="2" unskilledspread="24" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.65" reloadnoskill="2" reloadskillrequirement="75" barrelpos="30,11" weapondamagemodifier="1.2" spread="2" unskilledspread="24" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
@@ -1317,7 +1320,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="deagleammo" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="90" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
         <Conditional skillrequirement="true" weapons="lt 50" />
         <Conditional skillrequirement="true" weapons="gte 35" />
@@ -1350,6 +1353,7 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
+    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <Item name="Railgun Launcher" identifier="scp_railgunlauncher" description="Oh boi." category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate" tags="mediumitem,weapon,explosive,demolitionsexpert" scale="0.53">
     <PreferredContainer primary="secarmcab" />
@@ -1385,7 +1389,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="railgun Worn" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="447,549,280,95" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.45,0.96" />
     </Wearable>
-    <RangedWeapon reload="5" launchimpulse="20" reloadnoskill="10" barrelpos="120,9" spread="3" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="5" launchimpulse="25" reloadnoskill="10" barrelpos="120,9" spread="3" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="0" velocitymin="0" velocitymax="0" />
@@ -1395,7 +1399,7 @@
       </StatusEffect>
       <RequiredItems items="railgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredItems items="mobilebattery" type="Contained" targetslot="1" msg="Battery Required" />
-      <RequiredSkill identifier="weapons" level="90" />
+      <RequiredSkill identifier="weapons" level="100" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" electrical="lt 95" />
         <Conditional skillrequirement="true" electrical="gte 75" />
@@ -1428,6 +1432,7 @@
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="500" soundrange="500" fadeouttime="3" />
+    <SkillRequirementHint identifier="weapons" level="100" />
   </Item>
   <Item name="" identifier="scp_vector" description="" category="Weapon" subcategory="Prototype" tags="smallitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
@@ -1450,7 +1455,7 @@
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="167,1092,188,79" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="45,-10" aimpos="48,-5" handle1="-20,-10" handle2="26,9" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.075" reloadnoskill="0.1" weapondamagemodifier="1.25" reloadskillrequirement="65" barrelpos="64,9" spread="6" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.07" reloadnoskill="0.125" weapondamagemodifier="1.35" reloadskillrequirement="65" barrelpos="64,9" spread="6" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1463,7 +1468,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="9mmpistolammo,9mmammo" />
-      <RequiredSkill identifier="weapons" level="30" />
+      <RequiredSkill identifier="weapons" level="70" />
     </RangedWeapon>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
@@ -1486,6 +1491,7 @@
         <StatusEffect type="OnSecondaryUse" targettype="This" IsOn="false" />
       </TickBox>
     </CustomInterface>
+    <SkillRequirementHint identifier="weapons" level="70" />
   </Item>
   <Item name="" identifier="scp_ak15zlobin" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.38" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
@@ -1523,7 +1529,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="akammo,ak74ammo,grenade" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="80" />
       <StatusEffect type="Always" target="This" reload="2.5" reloadnoskill="3.5" stackable="false" setvalue="true">
         <Conditional HasStatusTag="grenadeloaded" />
       </StatusEffect>
@@ -1567,6 +1573,7 @@
       </TickBox>
     </CustomInterface>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
   <Item name="" identifier="scp_mxa3" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Prototype" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
@@ -1604,7 +1611,7 @@
         <Use />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="65ammo,grenade" />
-      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredSkill identifier="weapons" level="80" />
       <StatusEffect type="Always" target="This" reload="2.5" reloadnoskill="3.5" stackable="false" setvalue="true">
         <Conditional HasStatusTag="grenadeloaded" />
       </StatusEffect>
@@ -1648,5 +1655,6 @@
       </TickBox>
     </CustomInterface>
     <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <SkillRequirementHint identifier="weapons" level="80" />
   </Item>
 </Items>

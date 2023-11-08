@@ -61,14 +61,16 @@
   <entitydescription.scp_m4s90>A fast firing, high spec 12 gauge semi automatic shotgun which provides generous magazine capacity and a higher cyclic rate.</entitydescription.scp_m4s90>
   <entityname.scp_m590>Coalition Pump Action Shotgun</entityname.scp_m590>
   <entitydescription.scp_m590>A 12 gauge shotgun mainly used as a more robust and combat effective alternative to the clunky and heavy Surplus Riot Shotgun that preceded it, featuring a lighter and smoother pump for faster cycling and a slightly longer tube magazine.</entitydescription.scp_m590>
+  <entityname.scp_rm93>Renegade Pump Action Shotgun</entityname.scp_rm93>
+  <entitydescription.scp_rm93>A 12 gauge shotgun used by the Separatists when Coalition shotguns aren't an option, featuring a meagre 6 round tube and a semi-stiff pump action. Regardless it gets the job done in a similar fashion.</entitydescription.scp_rm93>
   <entityname.scp_rsh12>Assault Revolver</entityname.scp_rsh12>
   <entitydescription.scp_rsh12>A large 12.7x55mm revolver with questionable practicality, but regardless provides nigh unmatched stopping power in a handgun,using a cartridge capable of stopping almost anything in its tracks and is notorious for its incredible recoil. It has a heavy double action trigger mechanism.</entitydescription.scp_rsh12>
   <entityname.scp_arevolverround>Assault Revolver Round</entityname.scp_arevolverround>
   <entitydescription.scp_arevolverround>A chunky 12.7x55mm round originally designed for use in the Heavy Battle Rifle, its high grain projectile providing enough kinetic energy on target to simply crush through soft tissue and armour.</entitydescription.scp_arevolverround>
   <entityname.scp_deagle>Hand Cannon</entityname.scp_deagle>
-  <entitydescription.scp_deagle>A big and boxy 12.7x33mmRB pistol that is very unwieldy. Despite this, it is carried around by individuals to show superiority as a result of its intimidating profile and price tag.</entitydescription.scp_deagle>
+  <entitydescription.scp_deagle>A big and boxy 12.7x33mm pistol that is very unwieldy. Despite this, it is carried around by individuals to show superiority as a result of its intimidating profile and price tag.</entitydescription.scp_deagle>
   <entityname.scp_deaglemag>Hand Cannon Magazine</entityname.scp_deaglemag>
-  <entitydescription.scp_deaglemag>A 7 round 12.7x33mmRB pistol magazine containing large JHP cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
+  <entitydescription.scp_deaglemag>A 7 round 12.7x33mm pistol magazine containing large JHP cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
   <!--entityname.scp_deagleprojectile>12.7x33mmRB Round</entityname.scp_deagleprojectile>
     <entitydescription.scp_deagleprojectile></entitydescription.scp_deagleprojectile>-->
   <entityname.scp_python>Service Revolver</entityname.scp_python>
@@ -87,6 +89,8 @@
   <entitydescription.scp_valextmag>A quite long polymer 30 round extended 9x39mm magazine to increase the user of the Covert Assault Rifle's ability to continue sustained fire.</entitydescription.scp_valextmag>
   <entityname.scp_ash12>Oppressor Battle Rifle</entityname.scp_ash12>
   <entitydescription.scp_ash12>A top of the line but bulky Bullpup 12.7x55mm Battle Rifle designed for close quarter engagements, making it a favoured choice for assault teams for attacking other vessels and outposts. Due to the cartridge and operating system however, feeding issues can quickly arise due to heat.</entitydescription.scp_ash12>
+  <entityname.scp_malyuk12>Renegade Oppressor Battle Rifle</entityname.scp_malyuk12>
+  <entitydescription.scp_malyuk12>A semi-crude looking 12.7x55mm AK style rifle, evidently being a more available option for the Separatists. It fires significantly faster though as a result puts a lot of demand on the shooter.</entitydescription.scp_malyuk12>
   <entityname.scp_ash12mag>Oppressor Battle Rifle Magazine</entityname.scp_ash12mag>
   <entitydescription.scp_ash12mag>A standard and 10 round 12.7x55mm magazine with the capabilities of devastating most targets via it's sheer mass and hardened core. Due to the sheer size and mass of the cartridges, the magazine is quite heavy compared to magazines with similar capacities.</entitydescription.scp_ash12mag>
   <entityname.scp_ash12extmag>Oppressor Battle Rifle Extended Magazine</entityname.scp_ash12extmag>
@@ -131,6 +135,8 @@
   <entitydescription.scp_68projectile></entitydescription.scp_68projectile>
   <entityname.scp_scar17>Battle Rifle</entityname.scp_scar17>
   <entitydescription.scp_scar17>A large 7.62x51mm short stroke Battle Rifle chambered in a rifle cartridge, being significantly more effective against most targets than smaller calibre options.</entitydescription.scp_scar17>
+  <entityname.scp_g3>Renegade Battle Rifle</entityname.scp_g3>
+  <entitydescription.scp_g3>A 7.62x51mm rifle based off a German design used predominantly by the Separatists, it's longer barrel giving it slightly more punch. The design uses a large bolt and off-axis stock, significantly increasing recoil impulses.</entitydescription.scp_g3>
   <entityname.scp_scar20>Coalition Marksman Rifle</entityname.scp_scar20>
   <entitydescription.scp_scar20>A 7.62x51mm Marksman Rifle based off of the Battle Rifle, providing a longer free floating barrel for excellent accuracy, the large optic however makes it very difficult for an inexperienced user to quickly fire accurately.</entitydescription.scp_scar20>
   <entityname.scp_tabuk>Renegade Marksman Rifle</entityname.scp_tabuk>
@@ -167,6 +173,8 @@
   <entitydescription.scp_86normaprojectile></entitydescription.scp_86normaprojectile>
   <entityname.scp_12gslug>12 Gauge Shotgun Slug</entityname.scp_12gslug>
   <entitydescription.scp_12gslug>A 12 gauge shotgun shell containing a single, high mass lead projectile, capable of crushing through armour.</entitydescription.scp_12gslug>
+  <entityname.scp_12gbreachslug>12 Gauge Shotgun Breaching Slug</entityname.scp_12gbreachslug>
+  <entitydescription.scp_12gbreachslug>A 12 gauge shotgun shell containing a slug designed for blowing holes through doors, though is atrocious for combat against much of anything.</entitydescription.scp_12gbreachslug>
   <entityname.scp_12gapslug>12 Gauge Shotgun AP Slug</entityname.scp_12gapslug>
   <entitydescription.scp_12gapslug>A 12 gauge shotgun shell containing a single, titanium kinetic penetrator capable of going through heavier armours.</entitydescription.scp_12gapslug>
   <entityname.scp_12ghpbtslug>12 Gauge HPBT Shotgun Slug</entityname.scp_12ghpbtslug>
@@ -600,7 +608,7 @@
   <entityname.scp_heavycombathelmet>Heavy Combat Helmet</entityname.scp_heavycombathelmet>
   <entitydescription.scp_heavycombathelmet>A very heavy but very protective helmet meant to provide the maximum amount of protection that is comfortably possible.</entitydescription.scp_heavycombathelmet>
   <entityname.scp_renegadeheavyhelmet>Renegade Heavy Combat Helmet</entityname.scp_renegadeheavyhelmet>
-  <entitydescription.scp_renegadeheavyhelmet>A very helmet designed to be easier to fabricate than the Coalition's version, but as a result is less protective and is overall heavier.</entitydescription.scp_renegadeheavyhelmet>
+  <entitydescription.scp_renegadeheavyhelmet>A very heavy helmet designed to be easier to fabricate than the Coalition's version, but as a result is less protective and is overall heavier.</entitydescription.scp_renegadeheavyhelmet>
   <entityname.scp_renegadecaptainhat>Renegade Captain's Hat</entityname.scp_renegadecaptainhat>
   <entitydescription.scp_renegadecaptainhat>A basic hat made from aramid fibers and cloth, making it more protective against small arms, though not by much due to the lack of thickness.</entitydescription.scp_renegadecaptainhat>
   <entityname.scp_alienhelmet>Fractal Helmet</entityname.scp_alienhelmet>
@@ -616,7 +624,7 @@
   <entityname.scp_renegadevest>Renegade Soft Armour</entityname.scp_renegadevest>
   <entitydescription.scp_renegadevest>A soft armour vest designed to provide basic protection against low velocity small arms whilst being easy for an insurgent to craft on the submarine. Has small pockets which allow for storage of small items.</entitydescription.scp_renegadevest>
   <entityname.scp_heavyuniform>Coalition Fragmentation Suit</entityname.scp_heavyuniform>
-  <entitydescription.scp_heavyuniform>A low profile, standard issue suit designed for CQC operations where explosives are a factor. It provides minor protection against small arms fire and other external penetrating trauma, however does have some bulk and weight to it.</entitydescription.scp_heavyuniform>
+  <entitydescription.scp_heavyuniform>A low profile suit designed for CQC operations where explosives are a factor. It provides protection against fragmentation though provides marginal ballistic protection against firearms, alongside having some weight to it.</entitydescription.scp_heavyuniform>
   <entityname.scp_heavyrenuniform>Renegade Fragmentation Suit</entityname.scp_heavyrenuniform>
   <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit. Featuring mostly thin steel armour inserts, it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
   <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
@@ -655,6 +663,8 @@
   <entitydescription.scp_livrig>A well kept looking rig with thick Physicorium-Polymer plates on the front, back and sides. This vest was produced by the elusive "Vanguard" Separatist SOF branch.</entitydescription.scp_livrig>
   <entityname.scp_specopsuniform>Infiltrator Fragmentation Suit</entityname.scp_specopsuniform>
   <entitydescription.scp_specopsuniform>A Renegade Frag Suit that has had a significant overhaul by the previous user, using highly sophisticated soft armour and flexbile materials around the areas of the body that require the least protection.</entitydescription.scp_specopsuniform>
+  <entityname.scp_livuniform>Vanguard Undersuit</entityname.scp_livuniform>
+  <entitydescription.scp_livuniform>An advanced ballistic undersuit utilizing an experimental Durasteel-Silicon Carbide plating for excellent protection against both fragmentation and small arms fire. It is entirely used exclusively by Vanguard Operators.</entitydescription.scp_livuniform>
   <entityname.scp_ae035>Strange Mask</entityname.scp_ae035>
   <entitydescription.scp_ae035>An odd looking mask that looks crudely built by an unknown designer, with a substance similar to Preso-Latex being constantly secreted from both the eye and mouth parts. Such a strange object will be extremely valuable for research.</entitydescription.scp_ae035>
   <entityname.scp_ae035tragedy>Tragic Mask</entityname.scp_ae035tragedy>
@@ -873,4 +883,29 @@
   <entitydescription.scp_mgturretfmjbox>A 250 round box of 7.62x51mm FMJ cartridges inside of a plastic box, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretfmjbox>
   <entityname.scp_mgturretapbox>Machine Gun Armour Piercing Box</entityname.scp_mgturretapbox>
   <entitydescription.scp_mgturretapbox>A 250 round box of 7.62x51mm AP cartridges inside of a plastic box, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretapbox>
+  <!--Missions-->
+  <missionname.abandonedoutpostassassinateliv>Vanguard Assassination</missionname.abandonedoutpostassassinateliv>
+  <missiondescription.abandonedoutpostassassinateliv>A Vanguard operation has been located at [location1], likely to use it as a vector for attack at nearby outposts. They are heavily armed and will put up a significant fight against you alongside having a very loose RoE, extreme preparation is advised as a result.</missiondescription.abandonedoutpostassassinateliv>
+  <missionsuccess.abandonedoutpostassassinateliv>The Vanguard has been successfully neutralized.</missionsuccess.abandonedoutpostassassinateliv>
+  <missionfailure.abandonedoutpostassassinateliv>Neutralizing the Vanguard failed.</missionfailure.abandonedoutpostassassinateliv>
+  <missionheader0.abandonedoutpostassassinateliv>Vanguard killed</missionheader0.abandonedoutpostassassinateliv>
+  <missionmessage0.abandonedoutpostassassinateliv>The Vanguard has been killed despite their intense resistance, undock to leave the outpost.</missionmessage0.abandonedoutpostassassinateliv>
+  <missionname.abandonedoutpostassassinaterogues>Rogue Coalition Cleansing</missionname.abandonedoutpostassassinaterogues>
+  <missiondescription.abandonedoutpostassassinaterogues>A group of rogue Coalition members have been located at [location1], likely departing from the Coalition to begin illegal item trafficking or other nefarious practices. Killing the leader alongside their men will be beneficial for both the Coalition and the Separatists.</missiondescription.abandonedoutpostassassinaterogues>
+  <missionsuccess.abandonedoutpostassassinaterogues>The rogue leader has been successfully taken out.</missionsuccess.abandonedoutpostassassinaterogues>
+  <missionfailure.abandonedoutpostassassinaterogues>Neutralizing the leader failed.</missionfailure.abandonedoutpostassassinaterogues>
+  <missionheader0.abandonedoutpostassassinaterogues>Rogue Leader killed</missionheader0.abandonedoutpostassassinaterogues>
+  <missionmessage0.abandonedoutpostassassinaterogues>The traitorous leader has been taken care of. Undock to leave.</missionmessage0.abandonedoutpostassassinaterogues>
+  <missionname.abandonedoutpostassassinateyui>Infiltrator Assassination</missionname.abandonedoutpostassassinateyui>
+  <missiondescription.abandonedoutpostassassinateyui>A cell of Infiltrator operators have been found in [location1], suggesting an imminent ambush on nearby outposts. The Separatists deny their existence and as a result allow for a very loose ROE for the Infiltrators. Being underequipped for this task is nigh suicide.</missiondescription.abandonedoutpostassassinateyui>
+  <missionsuccess.abandonedoutpostassassinateyui>The infiltrator has been successfully taken out.</missionsuccess.abandonedoutpostassassinateyui>
+  <missionfailure.abandonedoutpostassassinateyui>Neutralizing the infiltrator failed.</missionfailure.abandonedoutpostassassinateyui>
+  <missionheader0.abandonedoutpostassassinateyui>Infiltrator neutralized</missionheader0.abandonedoutpostassassinateyui>
+  <missionmessage0.abandonedoutpostassassinateyui>The Infiltrator has been disposed of despite the resistance. Undock to leave.</missionmessage0.abandonedoutpostassassinateyui>
+  <missionname.abandonedoutpostassassinatescavs>Pirate Scavenger Removal</missionname.abandonedoutpostassassinatescavs>
+  <missiondescription.abandonedoutpostassassinatescavs>A large group of scavengers have been found in [location1] looking for supplies. Whilst poorly equipped, their numbers may be problematic to deal with. Beheading the top brass of the scavenging operation will easily prevent anyone else from trying in the future.</missiondescription.abandonedoutpostassassinatescavs>
+  <missionsuccess.abandonedoutpostassassinatescavs>The Scav Leader has been successfully taken out.</missionsuccess.abandonedoutpostassassinatescavs>
+  <missionfailure.abandonedoutpostassassinatescavs>Removing the Scav Leader failed.</missionfailure.abandonedoutpostassassinatescavs>
+  <missionheader0.abandonedoutpostassassinatescavs>Scav leader disposed of</missionheader0.abandonedoutpostassassinatescavs>
+  <missionmessage0.abandonedoutpostassassinatescavs>The Scav Leader has been toppled. Undock to leave.</missionmessage0.abandonedoutpostassassinatescavs>
 </infotexts>

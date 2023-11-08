@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.106" gameversion="1.0.7.0" installtime="1678915905" expectedhash="02ACA50348161899B32A808746B0939B">
+<contentpackage name="Enhanced Armaments" steamworkshopid="2764968387" corepackage="false" modversion="1.0.111" gameversion="1.0.8.0" installtime="1680196272" expectedhash="C34CB6255ED2C8236FE8FFCD4080E320">
   <Item file="%ModDir%/Weapons/Enhanced_Armaments.xml" />
   <Item file="%ModDir%/Weapons/alienweapons.xml" />
   <Item file="%ModDir%/Weapons/vintageweapons.xml" />
@@ -21,6 +21,8 @@
   <Item file="%ModDir%/Misc/containers.xml" />
   <Sounds file="%ModDir%/Sounds/sounds.xml" />
   <Particles file="%ModDir%/Particles/Particles.xml" />
+  <Missions file="%ModDir%/Missions/Missions.xml" />
+  <NPCSets file="%ModDir%/NPCs/CustomNPCs.xml" />
   <Other file="%ModDir%/logo.png" />
   <Other file="%ModDir%/Afflictions/presolatexoverlay.png" />
   <Other file="%ModDir%/Afflictions/devilsblood.png" />

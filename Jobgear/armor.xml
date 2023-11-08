@@ -216,7 +216,7 @@
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
-      <sprite name="Simple Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.82" hidewearablesoftype="hair" sourcerect="167,0,73,55" origin="0.51,0.82" />
+      <sprite name="Simple Helmet Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.74" hidewearablesoftype="hair" sourcerect="167,0,73,55" origin="0.5,0.7" />
     </Wearable>
   </Item>
   <Item name="" identifier="scp_combathelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
@@ -513,7 +513,7 @@
       <StatValue stattype="SwimmingSpeed" value="-0.05" />
     </Wearable>
   </Item>
-  <Item name="" identifier="scp_renegadevest" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="1" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
+  <Item name="" identifier="scp_renegadevest" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <Price baseprice="250" displaynonempty="true">
@@ -1187,9 +1187,13 @@
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="1">
+        <Reputation faction="coalition" min="100" />
+      </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
+        <Reputation faction="coalition" min="100" />
+      </Price>
     </Price>
     <PreferredContainer primary="divingsuitcontainer" />
     <Deconstruct time="30">
@@ -1231,8 +1235,8 @@
       <sprite name="combathardsuit Left Thigh" texture="combathardsuit.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="combathardsuit Right Leg" texture="combathardsuit.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="combathardsuit Left Leg" texture="combathardsuit.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="combathardsuit Left Shoe" texture="combathardsuit.png" limb="LeftFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="combathardsuit Right Shoe" texture="combathardsuit.png" limb="RightFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="combathardsuit Left Shoe" texture="combathardsuit.png" limb="LeftFoot" sound="heavysuitfootstep" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="combathardsuit Right Shoe" texture="combathardsuit.png" limb="RightFoot" sound="heavysuitfootstep" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <StatusEffect type="OnWearing" target="Character" OxygenAvailable="-100.0" UseHullOxygen="false" />
       <StatusEffect type="OnWearing" target="Character" HideFace="true" ObstructVision="true" PressureProtection="15000.0" SpeedMultiplier="0.7" PropulsionSpeedMultiplier="0.5" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true">
         <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="500" />
@@ -1266,10 +1270,10 @@
       <StatusEffect type="OnWearing" target="This,Character" SpeedMultiplier="0.75" setvalue="true" disabledeltatime="true">
         <Conditional Voltage="gt 0.5" />
       </StatusEffect>
-      <StatusEffect type="OnWearing" target="Contained" Condition="-0.15" interval="1" disabledeltatime="true" targetslot="1">
+      <StatusEffect type="OnWearing" target="Contained" Condition="-0.1" interval="1" disabledeltatime="true" targetslot="1">
         <RequiredItem items="batterycell" targetslot="1" type="Contained" />
       </StatusEffect>
-      <StatusEffect type="OnWearing" target="Contained" Condition="-0.1" interval="1" disabledeltatime="true" targetslot="1">
+      <StatusEffect type="OnWearing" target="Contained" Condition="-0.05" interval="1" disabledeltatime="true" targetslot="1">
         <RequiredItem items="fulguriumbatterycell" targetslot="1" type="Contained" />
       </StatusEffect>
       <StatusEffect type="OnWearing" target="This,Character" SpeedMultiplier="0.1" setvalue="true" disabledeltatime="true">
@@ -1377,7 +1381,7 @@
   </Item>
   <Item name="" identifier="scp_bulldozerhelm" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.47">
     <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.015" />
+    <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" />
     <Price baseprice="1250" sold="false" displaynonempty="true"></Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" amount="5" />
@@ -1401,8 +1405,19 @@
   <!--https://sketchfab.com/3d-models/yui-specops-cat-0bf094216bfd4279a8ce8139e91b1147-->
   <Item name="" identifier="scp_yuihelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" />
-    <Price baseprice="1250" sold="false" displaynonempty="true"></Price>
+    <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <Price baseprice="1000" displaynonempty="true" minleveldifficulty="15">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="0.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+    </Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="titaniumaluminiumalloy" amount="4" />
@@ -1428,8 +1443,19 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_yuirig" category="Equipment" subcategory="Renegade" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
-    <PreferredContainer primary="wrecksecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.007" />
-    <Price baseprice="1250" displaynonempty="true" sold="false"></Price>
+    <PreferredContainer primary="abandonedsecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <Price baseprice="1500" displaynonempty="true" minleveldifficulty="15">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+    </Price>
     <Deconstruct time="40">
       <Item identifier="titaniumaluminiumalloy" amount="3" />
       <Item identifier="plastic" />
@@ -1452,8 +1478,19 @@
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_specopsuniform" description="" category="Equipment" subcategory="Renegade" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" />
-    <Price baseprice="650" soldeverywhere="false"></Price>
+    <PreferredContainer primary="wreckarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <Price baseprice="800" displaynonempty="true" minleveldifficulty="15">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="95" />
+      </Price>
+    </Price>
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="physicorium" amount="3" />
@@ -1492,11 +1529,69 @@
       </StatusEffect>
     </Wearable>
   </Item>
+  <Item name="" identifier="scp_livuniform" description="" category="Equipment" subcategory="Renegade" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="wreckarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.003" />
+    <Price baseprice="800" displaynonempty="true" minleveldifficulty="25">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="ballisticfiber" amount="2" />
+      <Item identifier="physicorium" amount="3" />
+    </Deconstruct>
+    <InventoryIcon name="specopsuniforminv" texture="%ModDir%/Jobgear/vanguarduniform.png" sourcerect="595,2,76,61" origin="0.5,0.5" />
+    <Sprite name="specopsuniformground" texture="%ModDir%/Jobgear/vanguarduniform.png" sourcerect="571,75,132,74" depth="0.6" origin="0.5,0.5" />
+    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="Spec Ops Uniform Torso" texture="vanguarduniform.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Hand" texture="vanguarduniform.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Hand" texture="vanguarduniform.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Lower Arm" texture="vanguarduniform.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Lower Arm" texture="vanguarduniform.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Upper Arm" texture="vanguarduniform.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Upper Arm" texture="vanguarduniform.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Waist" texture="vanguarduniform.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Thigh" texture="vanguarduniform.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Thigh" texture="vanguarduniform.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Leg" texture="vanguarduniform.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Leg" texture="vanguarduniform.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Left Shoe" texture="vanguarduniform.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Spec Ops Uniform Right Shoe" texture="vanguarduniform.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <damagemodifier afflictionidentifiers="burn" armorsector="0.0,360.0" damagemultiplier="0.75" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.6" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds,bleeding" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="stun" armorsector="0.0,360.0" damagemultiplier="0.8" />
+      <StatValue stattype="SwimmingSpeed" value="-0.05" />
+      <StatusEffect type="OnWearing" target="Character">
+        <ReduceAffliction identifier="bleeding" amount="0.3" />
+        <ReduceAffliction identifier="damage" amount="0.2" />
+      </StatusEffect>
+    </Wearable>
+  </Item>
   <!--https://sketchfab.com/3d-models/liv-specops-wolf-6a3312f50fab4e5a8fa6fd9c15e11ce4-->
   <Item name="" identifier="scp_livrig" category="Equipment" subcategory="Renegade" tags="mediumitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <Price baseprice="650" sold="false"></Price>
+    <Price baseprice="1800" displaynonempty="true" minleveldifficulty="25">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+    </Price>
     <Deconstruct time="20">
       <Item identifier="titaniumaluminiumalloy" />
       <Item identifier="physicorium" />
@@ -1512,6 +1607,7 @@
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="armourheavyimpact" deflectprojectiles="true" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.9" damagesound="armourheavyimpact" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.9" damagesound="armourheavyimpact" />
+      <SkillModifier skillidentifier="weapons" skillvalue="20" />
       <sprite name="Wearable" texture="%ModDir%/Jobgear/vanguardrig.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Holster" texture="renegadeplatecarrier.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Armpad" texture="%ModDir%/Jobgear/vanguardrig.png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
@@ -1522,8 +1618,18 @@
   </Item>
   <Item name="" identifier="scp_livhelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab,abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <Price baseprice="1250" sold="false" displaynonempty="true"></Price>
+    <Price baseprice="1500" displaynonempty="true">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5"></Price>
+      <Price storeidentifier="merchantcity" multiplier="0.5" sold="false"></Price>
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1">
+        <Reputation faction="separatists" min="100" />
+      </Price>
+    </Price>
     <Deconstruct time="20">
       <Item identifier="ballisticfiber" amount="2" />
       <Item identifier="titaniumaluminiumalloy" amount="4" />
@@ -1731,81 +1837,5 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
       <Containable items="oxygensource,weldingtoolfuel" />
     </ItemContainer>
-  </Item>
-  <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.008" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.01" />
-    <Price baseprice="4500" sold="false"></Price>
-    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
-    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
-    <Body radius="30" density="50" />
-    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
-      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="740,31,118,106" origin="0.43316093,0.55733234" />
-      <StatusEffect type="OnWearing" target="Character" duration="1" ObstructVision="true">
-        <Affliction identifier="scp_presolatexinfection" amount="0.25" probability="0.2" />
-        <Affliction identifier="scp_ae035curse" amount="0.01" />
-      </StatusEffect>
-      <StatusEffect type="always" target="this">
-        <sound file="%ModDir%/Sounds/whispers.ogg" volume="0.25" loop="true" range="600" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="300">
-        <Affliction identifier="psychosis" amount="2.5" />
-        <Affliction identifier="watchersgaze" amount="5" />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" comparison="and">
-        <Conditional IsLocalPlayer="True" />
-        <Conditional IsDead="False" />
-        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="300" disabledeltatime="true" targetlimbs="Torso">
-        <Affliction identifier="scp_ae035curse" amount="1" probability="0.002" />
-      </StatusEffect>
-      <StatusEffect type="OnPicked" target="Character">
-        <Affliction identifier="organdamage" amount="5" probability="0.5" />
-        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.1" />
-        <Affliction identifier="scp_ae035curse" amount="1" probability="0.65" />
-      </StatusEffect>
-    </Wearable>
-  </Item>
-  <Item name="" identifier="scp_ae035tragedy" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,abandonedarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.008" />
-    <Price baseprice="4500" sold="false"></Price>
-    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="677,183,66,82" origin="0.5,0.5" />
-    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="745,177,118,106" depth="0.6" origin="0.5,0.5" />
-    <Body radius="30" density="50" />
-    <Wearable slots="Any,Head" armorvalue="20.0" msg="ItemMsgPickUpSelect">
-      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="745,177,118,106" origin="0.43316093,0.55733234" />
-      <StatusEffect type="OnWearing" target="Character" duration="1" ObstructVision="true">
-        <Affliction identifier="scp_presolatexinfection" amount="5" probability="0.2" />
-        <Affliction identifier="scp_ae035curse" amount="2" />
-      </StatusEffect>
-      <StatusEffect type="always" target="this">
-        <sound file="%ModDir%/Sounds/tragedy.ogg" volume="1" dontmuffle="true" loop="true" range="3000" />
-      </StatusEffect>
-      <StatusEffect type="always" target="this">
-        <sound file="%ModDir%/Sounds/whispers.ogg" volume="1" loop="true" range="1200" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="600">
-        <Affliction identifier="psychosis" amount="2.5" />
-        <Affliction identifier="watchersgaze" amount="6" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="350" disabledeltatime="true" targetlimbs="Torso">
-        <Affliction identifier="internaldamage" amount="3.25" probability="0.04" />
-        <Affliction identifier="scp_vomiting" amount="15" probability="0.03" />
-        <Affliction identifier="scp_ae035curse" amount="2.5" probability="0.01" />
-        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.006" />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" comparison="and">
-        <Conditional IsLocalPlayer="True" />
-        <Conditional IsDead="False" />
-        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
-      </StatusEffect>
-      <StatusEffect type="OnPicked" target="Character" targetlimbs="LeftHand,RightHand">
-        <Affliction identifier="internaldamage" amount="2" probability="0.9" />
-        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.8" />
-        <Affliction identifier="scp_ae035curse" amount="1" probability="1" />
-      </StatusEffect>
-    </Wearable>
   </Item>
 </Items>
