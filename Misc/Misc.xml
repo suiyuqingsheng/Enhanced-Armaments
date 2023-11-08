@@ -2,74 +2,46 @@
 <Items>
   <Item name="" identifier="scp_revolverammobox" description="" tags="smallitem,smallammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab,armcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.2" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <Price baseprice="150">
-      <Price locationtype="outpost" multiplier="1.25" minavailable="3" />
-      <Price locationtype="city" multiplier="1" minavailable="2" />
-      <Price locationtype="research" multiplier="0.9" minavailable="1" />
-      <Price locationtype="military" multiplier="1.1" minavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
-    </Price>
+    <Price baseprice="150" sold="false" />
     <Deconstruct time="20">
-      <Item identifier="plastic" />
       <Item identifier="rubber" />
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="15">
       <RequiredSkill identifier="weapons" level="20" />
       <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="plastic" amount="4" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="0,0,222,199" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
-    <Holdable slots="Any,RightHand,LeftHand" holdpos="0,-70" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="6" maxstacksize="16" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+    <Holdable slots="RightHand,LeftHand" holdpos="0,-70" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="6" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
       <Containable items="scp_arevolverround,revolverammo,357ammo,handcannonround,44ammo" />
     </ItemContainer>
   </Item>
-  <Item name="" identifier="scp_amrammobox" description="" tags="smallitem,smallammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="" identifier="scp_amrammobox" description="" tags="smallitem" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab,armcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.2" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <Price baseprice="150">
-      <Price locationtype="outpost" multiplier="1.25" minavailable="3" />
-      <Price locationtype="city" multiplier="1" minavailable="2" />
-      <Price locationtype="research" multiplier="0.9" minavailable="1" />
-      <Price locationtype="military" multiplier="1.1" minavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
-    </Price>
+    <Price baseprice="150" sold="false" />
     <Deconstruct time="20">
-      <Item identifier="plastic" />
+      <Item identifier="plastic" amount="2" />
       <Item identifier="rubber" />
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="15">
       <RequiredSkill identifier="weapons" level="20" />
       <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="plastic" amount="6" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="241,5,108,130" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
-    <Holdable slots="Any,RightHand,LeftHand" holdpos="0,-70" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="6" maxstacksize="16" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="127ammo,scp_erevolverround" />
+    <Holdable slots="RightHand,LeftHand" holdpos="0,-70" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="4" maxstacksize="10" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="127ammo" />
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_shotgunammobox" description="" tags="mediumitem,ammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="200">
-      <PreferredContainer primary="secarmcab" />
-      <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
-      <Price locationtype="outpost" multiplier="1.25" minavailable="2" />
-      <Price locationtype="city" multiplier="1" minavailable="2" />
-      <Price locationtype="research" multiplier="0.9" minavailable="1" />
-      <Price locationtype="military" multiplier="1.1" minavailable="1" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
-    </Price>
+    <PreferredContainer primary="secarmcab" />
+    <Price baseprice="150" sold="false" />
     <Deconstruct time="20">
       <Item identifier="steel" />
       <Item identifier="rubber" />
@@ -80,26 +52,23 @@
       <RequiredSkill identifier="weapons" level="25" />
       <RequiredItem identifier="rubber" />
       <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="plastic" amount="3" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="6,201,234,135" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
-    <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="12" maxstacksize="16" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="shotgunammo" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-80" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="12" maxstacksize="20" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="shotgunammo,heavyshotshell" />
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_uniammobox" description="" tags="mediumitem,ammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="400">
-      <PreferredContainer primary="secarmcab" />
-      <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.25" />
-      <Price locationtype="outpost" multiplier="1.25" minavailable="2" />
-      <Price locationtype="city" multiplier="1" minavailable="2" />
-      <Price locationtype="research" multiplier="0.9" minavailable="1" />
-      <Price locationtype="military" multiplier="1.1" minavailable="4" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1" />
     </Price>
     <Deconstruct time="20">
       <Item identifier="steel" />
@@ -107,108 +76,64 @@
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="25" />
+      <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="plastic" amount="2" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="13,766,235,198" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
     <Holdable slots="RightHand,LeftHand" holdpos="0,-120" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="12" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="ehaammo" />
-    </ItemContainer>
-  </Item>
-  <Item name="" identifier="scp_grenadeammobox" description="" tags="mediumitem,ammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="300">
-      <PreferredContainer primary="secarmcab,armcab" />
-      <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.25" />
-      <Price locationtype="outpost" multiplier="1.25" minavailable="3" />
-      <Price locationtype="city" multiplier="1" minavailable="2" />
-      <Price locationtype="research" multiplier="0.9" minavailable="1" />
-      <Price locationtype="military" multiplier="1.1" minavailable="1" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
-    </Price>
-    <Deconstruct time="20">
-      <Item identifier="steel" />
-      <Item identifier="rubber" />
-      <Item identifier="plastic" />
-      <Item identifier="plastic" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="30" />
-      <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-    </Fabricate>
-    <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="9,344,235,189" origin="0.5,0.5" />
-    <Body width="150" height="85" density="10" />
-    <Holdable slots="RightHand,LeftHand" holdpos="0,-90" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="9" maxstacksize="8" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="grenade" />
+    <ItemContainer capacity="8" maxstacksize="20" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="ehaammo,revolverammo,shotgunammo" />
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_rifleammobox" description="" tags="mediumitem,ammocrate" scale="0.25" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="500">
-      <PreferredContainer primary="secarmcab,armcab" />
-      <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.25" />
-      <Price locationtype="outpost" multiplier="1.25" sold="false" />
-      <Price locationtype="city" multiplier="1" minavailable="1" />
-      <Price locationtype="research" multiplier="0.9" sold="false" />
-      <Price locationtype="military" multiplier="1.1" minavailable="4" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1" />
     </Price>
     <Deconstruct time="25">
       <Item identifier="rubber" />
       <Item identifier="steel" />
       <Item identifier="plastic" />
-      <Item identifier="plastic" />
-      <Item identifier="plastic" />
-      <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="40">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="plastic" amount="8" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/ammocrates.png" depth="0.54" sourcerect="11,541,363,218" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-90" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="30" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="556ammo,akammo,ashammo,t5000ammo,65ammo,65bullammo,kirammo,762ammo,m35ammo,68ammo,dmr540ammo,svdammo,valammo,ak74ammo,svch93ammo,assaultrifleammo,saigaammo,pkpammo,45ammo,9mmammo,deagleammo,alienammo,m107ammo" />
+    <ItemContainer capacity="18" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="556ammo,akammo,ashammo,t5000ammo,65ammo,kirammo,762ammo,valammo,ak74ammo,assaultrifleammo,saigaammo,pkpammo,alienammo" />
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_weaponcrate" description="" tags="weaponcrate,crate,allowcleanup" scale="0.5" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="500">
-      <Price locationtype="outpost" multiplier="1.25" sold="false" />
-      <Price locationtype="city" multiplier="1" minavailable="1" />
-      <Price locationtype="research" multiplier="0.9" sold="false" />
-      <Price locationtype="military" multiplier="1.1" minavailable="4" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="100" displaynonempty="true" minleveldifficulty="5">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1" />
     </Price>
-    <Deconstruct time="10">
-      <Item identifier="rubber" />
-      <Item identifier="plastic" />
-      <Item identifier="steel" />
-    </Deconstruct>
+    <Deconstruct time="10"></Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredSkill identifier="weapons" level="10" />
-      <RequiredItem identifier="rubber" />
-      <RequiredItem identifier="steel" />
       <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="steel" />
     </Fabricate>
     <Sprite texture="%ModDir%/Misc/weaponcrates.png" depth="0.54" sourcerect="0,91,152,89" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-90" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="20" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+    <ItemContainer capacity="12" maxstacksize="8" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
       <Containable items="gun" excludeditems="aliengun,crate,weaponcrate,ammocrate" />
     </ItemContainer>
   </Item>
@@ -234,8 +159,8 @@
     <Sprite texture="%ModDir%/Misc/weaponcrates.png" depth="0.54" sourcerect="0,181,152,89" origin="0.5,0.5" />
     <Body width="150" height="85" density="10" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-90" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="24" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="ehaammo,smgammo,assaultrifleammo,revolverammo,shotgunammo" excludeditems="toolbox,backpack,aliengun,crate,weaponcrate,ammocrate" />
+    <ItemContainer capacity="12" maxstacksize="20" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
+      <Containable items="ehaammo,smgammo,assaultrifleammo,revolverammo,shotgunammo,heavyshotshell" excludeditems="toolbox,backpack,aliengun,crate,weaponcrate,ammocrate" />
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_alienweaponcrate" description="" tags="weaponcrate,crate,allowcleanup" scale="0.5" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">

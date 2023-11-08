@@ -66,10 +66,7 @@
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="fpgacircuit" />
-      <Item identifier="plastic" />
+      <Item identifier="copper" amount="2" />
       <Item identifier="plastic" />
     </Deconstruct>
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
@@ -193,10 +190,7 @@
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="fpgacircuit" />
-      <Item identifier="plastic" />
+      <Item identifier="copper" amount="2" />
       <Item identifier="plastic" />
     </Deconstruct>
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
@@ -271,10 +265,7 @@
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="fpgacircuit" />
-      <Item identifier="plastic" />
+      <Item identifier="copper" amount="2" />
       <Item identifier="plastic" />
     </Deconstruct>
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />

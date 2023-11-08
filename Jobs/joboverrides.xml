@@ -34,6 +34,12 @@
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
         <Item identifier="stunbaton">
           <Item identifier="batterycell" showpreview="false" />
         </Item>
@@ -56,6 +62,12 @@
           <Item identifier="scp_44round" />
           <Item identifier="scp_44round" />
         </Item>
+        <Item identifier="scp_44round" />
+        <Item identifier="scp_44round" />
+        <Item identifier="scp_44round" />
+        <Item identifier="scp_44round" />
+        <Item identifier="scp_44round" />
+        <Item identifier="scp_44round" />
         <Item identifier="scp_baton" />
         <Item identifier="captainspipe" equip="false" />
         <PreviewSprites dims="120,109">
@@ -216,6 +228,18 @@
         <Item identifier="shotgunshell" />
         <Item identifier="shotgunshell" />
         <Item identifier="shotgunshell" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
+        <Item identifier="shotgunshellblunt" />
         <Item identifier="batterycell" showpreview="false" />
         <Item identifier="handcuffs" />
         <Item identifier="antibleeding1" />
@@ -241,6 +265,12 @@
           <Item identifier="scp_357round" />
           <Item identifier="scp_357round" />
         </Item>
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
+        <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
@@ -300,18 +330,25 @@
         <Item identifier="idcard" equip="true" showpreview="false" />
         <Item identifier="doctorsuniform1" equip="true" outfit="true">
           <Item identifier="antinarc" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antibleeding1" />
+          <Item identifier="antidama1" />
+          <Item identifier="antidama1" />
+          <Item identifier="antidama1" />
+          <Item identifier="antidama1" />
         </Item>
-        <Item identifier="scp_softvest" equip="true">
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
+        <Item identifier="scp_softvest" equip="true" />
+        <Item identifier="revolver">
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
+          <Item identifier="revolverround" />
         </Item>
         <Item identifier="healthscanner" />
         <Item identifier="headset" equip="true" showpreview="false" />
@@ -432,8 +469,6 @@
           <Item identifier="plastic" />
           <Item identifier="plastic" />
           <Item identifier="plastic" />
-          <Item identifier="steel" />
-          <Item identifier="steel" />
           <Item identifier="steel" />
           <Item identifier="steel" />
           <Item identifier="aluminium" />

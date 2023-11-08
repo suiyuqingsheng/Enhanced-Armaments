@@ -1,44 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Conversations identifier="ehaconversations" Language="English" nowhitespace="False">
-  <Conversation line="Ever heard of Vanguards? Nasty pieces of work working for the Separatists." speaker="0">
-    <Conversation line="I have and I'll tell you now I never want to meet one, I've heard a lot of stories about them and how they pretty much shred every assaulting Coalition vessel that dares come across them." speaker="1" />
-    <Conversation line="Fingers crossed we don't have to run into any then..." speaker="0" />
-    <Conversation line="Alright enough about the furry wannabe spec ops, we have a job to do." speaker="2" allowedjobs="captain" />
-  </Conversation>
   <Conversation line="Why does the Coalition not have any special forces unlike the Separatists?" speaker="0">
-    <Conversation line="No idea, probably because they don't need them." speaker="1" />
-    <Conversation line="You'd think a PMC would have formed by now and filled that niche?" speaker="0" />
-    <Conversation line="Given how hellish the political situation is I can sort of see that being a market that's going to skyrocket soon, trained contractors for better security when shit hits the fan." speaker="1" />
-    <Conversation line="Eh... now that I think about it I really doubt the Coalition, as Beureaucratic as it is, would be willing to allow PMCs to take their place, too much potential for corruption." speaker="0" />
+    <Conversation line="No idea, probably because they don't need them." speaker="1">
+      <Conversation line="You'd think a PMC would have formed by now and filled that niche?" speaker="0"></Conversation>
+    </Conversation>
+    <Conversation line="Given how hellish the political situation is I can sort of see that being a market that's going to skyrocket soon, trained contractors for better security when shit hits the fan." speaker="0">
+      <Conversation line="I suppose time will tell, if we have that much time left until this all sparks into hell on Europa." speaker="1" />
+    </Conversation>
   </Conversation>
-  <Conversation line="Let's get a tonne of Condensed Ethanol and get the medic to down it all!" speaker="0">
-    <Conversation line="I'd appreciate it if you didn't. I'd like to have a functioning liver unlike your alcoholic ass." speaker="1" allowedjobs="medicaldoctor" />
-    <Conversation line="You're no fun... No wonder why people see you guys as party crashers." speaker="0" />
-    <Conversation line="Can it, you're getting on my nerves." speaker="1" allowedjobs="medicaldoctor" />
-  </Conversation>
-  <Conversation line="Preso Latex is a horrible thing, why the hell was it even made?" speaker="0">
-    <Conversation line="I have no idea, apparently it's got this weird mutagenic... I think that's the word... affect on human tissue." speaker="1" />
-    <Conversation line="Refrain from touching the latex stocks please, it's marked 'Chemical Hazard' for a reason, I don't want to have to use all the Stabilozine and watch the whole crew petrify." speaker="2" allowedjobs="medicaldoctor" />
-    <Conversation line="Trust me doc' by no means am I going anywhere near your fetishist nightmare material, I already have enough on my mind." speaker="0" />
-    <Conversation line="I'm not going to entertain your strange opinion on it." speaker="2" allowedjobs="medicaldoctor" />
-  </Conversation>
-  <Conversation line="Which gun is best?" speaker="0">
-    <Conversation line="I'd have to say our SMGs, big calibre and good for basic defense, though the barrel's kinda shitty." speaker="1" />
-    <Conversation line="No way Pistols are the go-to, I can throw it in my toolbelt and I have a fully-semi gun ready to go with a half action trigger." speaker="0" />
-    <Conversation line="I don't know about pistols they're pretty bad for pretty much anything other than self-defence, even though I've been told it'll blow a lung out of the body no problem." speaker="1" />
-    <Conversation line="Neither of you have a fucking clue what you're talking about, please for the love of god stop." speaker="2" allowedjobs="securityofficer" />
-  </Conversation>
-  <Conversation line="What's next in the line of small arms development?" speaker="0" />
-  <Conversation line="I'm betting something to do with all of this weird chemical weaponry stuff that's slowly becoming more prevalent." speaker="0" />
-  <Conversation line="Nah, definitely hand-held rail and coil weaponry, once Fulgurium becomes a lot more understood we'll be walking around with some pretty powerful kit. Chemical weapons only get you so far." speaker="1" allowedjobs="securityofficer">
-    <Conversation line="I'm no gun guy so all bets are off for me." speaker="1" />
-  </Conversation>
-  <Conversation line="Anyone heard of a rumour about a strange mask killing people?" speaker="0">
-    <Conversation line="I have, I blame clowns if it exists." speaker="1">
-      <Conversation line="A mask that claims the life of many-a-unfortunate sailor apparently.." speaker="0">
-        <Conversation line="Alright it's probably best I try not to freak everyone out." speaker="0" />
-        <Conversation line="I have no clue what either of you are on about, I'll be honest." speaker="2" />
+  <Conversation line="You lot heard of the Vanguards? Those weird dudes that work for the Separatists?" speaker="0">
+    <Conversation line="I have, they're the go-to for the Separatist's outpost raids, laying waste to basically everyone who dares stand in their way" speaker="1">
+      <Conversation line="I really hope to Jove we don't end up finding any, last thing I want is to end up as one of their war trophies and as another statistic to the Separatists." speaker="0">
+        <Conversation line="Well you've just jinxed us now so well done." speaker="1" />
+        <Conversation line="Crap..." speaker="0" />
       </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Preso Latex is a horrible fucking thing, who thought it was a good idea?" speaker="0">
+    <Conversation line="The Coalition's banned it's use, that's all I need to know about it aside from keeping CBRN gear on the sub." speaker="1">
+      <Conversation line="I'll have you know it's pretty useful for refining into ammunition, which you jarheads seem to go through a lot." speaker="2" allowedjobs="medicaldoctor">
+        <Conversation line="No need to be a dick about it." speaker="3" allowedjobs="securityofficer" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="You guys heard of this really weird urban legend of a weird looking mask driving people crazy and killing them?" speaker="0">
+    <Conversation line="I'd like to say I haven't, I really hope that shit's just some methhead clown story" speaker="1">
+      <Conversation line="As mad as clowns seem to be especially with all the crap going on as of recent I dunno, for some reason this legend just... hits different." speaker="0"></Conversation>
     </Conversation>
   </Conversation>
   <Conversation line="Ah, tick tick tock. Is that a geiger counter or my life-span ticking down? It's Both!" speaker="0" flags="InRadiation" />

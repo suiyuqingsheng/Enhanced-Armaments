@@ -76,8 +76,8 @@
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
   <Item name="" description="" identifier="scp_machete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.5" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.2" />
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.35" />
+    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
     <Price baseprice="150">
       <Price locationtype="outpost" multiplier="1.5" minavailable="2" />
@@ -113,7 +113,7 @@
   </Item>
   <Item name="" description="" identifier="scp_dementonitemachete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
     <Price baseprice="450" minleveldifficulty="15">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" sold="false" />
@@ -150,8 +150,8 @@
   </Item>
   <Item name="" description="" identifier="scp_physicoriumsword" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer secondary="wreckarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" />
-    <Price baseprice="750" minleveldifficulty="25">
+    <PreferredContainer secondary="wreckarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
+    <Price baseprice="1250" minleveldifficulty="35">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" sold="false" />
       <Price locationtype="research" multiplier="1.25" sold="false" />
@@ -161,15 +161,15 @@
     <Deconstruct time="10">
       <Item identifier="physicorium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="30">
+    <Fabricate suitablefabricators="fabricator" requiredtime="35">
       <RequiredSkill identifier="weapons" level="65" />
-      <RequiredItem identifier="physicorium" amount="2" />
-      <RequiredItem identifier="dementonite" />
+      <RequiredItem identifier="physicorium" amount="6" />
+      <RequiredItem identifier="dementonite" amount="4" />
       <RequiredItem identifier="scp_dementonitemachete" />
     </Fabricate>
     <Sprite texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="0,485,269,50" depth="0.55" origin="0.5,0.5" />
     <Body width="210" height="50" density="50" />
-    <MeleeWeapon slots="Any,RightHand+LeftHand" aimpos="55,50" handle1="-40,1" handle2="-25,2" holdangle="20" reload="0.85" reloadnoskill="3" reloadskillrequirement="75" range="500" combatPriority="25" msg="ItemMsgPickUpSelect">
+    <MeleeWeapon slots="Any,RightHand,LeftHand" aimpos="68,30" handle1="-40,1" holdangle="20" reload="0.85" reloadnoskill="3" reloadskillrequirement="85" range="250" combatPriority="25" msg="ItemMsgPickUpSelect">
       <Attack targetimpulse="6" severlimbsprobability="0.75" ballastfloradamage="100" itemdamage="3" structuredamage="0.1" structuresoundtype="StructureSlash" penetration="0.3">
         <Affliction identifier="lacerations" strength="30" />
         <Affliction identifier="explosiondamage" strength="15" probability="0.33" />
@@ -209,7 +209,7 @@
     <MeleeWeapon slots="Any,RightHand,LeftHand" aimpos="45,10" handle1="-40,5" holdangle="55" reload="0.95" range="100" combatPriority="49" msg="ItemMsgPickUpSelect">
       <Attack targetimpulse="7" itemdamage="1">
         <Sound file="Content/Items/Weapons/Smack1.ogg" range="800" />
-        <Affliction identifier="blunttrauma" strength="4" />
+        <Affliction identifier="blunttrauma" strength="2" />
         <Affliction identifier="stun" strength="0.5" />
         <Affliction identifier="stun" strength="0.75" probability="0.4" />
         <Affliction identifier="progressivestun" strength="2" probability="0.1" />
@@ -220,7 +220,7 @@
       <QualityStat stattype="StrikingSpeedMultiplier" value="0.1" />
     </Quality>
   </Item>
-  <Item name="" description="" identifier="scp_sledge" category="Weapon" subcategory="Melee" Tags="mediumitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_sledge" category="Weapon" subcategory="Melee" Tags="mediumitem,weapon,gunsmith,mountableweapon" cargocontaineridentifier="metalcrate" scale="0.27" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer secondary="storagecab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <Price baseprice="300">
@@ -241,20 +241,36 @@
     <InventoryIcon name="sledgeinv" texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="347,2,100,98" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="3,261,467,129" depth="0.55" origin="0.5,0.5" />
     <Body width="370" height="60" density="50" />
-    <MeleeWeapon slots="Any,RightHand+LeftHand" controlpose="true" holdpos="15,-60" aimpos="45,-20" reload="2" handle1="-30,0" handle2="15,5" holdangle="45">
-      <Attack targetimpulse="10" severlimbsprobability="0.35" ballastfloradamage="50" itemdamage="18" structuredamage="15" structuresoundtype="StructureSlash" penetration="0.1">
-        <Affliction identifier="blunttrauma" strength="35" />
-        <Affliction identifier="blunttrauma" strength="35" probability="0.2" />
+    <MeleeWeapon slots="Any,RightHand+LeftHand" controlpose="true" holdpos="15,-60" aimpos="45,-10" reload="2" handle1="-30,0" range="300" handle2="15,5" holdangle="45" combatpriority="40">
+      <Attack targetimpulse="10" severlimbsprobability="0.35" ballastfloradamage="50" itemdamage="20" structuredamage="7.5" structuresoundtype="StructureSlash" penetration="0.05">
+        <Affliction identifier="blunttrauma" strength="45" />
+        <Affliction identifier="blunttrauma" strength="25" probability="0.3" />
         <Affliction identifier="bleeding" strength="5" />
         <Affliction identifier="stun" strength="0.75" />
         <StatusEffect type="OnUse" target="UseTarget">
           <Sound file="Content/Items/Weapons/Smack1.ogg" range="1200" volume="2" />
         </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" mechanical="lt 75" />
+          <Conditional skillrequirement="true" mechanical="gte 60" />
+          <Affliction identifier="blunttrauma" strength="1.5" probability="0.1" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" mechanical="lt 60" />
+          <Conditional skillrequirement="true" mechanical="gte 45" />
+          <Affliction identifier="stun" strength="0.1" probability="0.3" />
+          <Affliction identifier="blunttrauma" strength="3" probability="0.3" />
+        </StatusEffect>
+        <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+          <Conditional skillrequirement="true" mechanical="lt 45" />
+          <Affliction identifier="stun" strength="0.25" />
+          <Affliction identifier="blunttrauma" strength="6" />
+        </StatusEffect>
       </Attack>
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
   </Item>
-  <Item name="Submission Baton" identifier="scp_submissionbaton" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="" identifier="scp_submissionbaton" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer secondary="outpostsecarmcab" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.1" />
     <PreferredContainer primary="secarmcab,armcab" minamount="1" maxamount="2" spawnprobability="0.5" />
@@ -282,14 +298,15 @@
     <MeleeWeapon slots="Any,RightHand+LeftHand" aimpos="45,10" handle1="-30,15" handle2="-30,15" holdangle="20" reload="1.25" range="135" combatPriority="49" msg="ItemMsgPickUpSelect" preferredcontaineditems="mobilebattery">
       <Attack targetimpulse="5" itemdamage="1">
         <Sound file="Content/Items/Weapons/Smack1.ogg" range="800" />
-        <Affliction identifier="blunttrauma" strength="4" />
+        <Affliction identifier="blunttrauma" strength="2" />
         <Affliction identifier="stun" strength="0.25" />
       </Attack>
       <StatusEffect type="OnUse" target="UseTarget" disabledeltatime="true">
-        <Affliction identifier="stun" strength="1" />
+        <Affliction identifier="stun" strength="0.5" />
         <Affliction identifier="burn" strength="0.25" />
         <Affliction identifier="nausea" strength="5" />
-        <Affliction identifier="progressivestun" strength="25" />
+        <Affliction identifier="incrementalstun" strength="50" />
+        <Affliction identifier="incrementalstun" strength="50" probability="0.25" />
         <sound file="%ModDir%/Sounds/stunbaton.ogg" range="1250" volume="1.25" />
         <RequiredItem items="batterycell" type="Contained" msg="ItemMsgBatteryCellRequired" />
         <Explosion range="100.0" force="0.5" shockwave="false" flames="false" smoke="false" underwaterbubble="false" camerashake="10.0" />
@@ -299,18 +316,19 @@
         <Affliction identifier="stun" strength="1.5" />
         <Affliction identifier="burn" strength="0.5" />
         <Affliction identifier="nausea" strength="10" />
-        <Affliction identifier="progressivestun" strength="40" />
-        <Affliction identifier="progressivestun" strength="40" probability="0.3" />
-        <sound file="%ModDir%/Sounds/stunbaton.ogg" range="2000" volume="2.5" />
+        <Affliction identifier="incrementalstun" strength="75" />
+        <Affliction identifier="incrementalstun" strength="75" probability="0.5" />
+        <sound file="%ModDir%/Sounds/stunbaton.ogg" range="2000" volume="3" />
+        <sound file="Content/Items/Weapons/StunBaton3.ogg" range="2000" volume="1" />
         <RequiredItem items="fulguriumbatterycell" type="Contained" msg="ItemMsgBatteryCellRequired" />
         <Explosion range="100.0" force="1" shockwave="false" flames="false" smoke="true" underwaterbubble="false" camerashake="20.0" />
         <Conditional mass="lt 200" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained" Condition="-50.0" disabledeltatime="true">
+      <StatusEffect type="OnUse" target="Contained,UseTarget" Condition="-50.0" disabledeltatime="true">
         <RequiredItem items="batterycell" type="Contained" msg="ItemMsgBatteryCellRequired" />
         <Conditional entitytype="eq Character" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained" Condition="-20" disabledeltatime="true">
+      <StatusEffect type="OnUse" target="Contained,UseTarget" Condition="-25.0" disabledeltatime="true">
         <RequiredItem items="fulguriumbatterycell" type="Contained" msg="ItemMsgBatteryCellRequired" />
         <Conditional entitytype="eq Character" />
       </StatusEffect>
