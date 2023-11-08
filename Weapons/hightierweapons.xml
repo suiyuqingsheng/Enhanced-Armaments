@@ -184,7 +184,7 @@
         <Affliction identifier="bleeding" strength="15" probability="0.1" />
         <Affliction identifier="gunshotwound" strength="35" />
         <Affliction identifier="gunshotwound" strength="15" probability="0.15" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.2" probability="0.3" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -791,7 +791,8 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/4331.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/4332.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/4331.ogg" type="OnUse" range="3000" frequencymultiplier="0.97" />
+      <Sound file="%ModDir%/Sounds/4331.ogg" type="OnUse" range="3000" frequencymultiplier="1.03" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
       </StatusEffect>
@@ -922,7 +923,7 @@
     <InventoryIcon name="microguninv" texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="401,273,68,68" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="489,268,303,91" depth="0.55" origin="0.5,0.5" />
     <Body width="303" height="91" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="65,-50" aimpos="65,-36" handle1="-145,20" handle2="-12,28" holdangle="-13" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="65,-50" aimpos="65,-36" handle1="-145,20" handle2="-15,28" holdangle="-13" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="microgun Worn" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="489,268,303,91" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.9" />
     </Wearable>
@@ -940,7 +941,7 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="60" disabledeltatime="true" delay="3.74" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="22.0" />
+        <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1022,6 +1023,7 @@
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="gunshotwound" strength="5" probability="0.05" />
+        <Affliction identifier="stun" strength="0.1" probability="0.15" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />

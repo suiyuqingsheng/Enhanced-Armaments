@@ -33,8 +33,11 @@
   <Conversation line="I feel like I'm about to have a seizure, my entire head feels like it's going to explode." speaker="0" flags="InRadiation" />
   <Conversation line="Jove almighty these gamma radiation levels are insane. Cap' you better get our asses moving now." speaker="0" flags="InRadiation" allowedjobs="engineer" />
   <Conversation line="I really hope I have enough Anti-Rad after this, lord knows you'll all need it." speaker="0" flags="InRadiation" allowedjobs="medicaldoctor" />
-  <Conversation line="Vanguards have been kicking ass as of late, been sending those Coalition dogs packing." speaker="0" flags="OutpostNPCSeparatists">
-    <Conversation line="Too right, reminds me of the books I read on Special Forces back on Earth, some daring shit they got up to." speaker="1" flags="OutpostNPCSeparatists" />
+  <Conversation line="Got myself a new AK today, kinda cost a pretty penny though." speaker="0" flags="OutpostNPCSeparatists">
+    <Conversation line="To think that ancient ass design is still liberating places, humanity never changes." speaker="1" flags="OutpostNPCSeparatists" />
+  </Conversation>
+  <Conversation line="I hope that ASh-12 we managed to grab still works, those things are a bitch to get ahold of." speaker="0" flags="OutpostNPCSeparatists">
+    <Conversation line="Yeah our Malyuks are kind of a shitty alternative, the fire rate makes it so hard to control." speaker="1" flags="OutpostNPCSeparatists" />
   </Conversation>
   <Conversation line="How did things get this fucked anyways?" speaker="0" flags="OutpostNPCSeparatists">
     <Conversation line="Come on! It's hardly like it's a surprise! Europa's been in the shitter ever since Earth stopped talking, now we're on our own and now the Coalition is going mad for power." speaker="1" flags="OutpostNPCSeparatists" />
@@ -44,4 +47,22 @@
   </Conversation>
   <Conversation line="By Jove I'm bored, it's all this being stuck inside a metal tube all day and night, really fucks with me." speaker="0" flags="OutpostNPC" />
   <Conversation line="What i'd do for that Battle Rifle I got my eyes on not too long ago..." speaker="0" flags="OutpostNPC" />
+  <Conversation line="Jeez I've got a weird headache, Doc can you come over here?" speaker="0" flags="psimin" />
+  <Conversation line="Eugh, I really don't feel right, my head is spinning..." speaker="0" flags="psimin" />
+  <Conversation line="Fucking hell where has this migraine come from? I feel awful." speaker="0" flags="psimin" />
+  <Conversation line="Fucks sake I can't concentrate on anything, Doc the hell is going on with me?" speaker="0" flags="psimin" />
+  <Conversation line="This is... the worst headache I've ever experienced..." speaker="0" flags="psimid" />
+  <Conversation line="AAAGH WHAT THE FUCK WAS THAT?!" speaker="0" flags="psimid" />
+  <Conversation line="M-my fucking-fingers wont sit still." speaker="0" flags="psimid" />
+  <Conversation line="Someone help me I feel really fucking sick and I can't see shit..." speaker="0" flags="psimid" />
+  <Conversation line="idi kamne..." speaker="0" flags="psimax" />
+  <Conversation line="help... me..." speaker="0" flags="psimax" />
+  <Conversation line="Why have you left us? Oh Monolith..." speaker="0" flags="psimax" />
+  <Conversation line="someone... i-i can't stop shaking..." speaker="0" flags="psimax" />
+  <Conversation line="AAAAAAAAAAAAAAGH!" speaker="0" flags="psimax" />
+  <Conversation line="someone... shoot me..." speaker="0" flags="psimax" />
+  <Conversation line="wuh..." speaker="0" flags="psimax" />
+  <Conversation line="i can't... feel my arms, or legs..." speaker="0" flags="psimax" />
+  <Conversation line="i... cant see..." speaker="0" flags="psimax" />
+  <Conversation line="I nezabarom nastane den, zasyaye Monolit.." speaker="0" flags="psimax" />
 </Conversations>

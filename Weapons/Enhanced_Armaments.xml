@@ -99,7 +99,7 @@
         <Affliction identifier="bleeding" strength="10" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="10" />
         <Affliction identifier="gunshotwound" strength="10" probability="0.1" />
-        <Affliction identifier="stun" strength="0.07" />
+        <Affliction identifier="stun" strength="0.15" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -147,7 +147,8 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" selectionmode="random" />
-      <Sound file="%ModDir%/Sounds/m4s902.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" frequencymultiplier="0.97" />
+      <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" frequencymultiplier="1.03" />
       <StatusEffect type="OnUse" target="This" Condition="-575" />
       <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
@@ -555,7 +556,7 @@
         <Affliction identifier="bleeding" strength="30" />
         <Affliction identifier="bleeding" strength="30" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="50" />
-        <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="25" probability="0.35" />
         <Affliction identifier="stun" strength="0.4" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -888,7 +889,7 @@
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="15" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="stun" strength="0.085" />
+        <Affliction identifier="stun" strength="0.1" probability="0.33" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1005,8 +1006,8 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.25" />
-      <Sound file="%ModDir%/Sounds/ash122.ogg" type="OnUse" range="3000" volume="1.25" />
-      <Sound file="%ModDir%/Sounds/ash123.ogg" type="OnUse" range="3000" volume="1.25" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse" target="This" Condition="-250" />
       <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
@@ -1048,6 +1049,7 @@
       <StatusEffect type="OnUse" target="This" condition="-100">
         <RequiredItem items="scp_ash12mag" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="ashammo" hide="false" itempos="-12,-8" />
@@ -1151,7 +1153,7 @@
         <Affliction identifier="bleeding" strength="15" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="30" />
         <Affliction identifier="gunshotwound" strength="25" probability="0.3" />
-        <Affliction identifier="stun" strength="0.12" />
+        <Affliction identifier="stun" strength="0.25" probability="0.5" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.5,1.5" />
@@ -1174,7 +1176,7 @@
         <Affliction identifier="bleeding" strength="10" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="25" />
         <Affliction identifier="gunshotwound" strength="20" probability="0.1" />
-        <Affliction identifier="stun" strength="0.12" />
+        <Affliction identifier="stun" strength="0.25" probability="0.4" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2,2" colormultiplier="75,75,200,180" />
@@ -1241,7 +1243,7 @@
         <Affliction identifier="bleeding" strength="6" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="9" />
         <Affliction identifier="gunshotwound" strength="5" probability="0.15" />
-        <Affliction identifier="stun" strength="0.075" />
+        <Affliction identifier="stun" strength="0.1" probability="0.1" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1388,9 +1390,9 @@
       <Attack structuredamage="1.0" targetforce="2.5" itemdamage="0.2" severlimbsprobability="0.1">
         <Affliction identifier="bleeding" strength="15" />
         <Affliction identifier="bleeding" strength="8.5" probability="0.33" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="gunshotwound" strength="7.5" probability="0.25" />
-        <Affliction identifier="stun" strength="0.075" />
+        <Affliction identifier="gunshotwound" strength="10" />
+        <Affliction identifier="gunshotwound" strength="7.5" probability="0.33" />
+        <Affliction identifier="stun" strength="0.15" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1626,7 +1628,7 @@
         <Affliction identifier="bleeding" strength="7.5" probability="0.15" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="gunshotwound" strength="7.5" probability="0.15" />
-        <Affliction identifier="stun" strength="0.08" />
+        <Affliction identifier="stun" strength="0.2" probability="0.3" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1658,18 +1660,18 @@
       </Price>
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="35" amount="2">
-      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredSkill identifier="weapons" level="65" />
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="lead" amount="2" />
       <RequiredItem identifier="magnesium" amount="3" />
-      <RequiredItem identifier="scp_firelatex" mincondition="0.2" />
+      <RequiredItem identifier="scp_firelatex" mincondition="0.25" />
     </Fabricate>
-    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
-      <RequiredSkill identifier="weapons" level="38" />
+    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="20" amount="1">
+      <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem tag="mx30mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" />
       <RequiredItem identifier="magnesium" amount="2" />
-      <RequiredItem identifier="scp_firelatex" mincondition="0.1" />
+      <RequiredItem identifier="scp_firelatex" mincondition="0.12" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="plastic" />
@@ -1692,12 +1694,12 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="2" severlimbsprobability="0.05" penetration="0.25">
+      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="2" severlimbsprobability="0.05" penetration="0.2">
         <Affliction identifier="bleeding" strength="7.5" />
         <Affliction identifier="gunshotwound" strength="10" />
         <Affliction identifier="gunshotwound" strength="6.5" probability="0.1" />
-        <Affliction identifier="burn" strength="7.5" probability="0.5" />
-        <Affliction identifier="stun" strength="0.07" />
+        <Affliction identifier="scp_firelatexburn" strength="2" probability="0.5" />
+        <Affliction identifier="stun" strength="0.15" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.1,1.1" colormultiplier="255,100,100,225" />
@@ -1746,6 +1748,8 @@
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="30,-60" aimpos="80,-3" handle1="-64,-11" handle2="26,5" holdangle="40" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="MAG Worn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="291,385,288,61" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
+      <StatValue stattype="WalkingSpeed" value="-0.1" />
+      <StatValue stattype="SwimmingSpeed" value="-0.1" />
     </Wearable>
     <RangedWeapon reload="0.103" reloadnoskill="0.16" reloadskillrequirement="75" weapondamagemodifier="0.8" barrelpos="125,12" spread="24" unskilledspread="40" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
@@ -1753,7 +1757,8 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,6.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/mag1.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.15" />
-      <Sound file="%ModDir%/Sounds/mag2.ogg" type="OnUse" range="3000" volume="1.15" />
+      <Sound file="%ModDir%/Sounds/mag1.ogg" type="OnUse" range="3000" volume="1.15" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/mag1.ogg" type="OnUse" range="3000" volume="1.15" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse" target="This" Condition="-85" />
       <StatusEffect type="Always" target="This" Condition="1">
         <Conditional condition="gt 0" />
@@ -1781,7 +1786,7 @@
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.85" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="23" />
       </StatusEffect>
-      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.3" setvalue="true" />
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
@@ -1974,6 +1979,7 @@
       <StatusEffect type="OnUse" target="This" condition="-100">
         <RequiredItem items="scp_scarextmag" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.6" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="762ammo" hide="false" itempos="-3.5,-9" />
@@ -2020,7 +2026,7 @@
     <Sprite texture="%ModDir%/Weapons/heavyweapons.png" sourcerect="252,191,284,83" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="67,-10" aimpos="75,2" handle1="-55,-17" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.75" reloadnoskill="1.65" weapondamagemodifier="1.65" reloadskillrequirement="75" barrelpos="110,9" spread="3" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.75" reloadnoskill="1.65" weapondamagemodifier="1.65" penetrationmultiplier="1.15" reloadskillrequirement="75" barrelpos="110,9" spread="3" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
@@ -2045,6 +2051,7 @@
       <StatusEffect type="OnUse" target="This" condition="-200">
         <RequiredItem items="scp_scarextmag" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.4" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="762ammo" itempos="-10.5,-10" />
@@ -2154,7 +2161,7 @@
         <Affliction identifier="bleeding" strength="20" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="24" />
         <Affliction identifier="gunshotwound" strength="12" probability="0.2" />
-        <Affliction identifier="stun" strength="0.12" />
+        <Affliction identifier="stun" strength="0.35" probability="0.4" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -2344,13 +2351,13 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="250,469,190,91" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="49,-7" handle1="-17,-5" handle2="28,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.11" reloadnoskill="0.14" weapondamagemodifier="1.2" reloadskillrequirement="45" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.11" reloadnoskill="0.145" weapondamagemodifier="1.1" reloadskillrequirement="45" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/45smg2.ogg" type="OnUse" range="2500" />
-      <Sound file="%ModDir%/Sounds/45smg3.ogg" type="OnUse" range="2500" />
+      <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15.0" />
       </StatusEffect>
@@ -2448,6 +2455,8 @@
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="80,-5" aimpos="85,3" handle1="-90,-18" handle2="35,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="AR50 Worn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="4,549,346,80" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.43" origin="0.5,1" />
+      <StatValue stattype="WalkingSpeed" value="-0.15" />
+      <StatValue stattype="SwimmingSpeed" value="-0.15" />
     </Wearable>
     <RangedWeapon reload="3" barrelpos="200,9" spread="0.25" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
@@ -2479,6 +2488,7 @@
         <Affliction identifier="stun" strength="0.75" />
         <Affliction identifier="blunttrauma" strength="24" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.2" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="127ammo" />
@@ -2572,7 +2582,7 @@
         <Affliction identifier="bleeding" strength="65" />
         <Affliction identifier="gunshotwound" strength="55" />
         <Affliction identifier="explosiondamage" strength="25" probability="0.4" />
-        <Affliction identifier="burn" strength="70" />
+        <Affliction identifier="scp_firelatexburn" strength="50" />
         <Affliction identifier="stun" strength="0.3" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -2917,7 +2927,7 @@
         <Affliction identifier="bleeding" strength="5" probability="0.15" />
         <Affliction identifier="gunshotwound" strength="10" />
         <Affliction identifier="explosiondamage" strength="5" probability="0.15" />
-        <Affliction identifier="stun" strength="0.06" />
+        <Affliction identifier="stun" strength="0.1" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -3213,7 +3223,7 @@
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/441.ogg" type="OnUse" range="3500" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/442.ogg" type="OnUse" range="3500" />
+      <Sound file="%ModDir%/Sounds/441.ogg" type="OnUse" range="3500" frequencymultiplier="0.95" />
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.15" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8,3.5" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,7.0" colormultiplier="255,200,200,200" />
@@ -3320,7 +3330,7 @@
     </Price>
     <Fabricate suitablefabricators="ammofabricator" requiredtime="30" amount="6">
       <RequiredSkill identifier="weapons" level="45" />
-      <RequiredItem identifier="scp_44round" />
+      <RequiredItem identifier="scp_44round" amount="6" />
       <RequiredItem identifier="titanium" amount="2" />
       <RequiredItem identifier="flashpowder" amount="2" />
     </Fabricate>
@@ -3633,7 +3643,7 @@
         <Affliction identifier="bleeding" strength="10" probability="0.15" />
         <Affliction identifier="gunshotwound" strength="20" />
         <Affliction identifier="gunshotwound" strength="10" probability="0.2" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.25" probability="0.3" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -3855,9 +3865,8 @@
       <RequiredSkill identifier="weapons" level="65" />
       <RequiredSkill identifier="electrical" level="50" />
       <RequiredItem identifier="nuclearshell" />
-      <RequiredItem identifier="incendium" amount="2" />
       <RequiredItem identifier="thoriumfuelrod" amount="2" />
-      <RequiredItem identifier="ic4block" />
+      <RequiredItem identifier="ic4block" amount="2" />
     </Fabricate>
     <InventoryIcon name="thermoinv" texture="%ModDir%/Ammo/railgunshells.png" sourcerect="246,47,45,44" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/railgunshells.png" sourcerect="6,74,214,43" depth="0.55" origin="0.5,0.5" />

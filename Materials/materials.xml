@@ -66,7 +66,7 @@
       <RequiredItem identifier="sulphuricacid" amount="2" />
     </Fabricate>
     <Deconstruct time="10">
-      <Item identifier="incendium" mincondition="0.1" outcondition="0.5" />
+      <Item identifier="scp_replicatinglatex" mincondition="0.1" outcondition="0.5" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Medical/medical.png" sourcerect="374,259,31,61" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="374,259,31,61" depth="0.6" origin="0.5,0.5" />
@@ -77,26 +77,23 @@
       <StatusEffect type="OnFailure" target="This" Condition="-100" disabledeltatime="true" />
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="10.0">
         <Sound file="%ModDir%/Medical/Sounds/latex.ogg" type="OnUse" range="300" />
-        <Affliction identifier="burn" amount="6" />
-        <Affliction identifier="acidburn" amount="2" />
-        <Affliction identifier="organdamage" amount="2" />
+        <Affliction identifier="scp_firelatexburn" amount="3" />
+        <Affliction identifier="organdamage" amount="1.5" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget">
-        <Affliction identifier="scp_devilpoisoning" amount="1" probability="0.25" />
+        <Affliction identifier="scp_devilpoisoning" amount="1" probability="0.1" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="5.0">
         <Sound file="%ModDir%/Medical/Sounds/latexfail.ogg" type="OnUse" range="1500" />
-        <Affliction identifier="burn" amount="4" />
-        <Affliction identifier="organdamage" amount="2" />
+        <Affliction identifier="scp_firelatexburn" amount="1.5" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" range="200" interval="5">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="burn" amount="10" probability="0.1" />
-        <Affliction identifier="burn" amount="15" probability="0.05" />
-        <Affliction identifier="acidburn" amount="20" probability="0.05" />
+        <Affliction identifier="scp_firelatexburn" amount="10" probability="0.1" />
+        <Affliction identifier="scp_firelatexburn" amount="15" probability="0.05" />
       </StatusEffect>
     </MeleeWeapon>
   </Item>
@@ -114,9 +111,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredSkill identifier="mechanical" level="20" />
-      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="plastic" amount="3" />
       <RequiredItem identifier="steel" amount="2" />
-      <RequiredItem identifier="rubber" />
+      <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
     <Deconstruct time="25">
       <Item identifier="plastic" copycondition="true" />
@@ -155,8 +152,8 @@
       <Item identifier="steel" copycondition="true" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,71,197,115" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,71,197,115" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,71,148,70" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,71,148,70" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -187,8 +184,8 @@
       <Item identifier="steel" copycondition="true" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,187,245,95" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,187,245,95" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,141,159,70" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,141,159,70" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -221,8 +218,8 @@
       <Item identifier="steel" copycondition="true" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="5,284,249,123" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="5,284,249,123" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,212,158,71" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,212,158,71" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -255,7 +252,7 @@
       <Item identifier="steel" copycondition="true" />
       <Item identifier="titaniumaluminiumalloy" copycondition="true" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="1,408,338,148" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,284,169,81" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -287,7 +284,7 @@
       <Item identifier="scp_durasteel" copycondition="true" />
       <Item identifier="dementonite" copycondition="true" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="1,558,374,168" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,365,170,82" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -311,7 +308,7 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="20" amount="2">
       <RequiredSkill identifier="weapons" level="15" />
       <RequiredSkill identifier="mechanical" level="20" />
-      <RequiredItem identifier="aluminium" amount="3" />
+      <RequiredItem identifier="aluminium" amount="2" />
       <RequiredItem identifier="steel" amount="2" />
       <RequiredItem identifier="copper" />
     </Fabricate>
@@ -319,8 +316,8 @@
       <Item identifier="steel" copycondition="true" />
       <Item identifier="aluminium" copycondition="true" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="700,0,200,159" origin="0.5,0.5" />
-    <Sprite name="basicweaponsbox" texture="%ModDir%/Materials/materials.png" sourcerect="523,46,167,94" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="155,-4,84,84" origin="0.5,0.5" />
+    <Sprite name="basicweaponsbox" texture="%ModDir%/Materials/materials.png" sourcerect="159,95,94,55" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -333,19 +330,12 @@
     <PreferredContainer primary="storagecab" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab,wreckengcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
     <Price baseprice="2000"></Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="25">
-      <RequiredSkill identifier="weapons" level="85" />
-      <RequiredSkill identifier="electrical" level="150" />
-      <RequiredItem identifier="fulgurium" amount="8" />
-      <RequiredItem identifier="scp_durasteel" amount="4" />
-      <RequiredItem identifier="copper" amount="6" />
-    </Fabricate>
     <Deconstruct time="25">
       <Item identifier="copper" />
-      <Item identifier="fulgurium" amount="4" />
+      <Item identifier="scp_durasteel" amount="4" />
     </Deconstruct>
-    <InventoryIcon name="taupartsinv" texture="%ModDir%/Materials/materials.png" sourcerect="681,542,219,90" depth="0.55" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="8,729,361,155" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon name="taupartsinv" texture="%ModDir%/Materials/materials.png" sourcerect="1,451,169,70" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="1,451,169,70" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="50" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -414,7 +404,7 @@
     <PreferredContainer secondary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
-    <Deconstruct time="15" chooserandom="true" amount="1">
+    <Deconstruct time="15" chooserandom="true" amount="2">
       <Item identifier="iron" commonness="0.75" />
       <Item identifier="scp_basicparts" commonness="0.2" outcondition="0.5" />
       <Item identifier="steel" commonness="0.4" outcondition="0.5" />
@@ -458,10 +448,10 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_picture" category="material" subcategory="Anomalous" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_picture" category="material" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer secondary="ruinstoragelarge,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.007" />
+    <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.0065" />
+    <PreferredContainer secondary="ruinstoragelarge,ruinstoragesmall,ruinstorage" minamount="0" maxamount="1" spawnprobability="0.009" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="2000" sold="false">
       <Price storeidentifier="merchantoutpost" multiplier="0.1" sold="false" />
@@ -473,27 +463,28 @@
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="660,523,110,110" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="39" density="25" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,LeftHand,RightHand" aimpos="60,20" holdangle="30" handle1="15,-45" aimangle="-20" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="NearbyCharacters" range="600" interval="2">
-        <Affliction identifier="psychosis" amount="30" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="500" interval="15">
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="500" interval="6">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_wastingdisease" amount="1" probability="0.01" />
-        <Affliction identifier="scp_lineavirus" amount="1" probability="0.01" />
+        <Affliction identifier="scp_psidamage" amount="60" probability="0.25" />
         <Affliction identifier="scp_vomiting" amount="300" probability="0.1" />
+        <Affliction identifier="psychosis" amount="60" probability="0.3" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" range="500">
+        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="25" velocitymax="50" particlespersecond="50" scalemin="0.5" scalemax="0.75" colormultiplier="200,0,0,255" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This,NearbyCharacters" disabledeltatime="true" interval="0.25" range="700">
         <Affliction identifier="psychosis" amount="15" probability="0.15" />
-        <Affliction identifier="scp_psidamage" amount="5" probability="0.65" />
-        <Affliction identifier="nausea" amount="15" probability="0.15" />
-        <Affliction identifier="progressivestun" amount="1" probability="0.25" />
+        <Affliction identifier="scp_psidamage" amount="6" probability="0.9" />
+        <Affliction identifier="nausea" amount="10" probability="0.15" />
+        <Affliction identifier="progressivestun" amount="1" probability="0.1" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This">
         <Sound file="%ModDir%/Medical/Sounds/psiexposure.ogg" range="800" volume="2" loop="true" />
+        <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="35" velocitymin="25" velocitymax="75" emitinterval="0.5" particleamount="16" scalemin="0.5" scalemax="1" particlespersecond="16" colormultiplier="200,25,25,255" />
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_ae1025" category="material" health="900" subcategory="Anomalous" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_ae1025" category="material" health="900" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab,wreckmedcab,wrecktoxcab,ruinstoragelarge,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.0065" />
     <PreferredContainer secondary="locker" />
@@ -586,11 +577,11 @@
         <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="25" velocitymax="50" particlespersecond="50" scalemin="0.5" scalemax="0.75" colormultiplier="175,50,50,255" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="25" velocitymin="2" velocitymax="5" emitinterval="2" particleamount="8" particlespersecond="2" colormultiplier="175,50,50,255" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="2">
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="3">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
         <Affliction identifier="scp_psidamage" amount="18" />
-        <Affliction identifier="scp_psidamage" amount="36" probability="0.2" />
-        <Affliction identifier="scp_psidamage" amount="64" probability="0.05" />
+        <Affliction identifier="scp_psidamage" amount="36" probability="0.25" />
+        <Affliction identifier="scp_psidamage" amount="64" probability="0.1" />
       </StatusEffect>
     </Holdable>
   </Item>
@@ -690,7 +681,6 @@
       <Item identifier="scp_mp443" commonness="0.65" />
       <Item identifier="scp_python" commonness="0.45" />
       <Item identifier="scp_anaconda" commonness="0.35" />
-      <Item identifier="scp_rhino" commonness="0.45" />
       <Item identifier="scp_deagle" commonness="0.15" />
       <Item identifier="scp_rsh12" commonness="0.1" />
       <Item identifier="scp_ruger9" commonness="0.05" />
@@ -700,7 +690,7 @@
       <Item identifier="scp_m29" commonness="0.1" />
       <Item identifier="scp_r8" commonness="0.1" />
       <Item identifier="scp_smg9" commonness="0.35" />
-      <Item identifier="smg" ccommonness="0.5" />
+      <Item identifier="smg" commonness="0.5" />
       <Item identifier="smgunique" commonness="0.2" />
       <Item identifier="scp_ump45" commonness="0.3" />
       <Item identifier="scp_uzi" commonness="0.35" />
@@ -788,7 +778,7 @@
       <Item identifier="titanium" copycondition="true" />
       <Item identifier="steel" copycondition="true" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="6,894,55,27" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="2,527,53,26" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="30" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -811,7 +801,7 @@
     <Holdable canBeCombined="false" slots="Any,RightHand,LeftHand" handle1="0,0" holdangle="90" msg="ItemMsgPickUpSelect"></Holdable>
     <AiTarget sightrange="1250" static="true" />
   </Item>
-  <Item name="" identifier="scp_erlangshenium" category="Material" subcategory="Anomalous" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_erlangshenium" category="Material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.075" />
     <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.05" />
@@ -862,7 +852,7 @@
       <Item identifier="titanium" copycondition="true" />
       <Item identifier="steel" copycondition="true" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="545,147,124,77" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="256,95,124,77" depth="0.55" origin="0.5,0.5" />
     <Body width="50" height="25" density="30" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -871,7 +861,7 @@
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
   </Item>
-  <Item name="" identifier="scp_noxcium" category="material" subcategory="Anomalous" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_noxcium" category="material" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.04" />
     <PreferredContainer secondary="ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.04" />

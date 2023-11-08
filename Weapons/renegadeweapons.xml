@@ -27,7 +27,7 @@
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="scp_ak74m" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
-      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="titaniumaluminiumalloy" />
       <RequiredItem identifier="plastic" amount="2" />
     </Fabricate>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="139,85,69,78" origin="0.5,0.5" />
@@ -111,7 +111,7 @@
     <Sprite texture="%ModDir%/Weapons/heavyweapons.png" sourcerect="3,637,308,74" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="80,-7" aimpos="80,10" handle1="-65,-15" handle2="-10,8" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.65" reloadnoskill="1" weapondamagemodifier="2" reloadskillrequirement="60" barrelpos="95,24" spread="3" unskilledspread="32" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.65" reloadnoskill="1" weapondamagemodifier="1.75" penetrationmultiplier="1.15" reloadskillrequirement="60" barrelpos="95,24" spread="3" unskilledspread="32" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -132,6 +132,7 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="akammo" />
       <RequiredSkill identifier="weapons" level="65" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="akammo" hide="false" itempos="-7,-8" excludeditems="scp_akdrummag" />
@@ -217,7 +218,7 @@
     </Deconstruct>
     <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="25" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="40" />
-      <RequiredItem identifier="flashpowder" amount="3" />
+      <RequiredItem identifier="flashpowder" amount="4" />
       <RequiredItem identifier="lead" amount="4" />
       <RequiredItem identifier="steel" amount="2" />
     </Fabricate>
@@ -225,7 +226,7 @@
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="scp_akdrummag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="lead" amount="4" />
-      <RequiredItem identifier="flashpowder" amount="3" />
+      <RequiredItem identifier="flashpowder" amount="4" />
     </Fabricate>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="0,52,42,52" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
@@ -263,14 +264,14 @@
     <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="20" requiresrecipe="false" amount="2">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_akmag" amount="2" />
-      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem identifier="flashpowder" />
       <RequiredItem identifier="titanium" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem tag="ak30mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem identifier="titanium" />
-      <RequiredItem identifier="flashpowder" />
+      <RequiredItem identifier="flashpowder" mincondition="0.5" />
     </Fabricate>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="44,1,42,51" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
@@ -307,9 +308,9 @@
     <Fabricate suitablefabricators="ammofabricator" requiredtime="30" requiresrecipe="false" amount="2">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredSkill identifier="electrical" level="30" />
-      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem identifier="scp_akmag" amount="2" />
+      <RequiredItem identifier="flashpowder" />
       <RequiredItem identifier="depletedfuel" />
-      <RequiredItem identifier="plastic" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
@@ -342,7 +343,7 @@
         <Affliction identifier="bleeding" strength="10" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="17" />
         <Affliction identifier="gunshotwound" strength="9" probability="0.2" />
-        <Affliction identifier="stun" strength="0.07" />
+        <Affliction identifier="stun" strength="0.2" probability="0.35" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -363,10 +364,11 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="2" itemdamage="4" severlimbsprobability="0.05" penetration="0.125">
         <Affliction identifier="bleeding" strength="13" />
-        <Affliction identifier="bleeding" strength="6" probability="0.2" />
+        <Affliction identifier="bleeding" strength="6.5" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="15" />
+        <Affliction identifier="gunshotwound" strength="5" probability="0.25" />
         <Affliction identifier="explosiondamage" strength="7.5" probability="0.2" />
-        <Affliction identifier="stun" strength="0.06" />
+        <Affliction identifier="stun" strength="0.2" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -389,10 +391,10 @@
       <Attack structuredamage="1.0" targetforce="1" itemdamage="5" severlimbsprobability="0.05" penetration="0.25">
         <Affliction identifier="bleeding" strength="8" />
         <Affliction identifier="gunshotwound" strength="10" />
-        <Affliction identifier="explosiondamage" strength="8" probability="0.15" />
+        <Affliction identifier="explosiondamage" strength="10" probability="0.2" />
         <Affliction identifier="radiationsickness" strength="4" />
         <Affliction identifier="radiationsickness" strength="4" probability="0.2" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.15" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,50,225,255" />
@@ -561,12 +563,12 @@
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="scp_ak74mag" amount="3" />
       <RequiredItem identifier="magnesium" amount="2" />
-      <RequiredItem identifier="titanium" amount="2" />
+      <RequiredItem identifier="titanium" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem tag="ak7430mag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem identifier="titanium" mincondition="0.6" />
+      <RequiredItem identifier="titanium" mincondition="0.5" />
       <RequiredItem identifier="magnesium" mincondition="0.6" />
     </Fabricate>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="40,106,37,54" origin="0.5,0.5" />
@@ -604,7 +606,7 @@
     <Fabricate suitablefabricators="ammofabricator" requiredtime="25" requiresrecipe="false" amount="2">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_ak74apmag" amount="2" />
-      <RequiredItem identifier="magnesium" amount="2" />
+      <RequiredItem identifier="magnesium" />
       <RequiredItem identifier="depletedfuel" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
@@ -637,15 +639,15 @@
     </Deconstruct>
     <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="30" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem identifier="lead" amount="3" />
-      <RequiredItem identifier="magnesium" amount="3" />
+      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="magnesium" amount="2" />
       <RequiredItem identifier="plastic" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="scp_ak74extmag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem identifier="lead" amount="3" />
-      <RequiredItem identifier="magnesium" amount="3" />
+      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="magnesium" amount="2" />
     </Fabricate>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="116,106,37,56" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
@@ -748,12 +750,12 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="2.5" itemdamage="2" severlimbsprobability="0.05" penetration="0.06">
+      <Attack structuredamage="1.0" targetforce="2.5" itemdamage="2" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="9" />
-        <Affliction identifier="bleeding" strength="7" probability="0.1" />
+        <Affliction identifier="bleeding" strength="6" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="gunshotwound" strength="10" probability="0.2" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.15" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -772,12 +774,13 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="2" itemdamage="3" severlimbsprobability="0.05" penetration="0.12">
+      <Attack structuredamage="1.0" targetforce="2" itemdamage="3" severlimbsprobability="0.05" penetration="0.1">
         <Affliction identifier="bleeding" strength="8" />
         <Affliction identifier="bleeding" strength="6" probability="0.075" />
         <Affliction identifier="gunshotwound" strength="10" />
+        <Affliction identifier="gunshotwound" strength="5" probability="0.25" />
         <Affliction identifier="explosiondamage" strength="5" probability="0.2" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.15" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -797,13 +800,13 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="50,50,225,200" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="4" severlimbsprobability="0.05" penetration="0.24">
+      <Attack structuredamage="1.0" targetforce="1.75" itemdamage="4" severlimbsprobability="0.05" penetration="0.2">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="gunshotwound" strength="9" />
-        <Affliction identifier="explosiondamage" strength="5" probability="0.1" />
+        <Affliction identifier="explosiondamage" strength="5" probability="0.15" />
         <Affliction identifier="radiationsickness" strength="4" />
         <Affliction identifier="radiationsickness" strength="4" probability="0.2" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.15" probability="0.15" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="50,50,225,255" />
@@ -850,13 +853,13 @@
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="0,145,98,75" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimpos="70,5" handle1="-33,-7" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.28" barrelpos="30,11" spread="10" unskilledspread="20" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.28" barrelpos="30,11" spread="10" penetrationmultiplier="0.8" unskilledspread="20" combatPriority="60" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/mp4431.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/mp4432.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/mp4433.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/mp4431.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/mp4431.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse" target="This" Condition="-400" />
       <StatusEffect type="Always" target="This" Condition="6">
         <Conditional condition="gt 0" />
@@ -912,19 +915,18 @@
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
       <RequiredItem identifier="plastic" amount="4" />
-      <RequiredItem identifier="titaniumaluminiumalloy" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
     <Deconstruct time="15">
       <Item identifier="steel" />
-      <Item identifier="scp_basicparts" />
-      <Item identifier="scp_basicparts" />
+      <Item identifier="scp_basicparts" amount="2" />
       <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="0,169,70,74" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="202,0,224,62" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,-5" handle1="-20,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.095" reloadnoskill="0.145" reloadskillrequirement="60" barrelpos="85,3" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.095" reloadnoskill="0.145" weapondamagemodifier="0.9" reloadskillrequirement="60" barrelpos="85,3" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -967,7 +969,7 @@
     <SkillRequirementHint identifier="weapons" level="70" />
   </Item>
   <!--PKP Pecheneg-->
-  <Item name="" description="" identifier="scp_pkp" category="Weapon" subcategory="Renegade" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="weaponheavydrop">
+  <Item name="" description="" identifier="scp_pkp" category="Weapon" subcategory="Renegade" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,bulkyweapon" Scale="0.5" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="weaponheavydrop">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.04" minleveldifficulty="15" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
@@ -987,11 +989,8 @@
       </Price>
     </Price>
     <Deconstruct time="35">
-      <Item identifier="scp_basicparts" />
-      <Item identifier="scp_basicparts" />
-      <Item identifier="scp_basicparts" />
-      <Item identifier="steel" />
-      <Item identifier="steel" />
+      <Item identifier="scp_basicparts" amount="4" />
+      <Item identifier="steel" amount="2" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator,weaponfabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="50" />
@@ -1005,6 +1004,8 @@
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="30,-60" aimpos="75,-2" handle1="-60,-10" handle2="26,5" holdangle="40" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="PKP Worn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="289,465,301,72" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
+      <StatValue stattype="WalkingSpeed" value="-0.1" />
+      <StatValue stattype="SwimmingSpeed" value="-0.15" />
     </Wearable>
     <RangedWeapon reload="0.1" reloadnoskill="0.175" reloadskillrequirement="70" weapondamagemodifier="0.7" barrelpos="100,13" spread="26" unskilledspread="55" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
@@ -1012,8 +1013,8 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,6.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/pkp1.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.1" />
-      <Sound file="%ModDir%/Sounds/pkp2.ogg" type="OnUse" range="3000" volume="1.1" />
-      <Sound file="%ModDir%/Sounds/pkp3.ogg" type="OnUse" range="3000" volume="1.1" />
+      <Sound file="%ModDir%/Sounds/pkp1.ogg" type="OnUse" range="3000" volume="1.1" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/pkp1.ogg" type="OnUse" range="3000" volume="1.1" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse" target="This" Condition="-100" />
       <StatusEffect type="Always" target="This" Condition="1">
         <Conditional condition="gt 0" />
@@ -1025,7 +1026,7 @@
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.9" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25" />
       </StatusEffect>
-      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.25" setvalue="true" />
       <StatusEffect type="OnUse" target="Contained">
         <Use />
       </StatusEffect>
@@ -1071,7 +1072,7 @@
       <RequiredItem identifier="scp_rm93" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
       <RequiredItem identifier="plastic" amount="4" />
-      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="steel" amount="2" />
     </Fabricate>
     <Deconstruct time="15">
       <Item identifier="scp_basicparts" />
@@ -1111,6 +1112,7 @@
         <Conditional condition="lt 35" />
         <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="0.8" scalemax="1" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="saigaammo" hide="false" itempos="6,-6" />
@@ -1134,7 +1136,7 @@
         <Affliction identifier="bleeding" strength="6" />
         <Affliction identifier="gunshotwound" strength="6" probability="0.1" />
         <Affliction identifier="gunshotwound" strength="8" />
-        <Affliction identifier="stun" strength="0.075" />
+        <Affliction identifier="stun" strength="0.075" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1309,7 +1311,7 @@
     </Fabricate>
     <Deconstruct time="12">
       <Item identifier="steel" />
-      <Item identifier="plastic" />
+      <Item identifier="scp_basicparts" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="370,415,62,77" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="0,166,205,82" depth="0.55" origin="0.5,0.5" />
@@ -1443,7 +1445,7 @@
     <SkillRequirementHint identifier="weapons" level="40" />
   </Item>
   <!--OSV-96-->
-  <Item name="" identifier="scp_osv96" description="" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="weaponheavydrop">
+  <Item name="" identifier="scp_osv96" description="" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,bulkyweapon" Scale="0.45" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="weaponheavydrop">
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="25" />
     <PreferredContainer secondary="weaponholder" />
@@ -1480,6 +1482,8 @@
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="70,5" aimpos="70,-1" handle1="-70,-15" handle2="35,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="osvworn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="356,550,330,80" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.43" origin="0.5,1" />
+      <StatValue stattype="WalkingSpeed" value="-0.2" />
+      <StatValue stattype="SwimmingSpeed" value="-0.2" />
     </Wearable>
     <RangedWeapon reload="3" reloadnoskill="5" barrelpos="64,9" spread="3" unskilledspread="14" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
@@ -1518,6 +1522,7 @@
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="127ammo" />
       <RequiredSkill identifier="weapons" level="85" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.15" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="127ammo" />
@@ -1568,8 +1573,8 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/45smg2.ogg" type="OnUse" range="2500" />
-      <Sound file="%ModDir%/Sounds/45smg3.ogg" type="OnUse" range="2500" />
+      <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse" target="This" Condition="-175" />
       <StatusEffect type="Always" target="This" Condition="5">
         <Conditional condition="gt 0" />
@@ -1629,10 +1634,9 @@
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
     <Deconstruct time="35">
-      <Item identifier="steel" />
-      <Item identifier="steel" />
+      <Item identifier="steel" amount="2" />
+      <Item identifier="scp_basicparts" amount="2" />
       <Item identifier="titaniumaluminiumalloy" />
-      <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="332,500,70,78" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/heavyweapons.png" sourcerect="315,640,257,71" depth="0.55" origin="0.5,0.5" />
@@ -1683,6 +1687,7 @@
       <StatusEffect type="OnUse" target="This" condition="-250">
         <RequiredItem items="scp_scarextmag" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="762ammo" hide="false" itempos="-3,-2" rotation="4" />
@@ -1723,9 +1728,8 @@
       <RequiredItem identifier="steel" amount="2" />
     </Fabricate>
     <Deconstruct time="12">
+      <Item identifier="scp_basicparts" />
       <Item identifier="steel" />
-      <Item identifier="steel" />
-      <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="263,497,69,83" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/shotguns.png" sourcerect="1,185,239,48" depth="0.55" origin="0.5,0.5" />
@@ -1792,13 +1796,12 @@
       <RequiredItem identifier="scp_g3" />
       <RequiredItem identifier="scp_basicparts" amount="6" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
-      <RequiredItem identifier="steel" amount="6" />
+      <RequiredItem identifier="steel" amount="4" />
     </Fabricate>
     <Deconstruct time="12">
       <Item identifier="steel" />
+      <Item identifier="scp_basicparts" amount="4" />
       <Item identifier="titaniumaluminiumalloy" />
-      <Item identifier="titaniumaluminiumalloy" />
-      <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="404,498,70,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="492,436,227,109" depth="0.55" origin="0.5,0.5" />
@@ -1848,6 +1851,7 @@
       <StatusEffect type="OnUse" target="This" condition="-100">
         <RequiredItem items="scp_ash12mag" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="ashammo" hide="false" itempos="-22,-1" />

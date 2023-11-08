@@ -229,7 +229,7 @@
       <Item identifier="rubber" />
       <Item identifier="plastic" />
     </Deconstruct>
-    <InventoryIcon name="rpg7inv" texture="%ModDir%/Weapons/explosives.png" sourcerect="0,246,102,101" origin="0.5,0.5" />
+    <InventoryIcon name="rpg7inv" texture="%ModDir%/Weapons/explosives.png" sourcerect="0,251,60,60" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="0,63,292,71" depth="0.55" origin="0.5,0.5" />
     <Body width="292" height="71" density="50" />
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="40,6" aimpos="35,7.2" handle1="12,-22" handle2="-7,-23" holdangle="-35" msg="ItemMsgPickUpSelect" />
@@ -249,13 +249,14 @@
       </StatusEffect>
       <RequiredItems items="rpgammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="90" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" itempos="62.3,6.85" hideitems="false" containedspritedepth="0.551" containedstateindicatorstyle="bullet">
       <Containable items="rpgammo" />
     </ItemContainer>
     <aitarget sightrange="500" soundrange="500" fadeouttime="3" />
   </Item>
-  <Item name="" description="" identifier="scp_rpg7he" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7he" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="10" />
@@ -309,13 +310,13 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7phys" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7phys" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="20" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.0075" minleveldifficulty="20" />
     <Price baseprice="650" sold="false"></Price>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="50" amount="2">
+    <Fabricate suitablefabricators="ammofabricator" requiredtime="50" amount="1">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="uex" amount="2" />
       <RequiredItem identifier="physicorium" />
@@ -329,7 +330,7 @@
     <Sprite texture="%ModDir%/Ammo/rpgrockets.png" sourcerect="0,131,197,24" depth="0.55" origin="0.5,0.5" />
     <Body width="200" height="40" density="30" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" launchimpulse="30.0" sticktocharacters="false">
+    <Projectile characterusable="false" launchimpulse="90.0" sticktocharacters="false">
       <Attack structuredamage="150" penetration="1">
         <Affliction identifier="explosiondamage" strength="100" />
       </Attack>
@@ -350,12 +351,12 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7latex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7latex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.02" minleveldifficulty="25" />
     <Price baseprice="500" sold="false"></Price>
-    <Fabricate suitablefabricators="chemstation" requiredtime="35" amount="2">
+    <Fabricate suitablefabricators="chemstation" requiredtime="35" amount="1">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredSkill identifier="medical" level="25" />
       <RequiredItem identifier="uex" />
@@ -387,15 +388,15 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7devilblood" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7devilblood" category="Weapon" subcategory="Chemical Weapons" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.02" minleveldifficulty="15" />
     <Price baseprice="400" sold="false"></Price>
-    <Fabricate suitablefabricators="chemstation" requiredtime="35" amount="2">
+    <Fabricate suitablefabricators="chemstation" requiredtime="35" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
       <RequiredSkill identifier="medical" level="55" />
-      <RequiredItem identifier="scp_rpg7latex" amount="2" />
+      <RequiredItem identifier="scp_rpg7latex" />
       <RequiredItem identifier="scp_devilsblood" />
       <RequiredItem identifier="flashpowder" />
     </Fabricate>
@@ -424,15 +425,15 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" description="" identifier="scp_rpg7incend" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_rpg7incend" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="scp_rpg7" minamount="1" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="10" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.08" minleveldifficulty="10" />
     <Price baseprice="300" sold="false"></Price>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="30" amount="2">
+    <Fabricate suitablefabricators="ammofabricator" requiredtime="30" amount="1">
       <RequiredSkill identifier="weapons" level="60" />
-      <RequiredItem identifier="scp_rpg7he" amount="2" />
+      <RequiredItem identifier="scp_rpg7he" amount="1" />
       <RequiredItem identifier="scp_firelatex" />
       <RequiredItem identifier="flashpowder" />
     </Fabricate>
@@ -484,22 +485,22 @@
       <Item identifier="steel" amount="2" />
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
-    <InventoryIcon name="m32inv" texture="%ModDir%/Weapons/explosives.png" sourcerect="0,347,102,101" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="0,134,173,54" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon name="m32inv" texture="%ModDir%/Weapons/explosives.png" sourcerect="124,251,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="0,134,182,54" depth="0.55" origin="0.5,0.5" />
     <Body width="170" height="40" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="40,-20" aimpos="45,-10" handle1="-33,-15" handle2="26,5" holdangle="-25" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="50,-20" aimpos="50,-2" handle1="-36,-14" handle2="26,5" holdangle="-25" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="MGL Worn" texture="%ModDir%/Weapons/explosives.png" canbehiddenbyotherwearables="false" sourcerect="0,134,173,54" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.45,1.2" />
+      <sprite name="MGL Worn" texture="%ModDir%/Weapons/explosives.png" canbehiddenbyotherwearables="false" sourcerect="0,134,182,54" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.45,1.2" />
     </Wearable>
     <RangedWeapon barrelpos="80,10" spread="8" reload="0.9" reloadnoskill="1.75" reloadskillrequirement="75" unskilledspread="25" combatPriority="75" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflashrailgun" particleamount="1" velocitymin="50" velocitymax="100" scalemin="0.1" scalemax="0.15" />
       <Sound file="%ModDir%/Sounds/m321.ogg" type="OnUse" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/m322.ogg" type="OnUse" />
-      <Sound file="%ModDir%/Sounds/m323.ogg" type="OnUse" />
+      <Sound file="%ModDir%/Sounds/m321.ogg" type="OnUse" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/m321.ogg" type="OnUse" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2" shockwave="true" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="15.0" />
+        <Explosion range="150.0" force="4" shockwave="false" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="50.0" />
       </StatusEffect>
       <RequiredItems items="grenade" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="75" />
@@ -566,7 +567,6 @@
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.125" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
-    <PreferredContainer primary="armcab" secondary="locker" />
     <Price baseprice="550" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" multiplier="1.35" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="1" />
@@ -586,10 +586,10 @@
       <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon name="ag36inv" texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="549,92,64,67" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="249,3,147,49" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="249,3,159,51" depth="0.55" origin="0.5,0.5" />
     <Body width="170" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-20" aimpos="42,-10" handle1="-5,-10" handle2="26,5" holdangle="-25" />
-    <RangedWeapon barrelpos="80,11" spread="12" reload="1.5" unskilledspread="30" combatPriority="75" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="47,-20" aimpos="47,2" handle1="-8,-12" handle2="26,5" holdangle="-25" />
+    <RangedWeapon barrelpos="80,11" spread="12" reload="1.5" reloadnoskill="3" reloadskillrequirement="75" unskilledspread="30" combatPriority="75" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflashchaingun" particleamount="1" velocitymin="0" velocitymax="0" scalemin="0.5" scalemax="0.6" />
@@ -598,7 +598,7 @@
       <Sound file="Content/Items/Weapons/GrenadeLauncherShot2.ogg" type="OnUse" />
       <Sound file="Content/Items/Weapons/GrenadeLauncherShot3.ogg" type="OnUse" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.25" shockwave="false" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="8.0" />
+        <Explosion range="150.0" force="4" shockwave="false" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="50.0" />
       </StatusEffect>
       <RequiredItems items="grenade" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="65" />
@@ -711,12 +711,12 @@
       </StatusEffect>
     </ItemComponent>
   </Item>
-  <Item name="devil Emitter" identifier="scp_devilgasshotgun" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="10" depth="0.1" isdangerous="true" noninteractable="true">
+  <Item name="devil Emitter" identifier="scp_devilgasshotgun" Scale="1" tags="gas" sonarsize="0" hideinmenus="true" health="15" depth="0.1" isdangerous="true" noninteractable="true">
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <Body width="38" height="15" bodytype="kinematic" />
     <ItemComponent>
       <StatusEffect type="OnSpawn" target="This" duration="1">
-        <ParticleEmitter particle="acidmistgrenade" particlespersecond="3" scalemin="0.5" scalemax="0.6" anglemin="0" anglemax="360" colormultiplier="255,0,0,150" copyentityangle="false" />
+        <ParticleEmitter particle="acidmistgrenade" particlespersecond="3" scalemin="0.75" scalemax="0.85" anglemin="0" anglemax="360" colormultiplier="255,0,0,150" copyentityangle="false" />
       </StatusEffect>
       <StatusEffect type="OnSpawn" target="This" duration="4">
         <ParticleEmitter particle="smoke" particleburstamount="3" particleburstinterval="0.5" particlespersecond="2" scalemin="4" scalemax="6" anglemin="0" anglemax="360" colormultiplier="255,0,0,175" copyentityangle="false" />
@@ -724,8 +724,8 @@
       <StatusEffect type="Always" target="This" disabledeltatime="false" condition="-1">
         <Sound file="Content/Items/Tools/Sprayer.ogg" range="300" volume="0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="150" interval="1" stackable="false" disabledeltatime="true" targetlimbs="Torso">
-        <Affliction identifier="scp_devilsbreathexposure" strength="3" />
+      <StatusEffect type="Always" target="NearbyCharacters" range="250" interval="0.5" stackable="false" disabledeltatime="true" targetlimbs="Torso">
+        <Affliction identifier="scp_devilsbreathexposure" strength="4" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
@@ -1062,7 +1062,7 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
   <Item name="" description="" identifier="scp_psigrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" hideinmenus="true" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="ruinstoragelarge,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.01" />
+    <PreferredContainer primary="ruinstoragelarge,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.007" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="15" />
     <Price baseprice="400" sold="false"></Price>
     <Deconstruct time="10">
@@ -1102,7 +1102,9 @@
     <AiTarget sightrange="3000.0" soundrange="1000" sonardisruption="10" static="True" />
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <ItemComponent>
-      <StatusEffect type="Always" target="This" condition="-1" />
+      <StatusEffect type="Always" target="This" condition="-1">
+        <Sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" type="always" range="1100" volume="2" loop="true" />
+      </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters" range="1000" interval="0.5">
         <Affliction identifier="scp_psidamage" strength="200" />
       </StatusEffect>
@@ -1110,5 +1112,87 @@
         <Remove />
       </StatusEffect>
     </ItemComponent>
+  </Item>
+  <Item name="" identifier="scp_at4" description="" category="Weapon" health="100" subcategory="Grenades and Explosives" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate" tags="mediumitem,weapon,explosive,demolitionsexpert,bulkyweapon" scale="0.57">
+    <PreferredContainer primary="secarmcab" spawnprobability="0.05" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="10" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="10" />
+    <Price baseprice="900" displaynonempty="true" minleveldifficulty="15">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
+        <Reputation faction="coalition" min="65" />
+      </Price>
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
+        <Reputation faction="coalition" min="65" />
+      </Price>
+    </Price>
+    <Fabricate suitablefabricators="weaponfabricator" requiredtime="70">
+      <RequiredSkill identifier="weapons" level="75" />
+      <RequiredItem identifier="scp_explosiveskit" mincondition="0.5" />
+      <RequiredItem identifier="c4block" amount="2" />
+      <RequiredItem identifier="plastic" amount="4" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="steel" />
+      <Item identifier="rubber" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <InventoryIcon name="at4inv" texture="%ModDir%/Weapons/explosives.png" sourcerect="63,251,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/explosives.png" sourcerect="2,4,203,48" depth="0.55" origin="0.5,0.5" />
+    <Body width="292" height="71" density="50" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="30,6" aimpos="30,7" handle1="6,-7" handle2="27,-21" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="AT-4 Worn" texture="%ModDir%/Weapons/explosives.png" canbehiddenbyotherwearables="false" sourcerect="2,4,203,48" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.45,0.96" />
+    </Wearable>
+    <RangedWeapon reload="3" reloadnoskill="6" reloadskillrequirement="80" barrelpos="102,9" spread="4" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="8" velocitymin="300" velocitymax="900" minsize="1" maxsize="2" anglemin="-15" anglemax="15" copyentityangle="true" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="weldspark" particleamount="12" velocitymin="900" velocitymax="1500" minsize="2" maxsize="4" anglemin="-25" anglemax="25" copyentityangle="true" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="explosionsmoke" particleamount="12" velocitymin="900" velocitymax="1500" minsize="2" maxsize="4" anglemin="260" anglemax="280" copyentityangle="true" />
+      <Sound file="%ModDir%/Sounds/rpg7.ogg" type="OnUse" volume="1.5" range="3000" />
+      <StatusEffect type="OnUse">
+        <Explosion range="150.0" force="0.3" shockwave="true" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="25.0" />
+      </StatusEffect>
+      <RequiredSkill identifier="weapons" level="90" />
+      <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.25" setvalue="true" />
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true" condition="-1000"></StatusEffect>
+    </RangedWeapon>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_at4proj" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_at4proj" />
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifier="scp_at4proj" spawnposition="This" />
+      </StatusEffect>
+    </ItemContainer>
+    <aitarget sightrange="500" soundrange="500" fadeouttime="3" />
+  </Item>
+  <Item name="" description="" identifier="scp_at4proj" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,rpgammo" Scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+    <InventoryIcon name="rpg7heinv" texture="%ModDir%/Ammo/rpgrockets.png" sourcerect="0,0,66,67" origin="0.5,0.5" colormultiplier="0,0,0,255" />
+    <Sprite texture="%ModDir%/Ammo/rpgrockets.png" sourcerect="0,77,197,25" depth="0.55" origin="0.5,0.5" colormultiplier="0,0,0,255" />
+    <Body width="200" height="40" density="30" />
+    <Projectile characterusable="false" launchimpulse="50.0" sticktocharacters="false">
+      <Attack structuredamage="75" penetration="0.5">
+        <Affliction identifier="explosiondamage" strength="100" />
+      </Attack>
+      <sound file="Content/Items/Weapons/FragGrenade40mmShot1.ogg" type="OnImpact" range="500" selectionmode="Random" />
+      <sound file="Content/Items/Weapons/FragGrenade40mmShot2.ogg" type="OnImpact" range="500" />
+      <StatusEffect type="OnImpact" target="This" Condition="-100.0" disabledeltatime="true">
+        <Explosion range="600.0" ballastfloradamage="80" structuredamage="5" levelwalldamage="15" itemdamage="15" force="10.0" severlimbsprobability="1">
+          <Affliction identifier="bleeding" strength="50" />
+          <Affliction identifier="explosiondamage" strength="75" />
+          <Affliction identifier="stun" strength="1.5" />
+        </Explosion>
+        <sound file="%ModDir%/Sounds/rocketgrenadebang.ogg" range="7500" volume="1.5" />
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="weldspark" particleamount="30" scalemin="1" scalemax="2.5" velocitymin="6000" velocitymax="8000" anglemin="-360" anglemax="360" highqualitycollisiondetection="true" />
+        <ParticleEmitter particle="impactfirearm" particleamount="1" scalemin="10" scalemax="15" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+    </Projectile>
   </Item>
 </Items>

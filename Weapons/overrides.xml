@@ -112,7 +112,7 @@
           <Affliction identifier="bleeding" strength="10" probability="0.2" />
           <Affliction identifier="gunshotwound" strength="6" />
           <Affliction identifier="gunshotwound" strength="12" probability="0.25" />
-          <Affliction identifier="stun" strength="0.1" />
+          <Affliction identifier="stun" strength="0.25" probability="0.2" />
         </Attack>
         <StatusEffect type="OnImpact" target="UseTarget">
           <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -654,8 +654,8 @@
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
         <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" selectionmode="Random" />
-        <Sound file="%ModDir%/Sounds/assaultrifle2.ogg" type="OnUse" range="3000" />
-        <Sound file="%ModDir%/Sounds/assaultrifle3.ogg" type="OnUse" range="3000" />
+        <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
+        <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
         <StatusEffect type="OnUse">
           <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20.0" />
         </StatusEffect>
@@ -721,7 +721,7 @@
           <Affliction identifier="bleeding" strength="15" />
           <Affliction identifier="gunshotwound" strength="15" />
           <Affliction identifier="explosiondamage" strength="25" probability="0.35" />
-          <Affliction identifier="stun" strength="0.15" />
+          <Affliction identifier="stun" strength="0.15" probability="0.3" />
         </Attack>
         <StatusEffect type="OnImpact" target="UseTarget">
           <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2,2" />
@@ -771,8 +771,8 @@
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
         <Sound file="%ModDir%/Sounds/autoshotgun1.ogg" type="OnUse" range="3000" selectionmode="Random" />
-        <Sound file="%ModDir%/Sounds/autoshotgun2.ogg" type="OnUse" range="3000" />
-        <Sound file="%ModDir%/Sounds/autoshotgun3.ogg" type="OnUse" range="3000" />
+        <Sound file="%ModDir%/Sounds/autoshotgun1.ogg" type="OnUse" range="3000" frequencymultiplier="0.97" />
+        <Sound file="%ModDir%/Sounds/autoshotgun1.ogg" type="OnUse" range="3000" frequencymultiplier="1.03" />
         <StatusEffect type="OnUse" target="This" Condition="-400" />
         <StatusEffect type="Always" target="This" Condition="5">
           <Conditional condition="gt 0" />
@@ -1049,8 +1049,8 @@
     </Projectile>
   </Item>
   <Item name="" identifier="lead" category="Material" maxstacksize="16" Tags="smallitem,petfood3" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="storagecab,mineralcab" minamount="0" maxamount="6" probability="0.75" />
-    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab,wrecksecarmcab" minamount="0" maxamount="12" spawnprobability="0.25" />
+    <PreferredContainer primary="storagecab,mineralcab" minamount="0" maxamount="6" probability="0.6" />
+    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab,wrecksecarmcab" minamount="0" maxamount="8" spawnprobability="0.15" />
     <Price baseprice="55">
       <Price storeidentifier="merchantoutpost" multiplier="1.35" minavailable="1" maxavailable="6" />
       <Price storeidentifier="merchantarmory" multiplier="1" minavailable="2" maxavailable="4" />
@@ -1225,8 +1225,8 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,12.0" colormultiplier="255,200,200,200" />
       <StatusEffect type="OnUse" forceplaysounds="true">
         <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" selectionmode="Random" volume="1.15" />
-        <Sound file="%ModDir%/Sounds/hmg2.ogg" type="OnUse" range="3500" volume="1.15" />
-        <Sound file="%ModDir%/Sounds/hmg3.ogg" type="OnUse" range="3500" volume="1.15" />
+        <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" volume="1.15" frequencymultiplier="0.9" />
+        <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" volume="1.15" frequencymultiplier="1.05" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" Condition="-110" />
       <StatusEffect type="Always" target="This" Condition="1.5">
@@ -1327,7 +1327,7 @@
         <Affliction identifier="gunshotwound" strength="25" probability="0.15" />
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="15" probability="0.2" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.15" probability="0.15" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2,2" />

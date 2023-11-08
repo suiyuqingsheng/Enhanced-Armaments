@@ -252,7 +252,7 @@
   <entitydescription.scp_m67>A baseball style fragmentation grenade with a DU shell, the resulting fragmentation being very effective against body armour.</entitydescription.scp_m67>
   <entityname.scp_latexgrenade>Preso Latex Grenade</entityname.scp_latexgrenade>
   <entitydescription.scp_latexgrenade>A nasty chemical weapon that can be thrown to coat an area in Preso Latex. Usage without protection is ill-advised.</entitydescription.scp_latexgrenade>
-  <entityname.scp_rpg7>Anti-Sub Grenade Launcher</entityname.scp_rpg7>
+  <entityname.scp_rpg7>Renegade Anti-Sub Grenade Launcher</entityname.scp_rpg7>
   <entitydescription.scp_rpg7>A simple 40mm recoilless weapon system based on a Russian design for use against outposts and submarines.</entitydescription.scp_rpg7>
   <entityname.scp_rpg7he>Anti-Sub Fragmentation Grenade</entityname.scp_rpg7he>
   <entitydescription.scp_rpg7he>A 40mm fragmentation warhead for use against enemies in close proximity, using a thin steel sleeve akin to standard hand grenades.</entitydescription.scp_rpg7he>
@@ -288,6 +288,8 @@
   <entitydescription.scp_40mmdirtygrenade>A 40mm grenade containing a Uranium shell underneath the main warhead, intended to spread around and contaminate an area.</entitydescription.scp_40mmdirtygrenade>
   <entityname.scp_psigrenade>Strange Grenade</entityname.scp_psigrenade>
   <entitydescription.scp_psigrenade>A strange and unwieldy device, it presumably explodes.</entitydescription.scp_psigrenade>
+  <entityname.scp_at4>Coalition Anti-Sub Grenade Launcher</entityname.scp_at4>
+  <entitydescription.scp_at4>A lightweight 84mm Disposable Launcher which has become an excellent tool against submarines and outposts, it is loaded with a single HEDP projectile for effect against both groups and armour.</entitydescription.scp_at4>
   <!--weapons_hightierweapons-->
   <entityname.scp_m107>Prototype Anti-Materiel Rifle</entityname.scp_m107>
   <entitydescription.scp_m107>A very large and intimidating 12.7x99mm semi-automatic Anti-Materiel Rifle, the sheer heft of the bolt recoiling back can easily knock someone unprepared off their feet, or worse.</entitydescription.scp_m107>
@@ -631,6 +633,8 @@
   <afflictiondescription.scp_ae035curse>The patient is rapidly decomposing internally and externally, each individual tissue layer growing anoxic and necrotic. Their mind is delusional and obssessed with a specific object they refuse to elaborate on.</afflictiondescription.scp_ae035curse>
   <afflictioncauseofdeath.scp_ae035curse>Withered away into nothing.</afflictioncauseofdeath.scp_ae035curse>
   <afflictioncauseofdeathself.scp_ae035curse>You withered away into nothing.</afflictioncauseofdeathself.scp_ae035curse>
+  <ae035min>The patient is showing signs of rapid cognitive and emotional degredation, they blindly swat at their eyes to try and get rid of something no one else can see.</ae035min>
+  <ae035sev>The patient is deteriorating at an extreme rate, full of terror and brain activity is dwindling at an alarming rate.</ae035sev>
   <afflictionname.scp_ae035damage>Chemical Residue Irritation</afflictionname.scp_ae035damage>
   <afflictiondescription.scp_ae035damage>Strange, blackened marks can be seen on the patient, the mark itself and the local tissue completely numb to any sensation.</afflictiondescription.scp_ae035damage>
   <afflictioncauseofdeath.scp_ae035damage>Atrophied away.</afflictioncauseofdeath.scp_ae035damage>
@@ -641,13 +645,28 @@
   <afflictioncauseofdeathself.scp_hexgasdamage>You haved died from the effects of Hexa-Nova exposure.</afflictioncauseofdeathself.scp_hexgasdamage>
   <afflictionname.scp_psidamage>Psi-Radiation Exposure</afflictionname.scp_psidamage>
   <afflictiondescription.scp_psidamage>The patient's CNS is heavily overstimulated from being exposed to anomalous electromagnetic fields, their vision blurry and their body violently twitching.</afflictiondescription.scp_psidamage>
-  <afflictioncauseofdeath.scp_psidamage>Nervous System burnout</afflictioncauseofdeath.scp_psidamage>
+  <afflictioncauseofdeath.scp_psidamage>Nervous System burnout from Psi-Radiation</afflictioncauseofdeath.scp_psidamage>
   <afflictioncauseofdeathself.scp_psidamage>Your Nervous System was destroyed via Psi-radiation exposure.</afflictioncauseofdeathself.scp_psidamage>
   <afflictionname.scp_psiresistance>Psi-Radiation Resistance</afflictionname.scp_psiresistance>
   <afflictiondescription.scp_psiresistance>The patient's body is inhibiting Serotonin and has become more resistant to Psi-Radiation induced overstimulation.</afflictiondescription.scp_psiresistance>
-  <descscppsimin>The patient's CNS has been exposed to anomalous electromagnetic fields, their eyes dance around and their body twitches every so often.</descscppsimin>
-  <descscppsimod>The patient's CNS has been heavily overstimulated from being exposed to anomalous electromagnetic fields, their vision is hampered and their body violently twitching along with cognitive impairment.</descscppsimod>
-  <descscppsisev>The patient's CNS has been severely overstimulated from anomalous electromagnetic fields, they feel immense cramps all over and their brain is rapidly shutting down.</descscppsisev>
+  <descscppsimin>The patient's CNS has been exposed to anomalous electromagnetic radiation, their eyes dance around and their body twitches every so often.</descscppsimin>
+  <descscppsimod>The patient's CNS has been heavily overstimulated from being exposed to anomalous electromagnetic radiation, their vision is hampered and their co-ordination significantly degraded.</descscppsimod>
+  <descscppsisev>The patient's CNS has been severely overstimulated from being exposed to anomalous electromagnetic radiation, their brain is rapidly shutting down alongside most of the CNS being heavily damaged.</descscppsisev>
+  <descscppresomin>The patient's upper cutaneous skin layers are beginning to grow an anoxic black, a sense of numbness present in the affected areas.</descscppresomin>
+  <descscppresomod>The patient's body is growing lethargic, the Preso Latex converting the subcutaneous tissue layers and clouding their vision.</descscppresomod>
+  <descscppresosev>The patient's internal organs are being rapidly converted, their consciousness rapidly degrading and are showing signs of respiratory arrest.</descscppresosev>
+  <descscppresomax>The patient has entirely turned into a completely lifeless rubber statue inside and out, the skin cold to the touch.</descscppresomax>
+  <descscpdevilmin>The patient's skin is growing strangely sore looking, with the ears and eyes beginning to spontaneously bleed.</descscpdevilmin>
+  <descscpdevilmod>The patient's mouth is dripping with blood and the skin is developing bleeding lesions that pour out blood at an alarming rate.</descscpdevilmod>
+  <descscpdevilsev>The patient is rapidly falling into hypovolemic shock as blood pours out of every oraphace, the skin all over gushing out blood.</descscpdevilsev>
+  <descscpdevilmax>The patient has been completely exsanguinated, a bloody mess of ruptured veins and arteries is all that's left.</descscpdevilmax>
+  <afflictionname.scp_firelatexburn>Ignis Latex Burns</afflictionname.scp_firelatexburn>
+  <afflictiondescription.scp_firelatexburn>The patient is suffering severe burns that encompass the entire body part internally and externally, causing unfathomable pain.</afflictiondescription.scp_firelatexburn>
+  <afflictioncauseofdeath.scp_firelatexburn>Ignis Latex incineration</afflictioncauseofdeath.scp_firelatexburn>
+  <afflictioncauseofdeathself.scp_firelatexburn>Your body was incinerated via Ignis Latex.</afflictioncauseofdeathself.scp_firelatexburn>
+  <scpfirelatexburnmin>The patient has Ignis Latex stuck onto their body, the tissue damage however appears minimal for the time being.</scpfirelatexburnmin>
+  <scpfirelatexburnmod>The patient is experiencing significant burn damage from Ignis Latex, the injury seeping deep into the affected body part.</scpfirelatexburnmod>
+  <scpfirelatexburnsev>The patient is suffering severe Ignis Latex burns that encompass the entire body part internally and externally, leaving a horrific scene.</scpfirelatexburnsev>
   <!--jobgear_armour-->
   <entityname.scp_bodyrig>Plate Carrier Rig</entityname.scp_bodyrig>
   <entitydescription.scp_bodyrig>A standard issue vest featuring a bandolier for the storage of ammunition.</entitydescription.scp_bodyrig>
@@ -660,7 +679,7 @@
   <entityname.scp_renegadespecialrig>Renegade Special Carrier Rig</entityname.scp_renegadespecialrig>
   <entitydescription.scp_renegadespecialrig>An incredibly bulky looking vest made to be the Separatist's cheaper alternative to the Coalition's Special Rig. However as a result of not using advanced materials, it is incredibly cumbersome whilst having lesser protective capabilites.</entitydescription.scp_renegadespecialrig>
   <entityname.scp_simplehelmet>Improvised Combat Helmet</entityname.scp_simplehelmet>
-  <entitydescription.scp_simplehelmet>A simple steel and rubber helmet that provides basic protection against sharp implements and blunt trauma, however provides minimal protection against projectiles given the helmet's quality and materials.</entitydescription.scp_simplehelmet>
+  <entitydescription.scp_simplehelmet>A simple steel and rubber helmet that provides basic protection against sharp objects, however provides minimal protection against projectiles given the helmet's quality and materials.</entitydescription.scp_simplehelmet>
   <entityname.scp_combathelmet>Combat Helmet</entityname.scp_combathelmet>
   <entitydescription.scp_combathelmet>An upgrade package to the standard issue Coalition headgear for better protection against the ever increasing proliferation of rifles and AP projectiles. it has a ballistic mandible and visor instead of a simple faceshield, worsening field of view.</entitydescription.scp_combathelmet>
   <entityname.scp_heavycombathelmet>Heavy Combat Helmet</entityname.scp_heavycombathelmet>
@@ -687,8 +706,8 @@
   <entitydescription.scp_heavyuniform>A low profile suit designed for CQC operations where explosives are a factor. It provides protection against fragmentation though provides marginal ballistic protection against firearms, alongside having some weight to it.</entitydescription.scp_heavyuniform>
   <entityname.scp_heavyrenuniform>Renegade Fragmentation Suit</entityname.scp_heavyrenuniform>
   <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit. Featuring mostly thin steel armour inserts, it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
-  <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
-  <entitydescription.scp_renegadeplatecarrier>An armour vest using steel plates to provide protection against small arms fire, whilst significantly more protective against the lighter, soft armour variant it does mean it is significantly heavier.</entitydescription.scp_renegadeplatecarrier>
+  <entityname.scp_renegadeplatecarrier>Renegade Body Armour</entityname.scp_renegadeplatecarrier>
+  <entitydescription.scp_renegadeplatecarrier>An armour vest using steel plates to provide protection against small arms fire, whilst significantly more protective than the lighter, soft armour variant it does mean it's heavier than the Coalition alternative.</entitydescription.scp_renegadeplatecarrier>
   <entityname.scp_heavyhazmatuniform>Heavy HAZMAT Suit</entityname.scp_heavyhazmatuniform>
   <entitydescription.scp_heavyhazmatuniform>A HAZMAT Suit which has been modified to further increase the protection it provides against ionizing radiation, predominantly beta and gamma emissions. This as a result significantly increases the weight of the suit.</entitydescription.scp_heavyhazmatuniform>
   <entityname.scp_liquidatorsuit>Liquidator Suit</entityname.scp_liquidatorsuit>
@@ -740,7 +759,7 @@
   <entityname.scp_veronhelmet>Protectorate Helmet</entityname.scp_veronhelmet>
   <entitydescription.scp_veronhelmet>A large helmet that encompasses the entire head in rifle rated armour, using Durasteel alloys to siginficantly reduce weight. The earpiece on top of the helmet houses an experimental targeting system, increasing weapon accuracy. Exclusively used by Coalition Protectorates or sold at a premium price to the most trusted of Coalition members.</entitydescription.scp_veronhelmet>
   <entityname.scp_ae035>Strange Mask</entityname.scp_ae035>
-  <entitydescription.scp_ae035>A mildly disturbing and uncanny looking mask, with a substance similar to Preso-Latex constantly secreting from both the eye and mouth parts with no apparent mechanism to do so. Who made it, why, how and when is a mystery, though researchers in outposts will definitely want their hands on such a mysterious artifact.</entitydescription.scp_ae035>
+  <entitydescription.scp_ae035>A mildly disturbing and uncanny looking mask, with a substance similar to Preso-Latex constantly secreting from both the eye and mouth parts with no apparent mechanism to do so. Who made it, why, how and when is a mystery, though researchers in outposts will definitely want their hands on such a mysterious artefact.</entitydescription.scp_ae035>
   <entityname.scp_ae035tragedy>Tragic Mask</entityname.scp_ae035tragedy>
   <entitydescription.scp_ae035tragedy>A death sentence to any submariner unfortunate enough to lay their eyes upon it.</entitydescription.scp_ae035tragedy>
   <entityname.scp_lightuniform>Coalition Combat Fatigues</entityname.scp_lightuniform>
@@ -777,7 +796,7 @@
   <entityname.scp_explosiveskit>Explosive Weapon Parts Kit</entityname.scp_explosiveskit>
   <entitydescription.scp_explosiveskit>A big weapon parts kit containing various heavy parts for constructing explosive weapons.</entitydescription.scp_explosiveskit>
   <entityname.scp_basicparts>Basic Weapon Parts</entityname.scp_basicparts>
-  <entitydescription.scp_basicparts>A bundle of various weapon parts for creating basic and easy to build weaponry.</entitydescription.scp_basicparts>
+  <entitydescription.scp_basicparts>A bundle of various weapon parts made from mostly common materials for developing Separatist weapons.</entitydescription.scp_basicparts>
   <entityname.scp_taucannonparts>Particle Accelerator Cannon Parts Kit</entityname.scp_taucannonparts>
   <entitydescription.scp_taucannonparts>A very heavy and expensive weapon kit containing what is essentially the assembly for a micro particle accelerator, requiring lots of fine tuned parts.</entitydescription.scp_taucannonparts>
   <entityname.scp_wrecktools>Wrecked Tool Parts</entityname.scp_wrecktools>
@@ -844,7 +863,7 @@
   <entityname.scp_painkillers>Painkillers</entityname.scp_painkillers>
   <entitydescription.scp_painkillers>a plastic bottle containing capsuled pills of powdered opiates, remediating minor pain caused by phyiscal trauma and is an excellent option in conjunction with bed rest.</entitydescription.scp_painkillers>
   <entityname.scp_firelatexhot>Refined Ignis Latex Syringe</entityname.scp_firelatexhot>
-  <entitydescription.scp_firelatexhot>A sample of Ignis Latex which has been modified to further enhance it's exothermic reation, causing severe burns within seconds after contact with skin.</entitydescription.scp_firelatexhot>
+  <entitydescription.scp_firelatexhot>A sample of Ignis Latex which has been modified to further enhance it's exothermic reaction, causing severe burns within seconds after contact with skin.</entitydescription.scp_firelatexhot>
   <entityname.scp_replicatinglatexrefined>Diluted Preso Latex Syringe</entityname.scp_replicatinglatexrefined>
   <entitydescription.scp_replicatinglatexrefined>A sample of Preso Latex which has been chemically modified to take advantage of Preso latex's mutagenic properties, directly counteracting any Preso Latex reactions alongside partially inverting celluar atrophy caused by Ionizing Radiation.</entitydescription.scp_replicatinglatexrefined>
   <entityname.scp_diamorphine>Diamorphine</entityname.scp_diamorphine>
@@ -878,7 +897,7 @@
   <entityname.scp_volatilereplicatinglatex>Volatile Preso Latex Canister</entityname.scp_volatilereplicatinglatex>
   <entitydescription.scp_volatilereplicatinglatex>A highly unstable form of Preso Latex that readily and spotaneously attempts to react with any organic tissue within close proximity of itself. Holding onto this for a long period of time is highly discouraged.</entitydescription.scp_volatilereplicatinglatex>
   <entityname.scp_psyblock>Antipsychotic Pills</entityname.scp_psyblock>
-  <entitydescription.scp_psyblock>A set of pills designed to protect against various mental ailments and the mysterious electromagnetic radiation emitting from certain strange artifacts.</entitydescription.scp_psyblock>
+  <entitydescription.scp_psyblock>A set of pills designed to protect against various mental ailments and the mysterious electromagnetic radiation emitting from Alien Ruins.</entitydescription.scp_psyblock>
   <!--misc_containers-->
   <entityname.scp_armory>Armoury</entityname.scp_armory>
   <entitydescription.scp_armory>A large, lockable cabinet for storing large amounts of weaponry.</entitydescription.scp_armory>
@@ -1034,6 +1053,8 @@
   <dialogattackedbyfriendly>HOLD YOUR FIRE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>YOU MASSIVE BASTARD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>MAN WHAT IS YOUR PROBLEM?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>YOU PIECE OF SHIT THE FUCK DID I DO TO YOU?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>SOMEONE FUCKING HELP ME THIS GUY'S GONE MAD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendlysecurityresponse>Oh you're in for it now Private Trigger Happy!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Don't fucking try to kill the king if you know you'll miss!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Alright you're for it now you damn traitor!</dialogattackedbyfriendlysecurityresponse>
@@ -1053,6 +1074,10 @@
   <dialogbleeding>AGH, I'M HURT BAD!</dialogbleeding>
   <dialogbleeding>FUCK I'M PISSING BLOOD HERE!</dialogbleeding>
   <dialogbleeding>BANDAGES, SOMEONE GET SOME BANDAGES TO ME!</dialogbleeding>
+  <dialogbleeding>FUCKED UP BAD HERE SOMEONE HELP ME PLEASE!</dialogbleeding>
+  <dialogbleeding>Doc do you mind doing your fucking job and helping me please?!</dialogbleeding>
+  <dialogbleeding>MEDIC!</dialogbleeding>
+  <dialogbleeding>I NEED A CORPSMAN!</dialogbleeding>
   <dialoglowoxygen>cantfuckingbreathecantfuckingbreathesomeonehelpme</dialoglowoxygen>
   <dialoglowoxygen>myvisionis... weird...</dialoglowoxygen>
   <dialoglowoxygen>my fingers are... turning... blue...</dialoglowoxygen>
@@ -1071,25 +1096,27 @@
   <dialogturrettargetdead>Got this motherfucker!</dialogturrettargetdead>
   <dialogturrettargetdead>Minus one!</dialogturrettargetdead>
   <dialogturrettargetdead>That one sure as hell ain't swimming no more!</dialogturrettargetdead>
-  <dialogturrettargetdead>Aand it's dead!</dialogturrettargetdead>
+  <dialogturrettargetdead>One less horror here.</dialogturrettargetdead>
   <dialogenemydown>Dropped 'em'.</dialogenemydown>
   <dialogenemydown>One prick taken care of.</dialogenemydown>
   <dialogenemydown>X-ray down.</dialogenemydown>
+  <dialogenemydown>Killed them.</dialogenemydown>
+  <dialogenemydown>Goodnight asshole.</dialogenemydown>
   <dialogcombatnoweapons>WHERE THE FUCK ARE THE GUNS?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>NEED A FORCE MULTIPLIER HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SECURTIY GET YOUR ASSES OVER HERE I CAN'T FIGHT THESE FUCKERS!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I CAN'T FIGHT THESE FUCKERS WITHOUT A GUN YOU KNOW?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>AH YES SECURITY WITH THEIR INFINITE WISDOM HAS HOARDED EVERY GUN, WHERE THE FUCK IS ANYTHING I CAN USE?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I'M STARTING TO FEEL PRETTY NAKED WITHOUT A GUN HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>FUCKS SAKE CAPTAIN CAN I NOT EVEN HAVE A FUCKING KNIFE ON BOARD THERE'S ENEMIES HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>FUCK FUCK SOMEONE HELP THERE'S ENEMIES!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>OH FUCK MY ASS THERE'S BAD GUYS HERE, HELP!</dialogcombatnoweapons>
   <dialogcannottreatself>WHERE THE FUCK THE MEDS AT?!</dialogcannottreatself>
   <dialogcannottreatself>DOC I NEED YOU HERE NOW I CAN'T FIND SHIT TO FIX MYSELF UP WITH!</dialogcannottreatself>
   <dialogcannottreatself>DOCTOR CAN YOU DO YOUR FUCKING JOB AND COME HELP ME PLEASE?!</dialogcannottreatself>
-  <dialogrefusedragging>GET THE FUCK OFF ME YOU CREEPY PRICK!</dialogrefusedragging>
-  <dialogrefusedragging>OI STRANGER DANGER, BACK THE FUCK OFF!</dialogrefusedragging>
-  <dialogrefusedragging>YOU HAVE 3 SECONDS TO GET AWAY FROM ME!</dialogrefusedragging>
-  <dialogrefusedragging>You trynna' fucking pickpocket me?! Back the hell off!</dialogrefusedragging>
-  <dialogrefusedragging>Hey just what the fuck do you think you're doing you weirdo?!</dialogrefusedragging>
-  <dialogrefusedragging>Get away from me, right fucking now.</dialogrefusedragging>
+  <dialogcannottreatself>SHIT WHERE DID WE PUT ALL THE MEDICAL EQUIPMENT?!</dialogcannottreatself>
+  <dialogcannottreatself>WHERE DID ALL THE MEDICAL SUPPLIES GO?!</dialogcannottreatself>
+  <dialogcannottreatself>CAP WE FUCKED UP HAVE WE GONE THROUGH ALL THE MEDS? IM NOT GOOD HERE!</dialogcannottreatself>
   <!--Extra Tips-->
   <loadingscreentip>Vanguard Operators are the mainstay of Separatist raiding parties with their heavy armour and highly capable weaponry, be very well prepared in case you meet any.</loadingscreentip>
   <loadingscreentip>Infiltrators are the Separatist's answer to covert operations on Europa, primarily used for assassinations, recon or, as their name states, infiltrating Coalition outposts.</loadingscreentip>
@@ -1129,17 +1156,17 @@
   <loadingscreentip>"You made a streamer cry" - Elizabeth the Frog</loadingscreentip>
   <loadingscreentip>"IF YOU WANT A NORMAL, PROPERLY-WORKING AND BALANCED WEAPONS MOD JUST USE EHA" - CoR's Mod Description</loadingscreentip>
   <loadingscreentip>Durasteel is a Super-Alloy comprised of Titanium and Steel. It is primarily used by the Coalition in their armours and projectiles given it's anti-ballistic and penetrating capabilities respectively.</loadingscreentip>
-  <loadingscreentip>Depleted Fuel is the prime Armour-Piercing choice for Separatist weapons.</loadingscreentip>
+  <loadingscreentip>Depleted Fuel is the prime Armour-Piercing choice for Separatist weapons as engineers will have near exclusive access to the material.</loadingscreentip>
   <loadingscreentip>Titanium is very commonly used as Armour-Piercing projectiles thanks to it's hardness and relative abundance on Europa, however Durasteel is used to go against even the most heavily armoured individuals.</loadingscreentip>
   <loadingscreentip>The Particle Accelerator Cannon is considered a revolutionary or completely insane design to people, utilizing a highly experimental miniaturized particle accelerator to launch Tau Leptons at 1/10th the speed of light.</loadingscreentip>
   <loadingscreentip>The Oppressor Battle Rifle is considered by many to be the prime choice for offensive engagements on outposts and submarines, however it's ammunition is incredibly expensive price and resource wise.</loadingscreentip>
-  <loadingscreentip>The Caseless Assault Rifles are considered an oddity by most. Despite their accuracy and more capable cartridge than 5.56 or 5.45, heat retention is easily the most significant turn-off for most potential users.</loadingscreentip>
+  <loadingscreentip>The Caseless Assault Rifles are considered an oddity by most. Despite their accuracy and more capable cartridge than 5.56 or 5.45, the heat retention is easily the most significant turn-off for most potential users.</loadingscreentip>
   <loadingscreentip>Much blood has already been spilt since the start of the Arms Race, with much more likely to be within the not too distant future</loadingscreentip>
   <loadingscreentip>Underwater ammunition has taken a quantum leap since the start of the Arms Race, with advanced supercavitating ammunition becoming the norm and having very similar ballistics on both water and land.</loadingscreentip>
   <loadingscreentip>Protectorates are Coalition's foil to the Vanguards, used to heavily defend the Coalition's territory and attack Separatist controlled areas. They are extremely well equipped and are suicide to go against without the best equipment you can get your hands on.</loadingscreentip>
   <loadingscreentip>Marauders are Coalition Spec Ops used for sudden attacks or swift counter-attacks, mostly utilizing equipment that allows for effective hit and run tactics.</loadingscreentip>
   <loadingscreentip>Humanity has fought with itself for hundreds of thousands of years, in 2462 on Europa it's no different.</loadingscreentip>
-  <loadingscreentip>It's unclear why firearms from the mid 20th to the early 21st century have been the go-to options for everyone in 2462 given coilgun technology has already been able to be miniaturized into weapons like the harpoon coilgun.</loadingscreentip>
+  <loadingscreentip>It's unclear why firearms from the mid 20th to the early 21st century have been the go-to options for everyone in 2462, given coilgun technology has already been able to be miniaturized into weapons like the harpoon coilgun.</loadingscreentip>
   <loadingscreentip>Contorary to some popular beliefs, the Jovian Separatists do not stand behind any communist agenda. This has presumably become popular as a result of them predominantly using Warsaw-Pact firearms from the mid to late 20th century.</loadingscreentip>
   <loadingscreentip>Firearms like the Renegade Oppressor Assault Rifle have become highly infamous as the most effective weapons for mutinies and riots due to it's relative simplicity and effective cartridge at close ranges.</loadingscreentip>
   <loadingscreentip>Don't underestimate people when in combat, even powerful cartridges might not stop them in their tracks fast enough before they manage to fight back.</loadingscreentip>
@@ -1158,4 +1185,8 @@
   <loadingscreentip>"Put that down, it's a prototype!"</loadingscreentip>
   <loadingscreentip>A rather disturbing urban legend has surfaced about an alien ruin expedition about an impossibly dark mask with eyes that gaze into one's soul, every diver on the mission was reportedly driven mad and committed suicide only 2 days after.</loadingscreentip>
   <loadingscreentip>Alien ruins can occasionally harbour valuable, yet dangerous materials, carry a Containment Toolbox in order to take them safely.</loadingscreentip>
+  <loadingscreentip>Psi-Radiation is a form of electromagnetic radiation with a similar frequency to high energy radio waves, why this specific spectrum of EM radiation is anomalous is a mystery, however it's danger to nervous tissue isn't.</loadingscreentip>
+  <loadingscreentip>Psi-Radiation causes damage via overstimulating nervous tissues, causing intense electrical impulses throughout the CNS and invariably kill the cells involved, resulting in twitching, mental abnormalities and more.</loadingscreentip>
+  <loadingscreentip>The slugcat watches you, don't watch back...</loadingscreentip>
+  <loadingscreentip>Alien Ruins are a very dangerous place, the guardians aren't the only thing you should worry about.</loadingscreentip>
 </infotexts>
