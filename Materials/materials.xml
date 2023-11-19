@@ -477,7 +477,7 @@
         <Affliction identifier="progressivestun" amount="1" probability="0.1" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This">
-        <Sound file="%ModDir%/Medical/Sounds/psiexposure.ogg" range="800" volume="2" loop="true" />
+        <Sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" range="800" volume="2" loop="true" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="35" velocitymin="25" velocitymax="75" emitinterval="0.5" particleamount="16" scalemin="0.5" scalemax="1" particlespersecond="16" colormultiplier="200,25,25,255" />
       </StatusEffect>
     </Holdable>
@@ -886,7 +886,7 @@
       <StatusEffect type="Always" target="This" range="1000">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
         <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" range="1000.0" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" volume="1.5" range="1000.0" loop="true" />
         <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="25" velocitymax="50" particlespersecond="50" scalemin="0.5" scalemax="0.75" colormultiplier="175,50,50,255" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="25" velocitymin="2" velocitymax="5" emitinterval="2" particleamount="8" particlespersecond="2" colormultiplier="175,50,50,255" />
       </StatusEffect>
@@ -924,7 +924,7 @@
       <StatusEffect type="Always" target="This" checkconditionalalways="true">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
         <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Sounds/psiartifact.ogg" range="4000.0" volume="2" dontmuffle="true" loop="true" frequencymultiplier="1.75" />
+        <sound file="%ModDir%/Sounds/psiartifact.ogg" range="4000.0" volume="1.5" dontmuffle="true" loop="true" frequencymultiplier="1.75" />
       </StatusEffect>
       <StatusEffect type="Always" target="This">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
@@ -938,7 +938,7 @@
       <StatusEffect type="Always" target="This" checkconditionalalways="true">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
         <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" loop="true" frequencymultiplier="1.25" range="400.0" />
+        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" loop="true" frequencymultiplier="1.25" range="600.0" volume="1.1" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="50" distancemax="75" velocitymin="5" velocitymax="10" emitinterval="2" particleamount="4" particlespersecond="10" colormultiplier="175,50,50,255" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" interval="0.5" range="400" checkconditionalalways="true">

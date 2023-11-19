@@ -419,7 +419,7 @@
   <entityname.scp_sledgetitan>Titanium Sledgehammer</entityname.scp_sledgetitan>
   <entitydescription.scp_sledgetitan>A sledgehammer with a hardened head designed to bash straight through most hulls.</entitydescription.scp_sledgetitan>
   <entityname.scp_submissionbaton>Submission Baton</entityname.scp_submissionbaton>
-  <entitydescription.scp_submissionbaton>A heavy duty baton capable of storing a significantly more power for quickly disabling a dangerous individual. Its large capacitors require metal shielding around the base of the baton for durability's sake, increasing weight and making it more difficult to wield.</entitydescription.scp_submissionbaton>
+  <entitydescription.scp_submissionbaton>A heavy duty baton capable of storing significantly more power for quickly disabling a dangerous individual. Its large capacitors require metal shielding around the base of the baton for durability's sake, increasing weight and making it more difficult to wield.</entitydescription.scp_submissionbaton>
   <!--weapons_misc-->
   <entityname.scp_starboundorgan>Strange Instrument</entityname.scp_starboundorgan>
   <entitydescription.scp_starboundorgan>A blocky looking instrument vaguely resembling an electric keyboard, how a person holds this is anyone's guess.</entitydescription.scp_starboundorgan>
@@ -1178,7 +1178,7 @@
   <dialogattackedbyfriendlysecurityresponse>Time for your ass to learn the hard way!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Oh you're fucked now!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Time to teach you some fucking manners!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>ND OR NOT I'M KICKING YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>I'M KICKING YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
   <dialogbleeding>I'M HIT!</dialogbleeding>
   <dialogbleeding>WOUNDED!</dialogbleeding>
   <dialogbleeding>SOMEBODY HELP ME!</dialogbleeding>
@@ -1222,40 +1222,38 @@
   <dialogenemydown>'Bout time I got to kill something.</dialogenemydown>
   <dialogenemydown>He ain't getting back up after that.</dialogenemydown>
   <dialogenemydown>One less horror in the world.</dialogenemydown>
-  <dialogenemydown>Alright I capped his ass.</dialogenemydown>
-  <dialogcombatnoweapons>WHERE THE FUCK ARE THE GUNS?!</dialogcombatnoweapons>
+  <dialogenemydown>Alright one more capped.</dialogenemydown>
+  <dialogcombatnoweapons>WHERE THE HELL ARE THE GUNS?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>NEED A FORCE MULTIPLIER HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>SECURTIY GET YOUR ASSES OVER HERE I CAN'T FIGHT THESE FUCKERS!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>I CAN'T FIGHT THESE FUCKERS WITHOUT A GUN YOU KNOW?!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>AH YES SECURITY WITH THEIR INFINITE WISDOM HAS HOARDED EVERY GUN, WHERE THE FUCK IS ANYTHING I CAN USE?!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>Security get your asses over here I need someone with a gun!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>I CAN'T FIGHT ANYONE WITHOUT A WEAPON YOU KNOW?!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>AH YES SECURITY WITH THEIR INFINITE WISDOM HAS HOARDED EVERY GUN, WHERE IS ANYTHING I CAN USE?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I'M STARTING TO FEEL PRETTY NAKED WITHOUT A GUN HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>FUCKS SAKE CAPTAIN CAN I NOT EVEN HAVE A FUCKING KNIFE ON BOARD THERE'S ENEMIES HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>FUCKS SAKE CAPTAIN CAN I NOT EVEN HAVE A KNIFE ON BOARD THERE'S ENEMIES HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>FUCK FUCK SOMEONE HELP THERE'S ENEMIES I CAN'T FIGHT THEM!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>OH FUCK MY ASS THERE'S BAD GUYS HERE, HELP!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>OH SHIT! GUYS WHERE THE FUCK ARE THE WEAPONS WE'RE BEING ATTACKED!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>OH SHIT! GUYS WHERE ARE THE WEAPONS WE'RE BEING ATTACKED!</dialogcombatnoweapons>
   <dialogcombatnoweapons>HOLY FUCK SOMEONE GET OVER HERE IM BEING ATTACKED! HELP ME!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>FUCK THESE CARRY REGULATIONS I NEED A GUN NOW!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>OH MY JOVE SOMEONE GET ME A FUCKING FIREARM THERE'S THINGS THAT NEED SHOOTING HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>TO HELL WITH THESE CARRY REGULATIONS I NEED A GUN NOW!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>OH MY JOVE SOMEONE GET ME A FIREARM THERE'S THINGS THAT NEED SHOOTING HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SECURITY HELLO??!! THERE'S FUCKING ASSHOLES HERE TRYING TO KILL US!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SOMEONE PLEASE HELP I NEED TO DEFEND MYSELF HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>Fuck me all this stuff and there's no fucking guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>Fuck me all this stuff and there's no guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>AM I NOT EVEN ALLOWED A PISTOL!? HELP ME I'M GETTING ATTACKED HERE!</dialogcombatnoweapons>
   <dialogcannottreatself>WHERE THE FUCK THE MEDS AT?!</dialogcannottreatself>
   <dialogcannottreatself>DOC I NEED YOU HERE NOW I CAN'T FIND SHIT TO FIX MYSELF UP WITH!</dialogcannottreatself>
   <dialogcannottreatself>DOCTOR CAN YOU DO YOUR FUCKING JOB AND COME HELP ME PLEASE?!</dialogcannottreatself>
-  <dialogcannottreatself>SHIT WHERE DID WE PUT ALL THE MEDICAL EQUIPMENT?!</dialogcannottreatself>
+  <dialogcannottreatself>WHERE DID WE PUT ALL THE MEDICAL EQUIPMENT?!</dialogcannottreatself>
   <dialogcannottreatself>WHERE DID ALL THE MEDICAL SUPPLIES GO?!</dialogcannottreatself>
-  <dialogcannottreatself>CAP WE FUCKED UP HAVE WE GONE THROUGH ALL THE MEDS? IM NOT GOOD HERE!</dialogcannottreatself>
+  <dialogcannottreatself>Ah crap I think we've messed up! Where are any of the medical supplies at?!? I'm doing pretty bad here!</dialogcannottreatself>
   <dialogcannottreatself>DOC FOR 3 FUCKING SECONDS CAN YOU STOP JACKING OFF AND HELP ME HERE I'M HURT!</dialogcannottreatself>
-  <dialogcannottreatself>CAN SOMEONE AT LEAST *TRY* TO HELP ME HERE?! IM FUCKED UP BAD!</dialogcannottreatself>
+  <dialogcannottreatself>CAN SOMEONE AT LEAST *TRY* TO HELP ME HERE?! IM MESSED UP BAD!</dialogcannottreatself>
+  <dialogcannottreatself>I'M MESSED UP HERE I NEED SOMEONE TO PATCH ME UP!</dialogcannottreatself>
   <dialogcombatretreating>OH SHIT! HELP!</dialogcombatretreating>
   <dialogcombatretreating>THIS IS BAD BAD BAD SOMEONE HELP ME PLEASE!</dialogcombatretreating>
   <orderdialog.operateweapons>[name], get on that gun and show the freaks what we're made of.</orderdialog.operateweapons>
   <orderdialog.operateweapons>[name], man the turret and keep those creatures of our backs.</orderdialog.operateweapons>
   <orderdialog.operateweapons>[name], get on that gun and keep the creatures from burrowing in.</orderdialog.operateweapons>
   <orderdialog.operateweapons>[name], get on the turret and get ready to show everything outside who's boss here.</orderdialog.operateweapons>
-  <dialoginsufficientpressureprotection>HOLY FUCK I FEEL MY ENTIRE BODY BEING SQUISHED THIS SUCKS!</dialoginsufficientpressureprotection>
-  <dialoginsufficientpressureprotection>AAAGH THIS HURTS LIKE FUCK!</dialoginsufficientpressureprotection>
-  <dialoginsufficientpressureprotection>THE PRESSURE'S GONNA KILL ME!</dialoginsufficientpressureprotection>
   <dialogcannottreatpatient>Fucks sakes I cant treat [name]'s problems we don't have the stuff for it!</dialogcannottreatpatient>
   <dialogcannottreatpatient>Shit! I cant deal with [name]'s injuries I haven't got the tools for this!</dialogcannottreatpatient>
   <dialogtargetarrested>Scumbag arrested! How about you don't be an asshole next time.</dialogtargetarrested>
@@ -1266,6 +1264,7 @@
   <dialogtargetarrested>You're under arrest, I don't give a fuck about your objections.</dialogtargetarrested>
   <dialogtargetarrested>You're under arrest, you fucks never learn, do you?</dialogtargetarrested>
   <dialogtargetarrested>You're under arrest. What's the matter don't like the consquences of your actions?</dialogtargetarrested>
+  <dialogtargetarrested>You're under arrest. You will remain silent regardless of your rights.</dialogtargetarrested>
   <dialogstealwarning>I fucking saw that asshole, put that shit back right this fucking second!</dialogstealwarning>
   <dialogstealwarning>Put that shit back right this second or I'll arrest you on the spot!</dialogstealwarning>
   <dialogstealwarning>That's not your property, put it back or I'll kick your ass!</dialogstealwarning>
@@ -1275,12 +1274,9 @@
   <dialogstealwarning>Hey dickwad you better fucking put that back or I'll shove my baton up your ass!</dialogstealwarning>
   <dialogstealwarning>You've got 10 fucking seconds to put that back you thieving scumbag!</dialogstealwarning>
   <dialogstealwarning>Oi you put that shit back RIGHT FUCKING NOW!</dialogstealwarning>
-  <dialogstealwarning>You don't put that back and I'll arrest you on the spot for theft charges!</dialogstealwarning>
+  <dialogstealwarning>You don't put that back and I'll arrest you on the spot for theft!</dialogstealwarning>
   <dialogstealwarning>What fuck do you think you're doing?! Put that back right fucking now!</dialogstealwarning>
   <dialogdamagewallswarning>WHAT IN THE FUCK ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
-  <dialoglowonfuelrods>I'm really not liking are fuel rod situation, why the fuck didn't we get a big enough surplus?</dialoglowonfuelrods>
-  <dialoglowonfuelrods>Oh shit we're really low on fuel, I really hope we have enough for this trip...</dialoglowonfuelrods>
-  <dialoglowonfuelrods>Oh god fucking damnit we barely have any fuel left, who fucked up the logistics here?</dialoglowonfuelrods>
   <dialogicespirespotted>Fucks sakes another Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Another Ice Spire, these things are a fucking nightmare.</dialogicespirespotted>
   <dialogicespirespotted>WOAH ICE SPIRE, FUCKING HELL CAPTAIN GET AWAY FROM IT OR I'LL HAVE TO SHOOT IT!</dialogicespirespotted>
@@ -1373,4 +1369,6 @@
   <loadingscreentip>The Coalition Anti-Sub launcher features a HEDP warhead, causing significant damage to walls whilst retaining a powerful Anti-Personnel explosion.</loadingscreentip>
   <loadingscreentip>The Renegade Anti-Sub launcher is a simple design and favoured by both sides given it's highly modular grenades, from simple Frag and DU anti-wall warheads to Chemical ones.</loadingscreentip>
   <loadingscreentip>Some grenades such as the Durasteel Frag and DU Grenade produce Armour Piercing fragmentation, making them excellent choices against armoured defenders.</loadingscreentip>
+  <loadingscreentip>"Thank you for the heads up, at last the war is won." - Klaus the Flammenwerfer, who fought a 'truly valiant' war over 3 2D sprites</loadingscreentip>
+  <loadingscreentip>"You disliked my perverted dog******ng therefore you are into perverted dog******ng tr***/f** 101, never change." - Gas, being triggered after being clowned on.</loadingscreentip>
 </infotexts>

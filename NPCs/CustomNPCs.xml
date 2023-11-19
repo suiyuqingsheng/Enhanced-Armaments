@@ -293,7 +293,7 @@
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
     </npc>
-    <npc identifier="liv" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Passive" healthmultiplier="1.5" healthmultiplierinmultiplayer="2" aimspeed="3.25" aimaccuracy="0.7" reportrange="15000" skillmultiplier="4.0">
+    <npc identifier="liv" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Passive" healthmultiplier="1.65" healthmultiplierinmultiplayer="2" aimspeed="3.25" aimaccuracy="0.6" reportrange="15000" skillmultiplier="4.0">
       <ItemSet commonness="0.9">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_livuniform" equip="true" />
@@ -886,64 +886,6 @@
         <Item identifier="scp_m9bayonet" equip="false" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
-      <ItemSet commonness="0.2">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_specopsuniform" equip="true" />
-        <Item identifier="scp_yuirig" equip="true" />
-        <Item identifier="scp_yuihelmet" equip="true" />
-        <Item identifier="divingmask">
-          <Item identifier="oxygentank" />
-        </Item>
-        <Item identifier="scp_sr3">
-          <Item identifier="scp_valbigmag" />
-        </Item>
-        <Item identifier="scp_valbigmag" amount="2" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_physicoriumsword" equip="false" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
-      <ItemSet commonness="0.1">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_specopsuniform" equip="true" />
-        <Item identifier="scp_heavyrig" equip="true" />
-        <Item identifier="scp_yuihelmet" equip="true" />
-        <Item identifier="scp_hk433">
-          <Item identifier="scp_556apmag" />
-        </Item>
-        <Item identifier="scp_556apmag" amount="2" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_physicoriumsword" equip="false" />
-        <Item identifier="scp_assaultpack" equip="true" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
-      <ItemSet commonness="0.05">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_livuniform" equip="true" />
-        <Item identifier="scp_livrig" equip="true" />
-        <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_ak103">
-          <Item identifier="scp_akdumag" />
-        </Item>
-        <Item identifier="scp_akdumag" amount="2" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_physicoriumsword" equip="false" />
-        <Item identifier="scp_assaultpack" equip="true" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
-      <ItemSet commonness="0.05">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_livuniform" equip="true" />
-        <Item identifier="scp_livrig" equip="true" />
-        <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_kh2020">
-          <Item identifier="scp_65incendmag" />
-        </Item>
-        <Item identifier="scp_65incendmag" amount="2" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_physicoriumsword" equip="false" />
-        <Item identifier="scp_assaultpack" equip="true" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
     </npc>
     <npc identifier="sepyuifollowerwanderer" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="0.85" healthmultiplierinmultiplayer="0.9" aimspeed="2" aimaccuracy="0.55" reportrange="1000" skillmultiplier="5.0">
       <ItemSet commonness="0.95">
@@ -1081,8 +1023,8 @@
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
     </npc>
-    <npc identifier="yui" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Passive" healthmultiplier="1.25" healthmultiplierinmultiplayer="1.45" aimspeed="9" aimaccuracy="0.75" reportrange="20000" skillmultiplier="4.0">
-      <ItemSet commonness="0.85">
+    <npc identifier="yui" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Passive" healthmultiplier="1.35" healthmultiplierinmultiplayer="1.45" aimspeed="9" aimaccuracy="0.75" reportrange="20000" skillmultiplier="4.0">
+      <ItemSet commonness="1">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_specopsuniform" equip="true" />
         <Item identifier="scp_yuirig" equip="true" />
@@ -1096,7 +1038,7 @@
         <Item identifier="scp_assaultpack" equip="true" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
-      <ItemSet commonness="0.5">
+      <ItemSet commonness="0.2">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_specopsuniform" equip="true" />
         <Item identifier="scp_yuirig" equip="true" />
@@ -1338,7 +1280,7 @@
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="commonerclothes3" equip="true" />
         <Item identifier="piratebandana" equip="true" />
-        <Item identifier="riotvest" equip="true" />
+        <Item identifier="scp_riotvest" equip="true" />
         <Item identifier="machinepistol">
           <Item identifier="smgmagazine" />
         </Item>
@@ -2677,7 +2619,7 @@
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
     </npc>
-    <npc identifier="veron" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="1.25" healthmultiplierinmultiplayer="2" aimspeed="3.5" aimaccuracy="0.75" reportrange="8500" skillmultiplier="3">
+    <npc identifier="veron" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Patrol" healthmultiplier="1.5" healthmultiplierinmultiplayer="2" aimspeed="3.5" aimaccuracy="0.75" reportrange="8500" skillmultiplier="3">
       <ItemSet commonness="0.5">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_veronuniform" equip="true" />
@@ -2691,7 +2633,7 @@
           <Item identifier="scp_ash12extmag" />
         </Item>
         <Item identifier="scp_ash12extmag" amount="3" />
-        <Item identifier="scp_physicoriummachete" />
+        <Item identifier="scp_physicoriumsword" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
       <ItemSet commonness="0.5">
@@ -2711,7 +2653,7 @@
         </Item>
         <Item identifier="scp_scarduramag" amount="2" />
         <Item identifier="scp_45apmag" />
-        <Item identifier="scp_physicoriummachete" />
+        <Item identifier="scp_physicoriumsword" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
     </npc>

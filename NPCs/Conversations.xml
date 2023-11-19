@@ -354,6 +354,15 @@
         </Conversation>
       </Conversation>
     </Conversation>
+    <Conversation line="Probably something ruin related, you already know how weird this place can be." speaker="1">
+      <Conversation line="Still something I want to keep tabs on, stuff like this doesn't just happen for the sake of it." speaker="0">
+        <Conversation line="You heard about the freaky shit that's being found inside those ruins? Pretty wild." speaker="0">
+          <Conversation line="I have but I don't believe half of them, I don't think you should either." speaker="1">
+            <Conversation line="Sometimes the best stories aren't as real as everyone thinks." speaker="0" />
+          </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
   </Conversation>
   <Conversation line="When are we gonna get the big guns to play around with? I wouldn't mind myself a ShAK-12." speaker="0" allowedjobs="securityofficer">
     <Conversation line="I really don't think we need that amount of firepower, nevermind how expensive those things are to maintain." speaker="1">
