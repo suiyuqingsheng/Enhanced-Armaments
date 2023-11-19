@@ -1630,7 +1630,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="238,297,159,65" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="38,-10" aimpos="43,0" handle1="9,-3" handle2="45,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.099" reloadnoskill="0.135" reloadskillrequirement="55" barrelpos="79,10" spread="17" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.099" reloadnoskill="0.135" weapondamagemodifier="0.8" reloadskillrequirement="55" barrelpos="79,10" spread="17" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />

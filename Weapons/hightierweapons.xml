@@ -304,13 +304,13 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="14.0,6.0" colormultiplier="255,200,200,220" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,12.0" colormultiplier="255,200,200,225" />
-      <ParticleEmitter particle="weldspark" particleamount="10" velocitymin="1500" velocitymax="2500" anglemin="-15" anglemax="15" scalemin="0.5" scalemax="1.5" copyentityangle="true" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="weldspark" particleamount="10" velocitymin="1500" velocitymax="2500" anglemin="-35" anglemax="35" scalemin="0.75" scalemax="2" copyentityangle="true" colormultiplier="255,200,200,225" />
       <Sound file="%ModDir%/Sounds/ks23.ogg" type="OnUse" range="4000" volume="1.2" />
       <StatusEffect type="OnUse" delay="0.85">
         <Sound file="%ModDir%/Sounds/ks23pump.ogg" type="OnUse" range="1750" selectionmode="Random" />
       </StatusEffect>
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="5" shockwave="true" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="60.0" />
+        <Explosion range="150.0" force="5" shockwave="true" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="200.0" />
       </StatusEffect>
       <RequiredItems items="ks23ammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="90" />
@@ -357,7 +357,7 @@
     <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
   <!--23x75mm Shrapnel-25 Shell-->
-  <Item name="" description="" identifier="scp_4gshell" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_4gshell" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="1500" sold="false"></Price>
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="15" requiresrecipe="false" amount="5">
@@ -371,15 +371,15 @@
       <Item identifier="physicorium" outcondition="0.1" />
       <Item identifier="plastic" outcondition="0.2" />
     </Deconstruct>
-    <InventoryIcon name="4gshellinv" texture="%ModDir%/Ammo/ammo.png" sourcerect="3,69,55,60" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/ammo.png" sourcerect="2,131,25,69" depth="0.55" origin="0.5,0.5" />
-    <Body width="23" height="10" density="40" />
+    <InventoryIcon name="4gshellinv" texture="%ModDir%/Ammo/improvedammo.png" sourcerect="391,206,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" sourcerect="0,370,37,14" depth="0.55" origin="0.5,0.5" />
+    <Body width="23" height="14" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="8" removeonhit="true" spread="10">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1" targetforce="5" itemdamage="2" severlimbsprobability="0.5" penetration="0.1">
         <Affliction identifier="bleeding" strength="15" />
-        <Affliction identifier="bleeding" strength="15" probability="0.2" />
+        <Affliction identifier="bleeding" strength="15" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="gunshotwound" strength="7.5" probability="0.2" />
         <Affliction identifier="stun" strength="0.1" />
@@ -395,7 +395,7 @@
     </Projectile>
   </Item>
   <!--23x75mm Slug Shell-->
-  <Item name="" description="" identifier="scp_4gslug" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.2" impactsoundtag="impact_metal_light">
+  <Item name="" description="" identifier="scp_4gslug" category="Weapon" subcategory="Prototype" maxstacksize="10" maxstacksizecharacterinventory="5" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,ks23ammo,ehaammo" Scale="0.4" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" />
     <Price baseprice="250" sold="false" />
     <Fabricate suitablefabricators="advweaponfabricator" requiredtime="15" requiresrecipe="false" amount="5">
@@ -409,18 +409,18 @@
       <Item identifier="physicorium" outcondition="0.2" />
       <Item identifier="plastic" outcondition="0.1" />
     </Deconstruct>
-    <InventoryIcon name="4gsluginv" texture="%ModDir%/Ammo/ammo.png" sourcerect="58,70,56,57" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/ammo.png" sourcerect="29,131,25,69" depth="0.55" origin="0.5,0.5" />
-    <Body width="23" height="10" density="40" />
+    <InventoryIcon name="4gsluginv" texture="%ModDir%/Ammo/improvedammo.png" sourcerect="327,206,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" sourcerect="0,355,37,14" depth="0.55" origin="0.5,0.5" />
+    <Body width="23" height="14" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="1">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,200" scalemultiplier="1,0.75" />
       <Attack structuredamage="1" targetforce="25" itemdamage="12" severlimbsprobability="0.2" penetration="0.4">
         <Affliction identifier="bleeding" strength="35" />
         <Affliction identifier="bleeding" strength="35" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="75" />
         <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
-        <Affliction identifier="stun" strength="0.2" />
+        <Affliction identifier="stun" strength="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />

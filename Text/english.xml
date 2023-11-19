@@ -122,7 +122,7 @@
   <entityname.scp_65mag>Caseless Assault Rifle Magazine</entityname.scp_65mag>
   <entitydescription.scp_65mag>A polymer 30 round 6.5x39mm magazine containing unconventional C-FMJ cartridges.</entitydescription.scp_65mag>
   <entityname.scp_65incendmag>Caseless Assault Rifle Incendiary Magazine</entityname.scp_65incendmag>
-  <entitydescription.scp_65incendmag>A polymer 30 round 6.5x39mm magazine containing highly unusual C-AP-I cartridges, having a better effect against body armour though increases heat stress on the gun and has a tendency to cauterize wounds.</entitydescription.scp_65incendmag>
+  <entitydescription.scp_65incendmag>A polymer 30 round 6.5x39mm magazine containing highly unusual C-AP-IL cartridges, having a better effect against body armour though increases heat stress on the gun and has a tendency to cauterize wounds.</entitydescription.scp_65incendmag>
   <entityname.scp_65projectile>6.5x39mm round</entityname.scp_65projectile>
   <entitydescription.scp_65projectile></entitydescription.scp_65projectile>
   <entityname.scp_mag>Coalition General Purpose Machine Gun</entityname.scp_mag>
@@ -167,11 +167,13 @@
   <entitydescription.scp_ump45>A boxy 11.43x23mm Submachine Gun suited for close quarters. It uses a larger cartridge and bigger projectile than it's lighter counterpart, but the heavier bolt carrier used reduces firerate in order to accomodate for the higher recoil impulses.</entitydescription.scp_ump45>
   <entityname.scp_umpmag>Heavy Submachine Gun Magazine</entityname.scp_umpmag>
   <entitydescription.scp_umpmag>A 25 round 11.43x23mm stick magazine containing JHP cartridges. It provides bit more punch than 9x19mm though still performs terribly against armour.</entitydescription.scp_umpmag>
+  <entityname.scp_umpincendmag>Heavy Submachine Gun Burner Magazine</entityname.scp_umpincendmag>
+  <entitydescription.scp_umpincendmag>A 25 round 11.43x23mm stick magazine containing FMJ-IL cartridges, designed to cause severe burns on contact with skin.</entitydescription.scp_umpincendmag>
   <entityname.scp_ar50>Coalition Anti-Materiel Rifle</entityname.scp_ar50>
   <entitydescription.scp_ar50>A very heavy 12.7x99mm, single shot bolt action Anti-Materiel Rifle, capable of taking on significantly larger creatures and penetrating almost any wearable armour.</entitydescription.scp_ar50>
   <entityname.scp_50bmgfmj>Anti-Materiel Cartridge</entityname.scp_50bmgfmj>
   <entitydescription.scp_50bmgfmj>A large 12.7x99mm FMJ cartridge which is easily the largest available for a handheld weapon. It is incredibly powerful when used against even armoured targets, capable of penetrating submarine hulls.</entitydescription.scp_50bmgfmj>
-  <entityname.scp_50bmgapi>Anti-Materiel AP-I Cartridge</entityname.scp_50bmgapi>
+  <entityname.scp_50bmgapi>Anti-Materiel AP-IL Cartridge</entityname.scp_50bmgapi>
   <entitydescription.scp_50bmgapi>A large 12.7x99mm cartridge utilizing a steel projectile and an Ignis Latex core, igniting upon impact and capable of melting through very thick armour, including submarine hulls.</entitydescription.scp_50bmgapi>
   <entityname.scp_50bmgdura>Anti-Materiel Durasteel Cartridge</entityname.scp_50bmgdura>
   <entitydescription.scp_50bmgdura>A special 12.7x99mm cartridge with a reinforced casing, potent powder and Durasteel projectile, capable of reaching immense speeds and penetrating even the thickest of body armour.</entitydescription.scp_50bmgdura>
@@ -207,10 +209,10 @@
   <entitydescription.scp_9x19cappprojectile></entitydescription.scp_9x19cappprojectile>
   <entityname.scp_9mmsmgapmag>Submachine Gun AP Magazine</entityname.scp_9mmsmgapmag>
   <entitydescription.scp_9mmsmgapmag>A 30 round 9x19mm SMG magazine containing AP ammunition, providing better effectiveness against armoured targets.</entitydescription.scp_9mmsmgapmag>
-  <entityname.scp_45apmag>Heavy Pistol AP Magazine</entityname.scp_45apmag>
-  <entitydescription.scp_45apmag>A 10 round 11.43x23mm pistol magazine containing AP ammunition for use against traitors and armoured creatures alike, however due to the lower velocity compared to 9x19, it has lower penetration characteristics.</entitydescription.scp_45apmag>
-  <entityname.scp_45approjectile>11.43mm round</entityname.scp_45approjectile>
-  <entitydescription.scp_45approjectile></entitydescription.scp_45approjectile>
+  <entityname.scp_45incendmag>Heavy Pistol Burner Magazine</entityname.scp_45incendmag>
+  <entitydescription.scp_45incendmag>A 10 round 11.43x23mm magazine meant for pistols, containing FMJ-IL cartridges meant to cause severe burns upon impact.</entitydescription.scp_45incendmag>
+  <entityname.scp_45incendproj>11.43mm round</entityname.scp_45incendproj>
+  <entitydescription.scp_45incendproj></entitydescription.scp_45incendproj>
   <entityname.scp_357apround>Service Revolver AP Round</entityname.scp_357apround>
   <entitydescription.scp_357apround>A 9x33mm cartridge with a longer casing for an increased powder load. It features a titanium penetrator for increased effectiveness against armour.</entitydescription.scp_357apround>
   <entityname.scp_anaconda>Light Hand Cannon</entityname.scp_anaconda>
@@ -277,7 +279,7 @@
   <entityname.scp_mgl>Oppressor Grenade Launcher</entityname.scp_mgl>
   <entitydescription.scp_mgl>A 40mm Grenade Launcher utilising a 6 round revolving cylinder, whilst providing a massive amount of indirect firepower, the cylinder is liable to fail to cycle.</entitydescription.scp_mgl>
   <entityname.scp_pipebomb>Pipe Bomb</entityname.scp_pipebomb>
-  <entitydescription.scp_pipebomb>An improvised explosive device that is easy to produce and is popular among Separatist insiders, despite it's low explosive potential compared to standard issue grenades.</entitydescription.scp_pipebomb>
+  <entitydescription.scp_pipebomb>An improvised explosive that is easy to produce and is popular among Separatist insiders, despite it's low explosive potential compared to standard issue grenades.</entitydescription.scp_pipebomb>
   <entityname.scp_ag36>Compact Grenade Launcher</entityname.scp_ag36>
   <entitydescription.scp_ag36>A small 40x46mm grenade launcher designed to be a more portable means of explosive ordnance that has greater range than throwing grenades, along with being less bulky than the grenade launcher superceding it. Its compact nature sacrifices velocity and accuracy however.</entitydescription.scp_ag36>
   <entityname.scp_devilsbloodexplosive>Devil's Blood Compound</entityname.scp_devilsbloodexplosive>

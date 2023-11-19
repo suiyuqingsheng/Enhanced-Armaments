@@ -3,7 +3,7 @@
   <!--5.56x45 mag-->
   <Item identifier="scp_556mag" impactsoundtag="impact_metal_light" scale="0.48" maxstacksize="12" maxstacksizecharacterinventory="4" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" name="" tags="smallitem,556ammo,ehaammo,55630mag" linkable="true" interactthroughwall="true">
     <PreferredContainer spawnprobability="1" maxamount="1" minamount="0" primary="scp_sg550" />
-    <PreferredContainer spawnprobability="1" maxamount="8" minamount="2" primary="secarmcab" />
+    <PreferredContainer spawnprobability="0.6" maxamount="4" minamount="1" primary="secarmcab" notcampaign="true" />
     <PreferredContainer spawnprobability="0.06" maxamount="4" minamount="0" primary="wrecksecarmcab" />
     <Price baseprice="200" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="3" multiplier="1.5" />
@@ -47,8 +47,8 @@
   </Item>
   <!--5.56x45 extended mag-->
   <Item impactsoundtag="impact_metal_light" scale="0.5" maxstacksize="4" maxstacksizecharacterinventory="1" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556extmag" name="" tags="smallitem,556ammo,ehaammo" linkable="true" interactthroughwall="true">
-    <PreferredContainer spawnprobability="0.1" maxamount="1" minamount="0" primary="scp_sg550" />
-    <PreferredContainer spawnprobability="0.1" maxamount="1" minamount="0" primary="secarmcab" />
+    <PreferredContainer spawnprobability="0.05" maxamount="1" minamount="0" primary="scp_sg550" />
+    <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.01" maxamount="1" minamount="0" primary="wrecksecarmcab" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
@@ -692,7 +692,7 @@
   </Item>
   <!--SG550-->
   <Item name="" identifier="scp_sg550" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="weaponlightdrop">
-    <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.6" />
+    <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.6" notcampaign="true" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="650" displaynonempty="true" minleveldifficulty="10">
@@ -1238,41 +1238,17 @@
     </Deconstruct>
     <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="10,0,28,56" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19pprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_9x19pprojectile" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_9x19projectile" />
       <StatusEffect type="OnUse" target="This" condition="-6.3" disabledeltatime="true">
-        <SpawnItem identifier="scp_9x19pprojectile" spawnposition="ThisInventory" />
+        <SpawnItem identifier="scp_9x19projectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
-  <!--9x19mm SMG round-->
-  <Item name="" identifier="scp_9x19projectile" tags="smallitem,9mmammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
-    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Body width="40" height="15" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1" itemdamage="0.1" severlimbsprobability="0.05">
-        <Affliction identifier="bleeding" strength="8" />
-        <Affliction identifier="bleeding" strength="6" probability="0.2" />
-        <Affliction identifier="gunshotwound" strength="10" />
-        <Affliction identifier="gunshotwound" strength="5" probability="0.1" />
-        <Affliction identifier="stun" strength="0.1" probability="0.1" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-      </StatusEffect>
-    </Projectile>
-  </Item>
   <!--9x19mm Pistol round-->
-  <Item name="" identifier="scp_9x19pprojectile" tags="smallitem,9mmpistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+  <Item name="" identifier="scp_9x19projectile" tags="smallitem,9mmpistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
     <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
@@ -1280,9 +1256,9 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.3" severlimbsprobability="0.05">
-        <Affliction identifier="bleeding" strength="15" />
+        <Affliction identifier="bleeding" strength="8" />
         <Affliction identifier="bleeding" strength="9" probability="0.25" />
-        <Affliction identifier="gunshotwound" strength="16" />
+        <Affliction identifier="gunshotwound" strength="11" />
         <Affliction identifier="gunshotwound" strength="8" probability="0.2" />
         <Affliction identifier="stun" strength="0.1" />
       </Attack>
@@ -1355,7 +1331,7 @@
     <SkillRequirementHint identifier="weapons" level="40" />
   </Item>
   <!--11.43x23 10 round magazine-->
-  <Item name="" identifier="scp_45mag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
+  <Item name="" identifier="scp_45mag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_meusoc" minamount="0" maxamount="1" spawnprobability="0.65" />
     <PreferredContainer primary="scp_sr1" minamount="0" maxamount="1" spawnprobability="0.65" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="4" spawnprobability="0.35" />
@@ -1386,43 +1362,20 @@
     <Deconstruct time="10">
       <Item identifier="steel" outcondition="0.25" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="39,0,24,58" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="178,142,14,66" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Ammo/improvedammo.png" sourcerect="178,142,14,45" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_45pprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_45pprojectile" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_45projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_45projectile" />
       <StatusEffect type="OnUse" target="This" condition="-11.1" disabledeltatime="true">
-        <SpawnItem identifier="scp_45pprojectile" spawnposition="ThisInventory" />
+        <SpawnItem identifier="scp_45projectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
-  <!--11.43x23 SMG round-->
-  <Item name="" identifier="scp_45projectile" tags="smallitem,45ammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
-    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Body width="40" height="15" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="0.8,0.6" />
-      <Attack structuredamage="1.0" targetforce="2.5" itemdamage="0.2" severlimbsprobability="0.1">
-        <Affliction identifier="bleeding" strength="15" />
-        <Affliction identifier="bleeding" strength="8.5" probability="0.33" />
-        <Affliction identifier="gunshotwound" strength="12" />
-        <Affliction identifier="gunshotwound" strength="8" probability="0.33" />
-        <Affliction identifier="stun" strength="0.15" probability="0.2" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-      </StatusEffect>
-    </Projectile>
-  </Item>
-  <!--11.43x23 Pistol round-->
-  <Item name="" identifier="scp_45pprojectile" tags="smallitem,45pistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+  <!--11.43x23 round-->
+  <Item name="" identifier="scp_45projectile" tags="smallitem,45pistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
     <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
@@ -1430,10 +1383,10 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="0.8,0.6" />
       <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.4" severlimbsprobability="0.125">
-        <Affliction identifier="bleeding" strength="17.5" />
-        <Affliction identifier="bleeding" strength="15" probability="0.33" />
-        <Affliction identifier="gunshotwound" strength="22" />
-        <Affliction identifier="gunshotwound" strength="10" probability="0.25" />
+        <Affliction identifier="bleeding" strength="12.5" />
+        <Affliction identifier="bleeding" strength="12.5" probability="0.3" />
+        <Affliction identifier="gunshotwound" strength="16" />
+        <Affliction identifier="gunshotwound" strength="9" probability="0.25" />
         <Affliction identifier="stun" strength="0.1" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -2388,7 +2341,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="250,469,190,91" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="49,-7" handle1="-17,-5" handle2="28,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.11" reloadnoskill="0.145" weapondamagemodifier="1.1" reloadskillrequirement="45" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.11" reloadnoskill="0.145" weapondamagemodifier="0.9" reloadskillrequirement="45" barrelpos="74,12" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -2418,7 +2371,7 @@
     <SkillRequirementHint identifier="weapons" level="45" />
   </Item>
   <!--25 round 11.43 box magazine-->
-  <Item name="" identifier="scp_umpmag" description="" tags="smallitem,45ammo,ehaammo" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_umpmag" description="" tags="smallitem,45ammo,ehaammo,ump45mag" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_ump45" minamount="0" maxamount="1" spawnprobability="1" />
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="6" spawnprobability="0.55" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.06" />
@@ -2439,7 +2392,7 @@
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="37" />
-      <RequiredItem identifier="scp_umpmag" mincondition="0.0" maxcondition="0.0" />
+      <RequiredItem tag="ump45mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
       <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
       <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" />
@@ -2453,6 +2406,45 @@
       <Containable items="scp_45projectile" />
       <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
         <SpawnItem identifier="scp_45projectile" spawnposition="ThisInventory" />
+        <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
+      </StatusEffect>
+    </ItemContainer>
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+  </Item>
+  <Item name="" identifier="scp_umpincendmag" description="" tags="smallitem,45ammo,ehaammo,ump45mag" category="Weapon" subcategory="Coalition" maxstacksize="6" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.06" />
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="1" maxavailable="4" />
+      <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="4" />
+    </Price>
+    <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="30" amount="2">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="scp_umpmag" amount="2" />
+      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
+      <RequiredItem identifier="scp_firelatex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem tag="ump45mag" mincondition="0.0" maxcondition="0.0" />
+      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
+      <RequiredItem identifier="scp_firelatex" mincondition="0.5" />
+      <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="plastic" outcondition="0.5" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Ammo/improvedammo.png" sourcerect="196,143,14,66" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="196,143,14,66" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_45incendprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_45incendprojectile" />
+      <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
+        <SpawnItem identifier="scp_45incendprojectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
       </StatusEffect>
     </ItemContainer>
@@ -3031,41 +3023,17 @@
     </Deconstruct>
     <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="67,3,28,56" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19cappprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_9x19cappprojectile" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19approjectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_9x19aprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-6.2" disabledeltatime="true">
-        <SpawnItem identifier="scp_9x19cappprojectile" spawnposition="ThisInventory" />
+        <SpawnItem identifier="scp_9x19approjectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
-  <!--9x19mm AP round-->
-  <Item name="" identifier="scp_9x19capprojectile" tags="smallitem,9mmammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
-    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Body width="40" height="15" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="0.2" itemdamage="3" severlimbsprobability="0.05" penetration="0.15">
-        <Affliction identifier="bleeding" strength="5" />
-        <Affliction identifier="bleeding" strength="5" probability="0.25" />
-        <Affliction identifier="gunshotwound" strength="12" />
-        <Affliction identifier="explosiondamage" strength="6" probability="0.1" />
-        <Affliction identifier="stun" strength="0.05" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-      </StatusEffect>
-    </Projectile>
-  </Item>
   <!--9x19mm Pistol AP round-->
-  <Item name="" identifier="scp_9x19cappprojectile" tags="smallitem,9mmammo" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+  <Item name="" identifier="scp_9x19approjectile" tags="smallitem,9mmammo" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
     <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
@@ -3075,7 +3043,7 @@
       <Attack structuredamage="1.0" targetforce="0.2" itemdamage="4" severlimbsprobability="0.05" penetration="0.15">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="6" probability="0.1" />
-        <Affliction identifier="gunshotwound" strength="16" />
+        <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="explosiondamage" strength="8" probability="0.2" />
         <Affliction identifier="stun" strength="0.05" />
       </Attack>
@@ -3121,20 +3089,19 @@
     </Deconstruct>
     <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="56,142,37,66" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19capprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_9x19capprojectile" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19approjectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_9x19approjectile" />
       <StatusEffect type="OnUse" target="This" condition="-3.4" disabledeltatime="true">
-        <SpawnItem identifier="scp_9x19capprojectile" spawnposition="ThisInventory" />
+        <SpawnItem identifier="scp_9x19approjectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--11.43x23 10 round magazine-->
-  <Item name="" identifier="scp_45apmag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.3">
-    <PreferredContainer primary="scp_meusoc" minamount="0" maxamount="1" spawnprobability="0.25" />
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="4" spawnprobability="0.2" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.09" />
+  <Item name="" identifier="scp_45incendmag" description="" tags="smallitem,45pistolammo,ehaammo,4510mag" cargocontaineridentifier="scp_ammocrate" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Coalition" impactsoundtag="impact_metal_light" scale="0.5">
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.06" />
     <Price baseprice="225" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -3143,51 +3110,53 @@
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="4" />
     </Price>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="20" amount="2">
+    <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="24" amount="2">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_45mag" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
-      <RequiredItem identifier="titanium" amount="2" />
+      <RequiredItem identifier="scp_firelatex" />
       <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" />
     </Fabricate>
-    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="6" amount="1">
+    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="12" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
       <RequiredItem tag="4510mag" mincondition="0.0" maxcondition="0.0" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
-      <RequiredItem identifier="titanium" />
+      <RequiredItem identifier="scp_firelatex" mincondition="0.5" />
       <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" mincondition="0.5" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="steel" outcondition="0.5" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="98,1,27,58" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="214,143,15,66" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/Ammo/improvedammo.png" sourcerect="214,143,14,45" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_45approjectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_45approjectile" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_45incendprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_45incendprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
-        <SpawnItem identifier="scp_45approjectile" spawnposition="ThisInventory" />
+        <SpawnItem identifier="scp_45incendprojectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--11.43x23 AP round-->
-  <Item name="" identifier="scp_45approjectile" tags="smallitem,45pistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+  <Item name="" identifier="scp_45incendprojectile" tags="smallitem,45pistolammo,pistolammoitem" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
     <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
     <Body width="40" height="15" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,115,185" scalemultiplier="0.8,0.6" />
-      <Attack structuredamage="1.0" targetforce="1.5" itemdamage="4" severlimbsprobability="0.1" penetration="0.1">
-        <Affliction identifier="bleeding" strength="10" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="explosiondamage" strength="7.5" probability="0.2" />
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,55,55,185" scalemultiplier="0.8,0.6" />
+      <Attack structuredamage="1.0" targetforce="1.5" itemdamage="4" severlimbsprobability="0.1">
+        <Affliction identifier="bleeding" strength="4" />
+        <Affliction identifier="gunshotwound" strength="12" />
+        <Affliction identifier="scp_firelatexburn" strength="8" probability="0.5" />
         <Affliction identifier="stun" strength="0.1" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,55,55,185" />
         <ParticleEmitter particle="weldspark" particleamount="4" anglemin="0" anglemax="360" velocitymin="300" velocitymax="350" scalemin="0.85" scalemax="1.1" drawontop="true" colormultiplier="255,200,225,180" />
+        <ParticleEmitter particle="flame" particleamount="1" velocitymin="0" velocitymax="0" scalemin="0.2" scalemax="0.3" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />
