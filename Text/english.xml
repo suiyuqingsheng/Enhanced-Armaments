@@ -312,7 +312,7 @@
   <entityname.scp_m107apimag>Prototype Anti-Materiel Rifle AP-I Magazine</entityname.scp_m107apimag>
   <entitydescription.scp_m107apimag>A big and boxy 10 round 12.7x99mm magazine contaning armour Piercing-Incendiary ammunition.</entitydescription.scp_m107apimag>
   <entityname.scp_rpt93>Prototype Heavy Machine Gun</entityname.scp_rpt93>
-  <entitydescription.scp_rpt93>An unconventional Multi-Calibre Heavy Machine Gun, capable of feeding from HMG magazines and it's own proprietary magazines containing faster and hotter cartridges.</entitydescription.scp_rpt93>
+  <entitydescription.scp_rpt93>A large and powerful 8.6x70mm Heavy Machine Gun, acting as the prime choice for large hordes of creatures or keeping someone pinned down.</entitydescription.scp_rpt93>
   <entityname.scp_rpt93mag>Prototype Heavy Machine Gun Box Magazine</entityname.scp_rpt93mag>
   <entitydescription.scp_rpt93mag>A bulky and very heavy 150 round 9.3x64mm belt fed box magazine.</entitydescription.scp_rpt93mag>
   <entityname.scp_rpt93projectile>9.3x64 Brenneke round</entityname.scp_rpt93projectile>
@@ -1312,7 +1312,6 @@
   <loadingscreentip>Ever since the beginning of the Coalition-Separatist arms race, outposts on both sides have heavily invested in civilian self defence measures and security budgets, making them significantly harder to attack.</loadingscreentip>
   <loadingscreentip>The CBRN Suit, HAZMAT Suit and Liquidator Suit are capable of protecting against chemical and biological weapons, alongside having significant radiation resistance.</loadingscreentip>
   <loadingscreentip>Ignis Latex can be used in the Chemical Refinery to bulk process Magnesium and Flash Powder.</loadingscreentip>
-  <loadingscreentip>It is unclear why Vanguard and Infiltrator Operators decided to design their helmets with canine and feline styles respectively, presumably to symbolically reflect their strengths and make them recongizable for intimidation purposes.</loadingscreentip>
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
   <loadingscreentip>Anti-Materiel Rifles are very niche, but very powerful firearms used predominantly against large creatures, submarines or even heavily armoured combatants.</loadingscreentip>
   <loadingscreentip>Firearms are dangerous, don't underestimate them even with armour.</loadingscreentip>

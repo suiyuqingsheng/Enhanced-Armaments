@@ -510,57 +510,6 @@
     </Holdable>
     <AiTarget sightrange="1000" static="true" />
   </Item>
-  <Item name="" identifier="scp_pomegrenadedrink" description="" category="Medical" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,medical,petfood2" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer secondary="wreckmedcab,abandonedmedcab" amount="2" spawnprobability="0.175" />
-    <PreferredContainer secondary="abandonedcrewcab" minamount="1" maxamount="2" spawnprobability="0.2" />
-    <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.5" notcampaign="true" />
-    <PreferredContainer primary="medfabcab" secondary="medcab" />
-    <Price baseprice="275">
-      <Price storeidentifier="merchantoutpost" sold="false" />
-      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="4" />
-      <Price storeidentifier="merchantresearch" multiplier="0.9" minavailable="8" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.1" minavailable="4" />
-      <Price storeidentifier="merchantmine" multiplier="1.1" minavailable="6" />
-    </Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="30">
-      <RequiredSkill identifier="medical" level="35" />
-      <RequiredSkill identifier="helm" level="20" />
-      <RequiredItem identifier="scp_vodka" mincondition="0.5" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="creepingorange" />
-    </Fabricate>
-    <InventoryIcon name="vodkainv" texture="%ModDir%/Medical/medical.png" sourcerect="347,383,59,59" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="328,175,21,72" depth="0.6" origin="0.5,0.5" />
-    <Body width="30" height="55" density="20" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.5" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
-        <Sound file="%ModDir%/Sounds/ethanoldrink.ogg" range="600" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" delay="2" duration="35">
-        <ReduceAffliction identifier="radiationsickness" amount="0.5" />
-        <ReduceAffliction identifier="poison" amount="0.5" />
-        <ReduceAffliction identifier="airborneinfection" amount="0.5" />
-        <ReduceAffliction identifier="damage" amount="1" />
-        <ReduceAffliction identifier="oxygenlow" amount="2.5" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" delay="10" duration="15">
-        <Affliction identifier="drunk" amount="1.5" />
-        <ReduceAffliction identifier="psychosis" amount="4" />
-        <ReduceAffliction identifier="hallucinating" amount="4" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" delay="20" duration="20">
-        <Affliction identifier="nausea" amount="1.1" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" disabledeltatime="true">
-        <Affliction identifier="psychosisresistance" amount="600" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
-    <AiTarget sightrange="1000" static="true" />
-  </Item>
   <Item name="" description="" identifier="scp_propital" category="Medical" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,medical,syringe" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="medcab" />
     <PreferredContainer secondary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.06" />
@@ -875,18 +824,18 @@
     <PreferredContainer primary="medcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="10" />
     <PreferredContainer primary="outpostmedcompartment" minamount="0" maxamount="2" spawnprobability="0.05" minleveldifficulty="15" />
-    <Price baseprice="550" minleveldifficulty="10">
+    <Price baseprice="600" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" multiplier="1.25" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="6" multiplier="1.1" />
       <Price storeidentifier="merchantmilitary" multiplier="0.9" sold="false" />
       <Price storeidentifier="merchantmine" minavailable="0" sold="false" />
       <Price storeidentifier="merchantarmory" multiplier="0.9" sold="false" />
     </Price>
     <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
       <RequiredSkill identifier="medical" level="75" />
-      <RequiredItem identifier="dementonite" mincondition="0.5" />
       <RequiredItem identifier="stabilozine" amount="2" />
+      <RequiredItem identifier="carbon" amount="2" />
       <RequiredItem identifier="antipsychosis" />
       <RequiredItem identifier="plastic" />
     </Fabricate>
@@ -914,11 +863,11 @@
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">
         <Conditional scp_ae035curse="lt 100" />
-        <ReduceAffliction identifier="scp_ae035curse" amount="0.25" />
+        <ReduceAffliction identifier="scp_ae035curse" amount="0.2" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
-        <Conditional scp_psidamagechronic="lt 15" />
-        <ReduceAffliction identifier="scp_psidamagechronic" amount="0.2" />
+        <Conditional scp_psidamagechronic="lt 25" />
+        <ReduceAffliction identifier="scp_psidamagechronic" amount="0.175" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">
         <ReduceAffliction identifier="scp_psidamage" amount="0.25" />

@@ -1985,7 +1985,7 @@
   </Item>
   <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.007" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
     <Price baseprice="4500" sold="false"></Price>
     <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
     <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
@@ -2093,7 +2093,7 @@
   </Item>
   <Item name="" identifier="scp_ae035tragedy" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
     <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.003" />
     <Price baseprice="4500" sold="false"></Price>
     <InventoryIcon name="AE-035 Traj Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="677,183,66,82" origin="0.5,0.5" />
     <Sprite name="AE-035 Traj Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="745,177,118,106" depth="0.6" origin="0.5,0.5" />

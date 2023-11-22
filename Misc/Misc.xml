@@ -161,30 +161,6 @@
       <Containable items="ehaammo,smgammo,assaultrifleammo,revolverammo,shotgunammo,heavyshotshell" excludeditems="toolbox,backpack,aliengun,crate,weaponcrate,ammocrate" />
     </ItemContainer>
   </Item>
-  <Item name="" identifier="scp_alienweaponcrate" description="" tags="weaponcrate,crate,allowcleanup" scale="0.5" waterproof="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="650">
-      <Price locationtype="outpost" multiplier="1.25" sold="false" />
-      <Price locationtype="city" multiplier="1.6" minavailable="1" />
-      <Price locationtype="research" multiplier="0.9" minavailable="4" />
-      <Price locationtype="military" multiplier="1" minavailable="2" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
-    </Price>
-    <Deconstruct time="10">
-      <Item identifier="lead" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="20">
-      <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem identifier="lead" />
-    </Fabricate>
-    <Sprite texture="%ModDir%/Misc/weaponcrates.png" depth="0.54" sourcerect="0,1,152,89" origin="0.5,0.5" />
-    <Body width="150" height="85" density="10" />
-    <Holdable slots="RightHand+LeftHand" holdpos="0,-90" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="6" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true">
-      <Containable items="gun" excludeditems="crate,weaponcrate" />
-    </ItemContainer>
-  </Item>
   <Item name="" identifier="scp_strangescribble1" descriptionidentifier="" allowstealingalways="true" category="Misc" hideinmenus="true" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab" spawnprobability="0.01" />
     <PreferredContainer secondary="wreckarmcab,wreckmedcab,wrecksecarmcab,wreckstoragecab,wreckengcab,wrecktoxcab" spawnprobability="0.02" />
