@@ -29,6 +29,13 @@
         </Conversation>
       </Conversation>
     </Conversation>
+    <Conversation line="Got some pretty snazzy helmets don't they?" speaker="1">
+      <Conversation line="They do, though I'm not really sure why they made them look like wolves, pretty weird I'll not lie." speaker="0">
+        <Conversation line="I remember reading a book on ancient Earth history, a lot of tribes and even more civilised communities a few thousand years ago used animals to show aggression or, really any form of emotion or strength." speaker="1">
+          <Conversation line="Still really weird nontheless no?." speaker="0" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
   </Conversation>
   <Conversation line="Preso Latex is a horrible creation, who thought it was a good idea?" speaker="0">
     <Conversation line="I'll have you know it's pretty useful for refining into ammunition, which you jarheads seem to go through a lot." speaker="1" allowedjobs="medicaldoctor">
@@ -47,9 +54,9 @@
         <Conversation line="Don't know, I'll check real quick." speaker="1" />
       </Conversation>
     </Conversation>
-    <Conversation line="Eugh, I don't really know, all I know is it's useful for ammunition." speaker="1">
+    <Conversation line="Eugh, I don't really know, all I know is it's useful for ammo." speaker="1">
       <Conversation line="It's some pretty weird shit I'll not lie, given how dangerous it is I don't know why we haven't chosen something better." speaker="0">
-        <Conversation line="If it ain't broke don't fix it I guess." speaker="1" />
+        <Conversation line="If it ain't broke don't fix it I guess, it might as well be the backbone of the ammo industry right now." speaker="1" />
       </Conversation>
     </Conversation>
     <Conversation line="From what I understand it's a semi-decent way of making use of all the Elastin out here, mix it with the right things and you've got an emulsive polymer that can be used in the production of stuff." speaker="1">
@@ -104,7 +111,7 @@
     <Conversation line="Bro you've got the aim of a fucking stormtrooper, I swear you'd be more of a danger to us with one than an actual enemy." speaker="1" speakertags="joker,laid-back,rude">
       <Conversation line="Oh as if you're any better, look who's talking..." speaker="0">
         <Conversation line="Uh uh, at least I don't talk about it." speaker="1">
-          <Conversation line="Dude I was just saying I want one, no one said shit about my aim until you brought it up, you're such a buzzkill." speaker="0" />
+          <Conversation line="Dude I was just saying I want one, no one said anything about my aim until you brought it up, you're such a buzzkill." speaker="0" />
         </Conversation>
       </Conversation>
     </Conversation>
@@ -116,8 +123,8 @@
       </Conversation>
     </Conversation>
     <Conversation line="It's meant to be a really cheap, power efficient means of slinging lead at things, I suppose they chose 7.62 because it's a lot easier to bulk manufacture." speaker="1" allowedjobs="securityofficer">
-      <Conversation line="Now granted a .50 cal would be amazingly cool and make it more viable, Coilguns are kinda everywhere now and those turrets are sorta legacy options." speaker="1">
-        <Conversation line="Imagine a 5.56 Sub Machine Turret." speaker="0">
+      <Conversation line="Now granted a .50 cal would be amazingly cool and make it more viable, Coilguns are kinda everywhere now and MG turrets are sorta legacy options." speaker="1">
+        <Conversation line="Imagine a 5.56 Sub Machine Turret, that'd be pretty useless." speaker="0">
           <Conversation line="That'd be only good against those small ass fish I sometimes see out of the window, though I guess they could be alright for interior security." speaker="1" />
         </Conversation>
       </Conversation>
@@ -132,6 +139,11 @@
     <Conversation line="Do you need some Haloperidol? You're freaking everyone out with your weird sayings." speaker="1" allowedjobs="medicaldoctor">
       <Conversation line="You'll never understand what I have seen." speaker="0">
         <Conversation line="Mhm, maybe that's for the best given your medical record." speaker="1" />
+      </Conversation>
+    </Conversation>
+    <Conversation line="... What?" speaker="1">
+      <Conversation line="You'll never understand what I have seen." speaker="0">
+        <Conversation line="I don't think I really want to if I'm honest..." speaker="1" />
       </Conversation>
     </Conversation>
     <Conversation line="Who brought Joe Biden from the dead?" speaker="1" speakertags="laid-back,joker">
@@ -155,9 +167,9 @@
     </Conversation>
   </Conversation>
   <Conversation line="The slugcat watches." speaker="0" speakertags="crazy,joker">
-    <Conversation line="What fucking nonense are you spouting now? The fuck is a slugcat?" speaker="1">
+    <Conversation line="What fucking nonense are you spouting now? What on Earth is a slugcat?" speaker="1">
       <Conversation line="You don't even know what a cat is." speaker="0">
-        <Conversation line="I do dumbass but your high ass is just making words up at this point." speaker="1">
+        <Conversation line="I do but your high ass is just making words up at this point, you really are strange." speaker="1">
           <Conversation line="Thanks Andrew." speaker="0">
             <Conversation line="My name's not Andrew-who the fuck let you on board?!" speaker="1" />
           </Conversation>
@@ -227,7 +239,7 @@
       </Conversation>
     </Conversation>
     <Conversation line="Don't forget the furries, never forget about the furries." speaker="1" speakertags="laid-back,joker">
-      <Conversation line="I'm sorry what? Is this meant to be some sort of weird inside joke I'm too sane to understand?" speaker="0">
+      <Conversation line="I'm sorry the what now? Is this meant to be some sort of weird inside joke I'm too sane to understand?" speaker="0">
         <Conversation line="I think people already know what I'm on about." speaker="1">
           <Conversation line="I didn't realise this was some weird secret only I'm not allowed to know about-you know what nevermind..." speaker="0" />
         </Conversation>
@@ -417,6 +429,15 @@
         <Conversation line="I'm not so sure about that, you do know what you're going up against right? Those people aren't exactly ragtag scavs in some rundown outpost." speaker="1">
           <Conversation line="Dude I'm security my whole job is around fighting people that's what I got in this for, I'm not gonna let the idea of fighting someone scare me." speaker="0">
             <Conversation line="That's an... interesting way to view your job but different strokes for different folks I guess." speaker="1" />
+          </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="I don't really like the animal look to be honest with you." speaker="1">
+      <Conversation line="To be fair I have no idea why they make their helmets like that, same with the Vanguards." speaker="0">
+        <Conversation line="My best guess is the Wolf resembles power and aggression and the Cat resembles stealth and agility." speaker="0">
+          <Conversation line="I suppose they have their own reasons for it." speaker="1">
+            <Conversation line="I still want one though." speaker="1" />
           </Conversation>
         </Conversation>
       </Conversation>

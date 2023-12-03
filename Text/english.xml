@@ -78,9 +78,9 @@
   <!--entityname.scp_deagleprojectile>12.7x33mmRB Round</entityname.scp_deagleprojectile>
     <entitydescription.scp_deagleprojectile></entitydescription.scp_deagleprojectile>-->
   <entityname.scp_python>Service Revolver</entityname.scp_python>
-  <entitydescription.scp_python>A 9x33mm revolver utilising a larger, higher pressure cartridge than the Coalition's older defensive revolver, but can also use its predecessor's cartridges. It has a light double action trigger mechanism.</entitydescription.scp_python>
+  <entitydescription.scp_python>A 9x33mm revolver utilising a larger, higher pressure cartridge than the Coalition's older defensive revolver. It has a light double action trigger mechanism and can chamber 9x29mm cartridges.</entitydescription.scp_python>
   <entityname.scp_357round>Service Revolver Round</entityname.scp_357round>
-  <entitydescription.scp_357round>A 9x33mm cartridge with a longer casing and larger projectile than 9x29mm for greater performance.</entitydescription.scp_357round>
+  <entitydescription.scp_357round>A 9x33mm cartridge made to replace the older and rather weak 9x29mm cartridges mainly used in older revolvers.</entitydescription.scp_357round>
   <entityname.scp_sg550>Coalition Assault Rifle</entityname.scp_sg550>
   <entitydescription.scp_sg550>A standard issue 5.56x45mm Assault Rifle designed to be a general purpose weapon for flexibility in almost any situation. It is a very common sight on submarines and in the hands of Coalition forces.</entitydescription.scp_sg550>
   <entityname.scp_val>Covert Assault Rifle</entityname.scp_val>
@@ -96,13 +96,13 @@
   <entityname.scp_malyuk12>Renegade Oppressor Battle Rifle</entityname.scp_malyuk12>
   <entitydescription.scp_malyuk12>A semi-crude looking 12.7x55mm AK style rifle, evidently being a more available option for the Separatists. It fires significantly faster though as a result puts a lot of demand on the shooter.</entitydescription.scp_malyuk12>
   <entityname.scp_ash12mag>Oppressor Battle Rifle Durasteel Magazine</entityname.scp_ash12mag>
-  <entitydescription.scp_ash12mag>A 10 round 12.7x55mm magazine loaded with incredibly hot Durasteel cartridges, significantly increasing it's already devastating effect against body armour though puts immense wear on the gun.</entitydescription.scp_ash12mag>
+  <entitydescription.scp_ash12mag>A 10 round 12.7x55mm magazine loaded with Overpressured Durasteel cartridges, significantly increasing it's already devastating effect against body armour though puts immense wear on the gun.</entitydescription.scp_ash12mag>
   <entityname.scp_ash12extmag>Oppressor Battle Rifle Magazine</entityname.scp_ash12extmag>
-  <entitydescription.scp_ash12extmag>A long and bulky 20 round 12.7x55mm magazine with its bullet's capabilities of devastating most targets via it's sheer mass and hardened core.</entitydescription.scp_ash12extmag>
+  <entitydescription.scp_ash12extmag>A hefty 20 round 12.7x55mm magazine, with its bullet's capable of devastating most targets via it's sheer mass and hardened Titanium core.</entitydescription.scp_ash12extmag>
   <!--entityname.scp_127x55projectile>12.7x55mm round</entityname.scp_127x55projectile>
     <entitydescription.scp_127x55projectile></entitydescription.scp_127x55projectile>-->
   <entityname.scp_9mmmag>Pistol Magazine</entityname.scp_9mmmag>
-  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing a compact means of having decent firepower against unarmoured targets though laughably poor penetration.</entitydescription.scp_9mmmag>
+  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing a compact means of having decent firepower though does almost nothing against any sort of armour.</entitydescription.scp_9mmmag>
   <entityname.scp_9x19projectile>9mm round</entityname.scp_9x19projectile>
   <entitydescription.scp_9x19projectile></entitydescription.scp_9x19projectile>
   <entityname.scp_9x19pprojectile>9mm round</entityname.scp_9x19pprojectile>
@@ -116,7 +116,7 @@
   <entityname.scp_45pprojectile>11.43mm round</entityname.scp_45pprojectile>
   <entitydescription.scp_45pprojectile></entitydescription.scp_45pprojectile>
   <entityname.scp_p226>Coalition Pistol</entityname.scp_p226>
-  <entitydescription.scp_p226>A 9x19mm recoil-operated pistol. It is a near fool-proof design found all across Europa, being adopted by the Coalition as its primary sidearm despite the cartridge's inherently lackluster capabilities.</entitydescription.scp_p226>
+  <entitydescription.scp_p226>A simple 9x19mm recoil-operated pistol. It is a near fool-proof design found all across Europa, being adopted by the Coalition as its primary sidearm despite the cartridge's inherently lackluster capabilities.</entitydescription.scp_p226>
   <entityname.scp_mxa1>Coalition Caseless Assault Rifle</entityname.scp_mxa1>
   <entitydescription.scp_mxa1>A mostly polymer 6.5x39mm Assault Rifle using an unusual cartridge and acts as a stop-gap between 5.56 and 7.62mm rifles. Whilst not as prolific as its conventional counterparts given it's very poor heat convection, it has found some favourites due to its accuracy and low weight.</entitydescription.scp_mxa1>
   <entityname.scp_65mag>Caseless Assault Rifle Magazine</entityname.scp_65mag>
@@ -140,11 +140,11 @@
   <entityname.scp_scar20>Coalition Marksman Rifle</entityname.scp_scar20>
   <entitydescription.scp_scar20>A 7.62x51mm Marksman Rifle based off of the Battle Rifle, providing a longer free floating barrel for excellent accuracy, the large optic and long dimensions however make it very difficult for an inexperienced user to quickly fire accurately.</entitydescription.scp_scar20>
   <entityname.scp_tabuk>Renegade Marksman Rifle</entityname.scp_tabuk>
-  <entitydescription.scp_tabuk>A 7.62x39mm Marksman Rifle based off of the Separatist's mainstay Assault Rifle. It is a strange choice given the calibre it uses has poor long range ballistic coefficiency, however that evidently doesn't stop the Separatists.</entitydescription.scp_tabuk>
+  <entitydescription.scp_tabuk>A 7.62x39mm Marksman Rifle based off of the Separatist's mainstay Assault Rifle. It's a strange choice given the calibre it uses has poor long range ballistic coefficiency, however that evidently doesn't stop the Separatists.</entitydescription.scp_tabuk>
   <entityname.scp_scarmag>Battle Rifle Magazine</entityname.scp_scarmag>
   <entitydescription.scp_scarmag>A steel 20 round 7.62x51mm box magazine containing FMJ cartridges, being naturally more bulky than magazines meant for intermediate cartridges.</entitydescription.scp_scarmag>
   <entityname.scp_scarduramag>Battle Rifle Durasteel Magazine</entityname.scp_scarduramag>
-  <entitydescription.scp_scarduramag>A steel 20 round 7.62x51mm box magazine containing rare Durasteel AP cartridges, being significantly more armour effective than FMJ. However these rounds output significantly more heat into the barrel and chamber.</entitydescription.scp_scarduramag>
+  <entitydescription.scp_scarduramag>A steel 20 round 7.62x51mm box magazine containing rare Durasteel AP cartridges, being significantly more armour effective than FMJ. However these rounds output significantly more heat into the internals.</entitydescription.scp_scarduramag>
   <entityname.scp_scarextmag>Battle Rifle Drum Magazine</entityname.scp_scarextmag>
   <entitydescription.scp_scarextmag>A large steel 40 round 7.62x51mm box magazine containing FMJ cartridges, remediating the main downside of most 7.62 rifles however is liable to malfunction.</entitydescription.scp_scarextmag>
   <entityname.scp_762natoprojectile>7.62x51mm round</entityname.scp_762natoprojectile>
@@ -626,6 +626,8 @@
   <entitydescription.scp_domique>A very old 12 gauge shotgun using the first prototype of dual environment bolt systems, it was a standard issue gun for security until more capable firearms were adapted and produced.</entitydescription.scp_domique>
   <entityname.scp_g36c>Karabiner</entityname.scp_g36c>
   <entitydescription.scp_g36c>A 5.56x45mm Assault Carbine that was once used by the Coalition, however the Separatists used this design for their Precision AR.</entitydescription.scp_g36c>
+  <entityname.scp_akliv>Vanguard Oppressor Assault Rifle</entityname.scp_akliv>
+  <entitydescription.scp_akliv>A heavily modified Renegade Oppressor Assault Rifle chambered in 7.62x39mm, with a custom gas block and more ergonomic furniture.</entitydescription.scp_akliv>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
@@ -677,7 +679,7 @@
   <afflictiondescription.scp_psiresistance>The patient's body is inhibiting Serotonin and has become more resistant to Psi-Radiation induced overstimulation.</afflictiondescription.scp_psiresistance>
   <descscppsimin>The patient's CNS has been exposed to anomalous electromagnetic radiation, their eyes dance around and their body twitches every so often.</descscppsimin>
   <descscppsimod>The patient's CNS has been heavily overstimulated from being exposed to anomalous electromagnetic radiation, their vision is hampered and their co-ordination significantly degraded.</descscppsimod>
-  <descscppsisev>The patient's CNS has been severely overstimulated from being exposed to anomalous electromagnetic radiation, their brain is rapidly shutting down alongside most of the CNS being heavily damaged.</descscppsisev>
+  <descscppsisev>The patient's CNS has been severely overstimulated from being exposed to anomalous electromagnetic radiation, the CNS is heavily damaged and are beginning to undergo rapid braindeath.</descscppsisev>
   <descscppresomin>The patient's upper cutaneous skin layers are beginning to grow an anoxic black, a sense of numbness present in the affected areas.</descscppresomin>
   <descscppresomod>The patient's body is growing lethargic, the Preso Latex converting the subcutaneous tissue layers and clouding their vision.</descscppresomod>
   <descscppresosev>The patient's internal organs are being rapidly converted, their consciousness rapidly degrading and are showing signs of respiratory arrest.</descscppresosev>
@@ -695,9 +697,9 @@
   <scpfirelatexburnsev>The patient is suffering severe Ignis Latex burns that encompass the entire body part internally and externally, leaving a horrific scene.</scpfirelatexburnsev>
   <afflictionname.scp_psidamagechronic>Sakharov Syndrome</afflictionname.scp_psidamagechronic>
   <afflictiondescription.scp_psidamagechronic>The patient's CNS remains permanently damaged after prolonged exposure to Psi-Radiation.</afflictiondescription.scp_psidamagechronic>
-  <descscppsichronmin>The patient is experiencing permanent long term effects of Psi-Radiation exposure and is constantly agitated and paranoid, their body forever slightly trembling.</descscppsichronmin>
-  <descscppsichronmod>The patient is experiencing permanent long term effects of Psi-Radiation exposure, their entire body continues to ache, their consciousness is clouded and appear to be developing Alzheimers related symptoms.</descscppsichronmod>
-  <descscppsichronsev>The patient is experiencing permanent and severe side effects from their previous Psi-Radiation exposure, they have a never-ending migraine and face difficulties in doing even the most basic of coordination.</descscppsichronsev>
+  <descscppsichronmin>The patient is experiencing long term effects of Psi-Radiation exposure and is constantly agitated and paranoid, complaining of photopsia and hallucinations.</descscppsichronmin>
+  <descscppsichronmod>The patient is experiencing heavy long term effects of Psi-Radiation exposure, their entire body continues to ache, their consciousness is heavily clouded and appear to be developing Alzheimers related symptoms.</descscppsichronmod>
+  <descscppsichronsev>The patient is experiencing severe side effects of Psi-Radiation exposure, they have a never-ending migraine and are night incapable of even the most basic of coordination.</descscppsichronsev>
   <!--jobgear_armour-->
   <entityname.scp_bodyrig>Plate Carrier Rig</entityname.scp_bodyrig>
   <entitydescription.scp_bodyrig>A standard issue vest featuring a bandolier for the storage of ammunition.</entitydescription.scp_bodyrig>

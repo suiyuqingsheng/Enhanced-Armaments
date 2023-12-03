@@ -748,8 +748,8 @@
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" interval="1" range="800">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
-        <Affliction identifier="scp_psidamage" strength="25" />
-        <Affliction identifier="scp_psidamage" strength="25" probability="0.15" />
+        <Affliction identifier="scp_psidamage" strength="15" />
+        <Affliction identifier="scp_psidamage" strength="15" probability="0.15" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" range="1000">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />

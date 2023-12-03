@@ -299,11 +299,11 @@
         <Item identifier="scp_livuniform" equip="true" />
         <Item identifier="scp_livrig" equip="true" />
         <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_protopack" equip="true" />
+        <Item identifier="scp_assaultpack" equip="true" />
         <Item identifier="scp_ash12">
           <Item identifier="scp_ash12extmag" />
         </Item>
-        <Item identifier="scp_m6">
+        <Item identifier="scp_deagle">
           <Item identifier="scp_deaglemag" />
         </Item>
         <Item identifier="scp_ash12extmag" amount="3" />
@@ -317,49 +317,14 @@
         <Item identifier="scp_livuniform" equip="true" />
         <Item identifier="scp_livrig" equip="true" />
         <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_protopack" equip="true" />
-        <Item identifier="scp_ak15zlobin">
+        <Item identifier="scp_assaultpack" equip="true" />
+        <Item identifier="scp_akliv">
           <Item identifier="scp_akdumag" />
         </Item>
-        <Item identifier="scp_m6">
+        <Item identifier="scp_deagle">
           <Item identifier="scp_deaglemag" />
         </Item>
         <Item identifier="scp_akdumag" amount="5" />
-        <Item identifier="scp_deaglemag" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_dementonitemachete" equip="false" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
-      <ItemSet commonness="0.5">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_livuniform" equip="true" />
-        <Item identifier="scp_livrig" equip="true" />
-        <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_protopack" equip="true" />
-        <Item identifier="scp_ma37">
-          <Item identifier="scp_scarmag" />
-        </Item>
-        <Item identifier="scp_m6">
-          <Item identifier="scp_deaglemag" />
-        </Item>
-        <Item identifier="scp_scarmag" amount="4" />
-        <Item identifier="scp_deaglemag" />
-        <Item identifier="scp_armykit" />
-        <Item identifier="scp_dementonitemachete" equip="false" />
-        <Item identifier="scp_npcprotectionsepfollower" />
-      </ItemSet>
-      <ItemSet commonness="0.3">
-        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
-        <Item identifier="scp_livuniform" equip="true" />
-        <Item identifier="scp_livrig" equip="true" />
-        <Item identifier="scp_livhelmet" equip="true" />
-        <Item identifier="scp_rpt93">
-          <Item identifier="scp_rpt93mag" />
-        </Item>
-        <Item identifier="scp_m6">
-          <Item identifier="scp_deaglemag" />
-        </Item>
-        <Item identifier="scp_rpt93mag" />
         <Item identifier="scp_deaglemag" />
         <Item identifier="scp_armykit" />
         <Item identifier="scp_dementonitemachete" equip="false" />
@@ -1038,16 +1003,16 @@
         <Item identifier="scp_assaultpack" equip="true" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
-      <ItemSet commonness="0.2">
+      <ItemSet commonness="0.5">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_specopsuniform" equip="true" />
         <Item identifier="scp_yuirig" equip="true" />
         <Item identifier="scp_yuihelmet" equip="true" />
         <Item identifier="scp_assaultpack" equip="true" />
-        <Item identifier="scp_mxa3">
-          <Item identifier="scp_65incendmag" />
+        <Item identifier="scp_sr3">
+          <Item identifier="scp_valmag" />
         </Item>
-        <Item identifier="scp_65incendmag" amount="3" />
+        <Item identifier="scp_valmag" amount="6" />
         <Item identifier="scp_armykit" />
         <Item identifier="scp_physicoriumsword" />
         <Item identifier="scp_npcprotectionsepfollower" />

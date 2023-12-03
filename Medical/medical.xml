@@ -212,7 +212,7 @@
       <StatusEffect tags="medical" type="OnSuccess" target="This, Limb" delay="3" duration="2.0" interval="0.2">
         <ReduceAffliction type="bleeding" amount="64" />
         <ReduceAffliction type="damage" amount="4" />
-        <Affliction identifier="blunttrauma" amount="5" />
+        <Affliction identifier="blunttrauma" amount="20" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="This, Limb" delay="3">
         <Sound file="Content/Sounds/Damage/LimbBlunt4.ogg" range="1200" volume="1.25" />
