@@ -2614,10 +2614,10 @@
           <Item identifier="scp_scarduramag" />
         </Item>
         <Item identifier="scp_fnx45">
-          <Item identifier="scp_45apmag" />
+          <Item identifier="scp_45incendmag" />
         </Item>
         <Item identifier="scp_scarduramag" amount="2" />
-        <Item identifier="scp_45apmag" />
+        <Item identifier="scp_45incendmag" />
         <Item identifier="scp_physicoriumsword" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>

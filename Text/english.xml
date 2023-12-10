@@ -882,6 +882,7 @@
   <entitydescription.scp_picture>It watches.</entitydescription.scp_picture>
   <entitydescription.scp_picture>I am watching.</entitydescription.scp_picture>
   <entitydescription.scp_picture>Thanks Andrew.</entitydescription.scp_picture>
+  <entitydescription.scp_picture>What fate a Slugcat?</entitydescription.scp_picture>
   <entityname.scp_ae1025>Strange Book</entityname.scp_ae1025>
   <entitydescription.scp_ae1025>A dull book of unknown origin only marked by a Biohazard symbol, you feel sick just holding it.</entitydescription.scp_ae1025>
   <entityname.scp_strangescribble1>Strange Scribble</entityname.scp_strangescribble1>
@@ -914,10 +915,14 @@
   <entitydescription.scp_durasteelmunitionscase>A heavy-duty case of Durasteel projectiles and high strength casings designed to withstand significantly higher powder loads. These are very sparingly produced as a result of their manufacturing costs and are exclusively handed out to high ranking Coalition members.</entitydescription.scp_durasteelmunitionscase>
   <entityname.scp_hexanovagent>Hexa-Nova Agent Container</entityname.scp_hexanovagent>
   <entitydescription.scp_hexanovagent>A teflon, gas-tight container full of a highly volatile compound of concentrated Devil's Blood and Ignis Latex. Acting as a poison unfathomably more toxic than any other option, it is truely an instrument of Satan.</entitydescription.scp_hexanovagent>
+  <entityname.scp_fractalore>Fractal Ore Pile</entityname.scp_fractalore>
+  <entitydescription.scp_fractalore>An cluster of various alien materials covered in strangely fine and extremely sharp hairs, constantly pricking every part of the body that makes contact with it.</entitydescription.scp_fractalore>
   <entityname.scp_wreckexplosivescase>Abandoned Explosives Box</entityname.scp_wreckexplosivescase>
   <entitydescription.scp_wreckexplosivescase>An old and ruined shipment of explosive items, which are hopefully still somewhat intact.</entitydescription.scp_wreckexplosivescase>
   <entityname.scp_prototypeusb>Prototype Authenticator Storage Stick</entityname.scp_prototypeusb>
   <entitydescription.scp_prototypeusb>A reinforced storage stick containing 2 authentication keys, providing the ability to fabricate prototype weapons. The keys themselves are no longer produced and heavily encrypted, meaning the only viable ones can be found in wrecks or abandoned outposts.</entitydescription.scp_prototypeusb>
+  <entityname.scp_psionicrod>Strange Rod</entityname.scp_psionicrod>
+  <entitydescription.scp_psionicrod>An enlarged reactor fuel rod containing some form of Dementonite alloy, radiating off large amounts of Psionic Radiation. It can be awkwardly inserted into the RFA.</entitydescription.scp_psionicrod>
   <!--medical_medical-->
   <entityname.scp_smallcivkit>First Aid Kit</entityname.scp_smallcivkit>
   <entitydescription.scp_smallcivkit>A small kit full of common treatments for nonlife-threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
@@ -970,7 +975,9 @@
   <entityname.scp_volatilereplicatinglatex>Volatile Preso Latex Canister</entityname.scp_volatilereplicatinglatex>
   <entitydescription.scp_volatilereplicatinglatex>A highly unstable form of Preso Latex that readily and spotaneously attempts to react with any organic tissue within close proximity of itself. Holding onto this for a long period of time is highly discouraged.</entitydescription.scp_volatilereplicatinglatex>
   <entityname.scp_psyblock>Antipsychotic Pills</entityname.scp_psyblock>
-  <entitydescription.scp_psyblock>A set of pills designed to protect against various mental ailments and the mysterious electromagnetic radiation emitting from Alien Ruins.</entitydescription.scp_psyblock>
+  <entitydescription.scp_psyblock>A set of pills derived from a common anti-depressant, mainly used to ward off psychosis and the affects of Psionic Radiation somewhat.</entitydescription.scp_psyblock>
+  <entityname.scp_psyblock2>Experimental Anti-Psy Pills</entityname.scp_psyblock2>
+  <entitydescription.scp_psyblock2>A packet of pills using a mostly untested drug, specifically created to remediate the effects of Psionic Radiation, alongside anomalous object induced insanity.</entitydescription.scp_psyblock2>
   <!--misc_containers-->
   <entityname.scp_armory>Armoury</entityname.scp_armory>
   <entitydescription.scp_armory>A large, lockable cabinet for storing large amounts of weaponry.</entitydescription.scp_armory>
@@ -1156,20 +1163,20 @@
   <dialogattackedbyfriendly>WOAH-FRIENDLY FIRE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>OW! WHAT THE?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>CUT IT OUT YOU PALOOKA!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW FUCKING WATCH IT YOU RECKLESS MORON!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>OW WATCH IT YOU RECKLESS MORON!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>STOP ATTACKING FRIENDLIES ASSHOLE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>CAN YOU FUCKING STOP?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW THE FUCK DID I DO YOU PRICK?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>OW THE HELL DID I DO YOU PRICK?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>OW YOU TRAITOROUS BASTARD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>ID YOUR TARGETS JACKOFF!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>WHAT THE HELL IS WRONG WITH YOU?</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>WHAT THE HELL IS WRONG WITH YOU?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>AAAGH YOU'RE KILLING ME YOU ASSHOLE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>I'M ON YOUR SIDE YOU FUCKING IDIOT!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>AGH YOU'RE KILLING ME HERE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>HOLD YOUR FIRE!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>YOU MASSIVE BASTARD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>MAN WHAT IS YOUR PROBLEM?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>YOU PIECE OF SHIT THE FUCK DID I DO TO YOU?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>YOU PIECE OF SHIT THE HELL DID I DO TO YOU?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>SOMEONE FUCKING HELP ME THIS GUY'S GONE MAD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendlysecurityresponse>Oh you're in for it now Private Trigger Happy!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Don't fucking try to kill the king if you know you'll miss!</dialogattackedbyfriendlysecurityresponse>
@@ -1181,17 +1188,17 @@
   <dialogattackedbyfriendlysecurityresponse>Oh you get your serial killer ass here right now!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Time for your ass to learn the hard way!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Oh you're fucked now!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>Time to teach you some fucking manners!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>Time to teach you some damn manners!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>I'M KICKING YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
   <dialogbleeding>I'M HIT!</dialogbleeding>
   <dialogbleeding>WOUNDED!</dialogbleeding>
   <dialogbleeding>SOMEBODY HELP ME!</dialogbleeding>
   <dialogbleeding>I NEED A MEDIC!</dialogbleeding>
   <dialogbleeding>AGH, I'M HURT BAD!</dialogbleeding>
-  <dialogbleeding>FUCK I'M PISSING BLOOD HERE!</dialogbleeding>
+  <dialogbleeding>I'M PISSING BLOOD HERE!</dialogbleeding>
   <dialogbleeding>BANDAGES, SOMEONE GET SOME BANDAGES TO ME!</dialogbleeding>
-  <dialogbleeding>FUCKED UP BAD HERE SOMEONE HELP ME PLEASE!</dialogbleeding>
-  <dialogbleeding>Doc do you mind doing your fucking job and helping me please?!</dialogbleeding>
+  <dialogbleeding>HURT BAD HERE SOMEONE HELP ME PLEASE!</dialogbleeding>
+  <dialogbleeding>Doc do you mind doing your job and helping me please?!</dialogbleeding>
   <dialogbleeding>MEDIC!</dialogbleeding>
   <dialogbleeding>I NEED A CORPSMAN!</dialogbleeding>
   <dialoglowoxygen>cantfuckingbreathecantfuckingbreathesomeonehelpme</dialoglowoxygen>
@@ -1199,7 +1206,6 @@
   <dialoglowoxygen>my fingers are... turning... blue...</dialoglowoxygen>
   <dialoglowoxygen>i'm... really light headed...</dialoglowoxygen>
   <dialoglowoxygen>helppleaseicantfuckingbreathehere</dialoglowoxygen>
-  <dialoglowoxygen>canigooutanddosomebreathing</dialoglowoxygen>
   <dialoglowoxygen>oxygen.... what's... that...</dialoglowoxygen>
   <dialoglowoxygen>air... is for... losers...</dialoglowoxygen>
   <dialogaffirmative>Wilco.</dialogaffirmative>
@@ -1214,7 +1220,7 @@
   <dialogturrettargetdead>That one sure as hell ain't swimming no more!</dialogturrettargetdead>
   <dialogturrettargetdead>One less horror here.</dialogturrettargetdead>
   <dialogturrettargetdead>Capped it's ass, what's next?</dialogturrettargetdead>
-  <dialogturrettargetdead>Fucking boo-ya get absolutely fucked you horrendous creature!</dialogturrettargetdead>
+  <dialogturrettargetdead>Fucking boo-ya you horrendous creature!</dialogturrettargetdead>
   <dialogturrettargetdead>That sure as Jove ain't coming back to get us now.</dialogturrettargetdead>
   <dialogturrettargetdead>That was liberating, where's the next thing to kill?</dialogturrettargetdead>
   <dialogenemydown>Dropped 'em'.</dialogenemydown>
@@ -1233,25 +1239,24 @@
   <dialogcombatnoweapons>I CAN'T FIGHT ANYONE WITHOUT A WEAPON YOU KNOW?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>AH YES SECURITY WITH THEIR INFINITE WISDOM HAS HOARDED EVERY GUN, WHERE IS ANYTHING I CAN USE?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I'M STARTING TO FEEL PRETTY NAKED WITHOUT A GUN HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>FUCKS SAKE CAPTAIN CAN I NOT EVEN HAVE A KNIFE ON BOARD THERE'S ENEMIES HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>FUCK FUCK SOMEONE HELP THERE'S ENEMIES I CAN'T FIGHT THEM!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>CAPTAIN CAN I NOT EVEN HAVE A KNIFE ON BOARD?! THERE'S ENEMIES HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>SOMEONE HELP THERE'S ENEMIES I CAN'T FIGHT THEM!</dialogcombatnoweapons>
   <dialogcombatnoweapons>OH SHIT! GUYS WHERE ARE THE WEAPONS WE'RE BEING ATTACKED!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>HOLY FUCK SOMEONE GET OVER HERE IM BEING ATTACKED! HELP ME!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>SOMEONE GET OVER HERE IM BEING ATTACKED! HELP ME!</dialogcombatnoweapons>
   <dialogcombatnoweapons>TO HELL WITH THESE CARRY REGULATIONS I NEED A GUN NOW!</dialogcombatnoweapons>
   <dialogcombatnoweapons>OH MY JOVE SOMEONE GET ME A FIREARM THERE'S THINGS THAT NEED SHOOTING HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SECURITY HELLO??!! THERE'S FUCKING ASSHOLES HERE TRYING TO KILL US!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SOMEONE PLEASE HELP I NEED TO DEFEND MYSELF HERE!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>Fuck me all this stuff and there's no guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>Goddamn all this stuff and there's no guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>AM I NOT EVEN ALLOWED A PISTOL!? HELP ME I'M GETTING ATTACKED HERE!</dialogcombatnoweapons>
-  <dialogcannottreatself>WHERE THE FUCK THE MEDS AT?!</dialogcannottreatself>
+  <dialogcannottreatself>WHERE THE HELL THE MEDICAL EQUIPMENT AT?!</dialogcannottreatself>
   <dialogcannottreatself>DOC I NEED YOU HERE NOW I CAN'T FIND SHIT TO FIX MYSELF UP WITH!</dialogcannottreatself>
   <dialogcannottreatself>DOCTOR CAN YOU DO YOUR FUCKING JOB AND COME HELP ME PLEASE?!</dialogcannottreatself>
   <dialogcannottreatself>WHERE DID WE PUT ALL THE MEDICAL EQUIPMENT?!</dialogcannottreatself>
   <dialogcannottreatself>WHERE DID ALL THE MEDICAL SUPPLIES GO?!</dialogcannottreatself>
   <dialogcannottreatself>Ah crap I think we've messed up! Where are any of the medical supplies at?!? I'm doing pretty bad here!</dialogcannottreatself>
-  <dialogcannottreatself>DOC FOR 3 FUCKING SECONDS CAN YOU STOP JACKING OFF AND HELP ME HERE I'M HURT!</dialogcannottreatself>
+  <dialogcannottreatself>DOC FOR 3 SECONDS CAN YOU STOP JACKING OFF AND HELP ME HERE I'M HURT!</dialogcannottreatself>
   <dialogcannottreatself>CAN SOMEONE AT LEAST *TRY* TO HELP ME HERE?! IM MESSED UP BAD!</dialogcannottreatself>
-  <dialogcannottreatself>I'M MESSED UP HERE I NEED SOMEONE TO PATCH ME UP!</dialogcannottreatself>
   <dialogcombatretreating>OH SHIT! HELP!</dialogcombatretreating>
   <dialogcombatretreating>THIS IS BAD BAD BAD SOMEONE HELP ME PLEASE!</dialogcombatretreating>
   <orderdialog.operateweapons>[name], get on that gun and show the freaks what we're made of.</orderdialog.operateweapons>
@@ -1269,24 +1274,24 @@
   <dialogtargetarrested>You're under arrest, you fucks never learn, do you?</dialogtargetarrested>
   <dialogtargetarrested>You're under arrest. What's the matter don't like the consquences of your actions?</dialogtargetarrested>
   <dialogtargetarrested>You're under arrest. You will remain silent regardless of your rights.</dialogtargetarrested>
-  <dialogstealwarning>I fucking saw that asshole, put that shit back right this fucking second!</dialogstealwarning>
+  <dialogstealwarning>I saw that asshole, put that shit back right this fucking second!</dialogstealwarning>
   <dialogstealwarning>Put that shit back right this second or I'll arrest you on the spot!</dialogstealwarning>
   <dialogstealwarning>That's not your property, put it back or I'll kick your ass!</dialogstealwarning>
-  <dialogstealwarning>You fucking better put that back before I shove my boot up your ass!</dialogstealwarning>
-  <dialogstealwarning>Don't you fucking dare think I didn't see that, you give that back right this second!</dialogstealwarning>
-  <dialogstealwarning>Hey you fucking bastard I'm not as blind as you think, your thieving ass better put that back right now!</dialogstealwarning>
-  <dialogstealwarning>Hey dickwad you better fucking put that back or I'll shove my baton up your ass!</dialogstealwarning>
+  <dialogstealwarning>You better put that back before I shove my boot up your ass!</dialogstealwarning>
+  <dialogstealwarning>Don't you dare think I didn't see that, you give that back right this second!</dialogstealwarning>
+  <dialogstealwarning>Hey you vagabond I'm not as blind as you think, your thieving ass better put that back right now!</dialogstealwarning>
+  <dialogstealwarning>Hey dickwad, you better put that back or I'll shove my baton up your ass!</dialogstealwarning>
   <dialogstealwarning>You've got 10 fucking seconds to put that back you thieving scumbag!</dialogstealwarning>
-  <dialogstealwarning>Oi you put that shit back RIGHT FUCKING NOW!</dialogstealwarning>
+  <dialogstealwarning>Hey you put that shit back RIGHT FUCKING NOW!</dialogstealwarning>
   <dialogstealwarning>You don't put that back and I'll arrest you on the spot for theft!</dialogstealwarning>
-  <dialogstealwarning>What fuck do you think you're doing?! Put that back right fucking now!</dialogstealwarning>
+  <dialogstealwarning>What fuck do you think you're doing?! Put that back right now!</dialogstealwarning>
   <dialogdamagewallswarning>WHAT IN THE FUCK ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
   <dialogicespirespotted>Fucks sakes another Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Another Ice Spire, these things are a fucking nightmare.</dialogicespirespotted>
-  <dialogicespirespotted>WOAH ICE SPIRE, FUCKING HELL CAPTAIN GET AWAY FROM IT OR I'LL HAVE TO SHOOT IT!</dialogicespirespotted>
+  <dialogicespirespotted>WOAH ICE SPIRE, CAP GET AWAY FROM IT OR I'LL HAVE TO SHOOT IT!</dialogicespirespotted>
   <dialogicespirespotted>Woah shit watch the Ice Spire don't make me shoot the damn thing!</dialogicespirespotted>
-  <dialogicespirespotted>Getting a little too close to that fucking Ice Spire!</dialogicespirespotted>
-  <dialogicespirespotted>Hey hey we're about to hit a fucking Ice Spire get the hell away from it!</dialogicespirespotted>
+  <dialogicespirespotted>Getting a little too close to that Ice Spire!</dialogicespirespotted>
+  <dialogicespirespotted>Hey hey we're about to hit a damn Ice Spire get the hell away from it!</dialogicespirespotted>
   <!--Extra Tips-->
   <loadingscreentip>Vanguard Operators are the mainstay of Separatist raiding parties with their heavy armour and highly capable weaponry, be very well prepared in case you meet any.</loadingscreentip>
   <loadingscreentip>Infiltrators are the Separatist's answer to covert operations on Europa, primarily used for assassinations, recon or, as their name states, infiltrating Coalition outposts.</loadingscreentip>
@@ -1296,14 +1301,14 @@
   <loadingscreentip>The mask will claim another life today...</loadingscreentip>
   <loadingscreentip>It is common for both the Coalition and Separatists to heavily arm their offensive and defensive forces when attacking and occupying an outpost, with abandoned outposts tending to be the most heavily armed for thwarting counter attacks.</loadingscreentip>
   <loadingscreentip>It is unclear as to when Preso and Ignis Latex were originally synthesized, however their properties have made them favourable in both chemical weapons and processing.</loadingscreentip>
-  <loadingscreentip>Preso Latex is a synthesized form of Elastin, created via refining the material with Morbusine.</loadingscreentip>
+  <loadingscreentip>Preso Latex is a synthesized form of Elastin, created via refining the material with Morbusine and can be used to produce medical equipment and Ignis Latex.</loadingscreentip>
   <loadingscreentip>Close Quarters Combat is bloody, desperate and often unfair, making it a hellish ordeal to be thrown into without adequate equipment.</loadingscreentip>
   <loadingscreentip>Marksman Rifles, despite their highly situational nature are often used to trigger explosive devices from a distance without wasting any other ammunition, they're also used to reliably kill or incapacitate a person or lightly armoured creatures at arms reach.</loadingscreentip>
   <loadingscreentip>Surplus firearms can be found all across Europa, being phased out by advanced bolt sealing techniques and state-of-the-art supercavitating ammo once thought to be impossible to create, having very similar velocity and stability in water as they do on land.</loadingscreentip>
   <loadingscreentip>Hexa-Nova is an extremely potent nerve agent that is outright banned by both the Coalition and Separatists as a result of it's destructive capabilites and lingering danger, though that won't stop some people from trying.</loadingscreentip>
   <loadingscreentip>Thermonuclear weapons are often seen as suicidal to use given their almost impractically large explosive potential, though with a bit of crew coordination it can end a fight in an instant.</loadingscreentip>
   <loadingscreentip>"sorry I bashed your precious baby of a mod" - Sonar the Synth after blaming EHA and several other mods for an issue caused by Neurotrauma</loadingscreentip>
-  <loadingscreentip>Don't get too cocky in combat, all it takes is one bad move and whatever advantages you had can be stripped away from you.</loadingscreentip>
+  <loadingscreentip>Don't get too cocky in combat, all it takes is one bad move and whatever advantages you had can be easily nullified.</loadingscreentip>
   <loadingscreentip>Pistols are generally considered inadequate for the vast majority of use cases, however can be better than nothing if for whatever reason your primary is unavailable, or just for simply taking out someone or something that has little armour.</loadingscreentip>
   <loadingscreentip>Revolvers are chambered in cartridges that pack significantly more punch than pistols tend to chamber, though this does put a lot of demand on the user and requires both hands to be on the firearm to prevent nasty occurences.</loadingscreentip>
   <loadingscreentip>Machine Guns are the prime choice for area-denial, dealing with crawler nests or any scenario that features lots of enemies, they are however very expensive to run ammo wise.</loadingscreentip>
@@ -1315,13 +1320,12 @@
   <loadingscreentip>The CBRN Suit, HAZMAT Suit and Liquidator Suit are capable of protecting against chemical and biological weapons, alongside having significant radiation resistance.</loadingscreentip>
   <loadingscreentip>Ignis Latex can be used in the Chemical Refinery to bulk process Magnesium and Flash Powder.</loadingscreentip>
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
-  <loadingscreentip>Anti-Materiel Rifles are very niche, but very powerful firearms used predominantly against large creatures, submarines or even heavily armoured combatants.</loadingscreentip>
+  <loadingscreentip>Anti-Materiel Rifles are very niche, but very powerful firearms used predominantly against large creatures, submarines or even heavily armoured combatants, their recoil being extremely demanding for almost any user.</loadingscreentip>
   <loadingscreentip>Firearms are dangerous, don't underestimate them even with armour.</loadingscreentip>
   <loadingscreentip>An urban legend spread around Europa regarding a mysterious cursed mask has recently appeared and grown traction.</loadingscreentip>
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
   <loadingscreentip>Ever since the recent arms race against the Coalition and Separatists, firearms and armour systems have become prolific.</loadingscreentip>
   <loadingscreentip>The Coalition and Separatists are currently underway with a gigantic arms race in the largest ever attempt to overthrow one or the other since the Separatist's inception. It's very likely this race will escalate into all-out war.</loadingscreentip>
-  <loadingscreentip>"Mass x Velocity^2, the formula for killing people."</loadingscreentip>
   <loadingscreentip>"You made a streamer cry" - Elizabeth the Frog, about to cause complete chaos in EHA's comments</loadingscreentip>
   <loadingscreentip>"IF YOU WANT A NORMAL, PROPERLY-WORKING AND BALANCED WEAPONS MOD JUST USE EHA" - CoR's Mod Description during M12's schizo arc</loadingscreentip>
   <loadingscreentip>Durasteel is a Super-Alloy comprised of Titanium and Steel. It is primarily used by the Coalition in their armours and projectiles given it's anti-ballistic and penetrating capabilities respectively.</loadingscreentip>
@@ -1374,4 +1378,7 @@
   <loadingscreentip>Some grenades such as the Durasteel Frag and DU Grenade produce Armour Piercing fragmentation, making them excellent choices against armoured defenders.</loadingscreentip>
   <loadingscreentip>"Thank you for the heads up, at last the war is won." - Klaus the Flammenwerfer, who fought a 'truly valiant' war over 3 2D sprites</loadingscreentip>
   <loadingscreentip>"You disliked my perverted dog******ng therefore you are into perverted dog******ng tr***/f** 101, never change." - Gas, being triggered after being clowned on.</loadingscreentip>
+  <loadingscreentip>It's not inherently clear as to why the Vanguard and Infiltrators decided to customize their helmets to look like both canids and felines respectively, however the leading theory is it's to reflect the defining traits of each role.</loadingscreentip>
+  <loadingscreentip>The "Anthrax" Artefact is a recently discovered artefact, emitting a foul miasma and occasionally releasing concentrated pockets of various viruses and bacteria. Needless to say this item is considered a serious Biohazard.</loadingscreentip>
+  <loadingscreentip>"I want Liv's thick cheeks to sandwich me~" = A mental patient.</loadingscreentip>
 </infotexts>

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Conversations identifier="ehaconversations" Language="English" nowhitespace="False">
-  <Conversation line="Why does the Coalition not have any special forces unlike the Separatists?" speaker="0">
+  <Conversation line="Why does the Coalition not have any special forces unlike the Separatists?" speaker="0" maxintensity="0.3">
     <Conversation line="No idea, probably because they don't need them." speaker="1">
       <Conversation line="You'd think a PMC would have formed by now and filled that niche?" speaker="0">
         <Conversation line="Given how hellish the political situation is I can sort of see that being a market that's going to skyrocket soon, trained contractors for better security when shit hits the fan." speaker="0">
@@ -14,7 +14,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="You lot heard of Vanguard Operators?" speaker="0">
+  <Conversation line="You lot heard of Vanguard Operators?" speaker="0" maxintensity="0.3">
     <Conversation line="Who hasn't? They're the go-to for the Separatist's outpost raids, laying waste to basically everyone who dares stand in their way" speaker="1">
       <Conversation line="I really hope to Jove we don't end up finding any, last thing I want is to end up as one of their war trophies and as another statistic to the Separatists." speaker="0">
         <Conversation line="Well you've just jinxed us now so well done." speaker="1">
@@ -37,7 +37,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Preso Latex is a horrible creation, who thought it was a good idea?" speaker="0">
+  <Conversation line="Preso Latex is a horrible creation, who thought it was a good idea?" speaker="0" maxintensity="0.3">
     <Conversation line="I'll have you know it's pretty useful for refining into ammunition, which you jarheads seem to go through a lot." speaker="1" allowedjobs="medicaldoctor">
       <Conversation line="No need to be a dick about it." speaker="2" allowedjobs="securityofficer">
         <Conversation line="I'll be as dickish as I want to." speaker="1">
@@ -65,7 +65,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="I really don't like how war-like the situation is with the Separatists and Coalition..." speaker="0">
+  <Conversation line="I really don't like how war-like the situation is with the Separatists and Coalition..." speaker="0" maxintensity="0.3">
     <Conversation line="Well yeah it's been like that for years." speaker="1">
       <Conversation line="I heard a security team was clearing a suspected Separatist hideout, turns out it was booby trapped and all 4 of the team were killed." speaker="0">
         <Conversation line="I also heard about a chemical weapons attack on a station, no idea who started it but most of the people on it were dead or seriously injured." speaker="0">
@@ -85,7 +85,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="You guys heard of this really weird urban legend of a weird looking mask driving people crazy and killing them?" speaker="0">
+  <Conversation line="You guys heard of this really weird urban legend of a weird looking mask driving people crazy and killing them?" speaker="0" maxintensity="0.3">
     <Conversation line="I'd like to say I haven't, I really hope that's just some methhead clown story." speaker="1">
       <Conversation line="As mad as clowns seem to be especially with all the crap going on as of recent I dunno, for some reason this legend just... hits different." speaker="0">
         <Conversation line="Well, like with any legend I doubt we'll find any proof for it." speaker="1" />
@@ -102,7 +102,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Can't wait to get my hands on an Anti-Materiel Rifle, shit can punch through any wearable armour and mess up sub hulls." speaker="0">
+  <Conversation line="Can't wait to get my hands on an Anti-Materiel Rifle, shit can punch through any wearable armour and mess up sub hulls." speaker="0" maxintensity="0.3">
     <Conversation line="I have a feeling that would be incredibly expensive to maintain, .50 BMG isn't cheap you know." speaker="1">
       <Conversation line="Screw price, I just want to put a big ass hole into something." speaker="0">
         <Conversation line="I'm sure security isn't concerned at all." speaker="1" />
@@ -116,7 +116,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Any of you wondered why the sub mounted Machine Gun turret's only in 7.62mm?" speaker="0">
+  <Conversation line="Any of you wondered why the sub mounted Machine Gun turret's only in 7.62mm?" speaker="0" maxintensity="0.3">
     <Conversation line="Not really sure, you'd think they'd go for something a bit beefier? There's a lot of ammo in the boxes but they aren't the most effective option." speaker="1">
       <Conversation line="That and coilguns are a thing so it's a pretty niche option to begin with." speaker="1">
         <Conversation line="I suppose that makes sense." speaker="0" />
@@ -152,7 +152,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Any of you heard about that weird epidemic of Lineavirus on a submarine a few days ago?" speaker="0">
+  <Conversation line="Any of you heard about that weird epidemic of Lineavirus on a submarine a few days ago?" speaker="0" maxintensity="0.3">
     <Conversation line="Sounds like medical got a bit experimental..." speaker="1">
       <Conversation line="Apparently not, they found a weird green looking artefact and the whole crew only hours later started falling ill, it apparently smells like a rotting corpse." speaker="0">
         <Conversation line="Not entirely sure why the aliens needed such a thing but... can we please not have one on board? I'd like to keep my lungs and stomach." speaker="1" />
@@ -191,7 +191,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Does anyone else find it weird how the Separatists use the G3 and G36? Given both those guns don't even use their standard issue cartridges." speaker="0" allowedjobs="securityofficer">
+  <Conversation line="Does anyone else find it weird how the Separatists use the G3 and G36? Given both those guns don't even use their standard issue cartridges." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="You sure? The Separatists have been using .308 for some time now and I doubt they're not making it themselves." speaker="1">
       <Conversation line="Eh, I suppose but what about the G36? it's in 5.56x45 yet their standard intermediate cartridge is 5.45x39." speaker="0">
         <Conversation line="My best guess is it's for accuracy reasons, their 5.45 is pretty lackluster for it, you'd also think with it's longer bullet it'd yaw more and do more damage." speaker="0">
@@ -217,7 +217,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="There's a lot of weapons on the market nowadays isn't there?" speaker="0">
+  <Conversation line="There's a lot of weapons on the market nowadays isn't there?" speaker="0" maxintensity="0.3">
     <Conversation line="Tell me about it, there's guns everywhere, I'm kinda concerned both the Coalition and Separatists are planning something... really big." speaker="1">
       <Conversation line="The Coalition used to heavily restrict firearms yet everyone is now allowed automatic weapons and pistols are handed out like food, it's madness." speaker="1">
         <Conversation line="Yeah I'm... concerned, at no point in Europan history has there been this many weapons, a heavily armed Europa is a dangerous Europa..." speaker="0">
@@ -228,7 +228,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Fragmentation, bullets, Preso Latex, Devil's Blood, Radiation... the stuff that kills on Europa never fails to continue expanding..." speaker="0">
+  <Conversation line="Fragmentation, bullets, Preso Latex, Devil's Blood, Radiation... the stuff that kills on Europa never fails to continue expanding..." speaker="0" maxintensity="0.3">
     <Conversation line="How in the hell did things get this bad?" speaker="0">
       <Conversation line="I couldn't tell you I'll be honest, looks like we're just inventing new and improved ways to kill each other." speaker="1">
         <Conversation line="I don't understand the chemical weapons usage at all." speaker="0">
@@ -246,7 +246,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="I miss the times when firearms weren't everywhere, I really don't feel safe when even your local junkie has a handgun hidden in his pocket." speaker="0">
+  <Conversation line="I miss the times when firearms weren't everywhere, I really don't feel safe when even your local junkie has a handgun hidden in his pocket." speaker="0" maxintensity="0.3">
     <Conversation line="Because everyone's gone mad with weapons, I bet you right now the Coalition and Separatists are planning to wage a total war against each other." speaker="1">
       <Conversation line="Yeah the past 2 or so years have been really rough when it comes to their relations, it's just a matter of what'll break the thresher's back." speaker="0">
         <Conversation line="I'd say we don't fall behind, I don't want to be that one person who isn't armed and I need a gun, can we get some means of weapon and ammo production on this sub?" speaker="1" />
@@ -267,7 +267,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Just a quick question for any of you, should we try and get one of those fancy prototype sub weapons installed? Like that really snazzy looking Heavy Coilgun?" speaker="0">
+  <Conversation line="Just a quick question for any of you, should we try and get one of those fancy prototype sub weapons installed? Like that really snazzy looking Heavy Coilgun?" speaker="0" maxintensity="0.3">
     <Conversation line="Those things are damn expensive, I'm not sure we can do that right now, besides they're a different calibre to our existing Coilguns." speaker="1">
       <Conversation line="What about just the normal Proto Coilgun?" speaker="0">
         <Conversation line="That thing apparently eats through power and ammunition, I'm not sure it's the best investment." speaker="1">
@@ -283,7 +283,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Oh for fucks sakes who's moved the armour vests again? This is the third damn time someone's shuffled all the stuff around." speaker="0" allowedjobs="securityofficer">
+  <Conversation line="Oh for fucks sakes who's moved the armour vests again? This is the third damn time someone's shuffled all the stuff around." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="Goddamnit really? We kinda need those." speaker="1">
       <Conversation line="I hope to Jove not, we need them in case shit goes south and we get boarded." speaker="0" />
     </Conversation>
@@ -298,7 +298,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Any of you heard about the Brunhes Lineavirus?" speaker="0">
+  <Conversation line="Any of you heard about the Brunhes Lineavirus?" speaker="0" maxintensity="0.3">
     <Conversation line="Yes I have, I took a course involving all the documented virus species on Europa, mainly from the wildlife." speaker="1" allowedjobs="medicaldoctor">
       <Conversation line="Needless to say if I catch any of you assholes trying to synthesize any bio-weapons I will kill you myself." speaker="1">
         <Conversation line="I'm gonna be honest I wouldn't even know where to start with that." speaker="0">
@@ -325,7 +325,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="I got some abnormally high radiation levels when we passed over a cave not too long ago, no idea what that was about." speaker="0" allowedjobs="engineer">
+  <Conversation line="I got some abnormally high radiation levels when we passed over a cave not too long ago, no idea what that was about." speaker="0" allowedjobs="engineer" maxintensity="0.3">
     <Conversation line="You sure that's not just the reactor?" speaker="1" speakertags="laid-back,joker">
       <Conversation line="I think i'd fucking know about it if it was the reactor." speaker="0">
         <Conversation line="I dunno, knowing you." speaker="1">
@@ -376,7 +376,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="When are we gonna get the big guns to play around with? I wouldn't mind myself a ShAK-12." speaker="0" allowedjobs="securityofficer">
+  <Conversation line="When are we gonna get the big guns to play around with? I wouldn't mind myself a ShAK-12." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="I really don't think we need that amount of firepower, nevermind how expensive those things are to maintain." speaker="1">
       <Conversation line="As if it wouldn't hurt to have one ready for a station in case shit goes south, we can't raid a station with the most basic equipment..." speaker="0">
         <Conversation line="It wouldn't but I seriously doubt that's a priority right now." speaker="1">
@@ -405,7 +405,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Man I really want one of the Vanguard's helmets as a war trophy." speaker="0" allowedjobs="securityofficer">
+  <Conversation line="Man I really want one of the Vanguard's helmets as a war trophy." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="Damn same here, that would look fire in my quarters." speaker="1">
       <Conversation line="It'd also be a pretty good piece of kit for offensive tactics, it's made of the finest stuff you can make a helmet out of." speaker="0">
         <Conversation line="Well let's go find one then, I'm all in on getting one too." speaker="1" />
@@ -423,7 +423,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Can't wait to get my hands on an Infiltrator and steal their helmet, that'd look nice as a souveneir." speaker="0" allowedjobs="securityofficer">
+  <Conversation line="Can't wait to get my hands on an Infiltrator and steal their helmet, that'd look nice as a souveneir." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="Something tells me that's gonna be easier said than done." speaker="1">
       <Conversation line="Nah it shouldn't be too hard we have the kit for it." speaker="0">
         <Conversation line="I'm not so sure about that, you do know what you're going up against right? Those people aren't exactly ragtag scavs in some rundown outpost." speaker="1">
@@ -443,7 +443,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Hey crew just a heads up I got from the last station, apparently there's a lot of freaky artefacts being detected that no one's ever seen before." speaker="0">
+  <Conversation line="Hey crew just a heads up I got from the last station, apparently there's a lot of freaky artefacts being detected that no one's ever seen before." speaker="0" maxintensity="0.3">
     <Conversation line="Was that from the researchers or was that just some random bozo you met next to a bin?" speaker="1" speakertags="laid-back,joker">
       <Conversation line="Fuck me I try and tell you all anything and you shoot me down in a second." speaker="0">
         <Conversation line="We've been here for Jove knows how long, at least a few hundred years there's no way they're just making new discoveries." speaker="1">
@@ -473,7 +473,7 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Alright quick question for all of you, what's your favourite kind of firearm?" speaker="0">
+  <Conversation line="Alright quick question for all of you, what's your favourite kind of firearm?" speaker="0" maxintensity="0.3">
     <Conversation line="I'd say something light and compact like an SMG so I can carry that alongside a bunch of equipment." speaker="1">
       <Conversation line="I'm kinda torn on maybe ARs or BRs, they're both good for general use, BRs dare I say even more so given their power." speaker="2">
         <Conversation line="I'm more on the shotgun side, get a KSG, load one tube with slugs, the other Magnum Buckshot and you'll be laughing." speaker="3">
@@ -512,8 +512,8 @@
   <Conversation line="Fucks sake I can't concentrate on anything, Doc the hell is going on with me?" speaker="0" flags="psimin" />
   <Conversation line="This is... the worst headache I've ever experienced..." speaker="0" flags="psimid" />
   <Conversation line="AAAGH WHAT THE FUCK WAS THAT?!" speaker="0" flags="psimid" />
-  <Conversation line="M-my fucking-fingers wont sit still." speaker="0" flags="psimid" />
-  <Conversation line="Someone help me I feel really fucking sick and I can't see shit..." speaker="0" flags="psimid" />
+  <Conversation line="M-my f-fingers wont sit still." speaker="0" flags="psimid" />
+  <Conversation line="Someone help me I feel really sick and I can't see shit..." speaker="0" flags="psimid" />
   <Conversation line="idi kamne..." speaker="0" flags="psimax" />
   <Conversation line="help... me..." speaker="0" flags="psimax" />
   <Conversation line="Why have you left us? Oh Monolith..." speaker="0" flags="psimax" />
@@ -525,7 +525,7 @@
   <Conversation line="i... cant see..." speaker="0" flags="psimax" />
   <Conversation line="I nezabarom nastane den, zasyaye Monolit.." speaker="0" flags="psimax" />
   <Conversation line="HOW DID THIS GO FROM O TO 100 IN A MATTER OF SECONDS?!" speaker="0" minintensity="0.5" />
-  <Conversation line="Fuck me guys can you start doing your fucking jobs?! We wouldn't be in this shit if it weren't for all of you lacking!" speaker="0" minintensity="0.5" />
+  <Conversation line="Fuck me guys can you start doing your fucking jobs?! We wouldn't be in this mess if it weren't for all of you lacking!" speaker="0" minintensity="0.5" />
   <Conversation line="You lot come on RED ALERT we gotta put our shit on overdrive!" speaker="0" minintensity="0.5" />
   <Conversation line="This has not gonna last written all over it!" speaker="0" minintensity="0.5" />
   <Conversation line="This is BAD BAD BAD!" speaker="0" minintensity="0.5" />

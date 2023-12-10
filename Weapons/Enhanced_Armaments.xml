@@ -1935,8 +1935,8 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/scar2.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/scar3.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="1.025" />
+      <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="0.96" />
       <StatusEffect type="OnUse" target="This" Condition="-175" />
       <StatusEffect type="Always" target="This" Condition="4">
         <Conditional condition="gt 0" />

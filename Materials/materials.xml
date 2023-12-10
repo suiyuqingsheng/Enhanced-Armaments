@@ -445,7 +445,7 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_picture" category="material" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
+  <Item name="" identifier="scp_picture" category="material" maxstacksize="1" Tags="smallitem,anomalous" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.3" impactsoundtag="impact_metal_light" hideinmenus="true">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab,wrecksecarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.005" />
     <PreferredContainer secondary="ruinstoragelarge,ruinstoragesmall,ruinstorage" minamount="0" maxamount="1" spawnprobability="0.008" />
@@ -458,27 +458,31 @@
       <Price storeidentifier="merchantmine" multiplier="0.1" sold="false" />
     </Price>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="660,523,110,110" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="39" density="25" />
+    <Body width="65" height="65" density="25" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,LeftHand,RightHand" aimpos="60,20" holdangle="30" handle1="15,-45" aimangle="-20" msg="ItemMsgPickUpSelect">
       <StatusEffect type="Always" target="NearbyCharacters,This" range="500" interval="6">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_psidamage" amount="35" probability="0.5" />
-        <Affliction identifier="scp_psidamage" amount="125" probability="0.25" />
-        <Affliction identifier="scp_vomiting" amount="300" probability="0.1" />
+        <Affliction identifier="scp_psidamage" amount="35" probability="0.85" />
+        <Affliction identifier="scp_psidamage" amount="110" probability="0.3" />
+        <Affliction identifier="scp_vomiting" amount="600" probability="0.1" />
         <Affliction identifier="psychosis" amount="60" probability="0.3" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Sound file="%ModDir%/Medical/Sounds/sketchsong.ogg" range="3500" volume="2" loop="true" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" range="500">
         <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="25" velocitymax="50" particlespersecond="50" scalemin="0.5" scalemax="0.75" colormultiplier="200,0,0,255" />
       </StatusEffect>
-      <StatusEffect type="OnSecondaryUse" target="This,NearbyCharacters" disabledeltatime="true" interval="0.25" range="700">
+      <StatusEffect type="OnSecondaryUse" target="This,NearbyCharacters" disabledeltatime="true" interval="0.25" range="850">
         <Affliction identifier="psychosis" amount="15" probability="0.15" />
         <Affliction identifier="scp_psidamage" amount="6" probability="0.9" />
         <Affliction identifier="nausea" amount="10" probability="0.15" />
         <Affliction identifier="progressivestun" amount="1" probability="0.1" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This">
-        <Sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" range="800" volume="2" loop="true" />
-        <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="35" velocitymin="25" velocitymax="75" emitinterval="0.5" particleamount="16" scalemin="0.5" scalemax="1" particlespersecond="16" colormultiplier="200,25,25,255" />
+        <Sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" range="1000" volume="3" loop="true" />
+        <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="35" velocitymin="25" velocitymax="75" emitinterval="0.5" particleamount="16" scalemin="0.5" scalemax="1" particlespersecond="16" colormultiplier="220,75,75,255" />
       </StatusEffect>
     </Holdable>
   </Item>
@@ -539,11 +543,40 @@
         <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="25" velocitymax="50" particlespersecond="50" scalemin="0.5" scalemax="0.75" colormultiplier="175,50,50,255" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="15" distancemax="25" velocitymin="2" velocitymax="5" emitinterval="2" particleamount="8" particlespersecond="2" colormultiplier="175,50,50,255" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="3">
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="400" interval="2">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
         <Affliction identifier="scp_psidamage" amount="18" />
         <Affliction identifier="scp_psidamage" amount="36" probability="0.25" />
         <Affliction identifier="scp_psidamage" amount="64" probability="0.1" />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  <Item name="" identifier="scp_fractalore" category="material" subcategory="Salvagable" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="ruinstoragelarge,ruinstorage,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.05" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="15" />
+    <PreferredContainer secondary="locker" />
+    <Price baseprice="500" soldeverywhere="false"></Price>
+    <Deconstruct time="25" chooserandom="true" amount="2">
+      <Item identifier="fulgurium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="incendium" commonness="0.1" />
+      <Item identifier="dementonite" commonness="0.25" />
+      <Item identifier="physicorium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="oxygeniteshard" commonness="0.1" />
+      <Item identifier="aluminium" commonness="0.3" />
+      <Item identifier="silicon" commonness="0.3" />
+      <Item identifier="lead" commonness="0.3" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="554,208,78,78" depth="0.55" origin="0.5,0.5" />
+    <Body width="45" height="40" density="25" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="Character,This" targetlimbs="LeftHand,RightHand,Torso" interval="5">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="lacerations" amount="64" probability="0.33" />
+        <Affliction identifier="lacerations" amount="256" probability="0.2" />
       </StatusEffect>
     </Holdable>
   </Item>
@@ -569,6 +602,74 @@
         <Remove />
       </StatusEffect>
     </Holdable>
+  </Item>
+  <Item name="" identifier="scp_psionicrod" Category="Fuel" Tags="smallitem,anomalous" maxstacksize="4" hideinmenus="true" health="200" cargocontaineridentifier="metalcrate" scale="0.5">
+    <PreferredContainer primary="reactorcab" />
+    <PreferredContainer secondary="ruinstoragelarge,ruinstorage,ruinstoragesmall" minamount="0" maxamount="1" spawnprobability="0.01" />
+    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.003" minleveldifficulty="15" />
+    <PreferredContainer secondary="locker" />
+    <Price baseprice="900" sold="false" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="dementonie" amount="3" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Materials/wreckitems.png" sourcerect="27,2,45,45" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" depth="0.55" sourcerect="1,1,18,69" />
+    <Body radius="6" height="55" density="20" />
+    <Holdable handle1="0,0" slots="Any,RightHand,LeftHand" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="Always" target="This,NearbyCharacters" range="400" interval="2">
+        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
+        <Affliction identifier="scp_psidamage" strength="92" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This,NearbyCharacters">
+        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
+        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" volume="1.5" range="500.0" loop="true" />
+      </StatusEffect>
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" itemrotation="90" drawinventory="false" canbeselected="false" SpawnWithId="nucleargunboltpsi" removecontaineditemsondeconstruct="true" showcontainedstateindicator="false">
+      <Containable items="nucleargunboltpsi" />
+      <StatusEffect type="OnUse" target="This" condition="-25.0" disabledeltatime="true">
+        <SpawnItem identifiers="nucleargunboltpsi" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <Quality>
+      <QualityStat stattype="Condition" value="0.1" />
+    </Quality>
+  </Item>
+  <Item name="nucleargunboltpsi" identifier="nucleargunboltpsi" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true">
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="143,414,113,9" depth="0.55" origin="0.5,0.5" />
+    <Body width="170" height="10" density="20" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <ParticleEmitter particle="tracernucleargun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1,0.75" colormultiplier="225,75,255,255" />
+      <ParticleEmitter particle="FlareBubbles" emitacrossrayinterval="50" />
+      <Attack structuredamage="35" targetforce="5" itemdamage="35" severlimbsprobability="0.5" penetration="0.5">
+        <Affliction identifier="explosiondamage" strength="50" />
+        <Affliction identifier="scp_psidamage" strength="25" />
+        <Affliction identifier="stun" strength="0.5" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="muzzleflashnucleargun" anglemin="0" anglemax="360" particleamount="10" velocitymin="0" scalemin="0.5" scalemax="0.8" scalemultiplier="0.75,0.75" colormultiplier="225,75,255,255" />
+        <ParticleEmitter particle="weldspark" particleamount="5" anglemin="0" anglemax="360" velocitymin="300" velocitymax="350" scalemin="1.5" scalemax="1.9" drawontop="true" colormultiplier="150,255,195,180" />
+        <ParticleEmitter particle="FlareBubbles" particleamount="3" anglemin="0" anglemax="360" velocitymin="0" velocitymax="50" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget" disabledeltatime="true">
+        <Explosion range="400.0" ballastfloradamage="50" structuredamage="0" itemdamage="0" force="5.0" flames="false" smoke="false" sparks="false" underwaterbubble="false" flashcolor="255,0,0,255" penetration="1">
+          <Affliction identifier="burn" strength="25" />
+          <Affliction identifier="scp_psidamage" strength="45" />
+          <Affliction identifier="psychosis" strength="50" />
+          <Affliction identifier="stun" strength="1" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnNotContained" target="This">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
   </Item>
   <Item name="" identifier="scp_wreckorepile" category="material" subcategory="Salvagable" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
@@ -792,11 +893,11 @@
       <StatusEffect type="Always" target="This" checkconditionalalways="true">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
         <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Sounds/psiartifact.ogg" range="4000.0" volume="1.5" dontmuffle="true" loop="true" frequencymultiplier="1.75" />
+        <sound file="%ModDir%/Medical/Sounds/sketchsong.ogg" range="4000.0" volume="2" dontmuffle="true" loop="true" frequencymultiplier="1.31" />
       </StatusEffect>
       <StatusEffect type="Always" target="This">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
-        <sound file="%ModDir%/Sounds/psiartifact.ogg" range="400.0" volume="0.5" dontmuffle="true" loop="true" frequencymultiplier="1.75" />
+        <sound file="%ModDir%/Medical/Sounds/sketchsong.ogg" range="400.0" volume="0.5" dontmuffle="true" loop="true" frequencymultiplier="1.31" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" interval="2" range="400">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
@@ -806,7 +907,7 @@
       <StatusEffect type="Always" target="This" checkconditionalalways="true">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
         <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" loop="true" frequencymultiplier="1.25" range="600.0" volume="1.1" />
+        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" loop="true" frequencymultiplier="1.25" range="600.0" volume="1.5" />
         <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemin="50" distancemax="75" velocitymin="5" velocitymax="10" emitinterval="2" particleamount="4" particlespersecond="10" colormultiplier="175,50,50,255" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" interval="0.5" range="400" checkconditionalalways="true">

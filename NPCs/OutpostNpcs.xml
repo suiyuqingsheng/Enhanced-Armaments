@@ -1030,10 +1030,10 @@
             <Item identifier="scp_scarmag" />
           </Item>
           <Item identifier="scp_sr1">
-            <Item identifier="scp_45apmag" />
+            <Item identifier="scp_45incendmag" />
           </Item>
           <Item identifier="scp_scarmag" amount="4" />
-          <Item identifier="scp_45apmag" />
+          <Item identifier="scp_45incendmag" />
           <Item identifier="scp_dementonitemachete" />
           <Item identifier="scp_renegadeheavyhelmet" equip="true" />
         </ItemSet>

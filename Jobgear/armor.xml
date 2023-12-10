@@ -2010,7 +2010,7 @@
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
         <Affliction identifier="scp_psidamage" amount="64" />
         <Affliction identifier="scp_psidamage" amount="128" probability="0.25" />
-        <Affliction identifier="scp_ae035curse" amount="1" probability="0.0001" />
+        <Affliction identifier="scp_ae035curse" amount="1" probability="0.0007" />
       </StatusEffect>
       <StatusEffect type="Always" target="NearbyCharacters,This" range="600" interval="10">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
@@ -2119,7 +2119,7 @@
       <StatusEffect type="Always" target="NearbyCharacters,This" range="1000" interval="1">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
         <Affliction identifier="scp_psidamage" amount="64" />
-        <Affliction identifier="scp_ae035curse" amount="2" probability="0.005" />
+        <Affliction identifier="scp_ae035curse" amount="2" probability="0.01" />
         <Affliction identifier="scp_psidamage" amount="65" probability="0.25" />
       </StatusEffect>
       <StatusEffect type="OnWearing" target="Character" comparison="and">

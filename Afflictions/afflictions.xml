@@ -628,6 +628,7 @@
         <sound file="Content/Characters/Jove/JOVE_idle2.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Characters/Jove/JOVE_idle3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Characters/Jove/JOVE_idle4.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Items/Weapons/ShotgunShot2.ogg" volume="0.65" dontmuffle="True" frequencymultiplier="0.4" />
       </StatusEffect>
     </PeriodicEffect>
     <PeriodicEffect mininterval="0" maxinterval="2">
@@ -650,6 +651,9 @@
         <sound file="Content/Characters/Jove/JOVE_idle2.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Characters/Jove/JOVE_idle3.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Characters/Jove/JOVE_idle4.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Items/Weapons/ShotgunShot2.ogg" volume="0.75" dontmuffle="True" frequencymultiplier="0.4" />
+        <sound file="Content/Items/Weapons/StunGrenade40mmShot1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.4" />
+        <sound file="Content/Items/Weapons/ExplosionLarge1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.4" />
       </StatusEffect>
     </PeriodicEffect>
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="1040,0,128,128" color="0,200,0,255" origin="0,0" />

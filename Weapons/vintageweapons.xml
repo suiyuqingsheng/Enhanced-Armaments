@@ -19,8 +19,8 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/sr31.ogg" type="OnUse" range="2900" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/sr32.ogg" type="OnUse" range="2900" />
-      <Sound file="%ModDir%/Sounds/sr33.ogg" type="OnUse" range="2900" />
+      <Sound file="%ModDir%/Sounds/sr31.ogg" type="OnUse" range="2900" frequencymultiplier="1.025" />
+      <Sound file="%ModDir%/Sounds/sr31.ogg" type="OnUse" range="2900" frequencymultiplier="0.97" />
       <StatusEffect type="OnUse" target="This" Condition="-120" />
       <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
@@ -823,7 +823,7 @@
       <Item identifier="plastic" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/vintageinv.png" sourcerect="707,187,60,60" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="0,214,211,55" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="0,214,211,54" depth="0.55" origin="0.5,0.5" />
     <Body width="180" height="45" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-18" aimpos="60,-18" handle1="-42,-3" handle2="35,12" holdangle="-10" msg="ItemMsgPickUpSelect" />
     <RangedWeapon barrelpos="85,13" spread="3" weapondamagemodifier="1.1" unskilledspread="15" combatPriority="80" reload="0.9" reloadnoskill="1.5" reloadskillrequirement="45" drawhudwhenequipped="true" crosshairscale="0.2">

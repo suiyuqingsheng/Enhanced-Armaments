@@ -425,7 +425,6 @@
     <Sprite texture="medical.png" sourcerect="356,11,37,68" depth="0.6" origin="0.5,0.5" />
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <RequiredSkill identifier="medical" level="75" />
       <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="10">
@@ -833,7 +832,7 @@
       <Price storeidentifier="merchantarmory" multiplier="0.9" sold="false" />
     </Price>
     <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
-      <RequiredSkill identifier="medical" level="75" />
+      <RequiredSkill identifier="medical" level="50" />
       <RequiredItem identifier="stabilozine" amount="2" />
       <RequiredItem identifier="carbon" amount="2" />
       <RequiredItem identifier="antipsychosis" />
@@ -849,13 +848,14 @@
     <Body width="25" height="20" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect">
       <RequiredSkill identifier="medical" level="20" />
-      <StatusEffect type="OnUse" target="This" Condition="-25" disabledeltatime="true" />
-      <StatusEffect type="OnFailure" target="This" Condition="-50" disabledeltatime="true" />
-      <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="15.0">
+      <StatusEffect type="OnUse" target="This" Condition="-25" disabledeltatime="true">
         <Sound file="%ModDir%/Medical/Sounds/pillantipsy.ogg" type="OnUse" volume="1.5" range="900" />
+      </StatusEffect>
+      <StatusEffect type="OnFailure" target="This" Condition="-50" disabledeltatime="true" />
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15.0">
         <ReduceAffliction identifier="scp_psidamage" amount="0.75" />
         <ReduceAffliction identifier="psychosis" amount="6" />
-        <Affliction identifier="scp_psiresistance" amount="5" />
+        <Affliction identifier="scp_psiresistance" amount="3" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
         <Conditional scp_ae035curse="lt 100" />
@@ -867,17 +867,82 @@
       </StatusEffect>
       <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
         <Conditional scp_psidamagechronic="lt 25" />
-        <ReduceAffliction identifier="scp_psidamagechronic" amount="0.175" />
+        <ReduceAffliction identifier="scp_psidamagechronic" amount="0.15" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">
         <ReduceAffliction identifier="scp_psidamage" amount="0.25" />
         <ReduceAffliction identifier="psychosis" amount="3" />
-        <Affliction identifier="scp_psiresistance" amount="2.5" />
+        <Affliction identifier="scp_psiresistance" amount="1" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
     </MeleeWeapon>
     <SkillRequirementHint identifier="medical" level="35" />
+  </Item>
+  <Item name="" description="" identifier="scp_psyblock2" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="2" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+    <PreferredContainer primary="medcab" />
+    <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="25" />
+    <Price baseprice="1200" minleveldifficulty="45">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" multiplier="1.1" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" sold="false" />
+      <Price storeidentifier="merchantmine" minavailable="0" sold="false" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" sold="false" />
+    </Price>
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="45">
+      <RequiredSkill identifier="medical" level="75" />
+      <RequiredItem identifier="scp_psyblock" />
+      <RequiredItem identifier="dementonite" amount="2" />
+      <RequiredItem identifier="lithium" amount="3" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="plastic" />
+      <Item identifier="dementonite" />
+    </Deconstruct>
+    <SuitableTreatment type="scp_psidamage" suitability="100" />
+    <SuitableTreatment type="scp_psidamagechronic" suitability="100" />
+    <SuitableTreatment type="scp_ae035curse" suitability="100" />
+    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="7,79,29,23" depth="0.6" origin="0.5,0.5" />
+    <InventoryIcon name="psyblockinv" texture="%ModDir%/Medical/medical.png" sourcerect="2,175,45,45" depth="0.6" origin="0.5,0.5" />
+    <Body width="25" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect">
+      <RequiredSkill identifier="medical" level="55" />
+      <StatusEffect type="OnUse" target="This" Condition="-25" disabledeltatime="true">
+        <Sound file="%ModDir%/Medical/Sounds/pillantipsy.ogg" type="OnUse" volume="1.5" range="900" />
+      </StatusEffect>
+      <StatusEffect type="OnFailure" target="This" Condition="-50" disabledeltatime="true" />
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15.0">
+        <ReduceAffliction identifier="scp_psidamage" amount="2" />
+        <ReduceAffliction identifier="psychosis" amount="12" />
+        <Affliction identifier="scp_psiresistance" amount="6" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
+        <Conditional scp_ae035curse="lt 125" />
+        <ReduceAffliction identifier="scp_ae035curse" amount="1.5" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">
+        <Conditional scp_ae035curse="lt 50" />
+        <ReduceAffliction identifier="scp_ae035curse" amount="0.45" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
+        <Conditional scp_psidamagechronic="lt 75" />
+        <ReduceAffliction identifier="scp_psidamagechronic" amount="1" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">
+        <ReduceAffliction identifier="scp_psidamage" amount="0.25" />
+        <ReduceAffliction identifier="psychosis" amount="2.5" />
+        <Affliction identifier="scp_psiresistance" amount="1" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnUse" target="UseTarget" delay="15">
+        <Affliction identifier="nausea" amount="1200" probability="0.1" />
+        <Affliction identifier="organdamage" amount="400" probability="0.2" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+    <SkillRequirementHint identifier="medical" level="55" />
   </Item>
 </Items>
