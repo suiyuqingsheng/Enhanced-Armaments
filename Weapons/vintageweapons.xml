@@ -14,7 +14,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="0,534,214,76" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="45,-10" handle1="-24,-10" handle2="30,10" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon weapondamagemodifier="0.9" reload="0.08" reloadnoskill="0.15" reloadskillrequirement="75" barrelpos="64,9" spread="10" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon weapondamagemodifier="0.9" reload="0.08" reloadnoskill="0.15" reloadskillrequirement="75" barrelpos="109,14" spread="10" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -125,7 +125,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="269,245,313,81" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="70,-10" aimpos="70,1" handle1="-55,-17" handle2="38,3" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.5" reloadnoskill="2.5" reloadskillrequirement="75" barrelpos="125,9" spread="3" unskilledspread="10" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.5" reloadnoskill="2.5" reloadskillrequirement="75" barrelpos="156,8" spread="3" unskilledspread="10" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -302,8 +302,8 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,5.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/scar2.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/scar3.ogg" type="OnUse" range="3000" />
+      <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
+      <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="1.1" />
       <StatusEffect type="OnUse" target="This" Condition="-160" />
       <StatusEffect type="Always" target="This" Condition="4">
         <Conditional condition="gt 0" />
@@ -350,7 +350,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="884,2,121,65" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-44,-6" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon weapondamagemodifier="1.25" reload="0.925" reloadnoskill="2" reloadskillrequirement="70" barrelpos="30,11" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.175">
+    <RangedWeapon weapondamagemodifier="1.25" reload="0.925" reloadnoskill="2" reloadskillrequirement="70" barrelpos="61,12" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.175">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/441.ogg" type="OnUse" range="3500" selectionmode="Random" />
@@ -382,7 +382,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="883,68,117,67" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-42,-6" handle2="-60,-15" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.65" reloadnoskill="3" reloadskillrequirement="65" barrelpos="30,11" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.15">
+    <RangedWeapon reload="0.65" reloadnoskill="3" reloadskillrequirement="65" barrelpos="58,12" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.15">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/357.ogg" type="OnUse" range="3000" selectionmode="Random" />
@@ -464,7 +464,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="262,396,252,54" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="70,-9" aimpos="70,4" handle1="-45,-12" handle2="35,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.1" reloadnoskill="0.15" weapondamagemodifier="1.15" reloadskillrequirement="60" barrelpos="95,24" spread="12" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.1" reloadnoskill="0.15" weapondamagemodifier="1.15" reloadskillrequirement="60" barrelpos="127,17" spread="12" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -527,7 +527,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="257,463,297,74" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="70,3" handle1="-60,-18" handle2="28,9" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.087" reloadnoskill="0.135" weapondamagemodifier="1.1" reloadskillrequirement="75" barrelpos="125,19" spread="7" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.087" reloadnoskill="0.135" weapondamagemodifier="1.1" reloadskillrequirement="75" barrelpos="148,17" spread="7" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -611,7 +611,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="PKP Worn" texture="%ModDir%/Weapons/vintageweapons.png" canbehiddenbyotherwearables="false" sourcerect="584,413,305,70" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
     </Wearable>
-    <RangedWeapon reload="0.095" reloadnoskill="0.135" reloadskillrequirement="85" weapondamagemodifier="0.85" barrelpos="100,13" spread="15" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.095" reloadnoskill="0.135" reloadskillrequirement="85" weapondamagemodifier="0.85" barrelpos="152,11" spread="15" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,200" />
@@ -678,7 +678,7 @@
     <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="594,498,227,66" depth="0.55" origin="0.5,0.5" />
     <Body width="250" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-10" aimpos="55,2" handle1="-25,-15" handle2="32,7" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.115" reloadnoskill="0.25" reloadskillrequirement="75" weapondamagemodifier="1.15" barrelpos="85,4" spread="3" unskilledspread="36" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.115" reloadnoskill="0.25" reloadskillrequirement="75" weapondamagemodifier="1.15" barrelpos="114,5" spread="3" unskilledspread="36" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />

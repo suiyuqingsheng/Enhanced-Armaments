@@ -332,17 +332,17 @@
       <Price storeidentifier="mine" multiplier="0.8" minavailable="1" />
     </Price>
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
-      <RequiredSkill identifier="weapons" level="45" />
-      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredSkill identifier="weapons" level="65" />
+      <RequiredSkill identifier="mechanical" level="55" />
       <RequiredItem identifier="scp_portableweaponfabricator" />
       <RequiredItem identifier="fpgacircuit" amount="2" />
-      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="scp_durasteel" amount="2" />
       <RequiredItem identifier="scp_prototypeusb" mincondition="0" />
     </Fabricate>
     <Deconstruct time="20">
-      <Item identifier="steel" amount="2" />
+      <Item identifier="scp_durasteel" />
       <Item identifier="fpgacircuit" />
-      <Item identifier="plastic" amount="2" />
+      <Item identifier="plastic" />
     </Deconstruct>
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
     <Sprite name="advportwepfabnormal" texture="%ModDir%/Misc/portablefabricators.png" sourcerect="4,448,251,195" depth="0.8" canflipx="false" origin="0.5,0.5" />

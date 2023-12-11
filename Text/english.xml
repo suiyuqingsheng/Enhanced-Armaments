@@ -102,23 +102,23 @@
   <!--entityname.scp_127x55projectile>12.7x55mm round</entityname.scp_127x55projectile>
     <entitydescription.scp_127x55projectile></entitydescription.scp_127x55projectile>-->
   <entityname.scp_9mmmag>Pistol Magazine</entityname.scp_9mmmag>
-  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing a compact means of having decent firepower though does almost nothing against any sort of armour.</entitydescription.scp_9mmmag>
+  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing a compact means of having firepower though does almost nothing against any sort of armour.</entitydescription.scp_9mmmag>
   <entityname.scp_9x19projectile>9mm round</entityname.scp_9x19projectile>
   <entitydescription.scp_9x19projectile></entitydescription.scp_9x19projectile>
   <entityname.scp_9x19pprojectile>9mm round</entityname.scp_9x19pprojectile>
   <entitydescription.scp_9x19pprojectile></entitydescription.scp_9x19pprojectile>
   <entityname.scp_meusoc>Coalition Heavy Pistol</entityname.scp_meusoc>
-  <entitydescription.scp_meusoc>An 11.43x23mm recoil operated pistol derived from an old American design, using a cartridge which provides more energy on target than 9mm pistol cartridges.</entitydescription.scp_meusoc>
+  <entitydescription.scp_meusoc>An 11.43x23mm recoil operated pistol meant to act as a more capable option against unarmoured targets given 9x19's poor general performance.</entitydescription.scp_meusoc>
   <entityname.scp_45mag>Heavy Pistol Magazine</entityname.scp_45mag>
-  <entitydescription.scp_45mag>A 10 round 11.43x23mm pistol magazine containing JHP ammunition, the large projectiles providing semi-decent stopping power, though is completely useless against armour.</entitydescription.scp_45mag>
+  <entitydescription.scp_45mag>A 10 round 11.43x23mm pistol magazine containing JHP ammunition, the large projectiles providing decent stopping power, though is completely useless against armour.</entitydescription.scp_45mag>
   <entityname.scp_45projectile>11.43mm round</entityname.scp_45projectile>
   <entitydescription.scp_45projectile></entitydescription.scp_45projectile>
   <entityname.scp_45pprojectile>11.43mm round</entityname.scp_45pprojectile>
   <entitydescription.scp_45pprojectile></entitydescription.scp_45pprojectile>
   <entityname.scp_p226>Coalition Pistol</entityname.scp_p226>
-  <entitydescription.scp_p226>A simple 9x19mm recoil-operated pistol. It is a near fool-proof design found all across Europa, being adopted by the Coalition as its primary sidearm despite the cartridge's inherently lackluster capabilities.</entitydescription.scp_p226>
+  <entitydescription.scp_p226>A simple and prolific 9x19mm recoil-operated pistol. It is a near fool-proof design found all across Europa, being adopted by the Coalition as its primary sidearm despite the cartridge's lackluster capabilities.</entitydescription.scp_p226>
   <entityname.scp_mxa1>Coalition Caseless Assault Rifle</entityname.scp_mxa1>
-  <entitydescription.scp_mxa1>A mostly polymer 6.5x39mm Assault Rifle using an unusual cartridge and acts as a stop-gap between 5.56 and 7.62mm rifles. Whilst not as prolific as its conventional counterparts given it's very poor heat convection, it has found some favourites due to its accuracy and low weight.</entitydescription.scp_mxa1>
+  <entitydescription.scp_mxa1>A mostly polymer 6.5x39mm Assault Rifle using an unusual cartridge that acts as a stop-gap between 5.56 and 7.62mm rifles. Whilst not as prolific as conventional options given it's very poor heat convection, it has found favourites due to its accuracy and low weight.</entitydescription.scp_mxa1>
   <entityname.scp_65mag>Caseless Assault Rifle Magazine</entityname.scp_65mag>
   <entitydescription.scp_65mag>A polymer 30 round 6.5x39mm magazine containing unconventional C-FMJ cartridges.</entitydescription.scp_65mag>
   <entityname.scp_65incendmag>Caseless Assault Rifle Incendiary Magazine</entityname.scp_65incendmag>
@@ -126,7 +126,7 @@
   <entityname.scp_65projectile>6.5x39mm round</entityname.scp_65projectile>
   <entitydescription.scp_65projectile></entitydescription.scp_65projectile>
   <entityname.scp_mag>Coalition General Purpose Machine Gun</entityname.scp_mag>
-  <entitydescription.scp_mag>A heavy and long 7.62x51mm machine gun designed to be a more powerful alternative to the Light Machine Gun, using a rifle cartridge to provide significantly better performance at the cost of more weight and recoil.</entitydescription.scp_mag>
+  <entitydescription.scp_mag>A hefty 7.62x51mm machine gun, designed to be a more powerful alternative to the Light Machine Gun, using a rifle cartridge to provide significantly better performance though has more weight and recoil.</entitydescription.scp_mag>
   <entityname.scp_pkpboxmag>General Purpose Machine Gun Box Magazine</entityname.scp_pkpboxmag>
   <entitydescription.scp_pkpboxmag>A bulky 100 round 7.62x51mm belt fed box magazine for General Purpose Machine Guns.</entitydescription.scp_pkpboxmag>
   <entityname.scp_762pkpprojectile>7.62x51mm GPMG round</entityname.scp_762pkpprojectile>
@@ -142,7 +142,7 @@
   <entityname.scp_tabuk>Renegade Marksman Rifle</entityname.scp_tabuk>
   <entitydescription.scp_tabuk>A 7.62x39mm Marksman Rifle based off of the Separatist's mainstay Assault Rifle. It's a strange choice given the calibre it uses has poor long range ballistic coefficiency, however that evidently doesn't stop the Separatists.</entitydescription.scp_tabuk>
   <entityname.scp_scarmag>Battle Rifle Magazine</entityname.scp_scarmag>
-  <entitydescription.scp_scarmag>A steel 20 round 7.62x51mm box magazine containing FMJ cartridges, being naturally more bulky than magazines meant for intermediate cartridges.</entitydescription.scp_scarmag>
+  <entitydescription.scp_scarmag>A steel 20 round 7.62x51mm box magazine containing FMJ cartridges, being naturally more bulky than intermediate magazines.</entitydescription.scp_scarmag>
   <entityname.scp_scarduramag>Battle Rifle Durasteel Magazine</entityname.scp_scarduramag>
   <entitydescription.scp_scarduramag>A steel 20 round 7.62x51mm box magazine containing rare Durasteel AP cartridges, being significantly more armour effective than FMJ. However these rounds output significantly more heat into the internals.</entitydescription.scp_scarduramag>
   <entityname.scp_scarextmag>Battle Rifle Drum Magazine</entityname.scp_scarextmag>
@@ -312,7 +312,7 @@
   <entityname.scp_m107apimag>Prototype Anti-Materiel Rifle AP-I Magazine</entityname.scp_m107apimag>
   <entitydescription.scp_m107apimag>A big and boxy 10 round 12.7x99mm magazine contaning armour Piercing-Incendiary ammunition.</entitydescription.scp_m107apimag>
   <entityname.scp_rpt93>Prototype Heavy Machine Gun</entityname.scp_rpt93>
-  <entitydescription.scp_rpt93>A large and powerful 8.6x70mm Heavy Machine Gun, acting as the prime choice for large hordes of creatures or keeping someone pinned down.</entitydescription.scp_rpt93>
+  <entitydescription.scp_rpt93>A large and powerful 5.56x67mm Heavy Machine Gun, acting as the prime choice for large hordes of creatures or keeping someone pinned down.</entitydescription.scp_rpt93>
   <entityname.scp_rpt93mag>Prototype Heavy Machine Gun Box Magazine</entityname.scp_rpt93mag>
   <entitydescription.scp_rpt93mag>A bulky and very heavy 150 round 9.3x64mm belt fed box magazine.</entitydescription.scp_rpt93mag>
   <entityname.scp_rpt93projectile>9.3x64 Brenneke round</entityname.scp_rpt93projectile>
@@ -360,7 +360,7 @@
   <entityname.scp_ak15zlobin>Prototype Renegade Oppressor Assault Rifle</entityname.scp_ak15zlobin>
   <entitydescription.scp_ak15zlobin>A modernized Renegade Oppressor Assault Rifle, featuring heavily updated furniture and an unconventional magwell and auto-regulating gas system, able to feed both 7.62x39mm and 5.45x39mm cartridges. Comes with a 40mm UGL.</entitydescription.scp_ak15zlobin>
   <entityname.scp_mxa3>Prototype Caseless Assault Rifle</entityname.scp_mxa3>
-  <entitydescription.scp_mxa3>A heavy revised Caseless Assault Rifle designed to overcome the flaws of the previous design, utilizing lighter and tougher durasteel recoil springs and a 40mm Grenade Launcher for greater offensive capabilities.</entitydescription.scp_mxa3>
+  <entitydescription.scp_mxa3>A heavily revised Caseless Assault Rifle designed to overcome the flaws of the previous design, utilizing lighter and tougher durasteel recoil springs and a 40mm Grenade Launcher for greater offensive capabilities.</entitydescription.scp_mxa3>
   <entityname.scp_smaw>Shoulder Mounted Assault Weapon</entityname.scp_smaw>
   <entitydescription.scp_smaw>An 83mm rocket lanching system that remains a formidable weapon against submarines.</entitydescription.scp_smaw>
   <entityname.scp_smawrocketcontainer>HEDP SMAW Rocket</entityname.scp_smawrocketcontainer>
@@ -480,6 +480,10 @@
   <entitydescription.stungrenade>A less-than-lethal grenade meant to disorient aggressive individuals without causing significant harm, creating an intense bang and blinding light.</entitydescription.stungrenade>
   <entityname.shotgunshellblunt>12 Gauge Rubber Shotgun Slug</entityname.shotgunshellblunt>
   <entitydescription.shotgunshellblunt>A 12 gauge slug made completely out of rubber, made for pain compliance and subduing troublemakers without needing other options. However due to its less-lethal nature it is a terrible choice for a person who is armed and an immediate threat to others.</entitydescription.shotgunshellblunt>
+  <entityname.hmg>Surplus HMG</entityname.hmg>
+  <entitydescription.hmg>A hefty 5.56x67mm Machine Gun meant for powerful sustained fire, though it's primitive recoil system makes it extremely hard to control.</entitydescription.hmg>
+  <entityname.hmgmagazine>Surplus HMG Magazine</entityname.hmgmagazine>
+  <entitydescription.hmgmagazine>A hefty 5.56x67mm Machine Gun meant for powerful sustained fire, though it's primitive recoil system makes it extremely hard to control.</entitydescription.hmgmagazine>
   <!--weapons_renegadeweapons-->
   <entityname.scp_ak103>Renegade Oppressor Assault Rifle</entityname.scp_ak103>
   <entitydescription.scp_ak103>A rugged and highly infamous 7.62x39mm Assault Rifle that has become an icon of the Separatist movement, it's relative ease of manufacturing and powerful cartridges making it the go-to choice for an insurrection against armoured belligerents.</entitydescription.scp_ak103>
@@ -506,7 +510,7 @@
   <entityname.scp_ak74dumag>Renegade Assault Rifle DU Magazine</entityname.scp_ak74dumag>
   <entitydescription.scp_ak74dumag>A polymer 30 round 5.45x39mm magazine containing Depleted Uranium ammunition, capable of taking on significantly more sophisticated armour and poisoning the target, though this results in near non-existent yawing and frag.</entitydescription.scp_ak74dumag>
   <entityname.scp_ak74extmag>Renegade Assault Rifle Extended Magazine</entityname.scp_ak74extmag>
-  <entitydescription.scp_ak74extmag>A bulky polymer 60 round 5.45x39mm casket magazine.</entitydescription.scp_ak74extmag>
+  <entitydescription.scp_ak74extmag>A bulky polymer 60 round 5.45x39mm casket magazine, using a quad-stack design to minimize the length of it.</entitydescription.scp_ak74extmag>
   <entityname.scp_ak74m>Renegade Assault Rifle</entityname.scp_ak74m>
   <entitydescription.scp_ak74m>A rugged 5.45x39mm Assault Rifle that has become a primary armament for the Separatists. Being easily produced and hidden away, this rifle is the go-to for a quick and basic mugging or mutiny.</entitydescription.scp_ak74m>
   <entityname.scp_g36>Renegade Precision Assault Rifle</entityname.scp_g36>
@@ -546,7 +550,7 @@
   <entityname.scp_pkpsmallboxmag>Small General Purpose Machine Gun Box Magazine</entityname.scp_pkpsmallboxmag>
   <entitydescription.scp_pkpsmallboxmag>A 50 round 7.62x51mm belt fed box magazine for General Purpose Machine Guns.</entitydescription.scp_pkpsmallboxmag>
   <entityname.scp_sr1>Renegade Heavy Pistol</entityname.scp_sr1>
-  <entitydescription.scp_sr1>An 11.43x23mm pistol used as an easily producable version of the Coalition's Heavy Pistol, with evidence to it originally not being produced in this cartridge. Due to less precision machining it is less accurate alongside having a weaker recoil spring, however this has the side effect of allowing the slide to cycle faster.</entitydescription.scp_sr1>
+  <entitydescription.scp_sr1>A blocky 11.43x23mm pistol, used as an easily producable version of the Coalition's heavy sidearm. Due to this it is less accurate and has a weaker recoil spring, though this has the effect of allowing the slide to cycle faster.</entitydescription.scp_sr1>
   <entityname.scp_osv96>Renegade Anti-Materiel Rifle</entityname.scp_osv96>
   <entitydescription.scp_osv96>A 12.7x99mm Anti-Materiel Rifle made to be more of an accessible weapon than the Coalition's precision machined, higher quality AMR. Due to the fact that it uses basic parts it is significantly more unwieldy and innacurate, alongside having a horrendous tendency to fail to eject. Regardless it will still fire a 12.7x99mm projectile into an object with considerable lethality.</entitydescription.scp_osv96>
   <entityname.scp_sr2>Renegade Heavy Submachine Gun</entityname.scp_sr2>
@@ -559,13 +563,13 @@
   <entityname.scp_nagantprojectile>Vintage Bolt Action Rifle Round</entityname.scp_nagantprojectile>
   <entitydescription.scp_nagantprojectile>a 7.62mm cartridge that is known for being the oldest cartridge in military service.</entitydescription.scp_nagantprojectile>
   <entityname.scp_sr3>Potroshitel</entityname.scp_sr3>
-  <entitydescription.scp_sr3>A worn specialist 9x39mm Assault Rifle, it appears to have Cyrllic gravings of the weapon's name etched onto the receiver.</entitydescription.scp_sr3>
+  <entitydescription.scp_sr3>A worn specialist 9x39mm Assault Rifle, foregoing the Covert AR's suppressor for significantly better heat convection.</entitydescription.scp_sr3>
   <entityname.scp_valbigmag>Potroshitel Magazine</entityname.scp_valbigmag>
   <entitydescription.scp_valbigmag>A very large 40 round 9x39mm magazine that is obtrusively long.</entitydescription.scp_valbigmag>
   <entityname.scp_9x19approjectile>9x19 AP round</entityname.scp_9x19approjectile>
   <entitydescription.scp_9x19approjectile></entitydescription.scp_9x19approjectile>
   <entityname.scp_kir>Tikhiy</entityname.scp_kir>
-  <entitydescription.scp_kir>An Oppressor Battle Rifle heavily modified by an Infiltrator featuring personalised furniture and an experimental Physicorium baffle suppressor, almost entirely neutralizing heat retention.</entitydescription.scp_kir>
+  <entitydescription.scp_kir>An Oppressor Battle Rifle heavily modified by an Infiltrator, featuring personalised furniture and an experimental Physicorium baffle suppressor, almost entirely neutralizing heat retention.</entitydescription.scp_kir>
   <entityname.scp_kirmag>Tikhiy Box Magazine</entityname.scp_kirmag>
   <entitydescription.scp_kirmag>A somewhat heavy 12.7x55mm magazine full of subsonic ammunition capable of imparting a large degree of kinetic energy upon the target.</entitydescription.scp_kirmag>
   <entityname.scp_127kirprojectile>12.7x55mm Kir round</entityname.scp_127kirprojectile>
@@ -607,7 +611,7 @@
   <entityname.scp_g3ka4>Sturmgewehr</entityname.scp_g3ka4>
   <entitydescription.scp_g3ka4>A compact 7.62x51mm Battle Rifle utilising a roller delayed blowback operation for more reliable cycling, however requires an overall heavier bolt to accomplish, increasing recoil impulses.</entitydescription.scp_g3ka4>
   <entityname.scp_m29>Lucky Punk</entityname.scp_m29>
-  <entitydescription.scp_m29>An old 10.9x33mm revolver that looks relatively well kept.</entitydescription.scp_m29>
+  <entitydescription.scp_m29>An old 10.9x33mm revolver that looks relatively well kept, the wooden grips however look very bleached.</entitydescription.scp_m29>
   <entityname.scp_r8>Pocket 8 Shooter</entityname.scp_r8>
   <entitydescription.scp_r8>A 9x33mm revolver using a larger frame and an 8 round cylinder for slightly greater volume of fire.</entitydescription.scp_r8>
   <entityname.scp_spas12>Franchi</entityname.scp_spas12>
@@ -615,13 +619,13 @@
   <entityname.scp_akms>Avtomat</entityname.scp_akms>
   <entitydescription.scp_akms>A very old looking 7.62x39mm rifle using a very uncomfortable folding stock and primitive muzzle brake. The wood handguard is in surprisingly good shape given where it came from.</entitydescription.scp_akms>
   <entityname.scp_m16a3>Stormer</entityname.scp_m16a3>
-  <entitydescription.scp_m16a3>An old and battle worn 5.56x45mm Assault Rifle that looks heavily used by it's previous owner and features a 40mm Grenade Launcher.</entitydescription.scp_m16a3>
+  <entitydescription.scp_m16a3>An old and battle worn 5.56x45mm Assault Rifle that looks heavily used by it's previous owner, featuring rust and a 40mm UGL.</entitydescription.scp_m16a3>
   <entityname.scp_pkm>Pulemyot</entityname.scp_pkm>
-  <entitydescription.scp_pkm>A very old looking 7.62x51mm GPMG, with a custom lightweight bolt carrier and expanded gas tube allowing for a significantly higher fire rate.</entitydescription.scp_pkm>
+  <entitydescription.scp_pkm>A very old looking 7.62x51mm GPMG, with a custom lightweight bolt carrier and expanded gas tube allowing for a significantly higher fire rate, though makes it incredibly recoil intensive.</entitydescription.scp_pkm>
   <entityname.scp_g17>Gaston</entityname.scp_g17>
   <entitydescription.scp_g17>A rather blocky but reliable 9x19mm pistol, evidently being an older design of self-loading pistol. It has kept surprisingly intact despite it's apparent age.</entitydescription.scp_g17>
   <entityname.scp_rsh50>Hand Breaker</entityname.scp_rsh50>
-  <entitydescription.scp_rsh50>A 12.7x99mm Assault Revolver that has been modified to take Anti-Materiel Cartridges, who did this and why is unknown given the immense recoil.</entitydescription.scp_rsh50>
+  <entitydescription.scp_rsh50>A 12.7x99mm Assault Revolver that has been modified to take Anti-Materiel Cartridges, who did this and why is unknown given the ridiculous recoil.</entitydescription.scp_rsh50>
   <entityname.scp_domique>Domique</entityname.scp_domique>
   <entitydescription.scp_domique>A very old 12 gauge shotgun using the first prototype of dual environment bolt systems, it was a standard issue gun for security until more capable firearms were adapted and produced.</entitydescription.scp_domique>
   <entityname.scp_g36c>Karabiner</entityname.scp_g36c>
