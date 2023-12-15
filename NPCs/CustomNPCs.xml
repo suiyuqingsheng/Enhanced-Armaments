@@ -2191,10 +2191,10 @@
   </npcset>
   <npcset identifier="abandonedveronnpcs">
     <npc identifier="coalveronfollower" commonness="0" tags="bandit" moduleflags="crewmodule,engineeringmodule" job="securityofficer" behavior="Passive" healthmultiplier="0.9" healthmultiplierinmultiplayer="0.95" aimspeed="1.85" aimaccuracy="0.6" reportrange="8500" skillmultiplier="3">
-      <ItemSet commonness="0.9">
+      <ItemSet commonness="0.8">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
         <Item identifier="scp_lightuniform" equip="true" />
-        <Item identifier="bodyarmor" equip="true" />
+        <Item identifier="scp_heavyvest" equip="true" />
         <Item identifier="ballistichelmet1" equip="true">
           <Item identifier="scp_smallcivkit" />
           <Item identifier="steroids" />
@@ -2202,10 +2202,10 @@
         <Item identifier="divingmask">
           <Item identifier="oxygentank" />
         </Item>
-        <Item identifier="scp_sg550">
-          <Item identifier="scp_556apmag" />
+        <Item identifier="scp_sg550mli">
+          <Item identifier="scp_65mag" />
         </Item>
-        <Item identifier="scp_556apmag" amount="2" />
+        <Item identifier="scp_65mag" amount="3" />
         <Item identifier="scp_m9bayonet" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
@@ -2417,10 +2417,10 @@
         <Item identifier="divingmask">
           <Item identifier="oxygentank" />
         </Item>
-        <Item identifier="scp_sg550">
-          <Item identifier="scp_556duramag" />
+        <Item identifier="scp_sg550mli">
+          <Item identifier="scp_65mag" />
         </Item>
-        <Item identifier="scp_556duramag" />
+        <Item identifier="scp_65mag" amount="2" />
         <Item identifier="scp_m9bayonet" />
         <Item identifier="scp_npcprotectionsepfollower" />
       </ItemSet>
@@ -2638,9 +2638,9 @@
           <Item identifier="oxygentank" />
         </Item>
         <Item identifier="scp_sg550">
-          <Item identifier="scp_556apmag" />
+          <Item identifier="scp_556duramag" />
         </Item>
-        <Item identifier="scp_556apmag" amount="2" />
+        <Item identifier="scp_556duramag" amount="2" />
       </ItemSet>
       <ItemSet commonness="0.6">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
@@ -2723,9 +2723,26 @@
           <Item identifier="oxygentank" />
         </Item>
         <Item identifier="scp_sg550">
-          <Item identifier="scp_556apmag" />
+          <Item identifier="scp_556duramag" />
         </Item>
-        <Item identifier="scp_556apmag" amount="2" />
+        <Item identifier="scp_556duramag" amount="2" />
+      </ItemSet>
+      <ItemSet commonness="0.7">
+        <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />
+        <Item identifier="scp_lightuniform" equip="true" />
+        <Item identifier="scp_assaultpack" equip="true">
+          <Item identifier="scp_armykit" />
+          <Item identifier="steroids" />
+        </Item>
+        <Item identifier="bodyarmor" equip="true" />
+        <Item identifier="scp_heavycombathelmet" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="scp_sg550mli">
+          <Item identifier="scp_65mag" />
+        </Item>
+        <Item identifier="scp_65mag" amount="3" />
       </ItemSet>
       <ItemSet commonness="0.8">
         <Item identifier="idcard" equip="true" tags="abandonedsecarmcab" />

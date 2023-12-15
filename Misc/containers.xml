@@ -81,7 +81,8 @@
         <Conditional attached="false" />
       </StatusEffect>
     </Holdable>
-    <ItemContainer capacity="3" canbeselected="true" hideitems="true" slotsperrow="5" allowuioverlap="true">
+    <ItemContainer capacity="3" maxstacksize="3" canbeselected="true" hideitems="true" slotsperrow="5" allowuioverlap="true">
+      <GuiFrame relativesize="0.15,0.25" anchor="Center" style="ItemUI" />
       <Containable items="smallitem" excludeditems="toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,duffelbag,ammocrate" />
       <StatusEffect type="OnContained" target="This" setvalue="true" drawinventory="false" />
       <StatusEffect type="OnNotContained" target="This" setvalue="true" drawinventory="true" />

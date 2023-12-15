@@ -861,7 +861,7 @@
         <Reputation faction="separatists" min="55" />
       </Price>
     </Price>
-    <Fabricate suitablefabricators="fabricator,ammofabricator" requiredtime="20" amount="2">
+    <Fabricate suitablefabricators="ammofabricator" requiredtime="20" amount="2">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -953,7 +953,7 @@
         <Reputation faction="separatists" min="50" />
       </Price>
     </Price>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="30">
+    <Fabricate suitablefabricators="fabricator,ammofabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -1019,9 +1019,9 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.25" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.25" frequencymultiplier="0.9" />
+      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="0.85" />
       <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="0.95" />
-      <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse" target="This" Condition="-250" />
       <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
@@ -2862,7 +2862,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="8" removeonhit="true" spread="17.5">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
-      <Attack structuredamage="0.5" targetforce="5" itemdamage="0.05" severlimbsprobability="0.3" penetration="0.02">
+      <Attack structuredamage="0.5" targetforce="5" itemdamage="0.05" severlimbsprobability="0.3">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="10" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="12" />

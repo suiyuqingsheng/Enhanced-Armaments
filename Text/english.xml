@@ -192,7 +192,7 @@
   <entityname.scp_12ghpbtslug>12 Gauge HPBT Shotgun Slug</entityname.scp_12ghpbtslug>
   <entitydescription.scp_12ghpbtslug>A 12 gauge shotgun shell containing a single, high mass copper jacketed lead projectile designed to expand upon hitting a target. They are much more accurate than standard slugs due to having an areodynamic plastic cone on each projectile, but do nothing against armour.</entitydescription.scp_12ghpbtslug>
   <entityname.scp_12gmagbuck>12 Gauge Shotgun Magnum Buckshot</entityname.scp_12gmagbuck>
-  <entitydescription.scp_12gmagbuck>A 12 gauge shotgun shell containing larger shot with a greater powder load, increasing per pellet power but reducing accuracy and has minimal effect against armour.</entitydescription.scp_12gmagbuck>
+  <entitydescription.scp_12gmagbuck>A 12 Gauge shotgun shell with a stronger powder load and larger BBs for maximizing unarmoured lethality, though still fares horribly against armour.</entitydescription.scp_12gmagbuck>
   <entityname.scp_12devilslug>12 Gauge Shotgun Devil's Blood Slug</entityname.scp_12devilslug>
   <entitydescription.scp_12devilslug>A 12 gauge shotgun shell containing a small payload of Devil's Blood, dispersing in a small area.</entitydescription.scp_12devilslug>
   <entityname.scp_556apmag>Assault Rifle AP Magazine</entityname.scp_556apmag>
@@ -312,7 +312,7 @@
   <entityname.scp_m107apimag>Prototype Anti-Materiel Rifle AP-I Magazine</entityname.scp_m107apimag>
   <entitydescription.scp_m107apimag>A big and boxy 10 round 12.7x99mm magazine contaning armour Piercing-Incendiary ammunition.</entitydescription.scp_m107apimag>
   <entityname.scp_rpt93>Prototype Heavy Machine Gun</entityname.scp_rpt93>
-  <entitydescription.scp_rpt93>A large and powerful 5.56x67mm Heavy Machine Gun, acting as the prime choice for large hordes of creatures or keeping someone pinned down.</entitydescription.scp_rpt93>
+  <entitydescription.scp_rpt93>A large and powerful 8.6x70mm Heavy Machine Gun, acting as the prime choice for large hordes of creatures or keeping someone pinned down.</entitydescription.scp_rpt93>
   <entityname.scp_rpt93mag>Prototype Heavy Machine Gun Box Magazine</entityname.scp_rpt93mag>
   <entitydescription.scp_rpt93mag>A bulky and very heavy 150 round 9.3x64mm belt fed box magazine.</entitydescription.scp_rpt93mag>
   <entityname.scp_rpt93projectile>9.3x64 Brenneke round</entityname.scp_rpt93projectile>
@@ -432,58 +432,6 @@
   <entityname.scp_memehorn>Strange Horn</entityname.scp_memehorn>
   <entitydescription.scp_memehorn>An object resembling a bike horn that appears to emit random noises when the ball is compressed.</entitydescription.scp_memehorn>
   <!--weapons_overrides-->
-  <entityname.smg>Surplus Submachine Gun</entityname.smg>
-  <entitydescription.smg>An old, surplus 11.43x23mm SMG based on an Israeli design that has been on Europa since humanity arrived. Its large sealed bolt severely hampers its cyclic rate and as a result it has been mostly phased out by other options, as more sophisticated bolt designs were made allowing for more reliable options to be developed.</entitydescription.smg>
-  <entityname.smgmagazine>Surplus Submachine Gun Magazine</entityname.smgmagazine>
-  <entitydescription.smgmagazine>A surplus, old and semi-cumbersome 25 round 11.43x23mm magazine intended for use in the older Coalition SMGs, its shape designed for the cartridges that contain an older form of oxidizing propellant.</entitydescription.smgmagazine>
-  <entityname.smground></entityname.smground>
-  <entitydescription.smground></entitydescription.smground>
-  <entityname.revolver>Surplus Defensive Revolver</entityname.revolver>
-  <entitydescription.revolver>A 9x29mm revolver utilizing an old military service cartridge for use in revolvers, all the way to the Vietnam war almost over 400 years ago. It has a very light double action trigger mechanism.</entitydescription.revolver>
-  <entityname.revolverround>Surplus Defensive Revolver Round</entityname.revolverround>
-  <entitydescription.revolverround>An old 9x29mm cartridge that appears to no longer be produced on Europa anymore, despite this it is incredibly common due to the collosal Surplus though has sub-par stopping power compared to modern options.</entitydescription.revolverround>
-  <entityname.shotgun>Surplus Riot Shotgun</entityname.shotgun>
-  <entitydescription.shotgun>A very worn, cheap and used looking 12 gauge pump action shotgun with a very stiff pump action based on an Italian design, originally intended for engaging unarmoured targets and general security onboard a submarine or within an outpost. It has been mostly phased out by the more modern Pump Action Shotgun options.</entitydescription.shotgun>
-  <entityname.shotgunshell>12 Gauge Shotgun Buckshot Shell</entityname.shotgunshell>
-  <entitydescription.shotgunshell>An extremely common and popular 12 gauge shotgun shell containing buckshot that's found practically all across Europa, renowned for it's close quarters lethality despite it's non-existent armour penetration.</entitydescription.shotgunshell>
-  <entityname.ancientweapon>Alien Gamma Ray Tool</entityname.ancientweapon>
-  <entitydescription.ancientweapon>A strange, organic looking device made out of various heavy metals and Fulgurium, capable of releasing high energy, concentrated gamma emissions to disrupt solid matter.</entitydescription.ancientweapon>
-  <entityname.harpoongun>Harpoon Launcher</entityname.harpoongun>
-  <entitydescription.harpoongun>A basic weapon intended for use underwater against creatures such as crawlers and small fish, but not intended for infantry combat, but can be put into such a role if your situation is especially desperate.</entitydescription.harpoongun>
-  <entityname.smgunique>Aftermarket Surplus SMG</entityname.smgunique>
-  <entitydescription.smgunique>A surplus SMG which has been modified to fill a carbine role, having a significantly higher cyclic rate from the gas block being located closer to the start of the barrel and is a lot more accurate, as a result of precision rifling inside of the barrel.</entitydescription.smgunique>
-  <entityname.shotgununique>Veteran's Double Barrel Shotgun</entityname.shotgununique>
-  <entitydescription.shotgununique>A very old shotgun with 2 side-by-side barrels and 2 linked triggers, allowing for 2 shells to be discharged almost immediately. Unfortunately due to being a double barreled shotgun its capacity is inferior to practically every other design.</entitydescription.shotgununique>
-  <entityname.handcannon>Veteran's Hand Cannon</entityname.handcannon>
-  <entitydescription.handcannon>A massive 15.5x50mm revolver which uses a ridiculously large cartridge that resembles a small grenade shell. It has a very heavy double action trigger mechanism.</entitydescription.handcannon>
-  <entityname.handcannonround>Veteran's Hand Cannon Round</entityname.handcannonround>
-  <entitydescription.handcannonround>A massive 15.5x50mm cartridge with a Titanium-Alloy jacketed Physicorium tip, capable of penetrating multiple enemies and is guarranteed to immediately disable every one of them.</entitydescription.handcannonround>
-  <entityname.assaultrifle>Surplus Assault Rifle</entityname.assaultrifle>
-  <entitydescription.assaultrifle>A 6.8x51mm assault rifle used in the early years of Coalition proliferation though has mostly been succeeded by the more refined designs. The schematics can be rarely found as a result.</entitydescription.assaultrifle>
-  <entityname.assaultriflemagazine>Surplus Assault Rifle Magazine</entityname.assaultriflemagazine>
-  <entitydescription.assaultriflemagazine>A 20 steel round 6.8x51mm magazine containing an old form of experimental ammunition, composed mostly of a steel jacket with a Physicorium core, providing excellent armour defeating capabilities. This ammo has however been discontinued given it's cost.</entitydescription.assaultriflemagazine>
-  <entityname.assaultrifleround>assaultrifleround</entityname.assaultrifleround>
-  <entitydescription.assaultrifleround></entitydescription.assaultrifleround>
-  <entityname.autoshotgun>Surplus Automatic Shotgun</entityname.autoshotgun>
-  <entitydescription.autoshotgun>A very early design for an automatic 12 gauge shotgun, created during the time Europan settlers had few weaponry.</entitydescription.autoshotgun>
-  <entityname.stungundart>Stun Gun Dart</entityname.stungundart>
-  <entitydescription.stungundart>A small electronic dart designed to inflict multiple short burst electric currents over a period of time into the person it sticks into, causing involuntary muscle movement and temporary paralysis.</entitydescription.stungundart>
-  <entityname.spear>Harpoon</entityname.spear>
-  <entitydescription.spear>A simple rod of steel with a sharp, barbed point on the end for use against fish and your own crew.</entitydescription.spear>
-  <entityname.magnesium>Magnesium</entityname.magnesium>
-  <entitydescription.magnesium>A powdered alkali element that is popular as a propellant on Europa for various low calibre cartridges and some medicines.</entitydescription.magnesium>
-  <entityname.lead>Lead</entityname.lead>
-  <entitydescription.lead>A dense, malleable element that is very toxic when ingested. Whilst easy to extract and quite common on Europa, supply is low with a very high demand as a result of it's pivotal role in submarine turret and firearm ammunition.</entitydescription.lead>
-  <entityname.grenadelauncher>Surplus Grenade Launcher</entityname.grenadelauncher>
-  <entitydescription.grenadelauncher>A worn and old 40x46mm grenade launcher used for area denial or attacking multiple targets within a group.</entitydescription.grenadelauncher>
-  <entityname.stungrenade>Stun Grenade</entityname.stungrenade>
-  <entitydescription.stungrenade>A less-than-lethal grenade meant to disorient aggressive individuals without causing significant harm, creating an intense bang and blinding light.</entitydescription.stungrenade>
-  <entityname.shotgunshellblunt>12 Gauge Rubber Shotgun Slug</entityname.shotgunshellblunt>
-  <entitydescription.shotgunshellblunt>A 12 gauge slug made completely out of rubber, made for pain compliance and subduing troublemakers without needing other options. However due to its less-lethal nature it is a terrible choice for a person who is armed and an immediate threat to others.</entitydescription.shotgunshellblunt>
-  <entityname.hmg>Surplus HMG</entityname.hmg>
-  <entitydescription.hmg>A hefty 5.56x67mm Machine Gun meant for powerful sustained fire, though it's primitive recoil system makes it extremely hard to control.</entitydescription.hmg>
-  <entityname.hmgmagazine>Surplus HMG Magazine</entityname.hmgmagazine>
-  <entitydescription.hmgmagazine>A hefty 5.56x67mm Machine Gun meant for powerful sustained fire, though it's primitive recoil system makes it extremely hard to control.</entitydescription.hmgmagazine>
   <!--weapons_renegadeweapons-->
   <entityname.scp_ak103>Renegade Oppressor Assault Rifle</entityname.scp_ak103>
   <entitydescription.scp_ak103>A rugged and highly infamous 7.62x39mm Assault Rifle that has become an icon of the Separatist movement, it's relative ease of manufacturing and powerful cartridges making it the go-to choice for an insurrection against armoured belligerents.</entitydescription.scp_ak103>
@@ -631,7 +579,9 @@
   <entityname.scp_g36c>Karabiner</entityname.scp_g36c>
   <entitydescription.scp_g36c>A 5.56x45mm Assault Carbine that was once used by the Coalition, however the Separatists used this design for their Precision AR.</entitydescription.scp_g36c>
   <entityname.scp_akliv>Vanguard Oppressor Assault Rifle</entityname.scp_akliv>
-  <entitydescription.scp_akliv>A heavily modified Renegade Oppressor Assault Rifle chambered in 7.62x39mm, with a custom gas block and more ergonomic furniture.</entitydescription.scp_akliv>
+  <entitydescription.scp_akliv>A heavily modified Renegade Oppressor AR chambered in 7.62x39mm, with a custom gas block and more ergonomic furniture.</entitydescription.scp_akliv>
+  <entityname.scp_sg550mli>Aftermarket Coalition Assault Rifle</entityname.scp_sg550mli>
+  <entitydescription.scp_sg550mli>A heavily modified Coalition AR with substantially better furniture, being rechambered for 6.5x39mm to further increase it's viability.</entitydescription.scp_sg550mli>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
