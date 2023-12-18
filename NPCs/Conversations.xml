@@ -147,8 +147,30 @@
       </Conversation>
     </Conversation>
     <Conversation line="Who brought Joe Biden from the dead?" speaker="1" speakertags="laid-back,joker">
-      <Conversation line="What? Hasn't he been dead for like over 300 years?" speaker="2">
+      <Conversation line="What the Jove kind of reference is that? Hasn't he been dead for like over 400 years?" speaker="2">
         <Conversation line="Apparently not, his dementia ridden ass is here to haunt us, just to make this place slightly more intolerable." speaker="1" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Anyone seen those Vanguards? Damn fine suits if I say..." speaker="0" speakertags="crazy,joker" maxintensity="0.3">
+    <Conversation line="... What? You're not hinting at what I think you are, are you?" speaker="1">
+      <Conversation line="Oh you and me both know." speaker="0">
+        <Conversation line="Lay off the Ethanol you pervert..." speaker="1" />
+      </Conversation>
+    </Conversation>
+    <Conversation line="Your imagination must be one hell of a thing, those suits show absolutely nothing aside from 'you're screwed'." speaker="1">
+      <Conversation line="Oh I definitely know one of us is screwed if you get my drift." speaker="0">
+        <Conversation line="Good Jove almighty you need to chill out..." speaker="1" />
+      </Conversation>
+    </Conversation>
+    <Conversation line="I think you need some anti-psy pills, you've been acting... weird lately." speaker="1" allowedjobs="medicaldoctor">
+      <Conversation line="Hey I'm not one to complain about some good ass." speaker="0">
+        <Conversation line="You won't have one yourself if security decides they're tired of your weirdness." speaker="1" />
+      </Conversation>
+    </Conversation>
+    <Conversation line="Fuck off you furry." speaker="1" speakertags="rude">
+      <Conversation line="Jealous much?" speaker="0">
+        <Conversation line="Seriously piss off, I have little to no patience for people like you." speaker="1" />
       </Conversation>
     </Conversation>
   </Conversation>
@@ -167,7 +189,7 @@
     </Conversation>
   </Conversation>
   <Conversation line="The slugcat watches." speaker="0" speakertags="crazy,joker">
-    <Conversation line="What fucking nonense are you spouting now? What on Earth is a slugcat?" speaker="1">
+    <Conversation line="What utter nonense are you spouting now? What on Earth is a slugcat?" speaker="1">
       <Conversation line="You don't even know what a cat is." speaker="0">
         <Conversation line="I do but your high ass is just making words up at this point, you really are strange." speaker="1">
           <Conversation line="Thanks Andrew." speaker="0">

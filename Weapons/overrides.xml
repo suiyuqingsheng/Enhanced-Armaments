@@ -102,7 +102,7 @@
         <Containable items="smground" />
         <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
           <SpawnItem identifiers="smground" spawnposition="ThisInventory" />
-          <ParticleEmitter particle="scp_spentcasingpistol" emitinterval="1.5" particleamount="1" particlespersecond="40" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
+          <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" particlespersecond="40" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
         </StatusEffect>
       </ItemContainer>
       <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -281,7 +281,7 @@
         <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="45" />
         <StatusEffect type="OnUse" target="This" delay="0.62">
-          <ParticleEmitter particle="scp_spentcasingshotgun" emitinterval="0.25" particleamount="1" particlespersecond="50" anglemin="85" anglemax="95" velocitymin="0" velocitymax="0" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+          <ParticleEmitter particle="scp_spentcasingshotgun" emitinterval="0.25" particleamount="1" anglemin="85" anglemax="95" velocitymin="0" velocitymax="0" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
         </StatusEffect>
       </RangedWeapon>
       <ItemContainer capacity="1" maxstacksize="6" itempos="27,10" iteminterval="0,-4" hideitems="true" containedstateindicatorstyle="bullet">
@@ -669,7 +669,7 @@
         <Containable items="assaultrifleround" />
         <StatusEffect type="OnUse" target="This" condition="-5.0" disabledeltatime="true">
           <SpawnItem identifiers="assaultrifleround" spawnposition="ThisInventory" />
-          <ParticleEmitter particle="scp_spentcasingriflemed" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.32" scalemax="0.32" />
+          <ParticleEmitter particle="scp_spentcasingriflemed" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.32" scalemax="0.32" />
         </StatusEffect>
       </ItemContainer>
       <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -751,7 +751,7 @@
         <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="70" />
         <StatusEffect type="OnUse" target="This">
-          <ParticleEmitter particle="scp_spentcasingshotgun" emitinterval="0.25" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+          <ParticleEmitter particle="scp_spentcasingshotgun" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
         </StatusEffect>
       </RangedWeapon>
       <ItemContainer capacity="2" maxstacksize="8" itempos="27,10" iteminterval="0,-4" hideitems="true" containedstateindicatorstyle="bullet" ShowTotalStackCapacityInContainedStateIndicator="true">
@@ -1081,11 +1081,11 @@
         </StatusEffect>
         <StatusEffect type="OnUse" target="This,Character" delay="0.6">
           <Conditional skillrequirement="true" weapons="gte 20" />
-          <ParticleEmitter particle="scp_spentcasingriflesmall" emitinterval="0.25" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+          <ParticleEmitter particle="scp_spentcasingriflesmall" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="This,Character" delay="2.3">
           <Conditional skillrequirement="true" weapons="lt 20" />
-          <ParticleEmitter particle="scp_spentcasingriflesmall" emitinterval="0.25" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+          <ParticleEmitter particle="scp_spentcasingriflesmall" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
         </StatusEffect>
         <RequiredItems items="rifleammo,grenade" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="65" />
@@ -1122,9 +1122,9 @@
         <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
         <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="12" />
       </Price>
-      <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true" amount="12">
+      <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true" amount="6">
         <RequiredSkill identifier="weapons" level="30" />
-        <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
+        <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
         <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
         <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" />
         <RequiredItem tag="advmunition_tip" description="fabricationdescription.advmunition_tip" />
@@ -1279,8 +1279,8 @@
         <Containable items="hmground" />
         <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
           <SpawnItem identifiers="hmground" spawnposition="ThisInventory" />
-          <ParticleEmitter particle="scp_spentcasingriflelarge" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.24" scalemax="0.24" />
-          <ParticleEmitter particle="scp_mglink" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="90" velocitymax="175" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
+          <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.24" scalemax="0.24" />
+          <ParticleEmitter particle="scp_mglink" particleamount="1" anglemin="70" anglemax="100" velocitymin="90" velocitymax="175" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
         </StatusEffect>
       </ItemContainer>
       <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -1630,11 +1630,16 @@
         <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
         <StatusEffect type="OnBroken" target="This">
           <sound file="%ModDir%/Sounds/bang1.ogg" range="5000" frequencymultiplier="1.03" />
-          <Explosion range="600.0" ballastfloradamage="100" structuredamage="5" levelwalldamage="10" itemdamage="500" force="5" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5">
+          <Explosion range="500.0" ballastfloradamage="100" structuredamage="5" levelwalldamage="10" itemdamage="500" force="5" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5">
             <Affliction identifier="explosiondamage" strength="150" />
             <Affliction identifier="bleeding" strength="100" />
             <Affliction identifier="bleeding" strength="50" probability="0.1" dividebylimbcount="false" />
             <Affliction identifier="stun" strength="4" />
+          </Explosion>
+          <Explosion range="900.0" ballastfloradamage="100" structuredamage="5" levelwalldamage="10" itemdamage="500" force="5" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5">
+            <Affliction identifier="bleeding" strength="20" />
+            <Affliction identifier="lacerations" strength="35" />
+            <Affliction identifier="lacerations" strength="40" probability="0.2" />
           </Explosion>
           <Remove />
         </StatusEffect>

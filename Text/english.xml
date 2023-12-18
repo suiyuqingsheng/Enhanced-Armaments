@@ -192,7 +192,7 @@
   <entityname.scp_12ghpbtslug>12 Gauge HPBT Shotgun Slug</entityname.scp_12ghpbtslug>
   <entitydescription.scp_12ghpbtslug>A 12 gauge shotgun shell containing a single, high mass copper jacketed lead projectile designed to expand upon hitting a target. They are much more accurate than standard slugs due to having an areodynamic plastic cone on each projectile, but do nothing against armour.</entitydescription.scp_12ghpbtslug>
   <entityname.scp_12gmagbuck>12 Gauge Shotgun Magnum Buckshot</entityname.scp_12gmagbuck>
-  <entitydescription.scp_12gmagbuck>A 12 Gauge shotgun shell with a stronger powder load and larger BBs for maximizing unarmoured lethality, though still fares horribly against armour.</entitydescription.scp_12gmagbuck>
+  <entitydescription.scp_12gmagbuck>A 12 Gauge shotgun shell with a stronger powder load and larger shot for maximizing unarmoured lethality, though still fares horribly against armour.</entitydescription.scp_12gmagbuck>
   <entityname.scp_12devilslug>12 Gauge Shotgun Devil's Blood Slug</entityname.scp_12devilslug>
   <entitydescription.scp_12devilslug>A 12 gauge shotgun shell containing a small payload of Devil's Blood, dispersing in a small area.</entitydescription.scp_12devilslug>
   <entityname.scp_556apmag>Assault Rifle AP Magazine</entityname.scp_556apmag>
@@ -254,7 +254,7 @@
   <entityname.scp_tsarshell>Prototype Thermonuclear Shell</entityname.scp_tsarshell>
   <entitydescription.scp_tsarshell>Now I am become death, the destroyer of worlds.</entitydescription.scp_tsarshell>
   <!--weapons_explosives-->
-  <entityname.scp_f1>Defensive Fragmentation Grenade</entityname.scp_f1>
+  <entityname.scp_f1>Heavy Fragmentation Grenade</entityname.scp_f1>
   <entitydescription.scp_f1>A large grenade with a thick fragmentation sleeve and large explosive payload, making it hard to throw. It has a 6.5m explosion radius and a 20m frag radius.</entitydescription.scp_f1>
   <entityname.scp_dm51>Durasteel Fragmentation Grenade</entityname.scp_dm51>
   <entitydescription.scp_dm51>A fragmentation grenade with a Durasteel exterior, creating high velocity AP fragmentation and as a result is ideal against armoured opponents. It has a 4m explosion radius and a 15m frag radius. </entitydescription.scp_dm51>
@@ -277,11 +277,11 @@
   <entityname.scp_rpg7du>Anti-Sub DU Grenade</entityname.scp_rpg7du>
   <entitydescription.scp_rpg7du>A 40mm warhead made mostly of Depleted Uranium, lacking much of any raw explosive power but allows for vastly better penetration of submarines, causing heavy spalling upon penetration.</entitydescription.scp_rpg7du>
   <entityname.scp_mgl>Oppressor Grenade Launcher</entityname.scp_mgl>
-  <entitydescription.scp_mgl>A 40mm Grenade Launcher utilising a 6 round revolving cylinder, whilst providing a massive amount of indirect firepower, the cylinder is liable to fail to cycle.</entitydescription.scp_mgl>
+  <entitydescription.scp_mgl>A 40x46mm Grenade Launcher utilising a 6 round revolving cylinder, whilst providing a massive amount of indirect firepower, the cylinder is liable to not rotate correctly under repeat firing.</entitydescription.scp_mgl>
   <entityname.scp_pipebomb>Pipe Bomb</entityname.scp_pipebomb>
   <entitydescription.scp_pipebomb>An improvised explosive that is easy to produce and is popular among Separatist insiders, despite it's low explosive potential compared to standard issue grenades.</entitydescription.scp_pipebomb>
   <entityname.scp_ag36>Compact Grenade Launcher</entityname.scp_ag36>
-  <entitydescription.scp_ag36>A small 40x46mm grenade launcher designed to be a more portable means of explosive ordnance that has greater range than throwing grenades, along with being less bulky than the grenade launcher superceding it. Its compact nature sacrifices velocity and accuracy however.</entitydescription.scp_ag36>
+  <entitydescription.scp_ag36>A small 40x46mm grenade launcher designed to be a more portable means of explosive ordnance compared to the older GL. Its compact nature sacrifices velocity and accuracy however.</entitydescription.scp_ag36>
   <entityname.scp_devilsbloodexplosive>Devil's Blood Compound</entityname.scp_devilsbloodexplosive>
   <entitydescription.scp_devilsbloodexplosive>A block of Chlorine Trifluoride laced with Devil's Blood, causing a large explosion that is invariably lethal to anyone nearby.</entitydescription.scp_devilsbloodexplosive>
   <entityname.scp_devilsgrenade>Devil's Breath Gas Grenade</entityname.scp_devilsgrenade>
@@ -306,7 +306,7 @@
   <entitydescription.scp_at4>A lightweight 84mm Disposable Launcher which has become an excellent tool against submarines and outposts, it is loaded with a single HEDP projectile for effect against both groups and armour.</entitydescription.scp_at4>
   <!--weapons_hightierweapons-->
   <entityname.scp_m107>Prototype Anti-Materiel Rifle</entityname.scp_m107>
-  <entitydescription.scp_m107>A very large and intimidating 12.7x99mm semi-automatic Anti-Materiel Rifle, the sheer heft of the bolt recoiling back can easily knock someone unprepared off their feet, or worse.</entitydescription.scp_m107>
+  <entitydescription.scp_m107>A very large and intimidating 12.7x99mm semi-automatic Anti-Materiel Rifle, the sheer heft of the recoil can easily knock someone unprepared off their feet, or worse.</entitydescription.scp_m107>
   <entityname.scp_m107fmjmag>Prototype Anti-Materiel Rifle FMJ Magazine</entityname.scp_m107fmjmag>
   <entitydescription.scp_m107fmjmag>A big and boxy 10 round 12.7x99mm magazine containing Full Metal Jacket ammunition.</entitydescription.scp_m107fmjmag>
   <entityname.scp_m107apimag>Prototype Anti-Materiel Rifle AP-I Magazine</entityname.scp_m107apimag>
@@ -657,11 +657,11 @@
   <!--jobgear_armour-->
   <entityname.scp_bodyrig>Plate Carrier Rig</entityname.scp_bodyrig>
   <entitydescription.scp_bodyrig>A standard issue vest featuring a bandolier for the storage of ammunition.</entitydescription.scp_bodyrig>
-  <entityname.scp_heavyvest>Heavy Body Armour</entityname.scp_heavyvest>
+  <entityname.scp_heavyvest>Heavy Coalition Plate Carrier</entityname.scp_heavyvest>
   <entitydescription.scp_heavyvest>A modernized version of the current Coalition vests, further designed to protect against rifle projectiles and will likely become Coalition standard issue at some point, despite the increased weight of the plates and aramid soft armour.</entitydescription.scp_heavyvest>
-  <entityname.scp_heavyrig>Heavy Carrier Rig</entityname.scp_heavyrig>
+  <entityname.scp_heavyrig>Heavy Coalition Carrier Rig</entityname.scp_heavyrig>
   <entitydescription.scp_heavyrig>A futher modified vest meant to further enhance it's capabilities in combat, featuring pouches and armour for the extremities. This does however noticably increase it's weight.</entitydescription.scp_heavyrig>
-  <entityname.scp_specialrig>Special Carrier Rig</entityname.scp_specialrig>
+  <entityname.scp_specialrig>Special Coalition Carrier Rig</entityname.scp_specialrig>
   <entitydescription.scp_specialrig>A large, intimidating vest utilizing advanced anti-ballistic materials to provide excellent protection against even AP rifle projectiles. As it's specifically designed for outpost assaulting, it's a poor choice for daily usage.</entitydescription.scp_specialrig>
   <entityname.scp_renegadespecialrig>Renegade Special Carrier Rig</entityname.scp_renegadespecialrig>
   <entitydescription.scp_renegadespecialrig>An incredibly bulky looking vest made to be the Separatist's cheaper alternative to the Coalition's Special Rig, however the lack of advanced materials makes the vest incredibly cumbersome.</entitydescription.scp_renegadespecialrig>
@@ -693,12 +693,12 @@
   <entitydescription.scp_heavyuniform>A low profile suit designed for CQC operations where explosives are a factor. It provides protection against fragmentation though provides marginal ballistic protection against firearms, alongside having some weight to it.</entitydescription.scp_heavyuniform>
   <entityname.scp_heavyrenuniform>Renegade Fragmentation Suit</entityname.scp_heavyrenuniform>
   <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit. Featuring mostly thin steel armour inserts, it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
-  <entityname.scp_renegadeplatecarrier>Renegade Body Armour</entityname.scp_renegadeplatecarrier>
-  <entitydescription.scp_renegadeplatecarrier>An armour vest using steel plates to provide protection against small arms fire, whilst significantly more protective than the lighter, soft armour variant it does mean it's heavier than the Coalition alternative.</entitydescription.scp_renegadeplatecarrier>
+  <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
+  <entitydescription.scp_renegadeplatecarrier>A vest using thick steel plates to provide protection against small arms fire, whilst more capable than it's soft alternative, it's heavier than the Coalition's standard vests.</entitydescription.scp_renegadeplatecarrier>
   <entityname.scp_heavyhazmatuniform>Heavy HAZMAT Suit</entityname.scp_heavyhazmatuniform>
-  <entitydescription.scp_heavyhazmatuniform>A HAZMAT Suit which has been modified to further increase it's radiation protection, predominantly against high energy emissions. This however increases the weight of the suit.</entitydescription.scp_heavyhazmatuniform>
+  <entitydescription.scp_heavyhazmatuniform>A HAZMAT Suit with a full face mask and hood, thicker lead lining and modular lead plates for the torso and extremities, this makes it significantly more protective against high levels of radiation, though drastically increases weight.</entitydescription.scp_heavyhazmatuniform>
   <entityname.scp_liquidatorsuit>Liquidator Suit</entityname.scp_liquidatorsuit>
-  <entitydescription.scp_liquidatorsuit>An experimental closed system suit predominantly made of experimental Lead-Dementonite radiation shielding, able to protect against emissions from almost any radiological hazard. It's also capable of protecting from pressure up to 4500m down, a very handy feature for sub reactor meltdowns and emergency pressure protection.</entitydescription.scp_liquidatorsuit>
+  <entitydescription.scp_liquidatorsuit>A low profile diving suit made predominantly of experimental Lead-Dementonite radiation shielding, able to protect against emissions from almost any CBRN threat, though is very awkward to walk with. Has a pressure rating of 6,500m.</entitydescription.scp_liquidatorsuit>
   <entityname.scp_heavymechanicsuit>Engineering Suit</entityname.scp_heavymechanicsuit>
   <entitydescription.scp_heavymechanicsuit>A set of overalls which have been designed to further protect against cuts and crushes caused by operating and maintaining mechanical devices.</entitydescription.scp_heavymechanicsuit>
   <entityname.scp_heavymechanicsuitbluesuit2>Engineering Suit</entityname.scp_heavymechanicsuitbluesuit2>
@@ -709,7 +709,7 @@
   <entitydescription.scp_renegadecombatmedicuniform>A uniform meant to distinguish the wearer from Coalition medics, however is made with less materials and compromises protection and capacity for greater agility.</entitydescription.scp_renegadecombatmedicuniform>
   <entityname.scp_renegadeuniform>Renegade Combat Fatigues</entityname.scp_renegadeuniform>
   <entitydescription.scp_renegadeuniform>A standard issue Separatist uniform, providing a small amount of protection though allows for slightly more agile movement.</entitydescription.scp_renegadeuniform>
-  <entityname.scp_renegadehelmet>Renegade Helmet</entityname.scp_renegadehelmet>
+  <entityname.scp_renegadehelmet>Renegade Ballistic Helmet</entityname.scp_renegadehelmet>
   <entitydescription.scp_renegadehelmet>A somewhat easily producible helmet used by the Jovian Separatists providing protection against most threats, though due to the basic materials does faulter slightly against most Coalition helmets.</entitydescription.scp_renegadehelmet>
   <entityname.scp_renegadedivingsuit>Renegade Diving Suit</entityname.scp_renegadedivingsuit>
   <entitydescription.scp_renegadedivingsuit>A diving suit utilised by Jovian Separatists to show which faction they are a part of, it has been designed to protect mostly against small arms fire. Has a depth rating of 6,000m.</entitydescription.scp_renegadedivingsuit>
@@ -879,7 +879,7 @@
   <entitydescription.scp_psionicrod>An enlarged reactor fuel rod containing some form of Dementonite alloy, radiating off large amounts of Psionic Radiation. It can be awkwardly inserted into the RFA.</entitydescription.scp_psionicrod>
   <!--medical_medical-->
   <entityname.scp_smallcivkit>First Aid Kit</entityname.scp_smallcivkit>
-  <entitydescription.scp_smallcivkit>A small kit full of common treatments for nonlife-threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
+  <entitydescription.scp_smallcivkit>A small kit full of common treatments for non life-threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
   <entityname.scp_largecivkit>Large First Aid Kit</entityname.scp_largecivkit>
   <entitydescription.scp_largecivkit>A large derivative of the smaller first aid kit, containing more supplies for greater injuries or simply dealing with minor injuries in a large crew.</entitydescription.scp_largecivkit>
   <entityname.scp_largearmykit>Large Military First Aid Kit</entityname.scp_largearmykit>
