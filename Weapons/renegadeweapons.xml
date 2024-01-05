@@ -885,10 +885,10 @@
       <StatusEffect type="Always" target="This" Condition="6">
         <Conditional condition="gt 0" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
         <sound file="%ModDir%/Sounds/pistoljam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="2.4" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="90" disabledeltatime="true" delay="4.55" stackable="false" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="4.0" />
       </StatusEffect>
@@ -1457,12 +1457,12 @@
       <StatusEffect type="Always" target="This" Condition="6">
         <Conditional condition="gt 0" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
         <sound file="%ModDir%/Sounds/pistoljam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="60" disabledeltatime="true" delay="2.4" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="75" disabledeltatime="true" delay="4.65" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="7.5" />
+        <Explosion range="150.0" force="2.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1714,10 +1714,10 @@
       <StatusEffect type="Always" target="This" Condition="5">
         <Conditional condition="gt 0" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
+        <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" frequencymultiplier="0.8" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.2" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="6" stackable="false" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="1.95" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35" />
       </StatusEffect>

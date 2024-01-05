@@ -287,7 +287,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="6" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="75,25,233" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -309,7 +309,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="6" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="75,25,233" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -331,7 +331,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -380,7 +380,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="175,125,50" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -404,7 +404,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="6" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="175,125,50" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -426,7 +426,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -450,7 +450,7 @@
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="49,93,233" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />
@@ -468,13 +468,13 @@
     <LocationType from="Research" to="Lair" />
     <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
   </SalvageMission>
-  <SalvageMission identifier="scp_toxartifactcave" textidentifier="scp_toxartifactfind" tags="salvage,salvageartifact" type="Salvage" difficulty="4" commonness="25" reward="5000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="toxartifact" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
+  <SalvageMission identifier="scp_toxartifactcave" textidentifier="scp_toxartifactfind" tags="salvage,salvageartifact" type="Salvage" difficulty="4" commonness="95" reward="5000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="toxartifact" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" olor="50,175,50" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="50,175,50" />
     <LocationType from="City" to="Research" />
     <LocationType from="City" to="None" />
     <LocationType from="City" to="Lair" />

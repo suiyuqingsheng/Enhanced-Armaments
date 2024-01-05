@@ -100,7 +100,7 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1" itemdamage="1" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="12.5" />
-        <Affliction identifier="bleeding" strength="12.5" probability="0.25" />
+        <Affliction identifier="bleeding" strength="12.5" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="gunshotwound" strength="7" probability="0.1" />
         <Affliction identifier="stun" strength="0.15" probability="0.15" />
@@ -371,10 +371,10 @@
     <Projectile characterusable="false" hitscan="true" maxtargetstohit="1" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,125,125,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="15" targetforce="17" itemdamage="8" severlimbsprobability="0.6" penetration="0.3">
-        <Affliction identifier="bleeding" strength="60" />
-        <Affliction identifier="bleeding" strength="30" probability="0.5" />
-        <Affliction identifier="gunshotwound" strength="75" />
-        <Affliction identifier="explosiondamage" strength="25" probability="0.5" />
+        <Affliction identifier="bleeding" strength="75" />
+        <Affliction identifier="bleeding" strength="45" probability="0.5" />
+        <Affliction identifier="gunshotwound" strength="70" />
+        <Affliction identifier="explosiondamage" strength="25" probability="0.4" />
         <Affliction identifier="stun" strength="0.5" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -570,7 +570,6 @@
       <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.05" penetration="0.1">
         <Affliction identifier="bleeding" strength="30" />
         <Affliction identifier="bleeding" strength="30" probability="0.3" />
-        <Affliction identifier="bleeding" strength="30" probability="0.1" />
         <Affliction identifier="gunshotwound" strength="50" />
         <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
         <Affliction identifier="stun" strength="0.35" />
@@ -803,7 +802,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1.25" />
       <Sound file="%ModDir%/Sounds/val.ogg" type="OnUse" range="800" volume="2" />
-      <StatusEffect type="OnUse" target="This" Condition="-100" />
+      <StatusEffect type="OnUse" target="This" Condition="-125" />
       <StatusEffect type="Always" target="This" Condition="2">
         <Conditional condition="gt 0" />
       </StatusEffect>
@@ -1260,7 +1259,7 @@
         <Affliction identifier="bleeding" strength="9" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="14" />
         <Affliction identifier="gunshotwound" strength="8" probability="0.3" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.1" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1310,7 +1309,7 @@
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/451.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="7.0" />
+        <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1387,7 +1386,7 @@
         <Affliction identifier="bleeding" strength="12.5" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="gunshotwound" strength="10" probability="0.4" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.1" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1942,10 +1941,10 @@
       <StatusEffect type="Always" target="This" Condition="4">
         <Conditional condition="gt 0" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
         <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="45" disabledeltatime="true" delay="3.2" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="55" disabledeltatime="true" delay="5.3" stackable="false" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26" />
       </StatusEffect>
@@ -2019,10 +2018,10 @@
       <StatusEffect type="Always" target="This" Condition="5">
         <Conditional condition="gt 0" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
+      <StatusEffect type="OnBroken" target="This" delay="0.5">
         <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.2" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="5.3" stackable="false" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26" />
       </StatusEffect>
@@ -2226,7 +2225,7 @@
     <SkillRequirementHint identifier="weapons" level="30" />
   </Item>
   <!--9x19 30 round magazine-->
-  <Item name="" identifier="scp_9mmsmgmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="12" maxstacksizecharacterinventory="3" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
+  <Item name="" identifier="scp_9mmsmgmag" description="" tags="smallitem,9mmammo,ehaammo,9mmsmgmag" category="Weapon" subcategory="Coalition" maxstacksize="12" maxstacksizecharacterinventory="4" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer primary="scp_smg9,scp_uzi,scp_vector" minamount="0" maxamount="2" spawnprobability="1" />
     <PreferredContainer primary="secarmcab" minamount="2" maxamount="6" spawnprobability="1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="3" spawnprobability="0.1" />
@@ -3046,7 +3045,7 @@
         <Affliction identifier="bleeding" strength="6" probability="0.15" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="explosiondamage" strength="8" probability="0.25" />
-        <Affliction identifier="stun" strength="0.05" />
+        <Affliction identifier="stun" strength="0.1" probability="0.1" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -3152,7 +3151,7 @@
         <Affliction identifier="bleeding" strength="4" />
         <Affliction identifier="gunshotwound" strength="13" />
         <Affliction identifier="scp_firelatexburn" strength="10" probability="0.6" />
-        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="stun" strength="0.1" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,55,55,185" />

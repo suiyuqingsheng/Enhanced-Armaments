@@ -713,11 +713,11 @@
     <PreferredContainer secondary="toxcontainer" />
     <PreferredContainer primary="wrecktoxcab,abandonedtoxcab,wreckmedcab" amount="1" spawnprobability="0.01" />
     <Price baseprice="650" sold="false"></Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="35" amount="2">
-      <RequiredSkill identifier="medical" level="35" />
+    <Fabricate suitablefabricators="medicalfabricator,chemstation" requiredtime="35">
+      <RequiredSkill identifier="medical" level="65" />
       <RequiredItem identifier="antibloodloss1" mincondition="0.5" />
       <RequiredItem identifier="stabilozine" amount="2" />
-      <RequiredItem identifier="scp_wastingdiseasesyringe" mincondition="0.5" />
+      <RequiredItem identifier="magnesium" amount="2" />
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="stabilozine" />
@@ -777,11 +777,11 @@
     <PreferredContainer secondary="toxcontainer" />
     <PreferredContainer primary="wrecktoxcab,abandonedtoxcab,wreckmedcab" amount="2" spawnprobability="0.025" />
     <Price baseprice="650" sold="false"></Price>
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="35">
-      <RequiredSkill identifier="medical" level="35" />
+    <Fabricate suitablefabricators="medicalfabricator,chemstation" requiredtime="35">
+      <RequiredSkill identifier="medical" level="60" />
       <RequiredItem identifier="antibiotics" />
       <RequiredItem identifier="stabilozine" amount="2" />
-      <RequiredItem identifier="scp_lineavirussyringe" mincondition="0.5" />
+      <RequiredItem identifier="carbon" amount="2" />
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="stabilozine" />

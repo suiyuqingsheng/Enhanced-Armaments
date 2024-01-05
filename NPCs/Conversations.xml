@@ -217,7 +217,7 @@
     <Conversation line="You sure? The Separatists have been using .308 for some time now and I doubt they're not making it themselves." speaker="1">
       <Conversation line="Eh, I suppose but what about the G36? it's in 5.56x45 yet their standard intermediate cartridge is 5.45x39." speaker="0">
         <Conversation line="My best guess is it's for accuracy reasons, their 5.45 is pretty lackluster for it, you'd also think with it's longer bullet it'd yaw more and do more damage." speaker="0">
-          <Conversation line="To be frank in my opinion I think velocity temporary cavitation and frag are the bigger damagers than the bullet yawing, just my take though." speaker="1">
+          <Conversation line="To be frank in my opinion I think velocity, temporary cavitation and frag are the bigger damagers than the bullet yawing, just my take though." speaker="1">
             <Conversation line="Yawing causes the bullet to increase it's surface area and dump all it's energy into where you need it to be so... I'll not lie that's kind of a mid take." speaker="0">
               <Conversation line="All 3 of those are why bullets are capable of killing someone quite efficiently." speaker="0" />
             </Conversation>
@@ -506,6 +506,24 @@
     <Conversation line="I'm not really a gun guy I'll not lie, my job kinda has more to it than just shoot things." speaker="1">
       <Conversation line="Dude your qualifications required you to have a decent understanding of firearms do you know where you are?" speaker="2">
         <Conversation line="Yeah thanks but not everyone needs to be a fucking gun nerd." speaker="1" />
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="Any of you remember that accident last week in one of the mines? Where 3 miners were sucked into a metal tube and left to drown?" speaker="0" maxintensity="0.3">
+    <Conversation line="Jesus fucking christ why the fuck did you have to remind me of that? I couldn't sleep for days after hearing about that..." speaker="1">
+      <Conversation line="Just reminding you all that the Coalition's safety standards are wack... that could've been avoided if the area was marked as under maintenance." speaker="0">
+        <Conversation line="I'd rather be shot to death, or at the very least die instantly from the horrific pressures outside." speaker="0">
+          <Conversation line="I think we should just stop talking about this you're making me anxious as hell..." speaker="1" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="I do, what a crap way to go..." speaker="1">
+      <Conversation line="There's worse ways." speaker="0">
+        <Conversation line="Is there? being completely unable to move whilst your blood turns to acid and forcing ice cold water into your lungs with no way of escape, with 2 other people? I think that's at least top 5 jesus..." speaker="1">
+          <Conversation line="I didn't need that mental image in my head..." speaker="0">
+            <Conversation line="I rest my case then, I'll get shot any day over going out like that." speaker="0" />
+          </Conversation>
+        </Conversation>
       </Conversation>
     </Conversation>
   </Conversation>

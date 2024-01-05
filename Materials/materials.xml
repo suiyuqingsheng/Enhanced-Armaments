@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="" description="" maxstacksize="4" maxstacksizecharacterinventory="2" identifier="scp_replicatinglatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.15" notcampaign="true" />
+    <PreferredContainer primary="toxcab" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
@@ -47,7 +47,7 @@
     </MeleeWeapon>
   </Item>
   <Item name="" description="" maxstacksize="4" maxstacksizecharacterinventory="2" identifier="scp_firelatex" category="Weapon" subcategory="Chemical Weapons" Tags="smallitem,medical" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
-    <PreferredContainer primary="toxcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" />
+    <PreferredContainer primary="toxcab" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <Price baseprice="800" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
@@ -999,13 +999,13 @@
       </StatusEffect>
       <StatusEffect type="Always" target="This">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
-        <sound file="Content/Items/Alien/AlienPump.ogg" range="600.0" volume="0.75" frequencymultiplier="0.6" dontmuffle="true" loop="true" />
+        <sound file="Content/Items/Alien/AlienPump.ogg" range="500.0" volume="0.25" frequencymultiplier="0.6" dontmuffle="true" loop="true" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" interval="1">
         <Conditional hastag="artifactcontainer" targetcontainer="true" />
         <Affliction identifier="radiationsickness" strength="8" />
         <Affliction identifier="radiationsickness" strength="12" probability="0.25" />
-        <sound file="%ModDir%/Sounds/geigercounter.ogg" range="300.0" loop="true" volume="0.5" />
+        <sound file="%ModDir%/Sounds/geigercounter.ogg" range="300.0" loop="true" volume="0.25" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" range="1000" checkconditionalalways="true">
         <Conditional hastag="neq artifactcontainer" targetcontainer="true" />

@@ -574,8 +574,8 @@
       <StatusEffect target="Character" interval="1">
         <Affliction identifier="nausea" amount="300" probability="0.2" />
         <Affliction identifier="psychosis" amount="3" />
-        <Affliction identifier="scp_ae035scare" amount="2000" probability="0.005" />
-        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.005" />
+        <Affliction identifier="scp_ae035scare" amount="2000" probability="0.002" />
+        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.002" />
         <Affliction identifier="stun" amount="3" probability="0.2" />
         <Affliction identifier="stun" amount="5" probability="0.25" />
         <Affliction identifier="scp_psidamagechronic" amount="40" probability="0.4" />
@@ -593,8 +593,8 @@
         <Affliction identifier="nausea" amount="300" />
         <Affliction identifier="psychosis" amount="4" />
         <Affliction identifier="paralysis" amount="1" probability="0.05" />
-        <Affliction identifier="scp_ae035scare" amount="2000" probability="0.005" />
-        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.005" />
+        <Affliction identifier="scp_ae035scare" amount="2000" probability="0.002" />
+        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.002" />
         <Affliction identifier="stun" amount="5" probability="0.5" />
         <Affliction identifier="stun" amount="10" probability="0.35" />
         <Affliction identifier="scp_psidamagechronic" amount="65" probability="0.65" />
@@ -629,6 +629,11 @@
         <sound file="Content/Characters/Jove/JOVE_idle3.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Characters/Jove/JOVE_idle4.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
         <sound file="Content/Items/Weapons/ShotgunShot2.ogg" volume="0.65" dontmuffle="True" frequencymultiplier="0.4" />
+        <sound file="Content/Characters/Watcher/WATCHER_death1.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Watcher/WATCHER_death2.ogg" volume="0.5" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Legacycharybdis/charybdisattack.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.95" />
+        <sound file="Content/Characters/Legacyhusk/Husk1.ogg" volume="0.6" dontmuffle="True" frequencymultiplier="0.8" />
+        <sound file="Content/Characters/Legacyhusk/Husk2.ogg" volume="0.6" dontmuffle="True" frequencymultiplier="0.8" />
       </StatusEffect>
     </PeriodicEffect>
     <PeriodicEffect mininterval="0" maxinterval="2">
@@ -654,6 +659,11 @@
         <sound file="Content/Items/Weapons/ShotgunShot2.ogg" volume="0.75" dontmuffle="True" frequencymultiplier="0.4" />
         <sound file="Content/Items/Weapons/StunGrenade40mmShot1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.4" />
         <sound file="Content/Items/Weapons/ExplosionLarge1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.4" />
+        <sound file="Content/Characters/Watcher/WATCHER_death1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Watcher/WATCHER_death2.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.65" />
+        <sound file="Content/Characters/Legacycharybdis/charybdisattack.ogg" volume="1.5" dontmuffle="True" frequencymultiplier="0.95" />
+        <sound file="Content/Characters/Legacyhusk/Husk1.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.8" />
+        <sound file="Content/Characters/Legacyhusk/Husk2.ogg" volume="1" dontmuffle="True" frequencymultiplier="0.8" />
       </StatusEffect>
     </PeriodicEffect>
     <icon texture="%ModDir%/Afflictions/afflictions.png" sourcerect="1040,0,128,128" color="0,200,0,255" origin="0,0" />
