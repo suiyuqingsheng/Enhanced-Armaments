@@ -269,12 +269,12 @@
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_akmag" amount="2" />
       <RequiredItem identifier="flashpowder" />
-      <RequiredItem identifier="titanium" amount="2" />
+      <RequiredItem identifier="titaniumaluminiumalloy" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem tag="ak30mag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem identifier="titanium" />
+      <RequiredItem identifier="titaniumaluminiumalloy" mincondition="0.5" />
       <RequiredItem identifier="flashpowder" mincondition="0.5" />
     </Fabricate>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="44,1,42,51" origin="0.5,0.5" />
@@ -314,7 +314,7 @@
       <RequiredSkill identifier="electrical" level="30" />
       <RequiredItem tag="ak30mag" amount="2" />
       <RequiredItem identifier="flashpowder" />
-      <RequiredItem identifier="depletedfuel" />
+      <RequiredItem identifier="depletedfuel" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="35" />

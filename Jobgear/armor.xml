@@ -1984,8 +1984,8 @@
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.005" />
+    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.0025" />
+    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.003" />
     <Price baseprice="4500" sold="false"></Price>
     <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
     <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
@@ -2092,7 +2092,6 @@
     </Wearable>
   </Item>
   <Item name="" identifier="scp_ae035tragedy" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckengcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.005" />
     <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.003" />
     <Price baseprice="4500" sold="false"></Price>
     <InventoryIcon name="AE-035 Traj Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="677,183,66,82" origin="0.5,0.5" />
@@ -2112,15 +2111,15 @@
       <StatusEffect type="Always" target="This">
         <sound file="%ModDir%/Sounds/ae035psi.ogg" volume="1" dontmuffle="true" loop="true" range="6000" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="2750" interval="3">
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="2750" interval="10">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.03" />
+        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.05" />
       </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="1000" interval="1">
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="1000" interval="2.5">
         <Conditional hastag="neq radiationshielding" targetcontainer="true" />
         <Affliction identifier="scp_psidamage" amount="64" />
-        <Affliction identifier="scp_ae035curse" amount="2" probability="0.01" />
-        <Affliction identifier="scp_psidamage" amount="65" probability="0.25" />
+        <Affliction identifier="scp_ae035curse" amount="2" probability="0.02" />
+        <Affliction identifier="scp_psidamage" amount="100" probability="0.35" />
       </StatusEffect>
       <StatusEffect type="OnWearing" target="Character" comparison="and">
         <Conditional IsLocalPlayer="True" />

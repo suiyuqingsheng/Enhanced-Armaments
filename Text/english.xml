@@ -214,7 +214,7 @@
   <entityname.scp_45incendproj>11.4mm round</entityname.scp_45incendproj>
   <entitydescription.scp_45incendproj></entitydescription.scp_45incendproj>
   <entityname.scp_357apround>Service Revolver AP Round</entityname.scp_357apround>
-  <entitydescription.scp_357apround>A 9x33mm cartridge with a longer casing for an increased powder load. It features a titanium penetrator for increased effectiveness against armour.</entitydescription.scp_357apround>
+  <entitydescription.scp_357apround>A 9x33mm cartridge, featuring a titanium penetrator for increased effectiveness against armour.</entitydescription.scp_357apround>
   <entityname.scp_anaconda>Light Hand Cannon</entityname.scp_anaconda>
   <entitydescription.scp_anaconda>A 10.9x33mm revolver featuring a long barrel and larger cartridge than the Service Revolver. It has a moderately heavy double action trigger mechanism.</entitydescription.scp_anaconda>
   <entityname.scp_44round>Light Hand Cannon Round</entityname.scp_44round>
@@ -1244,10 +1244,11 @@
   <dialogdamagewallswarning>WHAT IN THE FUCK ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
   <dialogicespirespotted>Fucks sakes another Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Another Ice Spire, these things are a fucking nightmare.</dialogicespirespotted>
-  <dialogicespirespotted>WOAH ICE SPIRE, CAP GET AWAY FROM IT OR I'LL HAVE TO SHOOT IT!</dialogicespirespotted>
+  <dialogicespirespotted>Cap get us away from that ice spire we're drifting really close to it!</dialogicespirespotted>
   <dialogicespirespotted>Woah shit watch the Ice Spire don't make me shoot the damn thing!</dialogicespirespotted>
   <dialogicespirespotted>Getting a little too close to that Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Hey hey we're about to hit a damn Ice Spire get the hell away from it!</dialogicespirespotted>
+  <dialogicespirespotted>Getting FAR TOO CLOSE to that ice spire!</dialogicespirespotted>
   <!--Extra Tips-->
   <loadingscreentip>Vanguard Operators are the mainstay of Separatist raiding parties with their heavy armour and highly capable weaponry, be very well prepared in case you meet any.</loadingscreentip>
   <loadingscreentip>Infiltrators are the Separatist's answer to covert operations on Europa, primarily used for assassinations, recon or, as their name states, infiltrating Coalition outposts.</loadingscreentip>

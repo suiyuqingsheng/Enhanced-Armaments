@@ -381,18 +381,18 @@
       </StatusEffect>
     </Effect>
   </Affliction>
-  <Affliction name="" identifier="scp_ae035curse" description="" type="ae035infection" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Torso" showinhealthscannerthreshold="60" showiconthreshold="80" karmachangeonapplied="-100" maxstrength="300">
+  <Affliction name="" identifier="scp_ae035curse" description="" type="ae035infection" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Torso" showinhealthscannerthreshold="45" showiconthreshold="80" karmachangeonapplied="-100" maxstrength="300">
     <Description textidentifier="ae035min" minstrength="80" maxstrength="100" />
     <Description textidentifier="ae035sev" minstrength="100" maxstrength="350" />
-    <Effect minstrength="0" maxstrength="50" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="0.1" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0">
+    <Effect minstrength="0" maxstrength="50" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="0.05" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0">
       <StatusEffect target="Character" interval="3">
         <Affliction identifier="psychosis" amount="15" probability="0.25" />
       </StatusEffect>
     </Effect>
-    <Effect minstrength="50" maxstrength="100" minvitalitydecrease="0" maxvitalitydecrease="5" strengthchange="0.15" minscreenblur="0.0" maxscreenblur="0.4" minchromaticaberration="0" maxchromaticaberration="3" minfacetint="0,0,0,0" maxfacetint="0,0,0,150" minbodytint="0,0,0,0" maxbodytint="0,0,0,100" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.25">
+    <Effect minstrength="50" maxstrength="100" minvitalitydecrease="0" maxvitalitydecrease="5" strengthchange="0.1" minscreenblur="0.0" maxscreenblur="0.4" minchromaticaberration="0" maxchromaticaberration="3" minfacetint="0,0,0,0" maxfacetint="0,0,0,150" minbodytint="0,0,0,0" maxbodytint="0,0,0,100" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.1">
       <StatusEffect target="Character" SpeedMultiplier="0.9" setvalue="true" />
     </Effect>
-    <Effect minstrength="100" maxstrength="150" minvitalitydecrease="5" maxvitalitydecrease="15" strengthchange="1" minscreenblur="0.4" maxscreenblur="1" minchromaticaberration="3" maxchromaticaberration="4" minfacetint="0,0,0,150" maxfacetint="0,0,0,200" minbodytint="0,0,0,100" maxbodytint="0,0,0,150" minafflictionoverlayalphamultiplier="0.25" maxafflictionoverlayalphamultiplier="0.5" minskillmultiplier="1" maxskillmultiplier="0.65">
+    <Effect minstrength="100" maxstrength="150" minvitalitydecrease="5" maxvitalitydecrease="15" strengthchange="1" minscreenblur="0.4" maxscreenblur="1" minchromaticaberration="3" maxchromaticaberration="4" minfacetint="0,0,0,150" maxfacetint="0,0,0,200" minbodytint="0,0,0,100" maxbodytint="0,0,0,150" minafflictionoverlayalphamultiplier="0.1" maxafflictionoverlayalphamultiplier="0.5" minskillmultiplier="1" maxskillmultiplier="0.65">
       <StatusEffect target="Character" SpeedMultiplier="0.65" setvalue="true" />
       <StatusEffect target="Character" interval="2">
         <Affliction identifier="psychosis" amount="15" probability="0.5" />

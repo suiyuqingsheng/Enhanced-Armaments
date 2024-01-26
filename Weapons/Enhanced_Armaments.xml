@@ -1880,7 +1880,7 @@
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
       <RequiredSkill identifier="weapons" level="70" />
       <StatusEffect type="OnUse" target="This" delay="0.52">
-        <ParticleEmitter particle="scp_spentcasingshotgun" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+        <ParticleEmitter particle="scp_spentcasingshotgun" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
       </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="2" maxstacksize="7" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
@@ -2534,11 +2534,11 @@
       </StatusEffect>
       <StatusEffect type="OnUse" target="This,Character" delay="0.6">
         <Conditional skillrequirement="true" weapons="gte 50" />
-        <ParticleEmitter particle="scp_spentcasingriflelarge" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
+        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="This,Character" delay="2.3">
         <Conditional skillrequirement="true" weapons="lt 50" />
-        <ParticleEmitter particle="scp_spentcasingriflelarge" emitinterval="0.25" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
+        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
@@ -3573,7 +3573,6 @@
   </Item>
   <!--5.56x45 Ds mag-->
   <Item impactsoundtag="impact_metal_light" scale="0.48" cargocontaineridentifier="scp_ammocrate" description="" category="Weapon" subcategory="Coalition" identifier="scp_556duramag" name="" tags="smallitem,556ammo,ehaammo,55630mag" maxstacksize="6" maxstacksizecharacterinventory="3" linkable="true" interactthroughwall="true">
-    <PreferredContainer spawnprobability="0.05" maxamount="1" minamount="0" primary="scp_sg550" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer spawnprobability="0.01" maxamount="3" minamount="0" primary="wrecksecarmcab" minleveldifficulty="25" />
     <Price baseprice="450" displaynonempty="true" sold="false" />
@@ -3630,7 +3629,6 @@
   </Item>
   <!--7.62x51 Ds mag-->
   <Item name="" identifier="scp_scarduramag" description="" tags="smallitem,762ammo,ehaammo,76251mag" maxstacksize="4" maxstacksizecharacterinventory="2" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.5">
-    <PreferredContainer primary="scp_scar17" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="30" />
     <Price baseprice="600" displaynonempty="true" />
@@ -3686,8 +3684,8 @@
   </Item>
   <!--Railgun Shells-->
   <Item name="" identifier="scp_railgunpiercingshell" description="" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="railgunammoloader" amount="2" spawnprobability="0.3" />
-    <PreferredContainer primary="railgunammocontainer" amount="2" spawnprobability="0.3" />
+    <PreferredContainer primary="railgunammoloader" amount="2" spawnprobability="0.2" />
+    <PreferredContainer primary="railgunammocontainer" amount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="wreckrailgunloader" minamount="1" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" />
     <Price baseprice="500" displaynonempty="true" minleveldifficulty="10">
@@ -4227,8 +4225,7 @@
     </ItemComponent>
   </Item>
   <Item name="" identifier="scp_railgunbunkerbuster" description="" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" hideinmenus="true" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer secondary="wreckrailgunloader" minamount="0" maxamount="3" spawnprobability="0.075" />
-    <PreferredContainer secondary="wreckrailgunammocontainer" minamount="0" maxamount="3" spawnprobability="0.075" />
+    <PreferredContainer secondary="wreckrailgunloader,wreckrailgunammocontainer" minamount="0" maxamount="2" spawnprobability="0.04" />
     <Price baseprice="800" minleveldifficulty="30" displaynonempty="true" sold="false">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />

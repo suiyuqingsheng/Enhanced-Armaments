@@ -919,7 +919,7 @@
         <Affliction identifier="scp_psiresistance" amount="6" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="15">
-        <Conditional scp_ae035curse="lt 125" />
+        <Conditional scp_ae035curse="lt 175" />
         <ReduceAffliction identifier="scp_ae035curse" amount="1.5" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="7.5">

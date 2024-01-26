@@ -162,7 +162,7 @@
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_strangescribble1" descriptionidentifier="" allowstealingalways="true" category="Misc" hideinmenus="true" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="crewcab" spawnprobability="0.01" />
+    <PreferredContainer primary="crewcab" spawnprobability="0.004" />
     <PreferredContainer secondary="wreckarmcab,wreckmedcab,wrecksecarmcab,wreckstoragecab,wreckengcab,wrecktoxcab" spawnprobability="0.02" />
     <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
     <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
@@ -207,7 +207,7 @@
     </Terminal>
   </Item>
   <Item name="" identifier="scp_psiinfodoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="medcab" spawnprobability="0.8" />
+    <PreferredContainer primary="medcab,toxcab" spawnprobability="0.8" />
     <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
     <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
     <Body width="35" height="40" density="8" />
@@ -217,7 +217,7 @@
     </Terminal>
   </Item>
   <Item name="" identifier="scp_chemdoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="toxcab" spawnprobability="1" />
+    <PreferredContainer primary="toxcab" spawnprobability="1" notcampaign="false" />
     <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
     <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
     <Body width="35" height="40" density="8" />
