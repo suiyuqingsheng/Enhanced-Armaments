@@ -77,5 +77,7 @@
     <entitydescription.ballistichelmet2>A soft armour helmet made for submarine gunners, being significantly less obtrusive when manning periscopes whilst retaining some form of protection.</entitydescription.ballistichelmet2>
     <entityname.ballistichelmet3>Riot Helmet</entityname.ballistichelmet3>
     <entitydescription.ballistichelmet3>A solid helmet with a visor, made for withstanding bladed and blunt impacts and is an excellent choice for melee combat, though is incapable of protecting against bullets.</entitydescription.ballistichelmet3>
+    <afflictiondescription.gunshotwound>The patient has been shot with a firearm, a bullet sized entry wound is visible alongside a significantly larger exit wound, showing a mess of blood and torn tissue.</afflictiondescription.gunshotwound>
+    <afflictiondescription.gunshotwound.low>The patient has been shot with a firearm, the projectile having hit mostly elastic tissues and showing little signs of cavitation or tumbling.</afflictiondescription.gunshotwound.low>
   </Override>
 </infotexts>

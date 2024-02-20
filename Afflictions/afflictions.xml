@@ -102,6 +102,9 @@
     <AfflictionOverlay texture="%ModDir%/Afflictions/devilsblood.png" sourcerect="0,0,1024,680" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <Affliction name="" identifier="scp_wastingdisease" description="" type="alieninfection" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Head" showinhealthscannerthreshold="35" showiconthreshold="85" karmachangeonapplied="-100" maxstrength="300">
+    <Description textidentifier="descscpswdmin" minstrength="0" maxstrength="100" />
+    <Description textidentifier="descscpswdmod" minstrength="100" maxstrength="175" />
+    <Description textidentifier="descscpswdsev" minstrength="175" maxstrength="350" />
     <Effect minstrength="0" maxstrength="50" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="0.1" minscreendistort="0.0" minscreenblur="0.0" maxscreenblur="0.0" minchromaticaberration="0.0" maxchromaticaberration="0" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.0"></Effect>
     <Effect minstrength="50" maxstrength="100" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="0.5" minscreenblur="0.0" maxscreenblur="0.5" minchromaticaberration="0" maxchromaticaberration="3" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minbodytint="0,0,0,0" maxbodytint="0,0,0,0" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.2">
       <StatusEffect target="Character" SpeedMultiplier="0.9" setvalue="true" />
@@ -125,23 +128,23 @@
         <Conditional scp_wastingdisease="gte 100" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1.1" dontmuffle="True" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1" dontmuffle="True" loop="true" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="150" maxstrength="250" minvitalitydecrease="15" maxvitalitydecrease="100" strengthchange="1" minscreenblur="1.5" maxscreenblur="3" minchromaticaberration="4" maxchromaticaberration="5" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minbodytint="0,0,0,0" maxbodytint="0,0,0,0" minafflictionoverlayalphamultiplier="0.4" maxafflictionoverlayalphamultiplier="0.8" minskillmultiplier="0.65" maxskillmultiplier="0.45">
       <StatusEffect target="Character" SpeedMultiplier="0.5" setvalue="true" />
       <StatusEffect target="Character" interval="1">
         <Affliction identifier="scp_vomitingblood" amount="175" />
-        <Affliction identifier="nausea" amount="-15" />
         <Affliction identifier="paralysis" amount="0.35" probability="0.05" />
-        <Affliction identifier="stun" amount="2" probability="0.25" />
+        <Affliction identifier="stun" amount="2" probability="0.2" />
         <Affliction identifier="psychosis" amount="25" />
+        <ReduceAffliction type="nausea" amount="75" />
       </StatusEffect>
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_wastingdisease="gte 150" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1.2" dontmuffle="True" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1" dontmuffle="True" loop="true" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="250" maxstrength="350" minvitalitydecrease="100" maxvitalitydecrease="200" strengthchange="2" minscreenblur="3" maxscreenblur="5" minchromaticaberration="4" maxchromaticaberration="5" minfacetint="0,0,0,0" maxfacetint="0,0,0,0" minbodytint="0,0,0,0" maxbodytint="0,0,0,0" minafflictionoverlayalphamultiplier="0.8" maxafflictionoverlayalphamultiplier="1.0" minskillmultiplier="0.45" maxskillmultiplier="0.2">
@@ -156,20 +159,21 @@
         <Conditional scp_wastingdisease="gte 250" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1.2" dontmuffle="True" loop="true" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdiseaseamb.ogg" volume="1" dontmuffle="True" loop="true" />
       </StatusEffect>
     </Effect>
-    <PeriodicEffect mininterval="12" maxinterval="16">
+    <PeriodicEffect mininterval="6" maxinterval="12">
       <StatusEffect target="Character" comparison="and">
-        <Conditional scp_wastingdisease="gte 5" />
-        <Conditional scp_wastingdisease="lt 75" />
+        <Conditional scp_wastingdisease="gte 15" />
+        <Conditional scp_wastingdisease="lt 50" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease1.ogg" volume="0.75" selectionmode="Random" dontmuffle="True" />
-        <sound file="%ModDir%/Medical/Sounds/wastingdisease7.ogg" volume="0.7" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease1.ogg" volume="0.6" selectionmode="Random" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease7.ogg" volume="0.5" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="0.3" dontmuffle="True" />
       </StatusEffect>
     </PeriodicEffect>
-    <PeriodicEffect mininterval="12" maxinterval="35">
+    <PeriodicEffect mininterval="6" maxinterval="12">
       <StatusEffect target="Character" comparison="and">
         <Conditional scp_wastingdisease="gte 50" />
         <Conditional scp_wastingdisease="lt 100" />
@@ -180,11 +184,12 @@
         <sound file="%ModDir%/Medical/Sounds/wastingdisease4.ogg" volume="0.75" dontmuffle="True" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease5.ogg" volume="0.35" dontmuffle="True" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease6.ogg" volume="0.5" dontmuffle="True" />
+        <sound file="%ModDir%/Medical/Sounds/wastingdisease8.ogg" volume="0.8" dontmuffle="True" />
       </StatusEffect>
     </PeriodicEffect>
     <PeriodicEffect mininterval="4" maxinterval="8">
       <StatusEffect target="Character" comparison="and">
-        <Conditional scp_wastingdisease="gte 85" />
+        <Conditional scp_wastingdisease="gte 100" />
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
         <sound file="%ModDir%/Medical/Sounds/wastingdisease3.ogg" volume="1.65" dontmuffle="True" selectionmode="Random" />

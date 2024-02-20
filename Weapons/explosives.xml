@@ -1157,38 +1157,6 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmdugrenade" category="Weapon" subcategory="Grenades and Explosives" maxstacksize="16" maxstacksizecharacterinventory="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="grenadelauncher" />
-    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.02" minleveldifficulty="15" />
-    <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="450" sold="false"></Price>
-    <Deconstruct time="5">
-      <Item identifier="iron" />
-      <Item identifier="depletedfuel" outcondition="0.1" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="30">
-      <RequiredSkill identifier="weapons" level="65" />
-      <RequiredItem identifier="40mmgrenade" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="depletedfuel" mincondition="0.5" />
-    </Fabricate>
-    <InventoryIcon name="40mmduground" texture="%ModDir%/Weapons/grenades.png" sourcerect="227,-2,42,42" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/grenades.png" sourcerect="1,70,41,17" depth="0.55" origin="0.5,0.5" />
-    <Body width="60" height="15" density="30" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" launchimpulse="25.0" sticktocharacters="true" penetration="0.3">
-      <Attack structuredamage="20" severlimbsprobability="0.5" targetforce="-20">
-        <Affliction identifier="gunshotwound" strength="45" />
-        <Affliction identifier="explosiondamage" strength="25" probability="0.25" />
-        <Affliction identifier="radiationsickness" strength="20" probability="0.33" />
-        <Affliction identifier="bleeding" strength="35" />
-        <Affliction identifier="stun" strength="0.5" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="This">
-        <Remove />
-      </StatusEffect>
-    </Projectile>
-  </Item>
   <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="8" maxstacksizecharacterinventory="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wrecksecarmcab,abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.02" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />

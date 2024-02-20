@@ -16,4 +16,7 @@
   <weaponheavydrop file="%ModDir%/Sounds/weaponheavydrop1.ogg" />
   <weaponheavydrop file="%ModDir%/Sounds/weaponheavydrop2.ogg" />
   <weaponheavydrop file="%ModDir%/Sounds/weaponheavydrop3.ogg" />
+  <suitfootstep file="%ModDir%/Sounds/metalstep1.ogg" />
+  <suitfootstep file="%ModDir%/Sounds/metalstep2.ogg" />
+  <suitfootstep file="%ModDir%/Sounds/metalstep3.ogg" />
 </sounds>

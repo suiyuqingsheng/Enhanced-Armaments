@@ -30,6 +30,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="16.0,8.0" colormultiplier="255,200,200,225" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,16.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.45,0.45" colormultiplier="255,200,200,225" />
       <Sound file="%ModDir%/Sounds/m107.ogg" type="OnUse" range="4500" volume="1.5" selectionmode="all" />
       <Sound file="%ModDir%/Sounds/t5000.ogg" type="OnUse" range="2000" volume="1.5" />
       <StatusEffect type="OnUse">
@@ -163,14 +164,15 @@
       <Item identifier="scp_durasteel" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/hightierweaponsinv.png" sourcerect="144,1,70,78" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,476,293,101" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,483,295,89" depth="0.55" origin="0.5,0.5" />
     <Body width="180" height="45" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="65,-10" aimpos="65,2" handle1="-44,-20" handle2="40,9" holdangle="-40" msg="ItemMsgPickUpSelect" />
     <RangedWeapon barrelpos="146,12" spread="5" weapondamagemodifier="1.25" unskilledspread="25" combatPriority="80" reload="0.65" reloadnoskill="2.5" reloadskillrequirement="75" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="7.0,2.0" colormultiplier="255,200,200,220" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,220" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/uts15.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" delay="0.35">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="1000" selectionmode="Random" />
@@ -402,12 +404,13 @@
     <InventoryIcon texture="%ModDir%/Weapons/hightierweaponsinv.png" sourcerect="352,6,68,76" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="1,195,326,101" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="65,-10" aimpos="70,1" handle1="-50,-18" handle2="35,3" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="65,-10" aimpos="70,3" handle1="-69,-22" handle2="35,3" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.1" reloadnoskill="0.5" reloadskillrequirement="75" barrelpos="120,12" spread="4" unskilledspread="12" weapondamagemodifier="1.25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,3.0" colormultiplier="255,200,200,200" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.5,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="0.8,0.8" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/ma371.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/ma372.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" target="This" Condition="-150" />
@@ -1484,14 +1487,15 @@
       <Item identifier="dementonite" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/hightierweaponsinv.png" sourcerect="605,110,60,60" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,577,261,84" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="0,574,262,87" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-10" aimpos="60,-3" handle1="-45,-14" handle2="41,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.325" reloadnoskill="2.5" weapondamagemodifier="1.15" reloadskillrequirement="85" barrelpos="131,9" spread="6" unskilledspread="36" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6,1" colormultiplier="200,50,50,255" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.5,5" colormultiplier="200,50,50,255" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/aa12.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/aa12.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
       <Sound file="%ModDir%/Sounds/aa12.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />

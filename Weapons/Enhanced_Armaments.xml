@@ -146,10 +146,12 @@
     <Sprite texture="%ModDir%/Weapons/shotguns.png" sourcerect="1,422,259,60" depth="0.55" origin="0.5,0.5" />
     <Body width="247" height="68" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="63,-7" aimpos="66,-1" handle1="-44,-8" handle2="38,10" holdangle="-40" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon barrelpos="129,15" spread="7.5" unskilledspread="30" combatPriority="80" reload="0.4" reloadnoskill="1.25" reloadskillrequirement="60" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon barrelpos="129,15" spread="6" unskilledspread="30" combatPriority="80" reload="0.4" reloadnoskill="1.25" reloadskillrequirement="70" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" selectionmode="random" />
       <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" frequencymultiplier="0.97" />
       <Sound file="%ModDir%/Sounds/m4s901.ogg" type="OnUse" range="3000" frequencymultiplier="1.03" />
@@ -225,7 +227,9 @@
     <RangedWeapon barrelpos="161,14" spread="3" unskilledspread="15" combatPriority="80" reload="0.9" reloadnoskill="1.5" reloadskillrequirement="45" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/590.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" delay="0.35">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="1000" selectionmode="Random" />
@@ -548,12 +552,44 @@
       <Item identifier="steel" />
       <Item identifier="flashpowder" mincondition="0.95" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="129,8,29,51" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="0,386,34,59" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
     <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_deagleprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <Containable items="scp_deagleprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-17" disabledeltatime="true">
         <SpawnItem identifier="scp_deagleprojectile" spawnposition="ThisInventory" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.9" scalemax="0.9" />
+      </StatusEffect>
+    </ItemContainer>
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+  </Item>
+  <Item name="" identifier="scp_deagleincendmag" description="" tags="smallitem,deagleammo,ehaammo" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Coalition" maxstacksize="4" maxstacksizecharacterinventory="2" impactsoundtag="impact_metal_light" scale="0.3">
+    <PreferredContainer primary="scp_deagle" minamount="0" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="20" />
+    <Price baseprice="500" displaynonempty="true" minleveldifficulty="10" />
+    <Fabricate suitablefabricators="ammofabricator" requiredtime="25" amount="2">
+      <RequiredSkill identifier="weapons" level="65" />
+      <RequiredItem identifier="scp_deaglemag" amount="2" />
+      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem identifier="scp_firelatex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="7.5" amount="1">
+      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredItem identifier="scp_deaglemag" mincondition="0.0" maxcondition="0.0" />
+      <RequiredItem identifier="flashpowder" />
+      <RequiredItem identifier="scp_firelatex" mincondition="0.5" />
+    </Fabricate>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="flashpowder" mincondition="0.95" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="38,386,34,59" origin="0.5,0.5" />
+    <Body width="30" height="40" density="50" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_deagleincendprojectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_deagleincendprojectile" />
+      <StatusEffect type="OnUse" target="This" condition="-17" disabledeltatime="true">
+        <SpawnItem identifier="scp_deagleincendprojectile" spawnposition="ThisInventory" />
         <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.9" scalemax="0.9" />
       </StatusEffect>
     </ItemContainer>
@@ -567,7 +603,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,150,150,240" scalemultiplier="0.7,0.7" />
-      <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.05" penetration="0.1">
+      <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.3" penetration="0.1">
         <Affliction identifier="bleeding" strength="30" />
         <Affliction identifier="bleeding" strength="30" probability="0.3" />
         <Affliction identifier="gunshotwound" strength="50" />
@@ -576,6 +612,31 @@
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item name="" identifier="scp_deagleincendprojectile" category="Weapon" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,deagleammo,pistolammoitem" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Body width="40" height="15" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,55,55,240" scalemultiplier="0.7,0.7" />
+      <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.2" penetration="0.05">
+        <Affliction identifier="bleeding" strength="15" />
+        <Affliction identifier="scp_firelatexburn" strength="30" probability="0.6" />
+        <Affliction identifier="gunshotwound" strength="40" />
+        <Affliction identifier="gunshotwound" strength="15" probability="0.25" />
+        <Affliction identifier="stun" strength="0.35" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,55,55,240" />
+        <ParticleEmitter particle="flame" particleamount="1" velocitymin="0" velocitymax="0" scalemin="0.3" scalemax="0.5" />
+        <ParticleEmitter particle="weldspark" particleamount="6" anglemin="0" anglemax="360" velocitymin="300" velocitymax="350" scalemin="1" scalemax="1.25" drawontop="true" colormultiplier="255,200,225,180" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />
@@ -612,8 +673,8 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="383,0,45,72" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="220,0,135,67" depth="0.55" origin="0.5,0.5" />
     <Body width="72" height="40" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="110,0" aimpos="90,10" handle1="-42,-6" handle2="-60,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.75" reloadnoskill="1.5" reloadskillrequirement="55" barrelpos="67,12" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.15" holdtrigger="true">
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="110,0" aimpos="90,10" handle1="-44,-7" handle2="-60,-15" holdangle="-45" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.75" reloadnoskill="1.5" reloadskillrequirement="55" barrelpos="57,12" spread="2" unskilledspread="12" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.15" holdtrigger="true">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <Sound file="%ModDir%/Sounds/357.ogg" type="OnUse" range="3000" selectionmode="Random" />
@@ -1018,6 +1079,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1.5,1.5" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.25" frequencymultiplier="0.9" />
       <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="0.85" />
       <Sound file="%ModDir%/Sounds/ash121.ogg" type="OnUse" range="3000" volume="1.25" frequencymultiplier="0.95" />
@@ -1235,7 +1297,7 @@
     <Deconstruct time="5">
       <Item identifier="steel" outcondition="0.1" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="10,0,28,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="120,70,38,63" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
     <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <Containable items="scp_9x19projectile" />
@@ -1859,7 +1921,9 @@
     <RangedWeapon barrelpos="126,14" spread="6" weapondamagemodifier="1.15" unskilledspread="20" combatPriority="80" reload="1" reloadnoskill="1.75" reloadskillrequirement="70" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/590.ogg" type="OnUse" range="3000" selectionmode="all" />
       <Sound file="%ModDir%/Sounds/t5000.ogg" type="OnUse" range="1000" volume="0.6" frequencymultiplier="1.1" />
       <StatusEffect type="OnUse" delay="0.5">
@@ -1934,6 +1998,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="0.8,0.8" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="1.025" />
       <Sound file="%ModDir%/Sounds/scar1.ogg" type="OnUse" range="3000" frequencymultiplier="0.96" />
@@ -2013,6 +2078,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="0.8,0.8" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/scar20.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" target="This" Condition="-700" />
       <StatusEffect type="Always" target="This" Condition="5">
@@ -2036,7 +2102,7 @@
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.4" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
-      <Containable items="762ammo" itempos="-10.5,-10" />
+      <Containable items="762ammo" itempos="-10.5,-8" />
     </ItemContainer>
     <aitarget sightrange="3000" soundrange="6000" fadeouttime="5" />
     <Quality>
@@ -2488,14 +2554,20 @@
       <StatValue stattype="WalkingSpeed" value="-0.15" />
       <StatValue stattype="SwimmingSpeed" value="-0.15" />
     </Wearable>
-    <RangedWeapon reload="4" barrelpos="200,9" spread="1" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="3.75" reloadnoskill="5" barrelpos="200,9" spread="1" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="16.0,6.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,20.0" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/ar50.ogg" type="OnUse" range="5500" volume="1.2" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.45,0.45" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="0" velocitymax="0" scalemin="2" scalemax="2.75" />
+      <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="1" scalemax="1.25" distancemax="50" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
+      <Sound file="%ModDir%/Sounds/ar50.ogg" type="OnUse" range="5500" volume="1.85" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="60.0" />
+        <Explosion range="150.0" force="8" shockwave="false" flash="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="60.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse">
+        <Explosion range="500.0" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -2583,7 +2655,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="175,150,125,150" scalemultiplier="1,2" />
-      <Attack structuredamage="35.0" targetforce="15" itemdamage="20" severlimbsprobability="1" penetration="0.5">
+      <Attack structuredamage="35.0" targetforce="25" itemdamage="20" severlimbsprobability="1" penetration="0.5">
         <Affliction identifier="bleeding" strength="125" />
         <Affliction identifier="gunshotwound" strength="100" />
         <Affliction identifier="gunshotwound" strength="50" probability="0.75" />
@@ -3021,7 +3093,7 @@
     <Deconstruct time="10">
       <Item identifier="steel" outcondition="0.2" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="67,3,28,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="162,70,38,63" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
     <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_9x19approjectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <Containable items="scp_9x19approjectile" />
@@ -3500,7 +3572,7 @@
     <Deconstruct time="15">
       <Item identifier="plastic" amount="2" />
     </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/ammo.png" depth="0.54" sourcerect="176,104,29,47" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="219,324,41,61" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
     <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_556projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
       <Containable items="scp_556projectile" />

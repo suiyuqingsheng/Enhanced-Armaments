@@ -102,7 +102,7 @@
         <Containable items="smground" />
         <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
           <SpawnItem identifiers="smground" spawnposition="ThisInventory" />
-          <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" particlespersecond="40" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
+          <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
         </StatusEffect>
       </ItemContainer>
       <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -501,33 +501,36 @@
       <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="1,491,130,56" depth="0.55" origin="0.5,0.5" />
       <Body width="106" height="49" density="70" />
       <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-47,-6" msg="ItemMsgPickUpSelect" />
-      <RangedWeapon reload="2" reloadnoskill="5" reloadskillrequirement="95" barrelpos="65,9" spread="2" holdtrigger="true" unskilledspread="10" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.5">
+      <RangedWeapon reload="2" reloadnoskill="5" reloadskillrequirement="95" barrelpos="65,9" spread="2" holdtrigger="true" unskilledspread="15" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.5">
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-        <Sound file="%ModDir%/Sounds/handcannon.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.5" />
-        <Sound file="%ModDir%/Sounds/handcannon.ogg" type="OnUse" range="3000" volume="1.5" frequencymultiplier="0.9" />
-        <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.35" />
+        <Sound file="%ModDir%/Sounds/handcannon.ogg" type="OnUse" range="3500" selectionmode="Random" volume="1.5" />
+        <Sound file="%ModDir%/Sounds/handcannon.ogg" type="OnUse" range="3500" volume="1.5" frequencymultiplier="0.9" />
+        <Sound file="%ModDir%/Sounds/handcannon.ogg" type="OnUse" range="3500" volume="1.5" frequencymultiplier="0.85" />
+        <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.5" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="20.0,8.0" colormultiplier="255,200,200,200" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="5.0,16.0" colormultiplier="255,200,200,200" />
+        <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.5,0.5" colormultiplier="255,200,200,255" />
+        <ParticleEmitter particle="weldspark" particleamount="15" velocitymin="1500" velocitymax="2500" anglemin="-35" anglemax="35" scalemin="0.75" scalemax="1.2" copyentityangle="true" colormultiplier="255,200,200,225" />
         <StatusEffect type="OnUse">
-          <Explosion range="300.0" force="40" shockwave="true" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="150.0" />
+          <Explosion range="300.0" force="40" shockwave="true" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="175.0" />
         </StatusEffect>
         <RequiredItems items="handcannonammo" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="90" />
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
-          <Conditional skillrequirement="true" weapons="lt 75" />
-          <Conditional skillrequirement="true" weapons="gte 50" />
+          <Conditional skillrequirement="true" weapons="lt 90" />
+          <Conditional skillrequirement="true" weapons="gte 75" />
           <Affliction identifier="stun" strength="0.1" />
           <Affliction identifier="blunttrauma" strength="10" probability="0.25" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
-          <Conditional skillrequirement="true" weapons="lt 50" />
-          <Conditional skillrequirement="true" weapons="gte 25" />
+          <Conditional skillrequirement="true" weapons="lt 75" />
+          <Conditional skillrequirement="true" weapons="gte 50" />
           <Affliction identifier="stun" strength="0.2" probability="0.5" />
           <Affliction identifier="blunttrauma" strength="17.5" probability="0.5" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
-          <Conditional skillrequirement="true" weapons="lt 25" />
+          <Conditional skillrequirement="true" weapons="lt 50" />
           <Affliction identifier="stun" strength="0.5" />
           <Affliction identifier="blunttrauma" strength="35" probability="0.9" />
         </StatusEffect>

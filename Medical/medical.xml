@@ -23,8 +23,8 @@
       <Item identifier="organicfiber" amount="2" />
     </Deconstruct>
     <SuitableTreatment type="bleeding" suitability="15" />
-    <SuitableTreatment type="burn" suitability="18" />
-    <SuitableTreatment type="lacerations" suitability="5" />
+    <SuitableTreatment type="burn" suitability="50" />
+    <SuitableTreatment type="damage" suitability="25" />
     <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="0,4,43,69" depth="0.6" origin="0.5,0.5" />
     <Body width="43" height="69" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="3.0" msg="ItemMsgPickUpSelect">
@@ -69,8 +69,8 @@
       <Item identifier="antidama1" copycondition="true" />
       <Item identifier="antibleeding1" copycondition="true" />
     </Deconstruct>
-    <SuitableTreatment type="bleeding" suitability="15" />
-    <SuitableTreatment type="lacerations, gunshotwound, blunttrauma" suitability="7" />
+    <SuitableTreatment type="bleeding" suitability="50" />
+    <SuitableTreatment type="damage" suitability="50" />
     <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="44,3,52,70" depth="0.6" origin="0.5,0.5" />
     <Body width="52" height="70" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand+LeftHand" aimpos="40,5" handle1="0,0" handle2="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect">
@@ -602,6 +602,63 @@
     </MeleeWeapon>
     <SkillRequirementHint identifier="medical" level="65" />
   </Item>
+  <Item name="" description="" identifier="scp_condenseddeusizine" maxstacksize="2" maxstacksizecharacterinventory="1" category="Medical" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,medical,syringe" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+    <PreferredContainer primary="medcab" />
+    <PreferredContainer secondary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="30" />
+    <Price baseprice="1200" minleveldifficulty="50">
+      <Price storeidentifier="merchantoutpost" sold="false" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="0.9" minavailable="0" maxavailable="4" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.1" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1.1" minavailable="0" maxavailable="1" />
+    </Price>
+    <Fabricate suitablefabricators="chemstation" requiredtime="40">
+      <RequiredSkill identifier="medical" level="75" />
+      <RequiredItem identifier="deusizine" amount="2" />
+      <RequiredItem identifier="scp_replicatinglatex" />
+      <RequiredItem identifier="plastic" amount="2" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="scp_replicatinglatex" />
+    </Deconstruct>
+    <SuitableTreatment identifier="radiationsickness" suitability="30" />
+    <SuitableTreatment type="poison" suitability="50" />
+    <SuitableTreatment type="alieninfection" suitability="50" />
+    <SuitableTreatment type="airborneinfection" suitability="50" />
+    <SuitableTreatment type="damage" suitability="-25" />
+    <InventoryIcon name="condeusinv" texture="%ModDir%/Medical/medical.png" sourcerect="185,292,60,63" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="358,117,67,9" depth="0.6" origin="0.5,0.5" />
+    <Body width="35" height="10" density="15" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" disabledeltatime="true" />
+      <RequiredSkill identifier="medical" level="75" />
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" duration="35.0">
+        <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
+        <ReduceAffliction identifier="poison" amount="16" />
+        <ReduceAffliction type="airborneinfection" amount="4" />
+        <ReduceAffliction type="alieninfection" amount="4" />
+        <ReduceAffliction identifier="radiationsickness" amount="8" />
+        <ReduceAffliction identifier="damage" amount="0.5" />
+        <Affliction identifier="burn" amount="0.8" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnFailure" target="UseTarget" duration="25.0">
+        <Sound file="%ModDir%/Medical/Sounds/Syringe.ogg" range="500" />
+        <ReduceAffliction identifier="poison" amount="4" />
+        <ReduceAffliction identifier="radiationsickness" amount="1" />
+        <Affliction identifier="burn" amount="1" />
+        <Affliction identifier="organdamage" amount="0.5" />
+        <Affliction identifier="nausea" amount="2" />
+      </StatusEffect>
+      <StatusEffect tags="medical" type="OnSuccess" target="UseTarget" disabledeltatime="true">
+        <Affliction identifier="strengthen" amount="200" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+    <SkillRequirementHint identifier="medical" level="75" />
+  </Item>
   <Item name="" description="" identifier="scp_adrenaline" category="Medical" maxstacksize="2" maxstacksizecharacterinventory="1" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,medical,syringe" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="medcab" minamount="0" maxamount="2" spawnprobability="0.25" />
     <PreferredContainer secondary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.06" />
@@ -744,12 +801,12 @@
   <Item name="" identifier="scp_lineavirussyringe" description="" category="Medical" subcategory="Biological Weapons" cargocontaineridentifier="chemicalcrate" Tags="smallitem,chem,medical,syringe" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="toxcab" amount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="toxcontainer" />
-    <PreferredContainer primary="wrecktoxcab,abandonedtoxcab,wreckmedcab" amount="2" spawnprobability="0.01" />
+    <PreferredContainer primary="wrecktoxcab,abandonedtoxcab,wreckmedcab" amount="1" spawnprobability="0.01" />
     <Price baseprice="650" sold="false"></Price>
     <Fabricate suitablefabricators="chemstation" requiredtime="30">
       <RequiredSkill identifier="medical" level="50" />
-      <RequiredItem identifier="antibloodloss1" />
-      <RequiredItem identifier="sufforin" mincondition="0.5" />
+      <RequiredItem identifier="yeastshroom" />
+      <RequiredItem identifier="sufforin" mincondition="0.75" />
       <RequiredItem identifier="scp_replicatinglatex" mincondition="0.25" />
     </Fabricate>
     <Deconstruct time="20">

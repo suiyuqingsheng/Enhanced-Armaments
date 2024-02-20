@@ -74,11 +74,13 @@
   <entityname.scp_deagle>Oppressor Heavy Pistol</entityname.scp_deagle>
   <entitydescription.scp_deagle>A large and unweidly 12.7x33mm pistol. It is carried around by individuals to show superiority as a result of its intimidating profile and price tag.</entitydescription.scp_deagle>
   <entityname.scp_deaglemag>Oppressor Heavy Pistol Magazine</entityname.scp_deaglemag>
-  <entitydescription.scp_deaglemag>A 7 round 12.7x33mm pistol magazine containing large cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
+  <entitydescription.scp_deaglemag>A 7 round 12.7x33mm magazine containing large cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
+  <entityname.scp_deagleincendmag>Oppressor Heavy Pistol Burner Magazine</entityname.scp_deagleincendmag>
+  <entitydescription.scp_deagleincendmag>A 7 round 12.7x33mm magazine containing large cartridges with an Incendiary core, capable of causing grevious burn injuries whilst being worse against armour.</entitydescription.scp_deagleincendmag>
   <!--entityname.scp_deagleprojectile>12.7x33mmRB Round</entityname.scp_deagleprojectile>
     <entitydescription.scp_deagleprojectile></entitydescription.scp_deagleprojectile>-->
   <entityname.scp_python>Service Revolver</entityname.scp_python>
-  <entitydescription.scp_python>A 9x33mm revolver utilising a larger, higher pressure cartridge than the Coalition's older defensive revolver. It has a light double action trigger mechanism and can chamber 9x29mm cartridges.</entitydescription.scp_python>
+  <entitydescription.scp_python>A compact 9x33mm revolver, made to replace the older and clunkier 9x29mm revolver with a more viable weapon. It has a light double action trigger mechanism and can chamber 9x29mm cartridges.</entitydescription.scp_python>
   <entityname.scp_357round>Service Revolver Round</entityname.scp_357round>
   <entitydescription.scp_357round>A 9x33mm cartridge made to replace the older and rather weak 9x29mm cartridges mainly used in older revolvers.</entitydescription.scp_357round>
   <entityname.scp_sg550>Coalition Assault Rifle</entityname.scp_sg550>
@@ -102,21 +104,21 @@
   <!--entityname.scp_127x55projectile>12.7x55mm round</entityname.scp_127x55projectile>
     <entitydescription.scp_127x55projectile></entitydescription.scp_127x55projectile>-->
   <entityname.scp_9mmmag>Pistol Magazine</entityname.scp_9mmmag>
-  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing a compact means of having firepower though does almost nothing against any sort of armour.</entitydescription.scp_9mmmag>
+  <entitydescription.scp_9mmmag>A 16 round 9x19mm pistol magazine containing JHP ammunition, providing effective defense against soft targets though fairs horribly against any sort of armour.</entitydescription.scp_9mmmag>
   <entityname.scp_9x19projectile>9mm round</entityname.scp_9x19projectile>
   <entitydescription.scp_9x19projectile></entitydescription.scp_9x19projectile>
   <entityname.scp_9x19pprojectile>9mm round</entityname.scp_9x19pprojectile>
   <entitydescription.scp_9x19pprojectile></entitydescription.scp_9x19pprojectile>
   <entityname.scp_meusoc>Coalition Heavy Pistol</entityname.scp_meusoc>
-  <entitydescription.scp_meusoc>An 11.4x23mm recoil operated pistol meant to act as a more capable option against unarmoured targets given 9x19's poor general performance.</entitydescription.scp_meusoc>
+  <entitydescription.scp_meusoc>An 11.4x23mm recoil operated pistol meant to act as a more capable option against unarmoured targets given 9x19's poor general performance, though is more recoil intensive and has limited capacity.</entitydescription.scp_meusoc>
   <entityname.scp_45mag>Heavy Pistol Magazine</entityname.scp_45mag>
-  <entitydescription.scp_45mag>A 10 round 11.4x23mm pistol magazine containing JHP ammunition, the large projectiles providing decent stopping power, though is completely useless against armour.</entitydescription.scp_45mag>
+  <entitydescription.scp_45mag>A 10 round 11.4x23mm magazine containing JHP ammunition, the large projectiles providing decent terminal effect though are completely useless against armour.</entitydescription.scp_45mag>
   <entityname.scp_45projectile>11.4mm round</entityname.scp_45projectile>
   <entitydescription.scp_45projectile></entitydescription.scp_45projectile>
   <entityname.scp_45pprojectile>11.4mm round</entityname.scp_45pprojectile>
   <entitydescription.scp_45pprojectile></entitydescription.scp_45pprojectile>
   <entityname.scp_p226>Coalition Pistol</entityname.scp_p226>
-  <entitydescription.scp_p226>A simple and prolific 9x19mm recoil-operated pistol. It is a near fool-proof design found all across Europa, being adopted by the Coalition as its primary sidearm despite the cartridge's lackluster capabilities.</entitydescription.scp_p226>
+  <entitydescription.scp_p226>A simple and prolific 9x19mm recoil-operated pistol. It is a near fool-proof design found everywhere and is a standard Coalition sidearm despite the cartridge's lackluster capabilities.</entitydescription.scp_p226>
   <entityname.scp_mxa1>Coalition Caseless Assault Rifle</entityname.scp_mxa1>
   <entitydescription.scp_mxa1>A mostly polymer 6.5x39mm Assault Rifle using an unusual cartridge that acts as a stop-gap between 5.56 and 7.62mm rifles. Whilst not as prolific as conventional options given it's very poor heat convection, it has found favourites due to its accuracy and low weight.</entitydescription.scp_mxa1>
   <entityname.scp_65mag>Caseless Assault Rifle Magazine</entityname.scp_65mag>
@@ -202,7 +204,7 @@
   <entityname.scp_556approjectile>5.56 Round</entityname.scp_556approjectile>
   <entitydescription.scp_556approjectile></entitydescription.scp_556approjectile>
   <entityname.scp_9mmapmag>Pistol AP Magazine</entityname.scp_9mmapmag>
-  <entitydescription.scp_9mmapmag>A 16 round 9x19mm pistol magazine containing AP ammunition for a compact means of defending against tougher individuals, is generally considered a superior ammunition choice over JHP as a result of the widespread nature of body armour on Europa.</entitydescription.scp_9mmapmag>
+  <entitydescription.scp_9mmapmag>A 16 round 9x19mm magazine containing AP cartridges for making handguns more viable against soft armoured targets, though fairs no better against heavy armour.</entitydescription.scp_9mmapmag>
   <entityname.scp_9x19capprojectile>9mm AP round</entityname.scp_9x19capprojectile>
   <entitydescription.scp_9x19capprojectile></entitydescription.scp_9x19capprojectile>
   <entityname.scp_9x19cappprojectile>9mm AP round</entityname.scp_9x19cappprojectile>
@@ -295,7 +297,7 @@
   <entityname.scp_40mmgrenadedevil>40mm Devil's Blood Chemical Grenade</entityname.scp_40mmgrenadedevil>
   <entitydescription.scp_40mmgrenadedevil>A 40mm grenade containing a Devil's Blood payload, contaminating the impact area upon exploding.</entitydescription.scp_40mmgrenadedevil>
   <entityname.scp_40mmgrenadehex>40mm Hexa-Nova Chemical Grenade</entityname.scp_40mmgrenadehex>
-  <entitydescription.scp_40mmgrenadehex>A 40mm grenade containing the very rare but very deadly Hexa-Nova, contaminating the impact area upon exploding.</entitydescription.scp_40mmgrenadehex>
+  <entitydescription.scp_40mmgrenadehex>A 40mm grenade containing the elusive and extremely toxic Hexa-Nova Gas, contaminating the impact area upon exploding.</entitydescription.scp_40mmgrenadehex>
   <entityname.scp_40mmdugrenade>40mm DU Slug Grenade</entityname.scp_40mmdugrenade>
   <entitydescription.scp_40mmdugrenade>A 40mm grenade housing a solid Depleted Uranium projectile, it's sheer density crushing through bone and armour alike.</entitydescription.scp_40mmdugrenade>
   <entityname.scp_40mmdirtygrenade>40mm Dirty Grenade</entityname.scp_40mmdirtygrenade>
@@ -487,10 +489,10 @@
   <entitydescription.scp_pkp>A somewhat old, heavy but rugged 7.62x51mm GPMG designed for providing powerful sustained fire against a large group of targets.</entitydescription.scp_pkp>
   <entityname.scp_saiga12>Renegade Combat Shotgun</entityname.scp_saiga12>
   <entitydescription.scp_saiga12>A 12 Gauge magazine fed combat shotgun, is much easier to load to full with it's dedicated magazines, but has significant recoil due to the basic AK style recoil system.</entitydescription.scp_saiga12>
-  <entityname.scp_saigamag>Renegade Combat Shotgun Magazine</entityname.scp_saigamag>
-  <entitydescription.scp_saigamag>A 5 round 12 gauge magazine containing buckshot, whilst it has poor capacity, quite a few can be carried around.</entitydescription.scp_saigamag>
-  <entityname.scp_saigaextmag>Renegade Combat Shotgun Extended Magazine</entityname.scp_saigaextmag>
-  <entitydescription.scp_saigaextmag>A 10 round 12 gauge extended magazine containing buckshot.</entitydescription.scp_saigaextmag>
+  <entityname.scp_saigamag>Renegade Combat Shotgun Slug Magazine</entityname.scp_saigamag>
+  <entitydescription.scp_saigamag>A 5 round 12 gauge magazine containing slugs, making it better for accuracy and armour despite the low capacity.</entitydescription.scp_saigamag>
+  <entityname.scp_saigaextmag>Renegade Combat Shotgun Magazine</entityname.scp_saigaextmag>
+  <entitydescription.scp_saigaextmag>A 10 round 12 gauge magazine containing buckshot.</entitydescription.scp_saigaextmag>
   <entityname.scp_saigadrummag>Renegade Combat Shotgun Drum</entityname.scp_saigadrummag>
   <entitydescription.scp_saigadrummag>A bulky 20 round 12 gauge drum magazine containing buckshot shells that rattle a lot.</entitydescription.scp_saigadrummag>
   <entityname.scp_uzi>Renegade Submachine Gun</entityname.scp_uzi>
@@ -500,9 +502,9 @@
   <entityname.scp_sr1>Renegade Heavy Pistol</entityname.scp_sr1>
   <entitydescription.scp_sr1>A blocky 11.4x23mm pistol, used as an easily producable version of the Coalition's heavy sidearm. Due to this it is less accurate and has a weaker recoil spring, though this has the effect of allowing the slide to cycle faster.</entitydescription.scp_sr1>
   <entityname.scp_osv96>Renegade Anti-Materiel Rifle</entityname.scp_osv96>
-  <entitydescription.scp_osv96>A 12.7x99mm Anti-Materiel Rifle made to be more of an accessible weapon than the Coalition's precision machined, higher quality AMR. Due to the fact that it uses basic parts it is significantly more unwieldy and innacurate, alongside having a horrendous tendency to fail to eject. Regardless it will still fire a 12.7x99mm projectile into an object with considerable lethality.</entitydescription.scp_osv96>
+  <entitydescription.scp_osv96>A 12.7x99mm Bolt Action Anti-Materiel Rifle made to be a simpler and more accessible weapon than the Coalition's AMR, it features a 3 round internal magazine which tends to not feed correctly.</entitydescription.scp_osv96>
   <entityname.scp_sr2>Renegade Heavy Submachine Gun</entityname.scp_sr2>
-  <entitydescription.scp_sr2>An 11.4x23mm SMG that has been derived from an already existing SMG design, it is extremely compact however due to the very short barrel accuracy is atrocious.</entitydescription.scp_sr2>
+  <entitydescription.scp_sr2>An 11.4x23mm SMG used by the Separatists, it is extremely compact however due to the very short barrel accuracy is atrocious.</entitydescription.scp_sr2>
   <!--weapons_vintageweapons-->
   <entityname.scp_nagant>Samorodok</entityname.scp_nagant>
   <entitydescription.scp_nagant>An old 7.62x54mmR bolt action rifle with a just as old optic attached to it.</entitydescription.scp_nagant>
@@ -584,6 +586,10 @@
   <entitydescription.scp_sg550mli>A heavily modified Coalition AR with substantially better furniture, being rechambered for 6.5x39mm to further increase it's viability.</entitydescription.scp_sg550mli>
   <entityname.scp_usp45>Seitenwaffe</entityname.scp_usp45>
   <entitydescription.scp_usp45>A rather blocky 11.4x23mm pistol likely of Separatist origin, being heavily modified by the previous owner.</entitydescription.scp_usp45>
+  <entityname.scp_ds200>Taschenkanone</entityname.scp_ds200>
+  <entitydescription.scp_ds200>A compact double action 12.7x55mm revolver, why anyone would want a cartridge in such a small design with a short barrel is anyone's guess, though makes an impressive fireball.</entitydescription.scp_ds200>
+  <entityname.scp_bw5>Großwildjäger</entityname.scp_bw5>
+  <entitydescription.scp_bw5>A hefty 12.7x55mm rifle hailing from a very old under-over shotgun design, firing two powerful shots simultaneously but the recoil is immense for untrained users.</entitydescription.scp_bw5>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
@@ -595,9 +601,12 @@
   <afflictioncauseofdeathself.scp_devilpoisoning>Your internal organs have been liquefied by Devil's Blood.</afflictioncauseofdeathself.scp_devilpoisoning>
   <afflictionname.scp_wastingdisease>Submariner's Wasting Disease</afflictionname.scp_wastingdisease>
   <afflictiondescription.scp_wastingdisease>The patient's CNS is showing signs of severe atrophy from a rare but infamous Prion disease. The eyes fail to focus and their cognition is beginning to rapidly deteriorate.</afflictiondescription.scp_wastingdisease>
+  <descscpswdmin>The patient is showing obvious symptoms of Submariner's Wasting Disease, their eyes failing to focus and face difficulties with manipulation.</descscpswdmin>
+  <descscpswdmod>The patient is showing advanced stages of SWD, constantly vomiting and finding it impossible recognize anything.</descscpswdmod>
+  <descscpswdsev>The patient's SWD has seriously damaged most of the CNS, the patient's body beginning to shut down, their vision and movement severely hindered.</descscpswdsev>
   <afflictioncauseofdeath.scp_wastingdisease>Died from CNS atrophy via Submariner's Wasting Disease.</afflictioncauseofdeath.scp_wastingdisease>
   <afflictioncauseofdeathself.scp_wastingdisease>Your CNS was atrophied away by Submariner's Wasting Disease.</afflictioncauseofdeathself.scp_wastingdisease>
-  <afflictionname.scp_lineavirus>Brunhes Lineavirus</afflictionname.scp_lineavirus>
+  <afflictionname.scp_lineavirus>Brunhes Lineavirus Infection</afflictionname.scp_lineavirus>
   <afflictiondescription.scp_lineavirus>The patient is showing signs of infection with Brunhes Lineavirus, experiencing symptoms such as laboured breathing, extreme coughing fits and gastrointestinal inflammation. The epidermal tissue turning a horrifically vivid green is a significant indicator of this infection.</afflictiondescription.scp_lineavirus>
   <afflictioncauseofdeath.scp_lineavirus>Killed by the Brunhes Lineavirus.</afflictioncauseofdeath.scp_lineavirus>
   <afflictioncauseofdeathself.scp_lineavirus>You succumbed to the Brunhes Lineavirus.</afflictioncauseofdeathself.scp_lineavirus>
@@ -659,10 +668,10 @@
   <!--jobgear_armour-->
   <entityname.scp_bodyrig>Plate Carrier Rig</entityname.scp_bodyrig>
   <entitydescription.scp_bodyrig>A standard issue vest featuring a bandolier for the storage of ammunition.</entitydescription.scp_bodyrig>
-  <entityname.scp_heavyvest>Heavy Coalition Plate Carrier</entityname.scp_heavyvest>
+  <entityname.scp_heavyvest>Coalition Heavy Plate Carrier</entityname.scp_heavyvest>
   <entitydescription.scp_heavyvest>A modernized version of the current Coalition vests, further designed to protect against rifle projectiles and will likely become Coalition standard issue at some point, despite the increased weight of the plates and aramid soft armour.</entitydescription.scp_heavyvest>
-  <entityname.scp_heavyrig>Heavy Coalition Carrier Rig</entityname.scp_heavyrig>
-  <entitydescription.scp_heavyrig>A futher modified vest meant to further enhance it's capabilities in combat, featuring pouches and armour for the extremities. This does however noticably increase it's weight.</entitydescription.scp_heavyrig>
+  <entityname.scp_heavyrig>Coalition Heavy Carrier Rig</entityname.scp_heavyrig>
+  <entitydescription.scp_heavyrig>A futher modified Coalition carrier, meant to further enhance it's capabilities in combat, featuring pouches and armour for the extremities. This does however noticably increase weight.</entitydescription.scp_heavyrig>
   <entityname.scp_specialrig> Coalition Special Carrier Rig</entityname.scp_specialrig>
   <entitydescription.scp_specialrig>A large, intimidating vest utilizing advanced anti-ballistic materials to provide excellent protection against even AP rifle projectiles. As it's specifically designed for outpost assaulting, it's a poor choice for daily usage.</entitydescription.scp_specialrig>
   <entityname.scp_renegadespecialrig>Renegade Special Carrier Rig</entityname.scp_renegadespecialrig>
@@ -698,9 +707,9 @@
   <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
   <entitydescription.scp_renegadeplatecarrier>A vest using thick steel plates to provide protection against small arms fire, whilst more capable than it's soft alternative, it's heavier than the Coalition's standard vests.</entitydescription.scp_renegadeplatecarrier>
   <entityname.scp_heavyhazmatuniform>Heavy HAZMAT Suit</entityname.scp_heavyhazmatuniform>
-  <entitydescription.scp_heavyhazmatuniform>A HAZMAT Suit with a full face mask and hood, thicker lead lining and modular lead plates for the torso and extremities, this makes it significantly more protective against high levels of radiation, though drastically increases weight.</entitydescription.scp_heavyhazmatuniform>
+  <entitydescription.scp_heavyhazmatuniform>A modified HAZMAT Suit with a full face mask and thicker lead shielding, protecting significantly more against radiation though drastically increases weight.</entitydescription.scp_heavyhazmatuniform>
   <entityname.scp_liquidatorsuit>Liquidator Suit</entityname.scp_liquidatorsuit>
-  <entitydescription.scp_liquidatorsuit>A low profile diving suit made predominantly of experimental Lead-Dementonite radiation shielding, able to protect against emissions from almost any CBRN threat, though is very awkward to walk with. Has a pressure rating of 6,500m.</entitydescription.scp_liquidatorsuit>
+  <entitydescription.scp_liquidatorsuit>A low profile diving suit made predominantly of experimental Lead-Dementonite radiation shielding, able to protect against emissions from almost any radiological threat, though is very awkward to walk with. Has a pressure rating of 6,500m.</entitydescription.scp_liquidatorsuit>
   <entityname.scp_heavymechanicsuit>Engineering Suit</entityname.scp_heavymechanicsuit>
   <entitydescription.scp_heavymechanicsuit>A set of overalls which have been designed to further protect against cuts and crushes caused by operating and maintaining mechanical devices.</entitydescription.scp_heavymechanicsuit>
   <entityname.scp_heavymechanicsuitbluesuit2>Engineering Suit</entityname.scp_heavymechanicsuitbluesuit2>
@@ -778,7 +787,7 @@
   <entityname.scp_cbrnhelmet>CBRN Helmet</entityname.scp_cbrnhelmet>
   <entitydescription.scp_cbrnhelmet>A combat helmet fitted with a HAZMAT hood and Hardened Diving Mask, the hood predomintantly using soft armour.</entitydescription.scp_cbrnhelmet>
   <entityname.scp_hardeneddivingmask>Hardened Diving Mask</entityname.scp_hardeneddivingmask>
-  <entitydescription.scp_hardeneddivingmask>A heavy duty diving mask with steel inserts, thick rubber and plexiglass lenses for better protection against facial injuries.</entitydescription.scp_hardeneddivingmask>
+  <entitydescription.scp_hardeneddivingmask>A modernized, heavy duty diving mask that both provides a degree of protection for the face but also features a more efficient SCBA system.</entitydescription.scp_hardeneddivingmask>
   <entityname.scp_clownbatuniform>Honkbat Ensemble</entityname.scp_clownbatuniform>
   <entitydescription.scp_clownbatuniform>A clown outfit made for protecting the Honkmother's servants.</entitydescription.scp_clownbatuniform>
   <entityname.scp_clownbatmask>Honkbat Ballistic Mask</entityname.scp_clownbatmask>
@@ -839,6 +848,8 @@
   <entitydescription.scp_picture>I am watching.</entitydescription.scp_picture>
   <entitydescription.scp_picture>Thanks Andrew.</entitydescription.scp_picture>
   <entitydescription.scp_picture>What fate a Slugcat?</entitydescription.scp_picture>
+  <entityname.scp_psiradio>Strange Radio</entityname.scp_psiradio>
+  <entitydescription.scp_psiradio>A severely damaged looking radio with an indescribable looking device on top of it, the speakers croaking out a signal that hurts your head.</entitydescription.scp_psiradio>
   <entityname.scp_ae1025>Strange Book</entityname.scp_ae1025>
   <entitydescription.scp_ae1025>A dull book of unknown origin only marked by a Biohazard symbol, you feel sick just holding it.</entitydescription.scp_ae1025>
   <entityname.scp_strangescribble1>Strange Scribble</entityname.scp_strangescribble1>
@@ -911,7 +922,9 @@
   <entityname.scp_propital>Combat Stimulant Autoinjector</entityname.scp_propital>
   <entitydescription.scp_propital>An autoinjector using long lasting Anabolic Steroids and analgesics to boost both tissue regeneration and blood coagulation, making it an excellent choice for imminent combat scenarios.</entitydescription.scp_propital>
   <entityname.scp_condensedstabilozine>Condensed Stabilozine Autoinjector</entityname.scp_condensedstabilozine>
-  <entitydescription.scp_condensedstabilozine>An autoinjector containing Anabolic Steroids and high levels of Stabilozine for use against most poisons and minor radiation exposure. It features a multi-stage injection system allowing for multiple small doses, though is liable to fail due to being fairly experimental.</entitydescription.scp_condensedstabilozine>
+  <entitydescription.scp_condensedstabilozine>A 2-stage autoinjector containing Anabolic Steroids and high levels of Stabilozine for use against most poisons and minor radiation exposure. It allows for multiple small dose injections, though is liable to fail due to being fairly experimental.</entitydescription.scp_condensedstabilozine>
+  <entityname.scp_condenseddeusizine>Condensed Deusizine Autoinjector</entityname.scp_condenseddeusizine>
+  <entitydescription.scp_condenseddeusizine>A 2-stage autoinjector containing Preso Latex and high levels of Deusizine, capable of treating most diseases and radiation poisoning, though improper use can have drastic consequences.</entitydescription.scp_condenseddeusizine>
   <entityname.scp_adrenaline>Adrenaline Autoinjector</entityname.scp_adrenaline>
   <entitydescription.scp_adrenaline>An autoinjector comprised of Adrenaline, which is useful for reviving unconscious patients from oxygen deprivation and marginally increasing combat capabilities.</entitydescription.scp_adrenaline>
   <entityname.scp_themedicbag>The Medic Bag.</entityname.scp_themedicbag>
@@ -921,13 +934,13 @@
   <entityname.scp_devilsblood>Devil's Blood Syringe</entityname.scp_devilsblood>
   <entitydescription.scp_devilsblood>A syringe of processed Sulphuric Acid and Ignis Latex that actively liquefies organic tissues and causes massive internal haemorrhaging. This process as expected is excruciatingly painful and traumatic for the victim.</entitydescription.scp_devilsblood>
   <entityname.scp_wastingdiseasesyringe>Submariner's Wasting Disease Syringe</entityname.scp_wastingdiseasesyringe>
-  <entitydescription.scp_wastingdiseasesyringe>A syringe containing a poorly understood neurodegenerative prion disease commonly found dormant within various Europan creatures. These prions are activated through stimulating alien blood with the highly mutagenic Preso Latex and Sufforin, allowing for the proteins to misfold and become malignant.</entitydescription.scp_wastingdiseasesyringe>
+  <entitydescription.scp_wastingdiseasesyringe>A syringe containing a poorly understood neurodegenerative prion disease commonly found dormant within various Europan creatures. These prions are activated through stimulating alien blood with Preso Latex and Sufforin.</entitydescription.scp_wastingdiseasesyringe>
   <entityname.scp_wastingdiseasecure>Wasting Disease Antidote</entityname.scp_wastingdiseasecure>
   <entitydescription.scp_wastingdiseasecure>A syringe predominantly containing Stabilozine, capable of neutralising the malignant protein structures responsible for SWD.</entitydescription.scp_wastingdiseasecure>
   <entityname.scp_lineavirussyringe>Brunhes Lineavirus Syringe</entityname.scp_lineavirussyringe>
-  <entitydescription.scp_lineavirussyringe>A syringe containing an extremely contagious specimen of an airborne and waterborne virus that has been identified since humanity arrived, primarily affecting the respiratory and gastrointestinal system. Using Sufforin and Preso Latex as a potent activating agent, this specimen is ready for use in biological warfare. CBRN protection will be mandatory once this begins to spread.</entitydescription.scp_lineavirussyringe>
+  <entitydescription.scp_lineavirussyringe>A syringe containing an extremely contagious specimen of airborne and waterborne virus, affecting the respiratory and gastrointestinal system. Using Sufforin and Preso Latex as a potent activating agent, this specimen is ready for use in biological warfare. CBRN protection will be mandatory once this begins to spread.</entitydescription.scp_lineavirussyringe>
   <entityname.scp_lineaviruscure>Brunhes Lineavirus Antidote</entityname.scp_lineaviruscure>
-  <entitydescription.scp_lineaviruscure>A syringe predominantly containing Stabilozine and ABX, capable of dissolving the protein coating of the lineavirus virions and allowing fast recovery in addition to temporary immunity.</entitydescription.scp_lineaviruscure>
+  <entitydescription.scp_lineaviruscure>A syringe predominantly containing Stabilozine and ABX, capable of dissolving the protein coating of the lineavirus virions, allowing fast recovery in addition to temporary immunity.</entitydescription.scp_lineaviruscure>
   <entityname.scp_volatilereplicatinglatex>Volatile Preso Latex Canister</entityname.scp_volatilereplicatinglatex>
   <entitydescription.scp_volatilereplicatinglatex>A highly unstable form of Preso Latex that readily and spotaneously attempts to react with any organic tissue within close proximity of itself. Holding onto this for a long period of time is highly discouraged.</entitydescription.scp_volatilereplicatinglatex>
   <entityname.scp_psyblock>Antipsychotic Pills</entityname.scp_psyblock>
@@ -1147,13 +1160,13 @@
   <dialogattackedbyfriendlysecurityresponse>Time to teach you some damn manners!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>I'M KICKING YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
   <dialogbleeding>I'M HIT!</dialogbleeding>
-  <dialogbleeding>WOUNDED!</dialogbleeding>
-  <dialogbleeding>SOMEBODY HELP ME!</dialogbleeding>
+  <dialogbleeding>Wounded!</dialogbleeding>
+  <dialogbleeding>Somebody help me!</dialogbleeding>
   <dialogbleeding>I NEED A MEDIC!</dialogbleeding>
   <dialogbleeding>AGH, I'M HURT BAD!</dialogbleeding>
-  <dialogbleeding>I'M PISSING BLOOD HERE!</dialogbleeding>
-  <dialogbleeding>BANDAGES, SOMEONE GET SOME BANDAGES TO ME!</dialogbleeding>
-  <dialogbleeding>HURT BAD HERE SOMEONE HELP ME PLEASE!</dialogbleeding>
+  <dialogbleeding>I'm pissing blood here!</dialogbleeding>
+  <dialogbleeding>Bandages, someone get me some bandages now!</dialogbleeding>
+  <dialogbleeding>Hurt bad here! Someone help me please!</dialogbleeding>
   <dialogbleeding>Doc do you mind doing your job and helping me please?!</dialogbleeding>
   <dialogbleeding>MEDIC!</dialogbleeding>
   <dialogbleeding>I NEED A CORPSMAN!</dialogbleeding>
@@ -1181,7 +1194,6 @@
   <dialogturrettargetdead>That was liberating, where's the next thing to kill?</dialogturrettargetdead>
   <dialogenemydown>Dropped 'em'.</dialogenemydown>
   <dialogenemydown>One prick taken care of.</dialogenemydown>
-  <dialogenemydown>X-ray down.</dialogenemydown>
   <dialogenemydown>Killed them.</dialogenemydown>
   <dialogenemydown>Goodnight asshole.</dialogenemydown>
   <dialogenemydown>Haha got one!</dialogenemydown>
@@ -1197,14 +1209,14 @@
   <dialogcombatnoweapons>I'M STARTING TO FEEL PRETTY NAKED WITHOUT A GUN HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>CAPTAIN CAN I NOT EVEN HAVE A KNIFE ON BOARD?! THERE'S ENEMIES HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SOMEONE HELP THERE'S ENEMIES I CAN'T FIGHT THEM!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>OH SHIT! GUYS WHERE ARE THE WEAPONS WE'RE BEING ATTACKED!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>OH SHIT! WHERE ARE THE WEAPONS WE'RE BEING ATTACKED!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SOMEONE GET OVER HERE IM BEING ATTACKED! HELP ME!</dialogcombatnoweapons>
   <dialogcombatnoweapons>TO HELL WITH THESE CARRY REGULATIONS I NEED A GUN NOW!</dialogcombatnoweapons>
   <dialogcombatnoweapons>OH MY JOVE SOMEONE GET ME A FIREARM THERE'S THINGS THAT NEED SHOOTING HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SECURITY HELLO??!! THERE'S FUCKING ASSHOLES HERE TRYING TO KILL US!</dialogcombatnoweapons>
   <dialogcombatnoweapons>SOMEONE PLEASE HELP I NEED TO DEFEND MYSELF HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>Goddamn all this stuff and there's no guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
-  <dialogcombatnoweapons>AM I NOT EVEN ALLOWED A PISTOL!? HELP ME I'M GETTING ATTACKED HERE!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>AM I NOT EVEN ALLOWED A PISTOL?! HELP ME I'M GETTING ATTACKED HERE!</dialogcombatnoweapons>
   <dialogcannottreatself>WHERE THE HELL THE MEDICAL EQUIPMENT AT?!</dialogcannottreatself>
   <dialogcannottreatself>DOC I NEED YOU HERE NOW I CAN'T FIND SHIT TO FIX MYSELF UP WITH!</dialogcannottreatself>
   <dialogcannottreatself>DOCTOR CAN YOU DO YOUR FUCKING JOB AND COME HELP ME PLEASE?!</dialogcannottreatself>
@@ -1267,14 +1279,14 @@
   <loadingscreentip>"sorry I bashed your precious baby of a mod" - Sonar the Synth after blaming EHA and several other mods for an issue caused by Neurotrauma</loadingscreentip>
   <loadingscreentip>Don't get too cocky in combat, all it takes is one bad move and whatever advantages you had can be easily nullified.</loadingscreentip>
   <loadingscreentip>Pistols are generally considered inadequate for the vast majority of use cases, however can be better than nothing if for whatever reason your primary is unavailable, or just for simply taking out someone or something that has little armour.</loadingscreentip>
-  <loadingscreentip>Revolvers are chambered in cartridges that pack significantly more punch than pistols tend to chamber, though this does put a lot of demand on the user and requires both hands to be on the firearm to prevent nasty occurences.</loadingscreentip>
-  <loadingscreentip>Machine Guns are the prime choice for area-denial, dealing with crawler nests or any scenario that features lots of enemies, they are however very expensive to run ammo wise.</loadingscreentip>
+  <loadingscreentip>Revolvers are chambered in cartridges that pack significantly more punch than pistols chamber as they're not restricted to conform to a person's hand, though this does put a lot of demand on the user and requires both hands to be on the guns to prevent nasty occurences.</loadingscreentip>
+  <loadingscreentip>Machine Guns are the prime choice for area-denial, dealing with nests or any scenario that features lots of enemies, they are however very expensive to run ammo wise.</loadingscreentip>
   <loadingscreentip>Assault Rifles are the go-to for most situations given their general purpose design, however intermediate cartridges may faulter depending on who or what you're engaging.</loadingscreentip>
   <loadingscreentip>Submachine Guns are meant to provide an automatic means of dispensing pistol cartridges, being more favoured against multiple targets as a result, their poor capabilites however raise questions as to if SMGs are inadequate outside of basic self defence.</loadingscreentip>
   <loadingscreentip>Prototype Weapons are top secret or lost upgrades to existing designs, requiring Authentication keys in a compatible Fabricator in order to make them.</loadingscreentip>
   <loadingscreentip>Battle Rifles are arguably the most suited for combat against most human targets as a result of 7.62x51mm's capabilites against unarmoured and armoured targets alike, however weapons that chamber it are very expensive and/or demanding on the shooter.</loadingscreentip>
   <loadingscreentip>Ever since the beginning of the Coalition-Separatist arms race, outposts on both sides have heavily invested in civilian self defence measures and security budgets, making them significantly harder to attack.</loadingscreentip>
-  <loadingscreentip>The CBRN Suit, HAZMAT Suit and Liquidator Suit are capable of protecting against chemical and biological weapons, alongside having significant radiation resistance.</loadingscreentip>
+  <loadingscreentip>The CBRN, Heavy HAZMAT and Liquidator Suit are capable of protecting against chemical and biological weapons, alongside having significant radiation resistance.</loadingscreentip>
   <loadingscreentip>Ignis Latex can be used in the Chemical Refinery to bulk process Magnesium and Flash Powder.</loadingscreentip>
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
   <loadingscreentip>Anti-Materiel Rifles are very niche, but very powerful firearms used predominantly against large creatures, submarines or even heavily armoured combatants, their recoil being extremely demanding for almost any user.</loadingscreentip>
@@ -1338,4 +1350,6 @@
   <loadingscreentip>It's not inherently clear as to why the Vanguard and Infiltrators decided to customize their helmets to look like both canids and felines respectively, however the leading theory is it's to reflect the defining traits of each role.</loadingscreentip>
   <loadingscreentip>The "Anthrax" Artefact is a recently discovered artefact, emitting a foul miasma and occasionally releasing concentrated pockets of various viruses and bacteria. Needless to say this item is considered a serious Biohazard.</loadingscreentip>
   <loadingscreentip>"I want Liv's thick cheeks to sandwich me~" - A mental patient.</loadingscreentip>
+  <loadingscreentip>You look afraid. Don't be afraid. This is a dream. The last dream you may ever have, for nightmares are coming.</loadingscreentip>
+  <loadingscreentip>Jorge has been expecting you.</loadingscreentip>
 </infotexts>

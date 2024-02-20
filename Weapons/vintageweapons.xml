@@ -366,7 +366,9 @@
     <RangedWeapon barrelpos="100,13" spread="12" weapondamagemodifier="0.9" unskilledspread="45" combatPriority="80" reload="0.35" reloadnoskill="1.5" reloadskillrequirement="75" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/spas12.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" target="This" Condition="-350" />
       <StatusEffect type="Always" target="This" Condition="1">
@@ -718,7 +720,9 @@
     <RangedWeapon barrelpos="85,13" spread="3" weapondamagemodifier="1.1" unskilledspread="15" combatPriority="80" reload="0.9" reloadnoskill="1.5" reloadskillrequirement="45" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/domique.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" delay="0.35">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="1000" selectionmode="Random" />
@@ -957,5 +961,117 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.05" />
     </Quality>
     <SkillRequirementHint identifier="weapons" level="55" />
+  </Item>
+  <Item name="" identifier="scp_ds200" description="" category="Weapon" subcategory="Vintage" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" scale="0.32" impactsoundtag="weaponheavydrop">
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="25" />
+    <Price baseprice="800" />
+    <Deconstruct time="20">
+      <Item identifier="dementonite" amount="2" />
+      <Item identifier="scp_durasteel" amount="2" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Weapons/vintageinv.png" sourcerect="126,251,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="760,303,86,64" depth="0.55" origin="0.5,0.5" />
+    <Body width="72" height="40" density="50" />
+    <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimpos="90,10" handle1="-40,-4" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.8" reloadnoskill="2" weapondamagemodifier="0.8" reloadskillrequirement="85" barrelpos="43,10" spread="8" unskilledspread="36" combatPriority="70" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.3" holdtrigger="true">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <Sound file="%ModDir%/Sounds/rsh12.ogg" type="OnUse" range="3000" volume="1.65" selectionmode="Random" frequencymultiplier="1.15" />
+      <Sound file="%ModDir%/Sounds/rsh12.ogg" type="OnUse" range="3000" volume="1.65" frequencymultiplier="1.1" />
+      <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.25" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="15.0,7.0" colormultiplier="255,100,100,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,14.0" colormultiplier="255,100,100,200" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.3,0.3" colormultiplier="255,100,100,200" />
+      <ParticleEmitter particle="weldspark" particleamount="15" velocitymin="1000" velocitymax="2000" anglemin="-25" anglemax="25" scalemin="0.6" scalemax="0.9" copyentityangle="true" colormultiplier="255,200,200,225" />
+      <StatusEffect type="OnUse">
+        <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="100.0" />
+      </StatusEffect>
+      <RequiredItems items="arevolverround" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="85" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="head">
+        <Conditional skillrequirement="true" weapons="lt 100" />
+        <Conditional skillrequirement="true" weapons="gte 85" />
+        <Affliction identifier="blunttrauma" strength="12.5" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="head">
+        <Conditional skillrequirement="true" weapons="lt 85" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="stun" strength="0.2" probability="0.5" />
+        <Affliction identifier="blunttrauma" strength="18" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="head">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Affliction identifier="stun" strength="0.5" />
+        <Affliction identifier="blunttrauma" strength="35" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="5" hideitems="true" containedstateindicatorstyle="bullet">
+      <Containable items="arevolverround" />
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="5000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <SkillRequirementHint identifier="weapons" level="95" />
+  </Item>
+  <Item name="" description="" identifier="scp_bw5" category="Weapon" subcategory="Vintage" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun" Scale="0.5" impactsoundtag="weaponlightdrop" allowasextracargo="true">
+    <PreferredContainer primary="secarmcab" />
+    <PreferredContainer secondary="wreckarmcab,wrecksecarmcab" spawnprobability="0.005" minleveldifficulty="30" />
+    <Price baseprice="1100" sold="false"></Price>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="titaniumaluminiumalloy" />
+    </Deconstruct>
+    <InventoryIcon name="dbinv" texture="%ModDir%/Weapons/vintageinv.png" sourcerect="186,252,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="586,499,294,55" depth="0.55" origin="0.5,0.25" />
+    <Body width="180" height="30" density="50" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-20" aimpos="80,8" handle1="-60,-13" handle2="-50,-2" holdangle="40" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon barrelpos="157,10" spread="2" unskilledspread="12" weapondamagemodifier="1.1" combatPriority="80" reload="0" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.5,0.5" colormultiplier="255,100,100,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,19.0" colormultiplier="255,100,100,200" />
+      <ParticleEmitter particle="weldspark" particleamount="15" velocitymin="1500" velocitymax="2500" anglemin="-35" anglemax="35" scalemin="0.75" scalemax="1.2" copyentityangle="true" colormultiplier="255,200,200,225" />
+      <Sound file="%ModDir%/Sounds/rsh12.ogg" type="OnUse" range="3500" volume="1.75" frequencymultiplier="0.9" selectionmode="all" />
+      <Sound file="%ModDir%/Sounds/ks23.ogg" type="OnUse" range="3500" volume="1.5" />
+      <StatusEffect type="OnUse" target="This" Condition="-3500" />
+      <StatusEffect type="OnBroken" target="This" delay="0.2">
+        <sound file="%ModDir%/Sounds/dbreload.ogg" type="OnUse" range="700.0" loop="false" volume="1.35" frequencymultiplier="0.65" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" Condition="100" disabledeltatime="true" delay="4" stackable="false" />
+      <StatusEffect type="OnUse">
+        <Explosion range="200.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="125.0" />
+      </StatusEffect>
+      <RequiredItems items="arevolverround" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="90" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+        <Conditional skillrequirement="true" weapons="lt 115" />
+        <Conditional skillrequirement="true" weapons="gte 90" />
+        <Affliction identifier="stun" strength="0.25" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+        <Conditional skillrequirement="true" weapons="lt 90" />
+        <Conditional skillrequirement="true" weapons="gte 75" />
+        <Affliction identifier="stun" strength="0.2" probability="0.5" />
+        <Affliction identifier="blunttrauma" strength="6" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
+        <Conditional skillrequirement="true" weapons="lt 75" />
+        <Affliction identifier="stun" strength="0.5" />
+        <Affliction identifier="blunttrauma" strength="12" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" delay="0.4">
+        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="2" anglemin="180" anglemax="190" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="2" itempos="27,10" iteminterval="0,-4" hideitems="true" containedstateindicatorstyle="bullet">
+      <Containable items="arevolverround" />
+    </ItemContainer>
+    <aitarget sightrange="3000" soundrange="5000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
 </Items>

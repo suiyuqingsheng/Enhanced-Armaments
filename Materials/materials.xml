@@ -579,6 +579,47 @@
       </StatusEffect>
     </Holdable>
   </Item>
+  <Item name="" identifier="scp_psiradio" category="material" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="wreckstoragecab,wreckengcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" />
+    <PreferredContainer secondary="locker" />
+    <Price baseprice="800" soldeverywhere="false"></Price>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="538,442,113,76" depth="0.55" origin="0.5,0.5" />
+    <Body width="113" height="76" density="25" />
+    <Deconstruct time="25" chooserandom="true" amount="2">
+      <Item identifier="fulgurium" outcondition="0.5" commonness="0.1" />
+      <Item identifier="dementonite" commonness="0.25" outcondition="0.5" />
+      <Item identifier="fpgacircuit" amount="2" commonness="0.1" />
+      <Item identifier="aluminium" commonness="0.3" />
+      <Item identifier="silicon" commonness="0.3" />
+    </Deconstruct>
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="LeftHand+RightHand" handle1="0,-30" holdpos="30,-50" holdangle="0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="Always" target="Nearbycharacters,This" range="800" interval="5">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="scp_psidamage" amount="32" probability="0.33" />
+        <Affliction identifier="scp_psidamage" amount="64" probability="0.2" />
+        <Affliction identifier="nausea" amount="1000" probability="0.1" />
+        <Affliction identifier="psychosis" amount="44" probability="0.2" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <ParticleEmitter particle="muzzleflashnucleargun" anglemax="360" distancemax="25" particlespersecond="2.3" scalemultiplier="1,1" colormultiplier="255,25,25,255" />
+        <sound file="%ModDir%/Sounds/sradio.ogg" volume="2.5" loop="true" range="2500" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" range="400" interval="3">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="scp_psidamage" amount="44" probability="0.5" />
+        <Affliction identifier="scp_psidamage" amount="88" probability="0.3" />
+        <Affliction identifier="organdamage" amount="88" probability="0.3" />
+        <ParticleEmitter particle="nasonovfx" anglemax="360" particleamount="3" scalemultiplier="0.25,0.25" colormultiplier="175,25,25,175" />
+        <Explosion range="500.0" empstrength="0.1" camerashake="0" stun="0" force="0" flash="false" flames="false" smoke="false" shockwave="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <sound file="%ModDir%/Medical/Sounds/psiexposure2.ogg" volume="1.5" loop="true" range="500" />
+      </StatusEffect>
+    </Holdable>
+  </Item>
   <Item name="" identifier="scp_wreckmetalpile" category="material" subcategory="Salvagable" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab,wreckengcab" minamount="0" maxamount="2" spawnprobability="0.2" />

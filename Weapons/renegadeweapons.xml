@@ -135,7 +135,7 @@
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
-      <Containable items="akammo" hide="false" itempos="-7,-8" excludeditems="scp_akdrummag" />
+      <Containable items="akammo" hide="false" itempos="-7,-10" excludeditems="scp_akdrummag" />
       <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="flashlight" hide="false" itempos="24,3" setactive="true" />
@@ -946,7 +946,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="0,169,70,74" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="202,0,224,62" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,3" handle1="-18,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,3" handle1="-15,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.095" reloadnoskill="0.145" weapondamagemodifier="0.9" reloadskillrequirement="60" barrelpos="112,4" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -1028,7 +1028,7 @@
       <StatValue stattype="WalkingSpeed" value="-0.1" />
       <StatValue stattype="SwimmingSpeed" value="-0.15" />
     </Wearable>
-    <RangedWeapon reload="0.1" reloadnoskill="0.175" reloadskillrequirement="70" weapondamagemodifier="0.7" barrelpos="100,13" spread="26" unskilledspread="55" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.1" reloadnoskill="0.175" reloadskillrequirement="70" weapondamagemodifier="0.7" barrelpos="150,11" spread="26" unskilledspread="55" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,200" />
@@ -1106,21 +1106,23 @@
     <Sprite texture="%ModDir%/Weapons/shotguns.png" sourcerect="1,484,251,68" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="45,-10" aimpos="55,-5" handle1="-55,-10" handle2="41,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.55" reloadnoskill="1" reloadskillrequirement="65" barrelpos="126,11" spread="6" unskilledspread="20" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.38" reloadnoskill="1" reloadskillrequirement="60" barrelpos="126,11" spread="11" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-      <Sound file="%ModDir%/Sounds/saiga121.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/saiga122.ogg" type="OnUse" range="3000" />
-      <Sound file="%ModDir%/Sounds/saiga123.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse" target="This" Condition="-600" />
-      <StatusEffect type="Always" target="This" Condition="5">
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
+      <Sound file="%ModDir%/Sounds/saiga12.ogg" type="OnUse" range="3000" selectionmode="Random" />
+      <Sound file="%ModDir%/Sounds/saiga12.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
+      <Sound file="%ModDir%/Sounds/saiga12.ogg" type="OnUse" range="3000" frequencymultiplier="1.025" />
+      <StatusEffect type="OnUse" target="This" Condition="-500" />
+      <StatusEffect type="Always" target="This" Condition="2">
         <Conditional condition="gt 0" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
+      <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.6" stackable="false" />
       <StatusEffect type="OnUse">
         <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26.0" />
       </StatusEffect>
@@ -1134,6 +1136,9 @@
         <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="0.8" scalemax="1" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
+      <StatusEffect type="OnUse" target="This" delay="0.05">
+        <ParticleEmitter particle="scp_spentcasingshotgun" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+      </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
       <Containable items="saigaammo" hide="false" itempos="6,-6" />
@@ -1171,36 +1176,59 @@
       </StatusEffect>
     </Projectile>
   </Item>
+  <Item name="" identifier="scp_12gslugsaiga" tags="smallitem,saigaammo" Scale="0.3" category="Weapon" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
+    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
+    <Body width="40" height="15" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="1">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
+      <Attack structuredamage="0.5" targetforce="10" itemdamage="8" severlimbsprobability="0.2" penetration="0.15">
+        <Affliction identifier="bleeding" strength="35" />
+        <Affliction identifier="bleeding" strength="25" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="40" />
+        <Affliction identifier="gunshotwound" strength="15" probability="0.2" />
+        <Affliction identifier="stun" strength="0.2" probability="0.6" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
   <!--5 round 12 gauge saiga magazine-->
   <Item name="" identifier="scp_saigamag" description="" tags="smallitem,saigaammo,ehaammo" maxstacksize="12" maxstacksizecharacterinventory="6" cargocontaineridentifier="scp_ammocrate" category="Weapon" subcategory="Renegade" impactsoundtag="impact_metal_light" scale="0.45">
-    <PreferredContainer primary="scp_saiga12" minamount="0" maxamount="1" spawnprobability="0.75" />
+    <PreferredContainer primary="scp_saiga12" minamount="0" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="4" spawnprobability="0.1" minleveldifficulty="15" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="8" spawnprobability="0.4" />
-    <Price baseprice="175" displaynonempty="true" minleveldifficulty="15">
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.04" minleveldifficulty="15" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="8" spawnprobability="0.2" />
+    <Price baseprice="400" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="25" />
+        <Reputation faction="separatists" min="45" />
       </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="2" maxavailable="4">
-        <Reputation faction="separatists" min="25" />
+        <Reputation faction="separatists" min="45" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="2" maxavailable="4">
-        <Reputation faction="separatists" min="25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="4">
+        <Reputation faction="separatists" min="45" />
       </Price>
     </Price>
-    <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="20" amount="4">
+    <Fabricate suitablefabricators="ammofabricator,fabricator" requiredtime="20" amount="2">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="3" />
-      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" amount="4" />
+      <RequiredItem identifier="flashpowder" amount="2" />
+      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="10" amount="1">
       <RequiredSkill identifier="weapons" level="20" />
       <RequiredItem identifier="scp_saigamag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
+      <RequiredItem identifier="flashpowder" />
       <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
     </Fabricate>
     <Deconstruct time="10">
@@ -1208,33 +1236,32 @@
     </Deconstruct>
     <Sprite texture="%ModDir%/Ammo/renegadeammo.png" depth="0.54" sourcerect="279,105,40,61" origin="0.5,0.5" />
     <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_12gbucksaiga" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_12gbucksaiga" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_12gslugsaiga" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="scp_12gslugsaiga" />
       <StatusEffect type="OnUse" target="This" condition="-20" disabledeltatime="true">
-        <SpawnItem identifier="scp_12gbucksaiga" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingshotgun" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
+        <SpawnItem identifier="scp_12gslugsaiga" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--10 round 12 gauge saiga magazine-->
   <Item name="" identifier="scp_saigaextmag" description="" tags="smallitem,saigaammo,ehaammo" maxstacksize="6" maxstacksizecharacterinventory="3" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.45">
-    <PreferredContainer primary="scp_saiga12" minamount="0" maxamount="1" spawnprobability="0.25" />
+    <PreferredContainer primary="scp_saiga12" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="15" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="3" spawnprobability="0.15" />
-    <Price baseprice="350" displaynonempty="true" minleveldifficulty="20">
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.08" minleveldifficulty="15" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="1" maxamount="3" spawnprobability="0.4" />
+    <Price baseprice="325" displaynonempty="true" minleveldifficulty="15">
       <Price storeidentifier="merchantoutpost" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="30" />
+        <Reputation faction="separatists" min="25" />
       </Price>
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="30" />
+        <Reputation faction="separatists" min="25" />
       </Price>
       <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="separatists" min="30" />
+        <Reputation faction="separatists" min="25" />
       </Price>
     </Price>
     <Deconstruct time="10">
@@ -1258,7 +1285,6 @@
       <Containable items="scp_12gbucksaiga" />
       <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
         <SpawnItem identifier="scp_12gbucksaiga" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingshotgun" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -1304,7 +1330,6 @@
       <Containable items="scp_12gbucksaiga" />
       <StatusEffect type="OnUse" target="This" condition="-5" disabledeltatime="true">
         <SpawnItem identifier="scp_12gbucksaiga" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingshotgun" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -1525,12 +1550,15 @@
       <StatValue stattype="WalkingSpeed" value="-0.2" />
       <StatValue stattype="SwimmingSpeed" value="-0.2" />
     </Wearable>
-    <RangedWeapon reload="3.5" reloadnoskill="6" barrelpos="165,7" spread="2.3" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="2" weapondamagemodifier="0.85" reloadnoskill="6" barrelpos="165,7" spread="2.3" unskilledspread="15" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="12.0,12.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.45,0.45" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="0" velocitymax="0" scalemin="2" scalemax="2.75" />
+      <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="1" scalemax="1.25" distancemax="50" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
       <Sound file="%ModDir%/Sounds/ar50.ogg" type="OnUse" range="5500" />
-      <StatusEffect type="OnUse" target="This" Condition="-3500" />
+      <StatusEffect type="OnUse" target="This" Condition="-2000" />
       <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
       </StatusEffect>
@@ -1555,7 +1583,10 @@
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="4.3" stackable="false" />
       <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="16" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="65.0" />
+        <Explosion range="150.0" force="16" shockwave="false" flash="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="65.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse">
+        <Explosion range="500.0" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1586,7 +1617,7 @@
         <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </RangedWeapon>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
+    <ItemContainer capacity="1" maxstacksize="3" hideitems="true" containedstateindicatorstyle="bullet">
       <Containable items="127ammo" />
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="10000" fadeouttime="5" />
@@ -1709,6 +1740,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,5.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,12.5" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="0.8,0.8" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/g3.ogg" type="OnUse" range="3000" />
       <StatusEffect type="OnUse" target="This" Condition="-275" />
       <StatusEffect type="Always" target="This" Condition="5">
@@ -1800,7 +1832,9 @@
     <RangedWeapon barrelpos="119,13" spread="4" unskilledspread="17" combatPriority="80" reload="1" reloadnoskill="1.75" reloadskillrequirement="55" weapondamagemodifier="1.1" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,2.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/Riotshotgun1.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/Riotshotgun2.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/Riotshotgun3.ogg" type="OnUse" range="3000" />
@@ -1878,8 +1912,9 @@
     <RangedWeapon reload="0.16" reloadnoskill="0.25" reloadskillrequirement="70" barrelpos="105,15" spread="12.5" weapondamagemodifier="0.9" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="9,4.9" colormultiplier="255,200,200,200" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3,6" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,10.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1.5,1.5" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/malyuk12.ogg" type="OnUse" range="3000" selectionmode="Random" volume="1.1" />
       <StatusEffect type="OnUse" target="This" Condition="-300" />
       <StatusEffect type="Always" target="This" Condition="2.5">

@@ -173,7 +173,7 @@
     </Fabricate>
     <InventoryIcon name="batoninv" texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="450,20,75,78" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="3,234,221,16" depth="0.55" origin="0.4954025,0.7936202" />
-    <Body width="170" height="20" density="30" />
+    <Body width="223" height="13" density="30" />
     <MeleeWeapon slots="Any,RightHand,LeftHand" aimpos="45,10" handle1="-40,5" holdangle="55" reload="1.25" reloadnoskill="2" reloadskillrequirement="50" range="100" combatPriority="49" msg="ItemMsgPickUpSelect">
       <Attack targetimpulse="7" itemdamage="1">
         <Sound file="Content/Items/Weapons/Smack1.ogg" range="800" />
