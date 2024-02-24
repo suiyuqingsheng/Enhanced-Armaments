@@ -561,9 +561,9 @@
       <Sprite texture="Content/Items/Jobgear/TalentGear.png" sourcerect="3,118,24,9" depth="0.55" origin="0.5,0.5" />
       <Body width="34" height="14" density="50" />
       <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-      <Projectile characterusable="false" hitscan="true" maxtargetstohit="3" removeonhit="true">
+      <Projectile characterusable="false" hitscan="true" maxtargetstohit="2" removeonhit="true">
         <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,115,200" scalemultiplier="1,1" />
-        <Attack structuredamage="30" targetforce="18" itemdamage="5" severlimbsprobability="1.0" penetration="0.5">
+        <Attack structuredamage="30" targetforce="18" itemdamage="5" severlimbsprobability="1.0" penetration="0.4">
           <Affliction identifier="bleeding" strength="90" />
           <Affliction identifier="bleeding" strength="55" probability="0.75" />
           <Affliction identifier="gunshotwound" strength="85" />

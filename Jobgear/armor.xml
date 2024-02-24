@@ -790,7 +790,7 @@
       <sprite name="Heavy HAZMAT Right Shoe" texture="heavyhazmat.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="scp_presolatexinfection" damagemultiplier="0" probabilitymultiplier="0" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.15" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acidburn,burn,scp_psidamage" damagemultiplier="0.5" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acidburn,burn" damagemultiplier="0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,gunshotwound" damagemultiplier="0.85" />
       <SkillModifier skillidentifier="electrical" skillvalue="5" />
       <SkillModifier skillidentifier="weapons" skillvalue="-20" />
@@ -861,7 +861,7 @@
       <sprite name="highperfhazmat Left Shoe" texture="highperfhazmat.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
       <sprite name="highperfhazmat Right Shoe" texture="highperfhazmat.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,755,256" origin="0.5,0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="scp_presolatexinfection,scp_hexgasdamage" damagemultiplier="0" probabilitymultiplier="0" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,scp_psidamage" damagemultiplier="0.05" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness" damagemultiplier="0.05" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acidburn,burn" damagemultiplier="0.1" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,gunshotwound,bitewounds" damagemultiplier="0.75" />
       <SkillModifier skillidentifier="electrical" skillvalue="10" />
@@ -945,7 +945,7 @@
       <sprite name="Combat Medic Right Shoe" texture="combatmedic.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,786,256" origin="0.5,0.5" />
       <sprite name="Combat Medic Left Shoe" texture="combatmedic.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,786,256" origin="0.5,0.5" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,bitewounds" damagemultiplier="0.8" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="gunshotwound,scp_psidamage" damagemultiplier="0.75" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="gunshotwound" damagemultiplier="0.75" />
       <SkillModifier skillidentifier="medical" skillvalue="10" />
       <SkillModifier skillidentifier="weapons" skillvalue="10" />
       <SkillModifier skillidentifier="electrical" skillvalue="-10" />
@@ -1335,7 +1335,7 @@
       </StatusEffect>
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,blunttrauma,burn" damagemultiplier="0.25" damagesound="armourheavyimpact" />
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="gunshotwound,bleeding,explosiondamage" damagemultiplier="0.3" damagesound="armourheavyimpact" deflectprojectiles="true" />
-      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,bitewounds,scp_psidamage" damagemultiplier="0.5" damagesound="armourheavyimpact" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="radiationsickness,bitewounds" damagemultiplier="0.5" damagesound="armourheavyimpact" />
       <sound file="Content/Items/Weapons/WEAPONS_chargeUp.ogg" type="OnWearing" range="500.0" volumeproperty="Speed" volume="0.15" loop="true" frequencymultiplier="0.75" />
       <SkillModifier skillidentifier="weapons" skillvalue="-10" />
       <SkillModifier skillidentifier="mechanical" skillvalue="-50" />
@@ -1984,41 +1984,6 @@
       <Containable items="oxygensource,weldingtoolfuel" />
     </ItemContainer>
   </Item>
-  <Item name="" identifier="scp_ae035" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="wreckarmcab,wrecksecarmcab,wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.0025" />
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.003" />
-    <Price baseprice="4500" sold="false"></Price>
-    <InventoryIcon name="AE-035 Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="678,40,57,76" origin="0.5,0.5" />
-    <Sprite name="AE-035 Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="740,31,118,106" depth="0.6" origin="0.5,0.5" />
-    <Body radius="30" density="50" />
-    <Wearable slots="Any,Head" msg="ItemMsgPickUpSelect">
-      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="740,31,118,106" origin="0.43316093,0.55733234" />
-      <StatusEffect type="OnWearing" target="Character" ObstructVision="true" interval="0.25">
-        <Affliction identifier="scp_presolatexinfection" amount="30" />
-        <Affliction identifier="scp_ae035curse" amount="0.5" />
-        <Affliction identifier="scp_psidamage" amount="30" />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" comparison="and" interval="15">
-        <Conditional IsLocalPlayer="True" />
-        <Conditional IsDead="False" />
-        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
-      </StatusEffect>
-      <StatusEffect type="always" target="This">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <sound file="%ModDir%/Sounds/whispers.ogg" volume="0.75" loop="true" range="600" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="300" interval="3">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_psidamage" amount="64" />
-        <Affliction identifier="scp_psidamage" amount="128" probability="0.25" />
-        <Affliction identifier="scp_ae035curse" amount="1" probability="0.0007" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="600" interval="10">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_ae035scare" amount="2000" probability="0.07" />
-      </StatusEffect>
-    </Wearable>
-  </Item>
   <Item name="" identifier="scp_clownbatuniform" category="Equipment" subcategory="Clown" description="" cargocontaineridentifier="metalcrate" tags="smallitem,clothing,clowngear,clowns" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab" minamount="0" maxamount="1" spawnprobability="003" />
     <PreferredContainer primary="outpostcrewcabinet" minamount="0" maxamount="1" spawnprobability="0.02" />
@@ -2090,43 +2055,6 @@
       <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
       <sprite name="Clownbat Helm Wearable" texture="%ModDir%/Jobgear/helmets.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hidewearablesoftype="hair" sourcerect="423,446,100,102" origin="0.50285524,0.5793666" />
       <StatusEffect tags="clown" type="OnWearing" target="Character" HideFace="true" duration="0.1" stackable="false" />
-    </Wearable>
-  </Item>
-  <Item name="" identifier="scp_ae035tragedy" category="Equipment" tags="smallitem,clothing,anomalous" cargocontaineridentifier="metalcrate" description="" hideinmenus="true" impactsoundtag="impact_metal_heavy" scale="0.4">
-    <PreferredContainer primary="ruinstorage,ruinstoragesmall,ruinstoragelarge" minamount="0" maxamount="1" spawnprobability="0.003" />
-    <Price baseprice="4500" sold="false"></Price>
-    <InventoryIcon name="AE-035 Traj Inv" texture="%ModDir%/Materials/wreckitems.png" sourcerect="677,183,66,82" origin="0.5,0.5" />
-    <Sprite name="AE-035 Traj Ground" texture="%ModDir%/Materials/wreckitems.png" sourcerect="745,177,118,106" depth="0.6" origin="0.5,0.5" />
-    <Body radius="30" density="50" />
-    <Wearable slots="Any,Head" msg="ItemMsgPickUpSelect">
-      <sprite name="AE-035 Worn" texture="%ModDir%/Materials/wreckitems.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.5" hidewearablesoftype="hair" sourcerect="745,177,118,106" origin="0.43316093,0.55733234" />
-      <StatusEffect type="OnWearing" target="Character" duration="1" ObstructVision="true" interval="1">
-        <Affliction identifier="scp_presolatexinfection" amount="5" />
-        <Affliction identifier="scp_ae035curse" amount="2" />
-        <Affliction identifier="scp_psidamage" amount="20" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This">
-        <sound file="%ModDir%/Sounds/ae035traj.ogg" volume="2.5" loop="true" range="1200" />
-        <ParticleEmitter particle="nasonovsparkles" anglemax="360" distancemax="25" velocitymin="2" velocitymax="5" emitinterval="2" particleamount="8" particlespersecond="2" colormultiplier="175,0,0,255" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This">
-        <sound file="%ModDir%/Sounds/ae035psi.ogg" volume="1" dontmuffle="true" loop="true" range="6000" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="2750" interval="10">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_ae035tragscare" amount="2000" probability="0.05" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" range="1000" interval="2.5">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="scp_psidamage" amount="64" />
-        <Affliction identifier="scp_ae035curse" amount="2" probability="0.02" />
-        <Affliction identifier="scp_psidamage" amount="100" probability="0.35" />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" comparison="and">
-        <Conditional IsLocalPlayer="True" />
-        <Conditional IsDead="False" />
-        <sound file="%ModDir%/Sounds/horror.ogg" dontmuffle="true" loop="false" />
-      </StatusEffect>
     </Wearable>
   </Item>
   <Item name="" identifier="scp_interceptorsuit" category="Diving,Equipment" tags="diving,deepdiving,provocative" scale="0.5" fireproof="true" description="" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_heavy" botpriority="2">

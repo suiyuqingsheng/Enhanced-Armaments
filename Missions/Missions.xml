@@ -281,74 +281,6 @@
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinatemar" text="missionmessage0.abandonedoutpostassassinatemar" />
   </OutpostDestroyMission>
-  <SalvageMission identifier="scp_anomalousartifactruin" textidentifier="scp_anomalousartifactruin" tags="salvage,salvageartifact" type="Salvage" difficulty="3" commonness="25" reward="6000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="ruin" itemtag="psiartifact" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Reputation identifier="location" amount="6" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="75,25,233" />
-    <LocationType from="City" to="Research" />
-    <LocationType from="City" to="None" />
-    <LocationType from="City" to="Lair" />
-    <LocationType from="Outpost" to="Research" />
-    <LocationType from="Outpost" to="None" />
-    <LocationType from="Outpost" to="Lair" />
-    <LocationType from="Research" to="None" />
-    <LocationType from="Research" to="City" />
-    <LocationType from="Research" to="Outpost" />
-    <LocationType from="Research" to="Military" />
-    <LocationType from="Research" to="Research" />
-    <LocationType from="Research" to="Mine" />
-    <LocationType from="Research" to="Lair" />
-    <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
-  </SalvageMission>
-  <SalvageMission identifier="scp_anomalousartifactruinranomalousitem" textidentifier="scp_anomalousartifactruin" tags="salvage,salvageartifact" type="Salvage" difficulty="3" commonness="80" reward="6000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="ruin" itemtag="anomalous" containertag="ruinstoragelarge" requireruin="true">
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Reputation identifier="location" amount="6" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="75,25,233" />
-    <LocationType from="City" to="Research" />
-    <LocationType from="City" to="None" />
-    <LocationType from="City" to="Lair" />
-    <LocationType from="Outpost" to="Research" />
-    <LocationType from="Outpost" to="None" />
-    <LocationType from="Outpost" to="Lair" />
-    <LocationType from="Research" to="None" />
-    <LocationType from="Research" to="City" />
-    <LocationType from="Research" to="Outpost" />
-    <LocationType from="Research" to="Military" />
-    <LocationType from="Research" to="Research" />
-    <LocationType from="Research" to="Mine" />
-    <LocationType from="Research" to="Lair" />
-    <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
-  </SalvageMission>
-  <SalvageMission identifier="scp_anomalousartifactcave" textidentifier="scp_anomalousartifactruin" tags="salvage,salvageartifact" type="Salvage" difficulty="3" commonness="25" reward="6000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="psiartifact" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
-    <LocationType from="City" to="Research" />
-    <LocationType from="City" to="None" />
-    <LocationType from="City" to="Lair" />
-    <LocationType from="City" to="Military" />
-    <LocationType from="Outpost" to="Research" />
-    <LocationType from="Outpost" to="None" />
-    <LocationType from="Outpost" to="Lair" />
-    <LocationType from="Outpost" to="Military" />
-    <LocationType from="Research" to="None" />
-    <LocationType from="Research" to="City" />
-    <LocationType from="Research" to="Outpost" />
-    <LocationType from="Research" to="Military" />
-    <LocationType from="Research" to="Research" />
-    <LocationType from="Research" to="Mine" />
-    <LocationType from="Research" to="Lair" />
-    <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
-  </SalvageMission>
   <SalvageMission identifier="scp_salvagewrecktsar" tags="salvage,salvagewreck" type="Salvage" difficulty="3" commonness="25" reward="5000" achievementidentifier="salvagewreckmission" spawntype="wreck" showmessagewhenpickedup="true" itemidentifier="scp_tsarshell" containertag="wreckrailgunammocontainer" requirewreck="true">
     <Portrait texture="Content/Map/LocationPortraits/Wreck1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
     <Portrait texture="Content/Map/LocationPortraits/Wreck2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
@@ -419,54 +351,6 @@
     <LocationType from="Research" to="Mine" />
     <LocationType from="Research" to="Lair" />
     <message header="missionheader0.scp_radartifactruin" text="missionmessage0.scp_radartifactruin" />
-  </SalvageMission>
-  <SalvageMission identifier="scp_slugcatartifactcave" textidentifier="scp_anomalousartifactruin" tags="salvage,salvageartifact" type="Salvage" difficulty="3" commonness="25" reward="6000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="psiartifactslugcat" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
-    <LocationType from="City" to="Research" />
-    <LocationType from="City" to="None" />
-    <LocationType from="City" to="Lair" />
-    <LocationType from="City" to="Military" />
-    <LocationType from="Outpost" to="Research" />
-    <LocationType from="Outpost" to="None" />
-    <LocationType from="Outpost" to="Lair" />
-    <LocationType from="Outpost" to="Military" />
-    <LocationType from="Research" to="None" />
-    <LocationType from="Research" to="City" />
-    <LocationType from="Research" to="Outpost" />
-    <LocationType from="Research" to="Military" />
-    <LocationType from="Research" to="Research" />
-    <LocationType from="Research" to="Mine" />
-    <LocationType from="Research" to="Lair" />
-    <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
-  </SalvageMission>
-  <SalvageMission identifier="scp_ae035artifactcave" textidentifier="scp_anomalousartifactruin" tags="salvage,salvageartifact" type="Salvage" difficulty="3" commonness="10" reward="6000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="psiartifactae035" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins3.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Portrait texture="Content/Map/LocationPortraits/AlienRuins4.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
-    <Reputation identifier="location" amount="2" />
-    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="768,0,256,256" color="75,25,233" />
-    <LocationType from="City" to="Research" />
-    <LocationType from="City" to="None" />
-    <LocationType from="City" to="Lair" />
-    <LocationType from="City" to="Military" />
-    <LocationType from="Outpost" to="Research" />
-    <LocationType from="Outpost" to="None" />
-    <LocationType from="Outpost" to="Lair" />
-    <LocationType from="Outpost" to="Military" />
-    <LocationType from="Research" to="None" />
-    <LocationType from="Research" to="City" />
-    <LocationType from="Research" to="Outpost" />
-    <LocationType from="Research" to="Military" />
-    <LocationType from="Research" to="Research" />
-    <LocationType from="Research" to="Mine" />
-    <LocationType from="Research" to="Lair" />
-    <message header="missionheader0.scp_anomalousartifactruin" text="missionmessage0.scp_anomalousartifactruin" />
   </SalvageMission>
   <SalvageMission identifier="scp_toxartifactcave" textidentifier="scp_toxartifactfind" tags="salvage,salvageartifact" type="Salvage" difficulty="4" commonness="95" reward="5000" achievementidentifier="artifactmission" sonaricon="artifact" spawntype="cave" itemtag="toxartifact" existingitemtag="alienartifact" containertag="artifactholder" requireruin="true">
     <Portrait texture="Content/Map/LocationPortraits/AlienRuins.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />

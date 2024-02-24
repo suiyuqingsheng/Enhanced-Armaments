@@ -161,61 +161,6 @@
       <Containable items="ehaammo,smgammo,assaultrifleammo,revolverammo,shotgunammo,heavyshotshell" excludeditems="toolbox,backpack,aliengun,crate,weaponcrate,ammocrate" />
     </ItemContainer>
   </Item>
-  <Item name="" identifier="scp_strangescribble1" descriptionidentifier="" allowstealingalways="true" category="Misc" hideinmenus="true" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="crewcab" spawnprobability="0.004" />
-    <PreferredContainer secondary="wreckarmcab,wreckmedcab,wrecksecarmcab,wreckstoragecab,wreckengcab,wrecktoxcab" spawnprobability="0.02" />
-    <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
-    <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
-    <Body width="35" height="40" density="8" />
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.33,0.66" anchor="Center" style="scp_slugscribble" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_strangescribble2" variantof="scp_strangescribble1">
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.33,0.66" anchor="Center" style="scp_psiwarning" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_strangescribble3" variantof="scp_strangescribble1">
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.33,0.66" anchor="Center" style="scp_maskscribble" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_strangescribble4" variantof="scp_strangescribble1">
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.33,0.66" anchor="Center" style="scp_maskscribbletrag" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_strangescribble5" variantof="scp_strangescribble1">
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.33,0.66" anchor="Center" style="scp_scribblepictureweapon" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_weaponsinfodoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="storagecab" spawnprobability="1" />
-    <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
-    <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
-    <Body width="35" height="40" density="8" />
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.38,0.76" anchor="Center" style="scp_weaponcraftinfo" hidedragicons="true" />
-    </Terminal>
-  </Item>
-  <Item name="" identifier="scp_psiinfodoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="medcab,toxcab" spawnprobability="0.8" />
-    <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
-    <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
-    <Body width="35" height="40" density="8" />
-    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
-    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.38,0.76" anchor="Center" style="scp_psiinfo" hidedragicons="true" />
-    </Terminal>
-  </Item>
   <Item name="" identifier="scp_chemdoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="toxcab" spawnprobability="1" notcampaign="false" />
     <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
