@@ -322,9 +322,9 @@
   <entityname.scp_uts15>Prototype Oppressor Shotgun</entityname.scp_uts15>
   <entitydescription.scp_uts15>A heavy and boxy 12 Gauge shotgun with unprecidented capacity and close range firepower compared to other shotguns, making it perfect for dealing with a particularly hardy enemy or a large group of targets.</entitydescription.scp_uts15>
   <entityname.scp_ks23>Big Bore Shotgun</entityname.scp_ks23>
-  <entitydescription.scp_ks23>A 6 Gauge powerhouse of a Shotgun that uses the largest shotgun shell considered practical. It has a small capacity however fires shells that hit like an entire submarine.</entitydescription.scp_ks23>
+  <entitydescription.scp_ks23>A 6 Gauge powerhouse of a Shotgun that uses the largest shotgun shell considered practical. It has a small capacity though fires shells that hit like an entire submarine.</entitydescription.scp_ks23>
   <entityname.scp_4gshell>Big Bore Shotgun Shell</entityname.scp_4gshell>
-  <entitydescription.scp_4gshell>A 6 Gauge shotgun shell containing large and heavy buckshot. Such buckshot is utterly devastating against unarmoured targets and to some degree can cause serious damage to armoured targets.</entitydescription.scp_4gshell>
+  <entitydescription.scp_4gshell>A 6 Gauge shotgun shell containing large and heavy buckshot, such buckshot is utterly devastating against unarmoured targets and to some degree can cause serious damage to armoured targets through sheer brute force.</entitydescription.scp_4gshell>
   <entityname.scp_4gslug>Big Bore Shotgun Slug</entityname.scp_4gslug>
   <entitydescription.scp_4gslug>A 6 Gauge shotgun shell with a very large armour-penetrating slug, its sheer mass capable of blasting apart soft tissue and armour alike.</entitydescription.scp_4gslug>
   <entityname.scp_rsh14>Experimental Assault Revolver</entityname.scp_rsh14>
@@ -332,7 +332,7 @@
   <entityname.scp_erevolverround>Experimental Assault Revolver Round</entityname.scp_erevolverround>
   <entitydescription.scp_erevolverround>A 14.5x114mm Anti-Materiel round providing unsurpassable stopping power.</entitydescription.scp_erevolverround>
   <entityname.scp_ma37>Prototype Battle Rifle</entityname.scp_ma37>
-  <entitydescription.scp_ma37>A 7.62x51mm Battle Rifle in a bullpup configuration, housing a full sized barrel for maximum cartridge effectiveness.</entitydescription.scp_ma37>
+  <entitydescription.scp_ma37>An experimental 7.62x51mm Battle Rifle, featuring a bullpup design and top of the line ergonomics meant to make the weapon as powerful but controllable as possible.</entitydescription.scp_ma37>
   <entityname.scp_ma37mag>Prototype Bullpup Battle Rifle Magazine</entityname.scp_ma37mag>
   <entitydescription.scp_ma37mag>A 32 round 7.62x51mm box magazine containing special, high velocity cartridges.</entitydescription.scp_ma37mag>
   <entityname.scp_762ma37projectile>7.62x51mm M330 round</entityname.scp_762ma37projectile>
@@ -622,12 +622,6 @@
   <afflictiondescription.scp_vomitingblood>The patient's GI tract is showing signs of rupturing, occasionally vomiting large volumes of blood.</afflictiondescription.scp_vomitingblood>
   <afflictioncauseofdeath.scp_vomitingblood>Bled to death internally.</afflictioncauseofdeath.scp_vomitingblood>
   <afflictioncauseofdeathself.scp_vomitingblood>You have bled to death internally.</afflictioncauseofdeathself.scp_vomitingblood>
-  <afflictionname.scp_ae035curse>Strange Curse</afflictionname.scp_ae035curse>
-  <afflictiondescription.scp_ae035curse>The patient is rapidly decomposing internally and externally, each individual tissue layer growing anoxic and necrotic. Their mind is delusional and obssessed with a specific object they refuse to elaborate on.</afflictiondescription.scp_ae035curse>
-  <afflictioncauseofdeath.scp_ae035curse>Withered away into nothing.</afflictioncauseofdeath.scp_ae035curse>
-  <afflictioncauseofdeathself.scp_ae035curse>You withered away into nothing.</afflictioncauseofdeathself.scp_ae035curse>
-  <ae035min>The patient is showing signs of rapid cognitive and emotional degredation, they blindly swat at their eyes to try and get rid of something no one else can see.</ae035min>
-  <ae035sev>The patient is deteriorating at an extreme rate, full of terror and brain activity is dwindling at an alarming rate.</ae035sev>
   <afflictionname.scp_ae035damage>Chemical Residue Irritation</afflictionname.scp_ae035damage>
   <afflictiondescription.scp_ae035damage>Strange, blackened marks can be seen on the patient, the mark itself and the local tissue completely numb to any sensation.</afflictiondescription.scp_ae035damage>
   <afflictioncauseofdeath.scp_ae035damage>Atrophied away.</afflictioncauseofdeath.scp_ae035damage>
@@ -636,15 +630,6 @@
   <afflictiondescription.scp_hexgasdamage>The patient is experiencing rapid degredation of the CNS, cardiovascular and muscular systems, their skin growing necrotic before your eyes.</afflictiondescription.scp_hexgasdamage>
   <afflictioncauseofdeath.scp_hexgasdamage>Rapidly burnt away on the inside and out.</afflictioncauseofdeath.scp_hexgasdamage>
   <afflictioncauseofdeathself.scp_hexgasdamage>You haved died from the effects of Hexa-Nova exposure.</afflictioncauseofdeathself.scp_hexgasdamage>
-  <afflictionname.scp_psidamage>Psi-Radiation Exposure</afflictionname.scp_psidamage>
-  <afflictiondescription.scp_psidamage>The patient's CNS is heavily overstimulated from being exposed to anomalous electromagnetic fields, their vision blurry and their body violently twitching.</afflictiondescription.scp_psidamage>
-  <afflictioncauseofdeath.scp_psidamage>Nervous System burnout from Psi-Radiation</afflictioncauseofdeath.scp_psidamage>
-  <afflictioncauseofdeathself.scp_psidamage>Your Nervous System was destroyed via Psi-radiation exposure.</afflictioncauseofdeathself.scp_psidamage>
-  <afflictionname.scp_psiresistance>Psi-Radiation Resistance</afflictionname.scp_psiresistance>
-  <afflictiondescription.scp_psiresistance>The patient's body is inhibiting Serotonin and has become more resistant to Psi-Radiation induced overstimulation.</afflictiondescription.scp_psiresistance>
-  <descscppsimin>The patient's CNS has been exposed to anomalous electromagnetic radiation, their eyes dance around and their body twitches every so often.</descscppsimin>
-  <descscppsimod>The patient's CNS has been heavily overstimulated from being exposed to anomalous electromagnetic radiation, their vision is hampered and their co-ordination significantly degraded.</descscppsimod>
-  <descscppsisev>The patient's CNS has been severely overstimulated from being exposed to anomalous electromagnetic radiation, the CNS is heavily damaged and are beginning to undergo rapid braindeath.</descscppsisev>
   <descscppresomin>The patient's upper cutaneous skin layers are beginning to grow an anoxic black, a sense of numbness present in the affected areas.</descscppresomin>
   <descscppresomod>The patient's body is growing lethargic, the Preso Latex converting the subcutaneous tissue layers and clouding their vision.</descscppresomod>
   <descscppresosev>The patient's internal organs are being rapidly converted, their consciousness rapidly degrading and are showing signs of respiratory arrest.</descscppresosev>
@@ -758,26 +743,6 @@
   <entitydescription.scp_veronrig>A pristine and hefty looking plate carrier with protection and storage in mind, made for taking heavy hits whilst having plenty of ammunition to stay in the fight. </entitydescription.scp_veronrig>
   <entityname.scp_veronhelmet>Protectorate Helmet</entityname.scp_veronhelmet>
   <entitydescription.scp_veronhelmet>A large helmet that encompasses the entire head in rifle rated armour, using Durasteel alloys to significantly reduce weight. </entitydescription.scp_veronhelmet>
-  <entityname.scp_ae035>Strange Mask</entityname.scp_ae035>
-  <entitydescription.scp_ae035>A mildly disturbing and uncanny looking mask, with a substance similar to Preso-Latex constantly secreting from both the eye and mouth parts with no apparent mechanism to do so. Who made it, why, how and when is a mystery, though researchers in outposts will definitely want their hands on such a mysterious artefact.</entitydescription.scp_ae035>
-  <entityname.scp_ae035tragedy>Tragic Mask</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>???</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Calamity</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Insanity</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Despair</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Sadism</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Iblis</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Satan</entityname.scp_ae035tragedy>
-  <entityname.scp_ae035tragedy>Armageddon</entityname.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>YOUARENOTWELCOMEHERE</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>ISMILEUPONYOURMISFORTUNE</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>HELLAWAITSYOU</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>TRAGEDYWILLARRIVE</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>YOURFINALDESTINATIONISNOTHERE</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>BREAKTHECYCLE</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>JOVESEESALL</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>OURFATHERTHOUARTINHELLDAMNATIONBETHYNAME.</entitydescription.scp_ae035tragedy>
-  <entitydescription.scp_ae035tragedy>01010011010000110101000000101101001100000011001100110101.</entitydescription.scp_ae035tragedy>
   <entityname.scp_lightuniform>Coalition Combat Fatigues</entityname.scp_lightuniform>
   <entitydescription.scp_lightuniform>A 2-piece, professional looking Coalition BDU, providing a comfortable means of identifying oneself.</entitydescription.scp_lightuniform>
   <entityname.scp_hazmathelmet>HAZMAT Headpiece</entityname.scp_hazmathelmet>
@@ -835,8 +800,6 @@
   <entitydescription.scp_wreckflashpowder>A very old powder bottle that is impossible to open normally as a result of the metal cap being rusted shut.</entitydescription.scp_wreckflashpowder>
   <entityname.scp_wreckfractal>Fractal Ruin Fragments</entityname.scp_wreckfractal>
   <entitydescription.scp_wreckfractal>A pile of random pieces of rock and icy metals from Fractal items and structures, with some rare materials likely hiding within.</entitydescription.scp_wreckfractal>
-  <entityname.scp_wreckfractalactive>Active Fractal Ruin Fragments</entityname.scp_wreckfractalactive>
-  <entitydescription.scp_wreckfractalactive>A pile of vividly glowing fragments from Fractal ruins and materials, a strange purple miasma radiates off of this pile which makes the handler feel uneasy.</entitydescription.scp_wreckfractalactive>
   <entityname.scp_wreckchem>Abandoned Chemical Box</entityname.scp_wreckchem>
   <entitydescription.scp_wreckchem>A worn looking waterproof crate presumably containing various chemicals.</entitydescription.scp_wreckchem>
   <entityname.scp_wreckmetalpile>Abandoned Metal Pile</entityname.scp_wreckmetalpile>
@@ -848,24 +811,8 @@
   <entitydescription.scp_picture>I am watching.</entitydescription.scp_picture>
   <entitydescription.scp_picture>Thanks Andrew.</entitydescription.scp_picture>
   <entitydescription.scp_picture>What fate a Slugcat?</entitydescription.scp_picture>
-  <entityname.scp_psiradio>Strange Radio</entityname.scp_psiradio>
-  <entitydescription.scp_psiradio>A severely damaged looking radio with an indescribable looking device on top of it, the speakers croaking out a signal that hurts your head.</entitydescription.scp_psiradio>
-  <entityname.scp_ae1025>Strange Book</entityname.scp_ae1025>
-  <entitydescription.scp_ae1025>A dull book of unknown origin only marked by a Biohazard symbol, you feel sick just holding it.</entitydescription.scp_ae1025>
-  <entityname.scp_strangescribble1>Strange Scribble</entityname.scp_strangescribble1>
-  <entitydescription.scp_strangescribble1>A folded piece of paper that's somewhat intact, despite the environment it finds itself in.</entitydescription.scp_strangescribble1>
-  <entityname.scp_strangescribble2>Strange Scribble</entityname.scp_strangescribble2>
-  <entitydescription.scp_strangescribble2>A folded piece of paper that's somewhat intact, despite the environment it finds itself in.</entitydescription.scp_strangescribble2>
-  <entityname.scp_strangescribble3>Strange Scribble</entityname.scp_strangescribble3>
-  <entitydescription.scp_strangescribble3>A folded piece of paper that's somewhat intact, despite the environment it finds itself in.</entitydescription.scp_strangescribble3>
-  <entityname.scp_strangescribble4>Strange Scribble</entityname.scp_strangescribble4>
-  <entitydescription.scp_strangescribble4>A folded piece of paper that's somewhat intact, despite the environment it finds itself in.</entitydescription.scp_strangescribble4>
-  <entityname.scp_strangescribble5>Strange Scribble</entityname.scp_strangescribble5>
-  <entitydescription.scp_strangescribble5>A folded piece of paper that's somewhat intact, despite the environment it finds itself in.</entitydescription.scp_strangescribble5>
   <entityname.scp_weaponsinfodoc>Firearm and Munitions Fabrication Document</entityname.scp_weaponsinfodoc>
   <entitydescription.scp_weaponsinfodoc>A single page document glancing over the very basics of producing firearms and ammunition on a submarine.</entitydescription.scp_weaponsinfodoc>
-  <entityname.scp_psiinfodoc>Psionic Radiation Document</entityname.scp_psiinfodoc>
-  <entitydescription.scp_psiinfodoc>A single page document outlining the dangers of Psionic Radiation.</entitydescription.scp_psiinfodoc>
   <entityname.scp_chemdoc>Chemical Weapons Manufacturing Document</entityname.scp_chemdoc>
   <entitydescription.scp_chemdoc>A document pertaining to the production of chemical weapons.</entitydescription.scp_chemdoc>
   <entityname.scp_effigium>Strange Metal</entityname.scp_effigium>
@@ -888,8 +835,6 @@
   <entitydescription.scp_wreckexplosivescase>An old and ruined shipment of explosive items, which are hopefully still somewhat intact.</entitydescription.scp_wreckexplosivescase>
   <entityname.scp_prototypeusb>Prototype Authenticator Storage Stick</entityname.scp_prototypeusb>
   <entitydescription.scp_prototypeusb>A reinforced storage stick containing 2 authentication keys, providing the ability to fabricate prototype weapons. The keys themselves are no longer produced and heavily encrypted, meaning the only viable ones can be found in wrecks or abandoned outposts.</entitydescription.scp_prototypeusb>
-  <entityname.scp_psionicrod>Strange Rod</entityname.scp_psionicrod>
-  <entitydescription.scp_psionicrod>An enlarged reactor fuel rod containing some form of Dementonite alloy, radiating off large amounts of Psionic Radiation. It can be awkwardly inserted into the RFA.</entitydescription.scp_psionicrod>
   <!--medical_medical-->
   <entityname.scp_smallcivkit>First Aid Kit</entityname.scp_smallcivkit>
   <entitydescription.scp_smallcivkit>A small kit full of common treatments for non life-threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
@@ -1000,14 +945,8 @@
   <entitydescription.scp_alienweaponcrate>A crate designed for storing conventional and alien firearms.</entitydescription.scp_alienweaponcrate>
   <entityname.scp_leadbox>Containment Toolbox</entityname.scp_leadbox>
   <entitydescription.scp_leadbox>A heavy toolbox lined with thick layers of lead and rubber, designed for safely storing highly reactive chemicals and radioactive materials.</entitydescription.scp_leadbox>
-  <entityname.scp_psiartifact>Semenov Artefact</entityname.scp_psiartifact>
-  <entitydescription.scp_psiartifact>A dazzling looking object radiating very high levels of Psi-Radiation, making an adequate container a requirement for safe handling.</entitydescription.scp_psiartifact>
   <entityname.scp_radartifact>Strahlung Artefact</entityname.scp_radartifact>
   <entitydescription.scp_radartifact>A bizzarely bleached looking artifact, constantly emitting extremely high levels of Ionizing Radiation, making an adequate container a requirement for safe handling.</entitydescription.scp_radartifact>
-  <entityname.scp_psiartifactslugcat>Strange Artefact</entityname.scp_psiartifactslugcat>
-  <entitydescription.scp_psiartifactslugcat>A very weird looking artefact embedded into a section of rock, appearing to be a piece of paper depicting a strange creature.</entitydescription.scp_psiartifactslugcat>
-  <entityname.scp_psiartifactae035>Strange Artefact</entityname.scp_psiartifactae035>
-  <entitydescription.scp_psiartifactae035>A horrific artefact to look at, appearing to be some sort of mask that's fused itself into the rock, being near it makes your head feel like it's going to explode.</entitydescription.scp_psiartifactae035>
   <entityname.scp_toxartifact>Anthrax Artefact</entityname.scp_toxartifact>
   <entitydescription.scp_toxartifact>A strangely rusted and rotting looking artefact that emits concentrated, spore-like particles into the environment. Probably best not to keep this around for too long.</entitydescription.scp_toxartifact>
   <!--turrets_turrets-->
@@ -1126,50 +1065,48 @@
   <!--Custom Display Names-->
   <displayname.chemrefined>[itemname] (Processed)</displayname.chemrefined>
   <!--Extra Dialogue-->
-  <dialogattackedbyfriendly>I'M FRIENDLY!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>AGH GOD-JESUS-SHIT-FUCK MAN WHAT'S YOUR PROBLEM?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>WATCH WHO YOU'RE ATTACKING MORON!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>WOAH-FRIENDLY FIRE!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW! WHAT THE?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>CUT IT OUT YOU PALOOKA!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW WATCH IT YOU RECKLESS MORON!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>STOP ATTACKING FRIENDLIES ASSHOLE!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>CAN YOU FUCKING STOP?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW THE HELL DID I DO YOU PRICK?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>OW YOU TRAITOROUS BASTARD!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>ID YOUR TARGETS JACKOFF!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>WHAT THE HELL IS WRONG WITH YOU?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>AAAGH YOU'RE KILLING ME YOU ASSHOLE!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>I'M ON YOUR SIDE YOU FUCKING IDIOT!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>AGH YOU'RE KILLING ME HERE!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>I'm friendly!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>What's your problem?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Watch who you're attacking moron!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Woah-friendly fire!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Ow! What the?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Ow watch it you reckless moron!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Stop attacking friendlies asshole!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Can you fucking stop?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Ow the hell did I do you prick?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Ow you traitorous bastard!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>ID your targets jackoff!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>What the hell is wrong with you?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>You're killing me you asshole!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>I'm on your side you fucking idiot!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Agh you're killing me here!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>HOLD YOUR FIRE!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>YOU MASSIVE BASTARD!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>MAN WHAT IS YOUR PROBLEM?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>YOU PIECE OF SHIT THE HELL DID I DO TO YOU?!</dialogattackedbyfriendly>
-  <dialogattackedbyfriendly>SOMEONE FUCKING HELP ME THIS GUY'S GONE MAD!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>You massive bastard!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Man what is your problem?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>You piece of shit the hell did i do to you?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>SOMEONE HELP ME THIS GUY'S GONE MAD!</dialogattackedbyfriendly>
   <dialogattackedbyfriendlysecurityresponse>Oh you're in for it now Private Trigger Happy!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Don't fucking try to kill the king if you know you'll miss!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Alright you're for it now you damn traitor!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>TRAITOR!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>ALRIGHT YOU'VE TESTED MY PATIENCE, I'M GONNA KICK YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>ALRIGHT YOU'VE TESTED MY PATIENCE!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>I'M GONNA LAY YOU OUT SUNSHINE!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>YOU THINK YOU CAN JUST ATTACK ME AND GET AWAY WITH IT?!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>Oh you get your serial killer ass here right now!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>YOU THINK YOU CAN JUST ASSAULT ME AND GET AWAY WITH IT?!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>Get your serial killer ass here right now!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Time for your ass to learn the hard way!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Oh you're fucked now!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Time to teach you some damn manners!</dialogattackedbyfriendlysecurityresponse>
-  <dialogattackedbyfriendlysecurityresponse>I'M KICKING YOUR ASS!</dialogattackedbyfriendlysecurityresponse>
-  <dialogbleeding>I'M HIT!</dialogbleeding>
+  <dialogbleeding>I'm hit!</dialogbleeding>
   <dialogbleeding>Wounded!</dialogbleeding>
   <dialogbleeding>Somebody help me!</dialogbleeding>
-  <dialogbleeding>I NEED A MEDIC!</dialogbleeding>
-  <dialogbleeding>AGH, I'M HURT BAD!</dialogbleeding>
+  <dialogbleeding>I need a medic!</dialogbleeding>
+  <dialogbleeding>Agh, I'm hurt bad!</dialogbleeding>
   <dialogbleeding>I'm pissing blood here!</dialogbleeding>
   <dialogbleeding>Bandages, someone get me some bandages now!</dialogbleeding>
   <dialogbleeding>Hurt bad here! Someone help me please!</dialogbleeding>
   <dialogbleeding>Doc do you mind doing your job and helping me please?!</dialogbleeding>
-  <dialogbleeding>MEDIC!</dialogbleeding>
-  <dialogbleeding>I NEED A CORPSMAN!</dialogbleeding>
+  <dialogbleeding>Medic!</dialogbleeding>
+  <dialogbleeding>I need a corpsman!</dialogbleeding>
   <dialoglowoxygen>cantfuckingbreathecantfuckingbreathesomeonehelpme</dialoglowoxygen>
   <dialoglowoxygen>myvisionis... weird...</dialoglowoxygen>
   <dialoglowoxygen>my fingers are... turning... blue...</dialoglowoxygen>
@@ -1179,9 +1116,12 @@
   <dialoglowoxygen>air... is for... losers...</dialoglowoxygen>
   <dialogaffirmative>Wilco.</dialogaffirmative>
   <dialogaffirmative>Solid Copy.</dialogaffirmative>
-  <dialogaffirmative>Say less, sir.</dialogaffirmative>
+  <dialogaffirmative>Say less.</dialogaffirmative>
   <dialogaffirmative>Copy that.</dialogaffirmative>
   <dialogaffirmative>Oscar Mike.</dialogaffirmative>
+  <dialogaffirmative>Alright, got it.</dialogaffirmative>
+  <dialogaffirmative>On it.</dialogaffirmative>
+  <dialogaffirmative>Righto.</dialogaffirmative>
   <dialogturrettargetdead>Target neutralized.</dialogturrettargetdead>
   <dialogturrettargetdead>X-ray taken care of.</dialogturrettargetdead>
   <dialogturrettargetdead>Got this motherfucker!</dialogturrettargetdead>
@@ -1192,6 +1132,7 @@
   <dialogturrettargetdead>Fucking boo-ya you horrendous creature!</dialogturrettargetdead>
   <dialogturrettargetdead>That sure as Jove ain't coming back to get us now.</dialogturrettargetdead>
   <dialogturrettargetdead>That was liberating, where's the next thing to kill?</dialogturrettargetdead>
+  <dialogturrettargetdead>That abomination won't be doing much of anything now.</dialogturrettargetdead>
   <dialogenemydown>Dropped 'em'.</dialogenemydown>
   <dialogenemydown>One prick taken care of.</dialogenemydown>
   <dialogenemydown>Killed them.</dialogenemydown>
@@ -1217,14 +1158,14 @@
   <dialogcombatnoweapons>SOMEONE PLEASE HELP I NEED TO DEFEND MYSELF HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>Goddamn all this stuff and there's no guns for me to take?! WHERE THE FUCK IS A WEAPON?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>AM I NOT EVEN ALLOWED A PISTOL?! HELP ME I'M GETTING ATTACKED HERE!</dialogcombatnoweapons>
-  <dialogcannottreatself>WHERE THE HELL THE MEDICAL EQUIPMENT AT?!</dialogcannottreatself>
-  <dialogcannottreatself>DOC I NEED YOU HERE NOW I CAN'T FIND SHIT TO FIX MYSELF UP WITH!</dialogcannottreatself>
-  <dialogcannottreatself>DOCTOR CAN YOU DO YOUR FUCKING JOB AND COME HELP ME PLEASE?!</dialogcannottreatself>
-  <dialogcannottreatself>WHERE DID WE PUT ALL THE MEDICAL EQUIPMENT?!</dialogcannottreatself>
-  <dialogcannottreatself>WHERE DID ALL THE MEDICAL SUPPLIES GO?!</dialogcannottreatself>
+  <dialogcannottreatself>Where the hell all the medical equipment at?!</dialogcannottreatself>
+  <dialogcannottreatself>Doc I need you stat I don't have anything to fix myself up with!</dialogcannottreatself>
+  <dialogcannottreatself>Doc can you do your damn job and help me please?!</dialogcannottreatself>
+  <dialogcannottreatself>Where did we put all the medical equipment?!</dialogcannottreatself>
+  <dialogcannottreatself>Where did all the medical supplies go?!</dialogcannottreatself>
   <dialogcannottreatself>Ah crap I think we've messed up! Where are any of the medical supplies at?!? I'm doing pretty bad here!</dialogcannottreatself>
-  <dialogcannottreatself>DOC FOR 3 SECONDS CAN YOU STOP JACKING OFF AND HELP ME HERE I'M HURT!</dialogcannottreatself>
-  <dialogcannottreatself>CAN SOMEONE AT LEAST *TRY* TO HELP ME HERE?! IM MESSED UP BAD!</dialogcannottreatself>
+  <dialogcannottreatself>Doc for 3 seconds stop sitting on your ass and help me I need you now!</dialogcannottreatself>
+  <dialogcannottreatself>Can someone at least *try* to help me here?! I'm hurt bad!</dialogcannottreatself>
   <dialogcombatretreating>OH SHIT! HELP!</dialogcombatretreating>
   <dialogcombatretreating>THIS IS BAD BAD BAD SOMEONE HELP ME PLEASE!</dialogcombatretreating>
   <orderdialog.operateweapons>[name], get on that gun and show the freaks what we're made of.</orderdialog.operateweapons>
@@ -1253,7 +1194,7 @@
   <dialogstealwarning>Hey you put that shit back RIGHT FUCKING NOW!</dialogstealwarning>
   <dialogstealwarning>You don't put that back and I'll arrest you on the spot for theft!</dialogstealwarning>
   <dialogstealwarning>What fuck do you think you're doing?! Put that back right now!</dialogstealwarning>
-  <dialogdamagewallswarning>WHAT IN THE FUCK ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
+  <dialogdamagewallswarning>WHAT IN THE HELL ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
   <dialogicespirespotted>Fucks sakes another Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Another Ice Spire, these things are a fucking nightmare.</dialogicespirespotted>
   <dialogicespirespotted>Cap get us away from that ice spire we're drifting really close to it!</dialogicespirespotted>

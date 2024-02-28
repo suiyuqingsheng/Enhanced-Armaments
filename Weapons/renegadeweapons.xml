@@ -840,7 +840,7 @@
     </Projectile>
   </Item>
   <!--MP443-->
-  <Item name="" identifier="scp_mp443" description="" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith,mountableweapon" Scale="0.3" impactsoundtag="weaponlightdrop">
+  <Item name="" identifier="scp_mp443" description="" category="Weapon" subcategory="Renegade" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith,mountableweapon" Scale="0.29" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="storagecab,engcab" minamount="0" maxamount="1" spawnprobability="0.06" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer secondary="weaponholder" />
