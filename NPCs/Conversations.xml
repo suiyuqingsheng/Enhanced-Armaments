@@ -43,7 +43,7 @@
         <Conversation line="I'll be as dickish as I want to." speaker="1">
           <Conversation line="Hey I'm the one who keeps assholes out of our sub and makes sure no one backstabs you, how about you be slightly more grateful?" speaker="2">
             <Conversation line="And I'm the one who has to plug the holes that are made when you fail at that." speaker="1">
-              <Conversation line="The both of you PLEASE SHUT THE FUCK UP! I can't do anything when all I can hear is you two yabbing away in my headphones." speaker="3" />
+              <Conversation line="The both of you PLEASE SHUT UP! I can't do anything when all I can hear is you two yabbing away in my headphones." speaker="3" />
             </Conversation>
           </Conversation>
         </Conversation>
@@ -71,7 +71,7 @@
         <Conversation line="I also heard about a chemical weapons attack on a station, no idea who started it but most of the people on it were dead or seriously injured." speaker="0">
           <Conversation line="What chemical was it?" speaker="1">
             <Conversation line="I think Ignis Latex though there was reports that the victim's skin sort of... boiled away underneath, nothing left but a bloody mess." speaker="0">
-              <Conversation line="Holy shit." speaker="1" />
+              <Conversation line="Wow, thanks for that fantastic mental image..." speaker="1" />
             </Conversation>
           </Conversation>
         </Conversation>
@@ -82,23 +82,6 @@
         <Conversation line="Fingers crossed we don't have this turn into a total war then." speaker="0">
           <Conversation line="Given how things are going right now, I seriously doubt crossing your fingers will do anything." speaker="1" />
         </Conversation>
-      </Conversation>
-    </Conversation>
-  </Conversation>
-  <Conversation line="You guys heard of this really weird urban legend of a weird looking mask driving people crazy and killing them?" speaker="0" maxintensity="0.3">
-    <Conversation line="I'd like to say I haven't, I really hope that's just some methhead clown story." speaker="1">
-      <Conversation line="As mad as clowns seem to be especially with all the crap going on as of recent I dunno, for some reason this legend just... hits different." speaker="0">
-        <Conversation line="Well, like with any legend I doubt we'll find any proof for it." speaker="1" />
-      </Conversation>
-    </Conversation>
-    <Conversation line="Eh, I wouldn't believe any of that crap, Europa's a dark place and people tend to see things that aren't there, especially in those creepy as all hell ruins." speaker="1" allowedjobs="medicaldoctor">
-      <Conversation line="It's natural, don't get worked up over it." speaker="1" allowedjobs="medicaldoctor">
-        <Conversation line="If you say so Doc'." speaker="0" />
-      </Conversation>
-    </Conversation>
-    <Conversation line="Oh Jove you're talking about THAT? Talk about something else that shit is horrible!" speaker="1">
-      <Conversation line="Calm down, Jesus I wasn't expecting someone to go crazy just by me asking that, man." speaker="0">
-        <Conversation line="Then for everyone's sakes don't say anything about it." speaker="1" />
       </Conversation>
     </Conversation>
   </Conversation>
@@ -349,57 +332,6 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="I got some abnormally high radiation levels when we passed over a cave not too long ago, no idea what that was about." speaker="0" allowedjobs="engineer" maxintensity="0.3">
-    <Conversation line="You sure that's not just the reactor?" speaker="1" speakertags="laid-back,joker">
-      <Conversation line="I think i'd fucking know about it if it was the reactor." speaker="0">
-        <Conversation line="I dunno, knowing you." speaker="1">
-          <Conversation line="You're such an asshole, thanks for messing up the conversation." speaker="0">
-            <Conversation line="Fuck me dude stop taking everything so seriously." speaker="1" />
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="Interesting, got any ideas on what it might be?" speaker="1" allowedjobs="captain">
-      <Conversation line="No but my best guess is it might've been a massive pile of jetissoned depleted rods or... " speaker="0">
-        <Conversation line="One of those incredibly strange artefacts that have only been recently discovered, I think the eggheads named it the 'Strahlung Artefact' or something like that I don't really remember." speaker="0">
-          <Conversation line="Alright, keep me informed if you see another spike again." speaker="1">
-            <Conversation line="Aye Aye." speaker="0" />
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="Best guess from my view is it's likely just a hardware fault or someone's fired a fission shell semi-recently." speaker="1" allowedjobs="engineer">
-      <Conversation line="What were the radiation levels?" speaker="1">
-        <Conversation line="About 30 sieverts an hour, really damn high." speaker="0">
-          <Conversation line="The hell? Uh.. I dunno what that'd be then, if it was that strong from that distance who knows what's radiating that." speaker="1">
-            <Conversation line="We'll have to bring this up on one of the research stations later, they might have an answer or two, keep those readings on hand." speaker="1">
-              <Conversation line="Will do." speaker="0" />
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="I picked up something similar a few days back, though something was emitting some really freaky radio waves instead." speaker="1" allowedjobs="engineer">
-      <Conversation line="I shit you not I converted it into audio and it was the freakiest thing I've ever heard." speaker="1">
-        <Conversation line="You're telling me you detected a Psionic artefact and never told us?" speaker="0">
-          <Conversation line="I'm gonna be honest do you really want something like that on board? I'll keep my CNS thanks." speaker="1">
-            <Conversation line="Psi-Radiation is no joke man, apparently it kills pretty quickly and can leave you messed up for life if you manage to survive." speaker="1">
-              <Conversation line="Yeah on second thought it's probably best we didn't find it." speaker="0" />
-            </Conversation>
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="Probably something ruin related, you already know how weird this place can be." speaker="1">
-      <Conversation line="Still something I want to keep tabs on, stuff like this doesn't just happen for the sake of it." speaker="0">
-        <Conversation line="You heard about the freaky shit that's being found inside those ruins? Pretty wild." speaker="0">
-          <Conversation line="I have but I don't believe half of them, I don't think you should either." speaker="1">
-            <Conversation line="Sometimes the best stories aren't as real as everyone thinks." speaker="0" />
-          </Conversation>
-        </Conversation>
-      </Conversation>
-    </Conversation>
-  </Conversation>
   <Conversation line="When are we gonna get the big guns to play around with? I wouldn't mind myself a ShAK-12." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="I really don't think we need that amount of firepower, nevermind how expensive those things are to maintain." speaker="1">
       <Conversation line="As if it wouldn't hurt to have one ready for a station in case shit goes south, we can't raid a station with the most basic equipment..." speaker="0">
@@ -540,8 +472,8 @@
   <Conversation line="I hope that ASh-12 we managed to grab still works, those things are a bitch to get ahold of." speaker="0" flags="OutpostNPCSeparatists">
     <Conversation line="Yeah our Malyuks are kind of a bad alternative, the fire rate makes them so hard to control." speaker="1" flags="OutpostNPCSeparatists" />
   </Conversation>
-  <Conversation line="How did things get this fucked anyways?" speaker="0" flags="OutpostNPCSeparatists">
-    <Conversation line="Come on! It's hardly like it's a surprise! Europa's been in the shitter ever since Earth stopped talking, now we're on our own and now the Coalition is going mad for power." speaker="1" flags="OutpostNPCSeparatists" />
+  <Conversation line="How did things get this messed up anyways?" speaker="0" flags="OutpostNPCSeparatists">
+    <Conversation line="Come on! It's hardly like it's a surprise! Europa's been in the heat ever since Earth stopped talking, now we're on our own and now the Coalition is going mad for power." speaker="1" flags="OutpostNPCSeparatists" />
   </Conversation>
   <Conversation line="Infiltrators scare me." speaker="0" flags="OutpostNPCSeparatists">
     <Conversation line="I'd keep your voice down, I doubt you'd want to start throwing that name around." speaker="1" flags="OutpostNPCSeparatists" />
@@ -549,7 +481,7 @@
   <Conversation line="By Jove I'm bored, it's all this being stuck inside a metal tube all day and night, really fucks with me." speaker="0" flags="OutpostNPC" />
   <Conversation line="What i'd do for that Battle Rifle I got my eyes on not too long ago..." speaker="0" flags="OutpostNPC" />
   <Conversation line="HOW DID THIS GO FROM O TO 100 IN A MATTER OF SECONDS?!" speaker="0" minintensity="0.6" />
-  <Conversation line="Fuck me guys can you start doing your fucking jobs?! We wouldn't be in this mess if it weren't for all of you lacking!" speaker="0" minintensity="0.6" />
+  <Conversation line="Goddamn guys can you start doing your fucking jobs?! We wouldn't be in this mess if it weren't for all of you lacking!" speaker="0" minintensity="0.6" />
   <Conversation line="You lot come on RED ALERT we gotta put our shit on overdrive!" speaker="0" minintensity="0.6" />
   <Conversation line="This has not gonna last written all over it!" speaker="0" minintensity="0.6" />
   <Conversation line="This is BAD BAD BAD!" speaker="0" minintensity="0.6" />

@@ -40,7 +40,7 @@
   </Item>
   <Item name="" identifier="scp_heavyrig" category="Equipment" subcategory="Coalition" tags="mediumitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="20" />
+    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.03" minleveldifficulty="20" />
     <Price baseprice="850" displaynonempty="true" minleveldifficulty="25">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
@@ -87,7 +87,6 @@
   </Item>
   <Item name="" identifier="scp_specialrig" category="Equipment" subcategory="Coalition" tags="mediumitem,clothing,vest" scale="0.55" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="30" />
     <Price baseprice="1500" displaynonempty="true" minleveldifficulty="40">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -135,7 +134,6 @@
   </Item>
   <Item name="" identifier="scp_renegadespecialrig" category="Equipment" subcategory="Renegade" tags="mediumitem,clothing,vest" scale="0.55" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.075" minleveldifficulty="20" />
     <Price baseprice="900" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5">
         <Reputation faction="separatists" min="55" />
@@ -187,7 +185,7 @@
   </Item>
   <Item name="" identifier="scp_simplehelmet" category="Equipment" subcategory="Renegade" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
     <PreferredContainer primary="engcab,storagecab,reactorcab" minamount="0" maxamount="1" spawnprobability="0.065" />
-    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.35" />
+    <PreferredContainer primary="abandonedarmcab" minamount="0" maxamount="1" spawnprobability="0.3" />
     <Price baseprice="100" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="2" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
@@ -214,7 +212,7 @@
   </Item>
   <Item name="" identifier="scp_combathelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
     <PreferredContainer primary="armcab" minamount="0" maxamount="1" spawnprobability="0.1" notcampaign="true" />
-    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
+    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.03" minleveldifficulty="15" />
     <Price baseprice="600" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -247,7 +245,7 @@
   </Item>
   <Item name="" identifier="scp_heavycombathelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.5">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.035" minleveldifficulty="20" />
+    <PreferredContainer primary="abandonedarmcab,wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="20" />
     <Price baseprice="950" displaynonempty="true" minleveldifficulty="30">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />

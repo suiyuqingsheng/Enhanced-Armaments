@@ -851,7 +851,7 @@
   <entityname.scp_healthpills>Rejuvination Pills</entityname.scp_healthpills>
   <entitydescription.scp_healthpills>a plastic bottle containing capsuled pills with a highly experimental powdered mutagenic chemical, remaining in the body for a long period of time and treating most physical and biological abnormalities. Caution must be taken however due to the sheer stress this imparts on the patient's vital structures.</entitydescription.scp_healthpills>
   <entityname.scp_painkillers>Painkillers</entityname.scp_painkillers>
-  <entitydescription.scp_painkillers>a plastic bottle containing capsuled pills of powdered opiates, remediating minor pain caused by phyiscal trauma and is an excellent option in conjunction with bed rest.</entitydescription.scp_painkillers>
+  <entitydescription.scp_painkillers>a plastic bottle containing capsuled pills of powdered opiates, best used for treating minor pain.</entitydescription.scp_painkillers>
   <entityname.scp_firelatexhot>Refined Ignis Latex Syringe</entityname.scp_firelatexhot>
   <entitydescription.scp_firelatexhot>A sample of Ignis Latex which has been modified to further enhance it's exothermic reaction, causing severe burns within seconds after contact with skin.</entitydescription.scp_firelatexhot>
   <entityname.scp_replicatinglatexrefined>Diluted Preso Latex Syringe</entityname.scp_replicatinglatexrefined>
@@ -888,10 +888,6 @@
   <entitydescription.scp_lineaviruscure>A syringe predominantly containing Stabilozine and ABX, capable of dissolving the protein coating of the lineavirus virions, allowing fast recovery in addition to temporary immunity.</entitydescription.scp_lineaviruscure>
   <entityname.scp_volatilereplicatinglatex>Volatile Preso Latex Canister</entityname.scp_volatilereplicatinglatex>
   <entitydescription.scp_volatilereplicatinglatex>A highly unstable form of Preso Latex that readily and spotaneously attempts to react with any organic tissue within close proximity of itself. Holding onto this for a long period of time is highly discouraged.</entitydescription.scp_volatilereplicatinglatex>
-  <entityname.scp_psyblock>Antipsychotic Pills</entityname.scp_psyblock>
-  <entitydescription.scp_psyblock>A set of pills derived from a common anti-depressant, mainly used to ward off psychosis and the affects of Psionic Radiation somewhat.</entitydescription.scp_psyblock>
-  <entityname.scp_psyblock2>Experimental Anti-Psy Pills</entityname.scp_psyblock2>
-  <entitydescription.scp_psyblock2>A packet of pills using a mostly untested drug, specifically created to remediate the effects of Psionic Radiation, alongside anomalous object induced insanity.</entitydescription.scp_psyblock2>
   <!--misc_containers-->
   <entityname.scp_armory>Armoury</entityname.scp_armory>
   <entitydescription.scp_armory>A large, lockable cabinet for storing large amounts of weaponry.</entitydescription.scp_armory>
@@ -1034,13 +1030,6 @@
   <missionfailure.abandonedoutpostassassinatemar>Neutralizing the Marauder failed.</missionfailure.abandonedoutpostassassinatemar>
   <missionheader0.abandonedoutpostassassinatemar>Marauder killed</missionheader0.abandonedoutpostassassinatemar>
   <missionmessage0.abandonedoutpostassassinatemar>The Marauder has been killed despite their intense resistance, the Coalition is going to be unhappy with this victory. undock to leave the outpost.</missionmessage0.abandonedoutpostassassinatemar>
-  <missionname.scp_anomalousartifactruin>Strange Electromagnetic Emissions</missionname.scp_anomalousartifactruin>
-  <missiondescription.scp_anomalousartifactruin>Researchers of [location1] have picked up extremely strong anomalous emissions of Electromagnetic Radiation unique to very rare Fractal artifacts, they're willing to pay a good price to get their hands on it.</missiondescription.scp_anomalousartifactruin>
-  <missionsonarlabel.scp_anomalousartifactruin>Emission Source</missionsonarlabel.scp_anomalousartifactruin>
-  <missionsuccess.scp_anomalousartifactruin>The source of the emissions has been successfully retrieved.</missionsuccess.scp_anomalousartifactruin>
-  <missionfailure.scp_anomalousartifactruin>Retrieving the source failed.</missionfailure.scp_anomalousartifactruin>
-  <missionheader0.scp_anomalousartifactruin>Artefact collected</missionheader0.scp_anomalousartifactruin>
-  <missionmessage0.scp_anomalousartifactruin>The artefact is now on board. Move to the next area to collect the reward.</missionmessage0.scp_anomalousartifactruin>
   <missionname.scp_salvagewrecktsar>Prototype Railgun Shell Recovery</missionname.scp_salvagewrecktsar>
   <missiondescription.scp_salvagewrecktsar>The Armourer of [location1] was expecting a shipment of weapons that included a Prototype nuclear weapon, however the submarine was lost at sea. They're willing to pay a hefty sum for the weapon's arrival.</missiondescription.scp_salvagewrecktsar>
   <missionsonarlabel.scp_salvagewrecktsar>Prototype Nuke Location</missionsonarlabel.scp_salvagewrecktsar>
@@ -1122,6 +1111,7 @@
   <dialogaffirmative>Alright, got it.</dialogaffirmative>
   <dialogaffirmative>On it.</dialogaffirmative>
   <dialogaffirmative>Righto.</dialogaffirmative>
+  <dialogaffirmative>Sure, two ticks.</dialogaffirmative>
   <dialogturrettargetdead>Target neutralized.</dialogturrettargetdead>
   <dialogturrettargetdead>X-ray taken care of.</dialogturrettargetdead>
   <dialogturrettargetdead>Got this motherfucker!</dialogturrettargetdead>
@@ -1208,7 +1198,6 @@
   <loadingscreentip>Coalition Assault Rifles used across Europa are chambered in 5.56x45 or 6.5x39, whereas the Separatist's Assault Rifles use 5.45x39 and 7.62x39.</loadingscreentip>
   <loadingscreentip>The Coalition has a wide variety of high quality, precision engineered firearms at their disposal, with production of such weapons significantly increasing as of recent events.</loadingscreentip>
   <loadingscreentip>The Separatists primarily arm themselves with more primitive, more easily manufacturable firearms which makes them more readily available, but are overall inferior to their more expensive, precision tooled alternatives.</loadingscreentip>
-  <loadingscreentip>The mask will claim another life today...</loadingscreentip>
   <loadingscreentip>It is common for both the Coalition and Separatists to heavily arm their offensive and defensive forces when attacking and occupying an outpost, with abandoned outposts tending to be the most heavily armed for thwarting counter attacks.</loadingscreentip>
   <loadingscreentip>It is unclear as to when Preso and Ignis Latex were originally synthesized, however their properties have made them favourable in both chemical weapons and processing.</loadingscreentip>
   <loadingscreentip>Preso Latex is a synthesized form of Elastin, created via refining the material with Morbusine and can be used to produce medical equipment and Ignis Latex.</loadingscreentip>
@@ -1232,7 +1221,6 @@
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
   <loadingscreentip>Anti-Materiel Rifles are very niche, but very powerful firearms used predominantly against large creatures, submarines or even heavily armoured combatants, their recoil being extremely demanding for almost any user.</loadingscreentip>
   <loadingscreentip>Firearms are dangerous, don't underestimate them even with armour.</loadingscreentip>
-  <loadingscreentip>An urban legend spread around Europa regarding a mysterious cursed mask has recently appeared and grown traction.</loadingscreentip>
   <loadingscreentip>Fractal Ruins can occasionally harbour mysterious, vaguely humanoid holdable firearms, their origin unknown and are highly dangerous to use.</loadingscreentip>
   <loadingscreentip>Ever since the recent arms race against the Coalition and Separatists, firearms and armour systems have become prolific.</loadingscreentip>
   <loadingscreentip>The Coalition and Separatists are currently underway with a gigantic arms race in the largest ever attempt to overthrow one or the other since the Separatist's inception. It's very likely this race will escalate into all-out war.</loadingscreentip>
@@ -1266,20 +1254,9 @@
   <loadingscreentip>When bullets are flying around it is vital you have something to protect you, wear body armour when you know a fight is likely to occur.</loadingscreentip>
   <loadingscreentip>From the trenches of the 1st World War to the Europan Arms Race of 2462, firearms have been a pivotal means of taking power away from people, for better or worse.</loadingscreentip>
   <loadingscreentip>"Put that down, it's a prototype!"</loadingscreentip>
-  <loadingscreentip>A rather disturbing urban legend has surfaced about an alien ruin expedition about an impossibly dark mask with eyes that gaze into one's soul, every diver on the mission was reportedly driven mad and committed suicide only 2 days after.</loadingscreentip>
-  <loadingscreentip>Alien ruins can occasionally harbour valuable, yet dangerous materials, carry a Containment Toolbox in order to take them safely.</loadingscreentip>
-  <loadingscreentip>Psi-Radiation, short for Psionic Radiation, is a specific spectrum of electromagnetic radiation with a similar frequency to high energy radio waves, why this spectrum of radiation is anomalous has confounded nuclear physicists.</loadingscreentip>
-  <loadingscreentip>Psi-Radiation causes damage via overstimulating nervous tissues, causing intense electrical impulses throughout the CNS and invariably disrupt nervous tissue, resulting in twitching, mental abnormalities and more.</loadingscreentip>
-  <loadingscreentip>Psi-Radiation was identified after an event within one of the first discovered Alien Ruins, where several dive team members were promptly driven insane and committed suicide days later, an urban legend from one of the divers has caught on leading to people believing the ruins are cursed.</loadingscreentip>
-  <loadingscreentip>The slugcat watches you, don't watch back...</loadingscreentip>
-  <loadingscreentip>Alien Ruins are a very dangerous place, however the guardians aren't the only thing you should worry about when exploring them.</loadingscreentip>
-  <loadingscreentip>A couple of strange and highly hazardous Alien Artefacts have recently been discovered by divers and are a rare sight, with collection requiring extensive protection and safety procedures.</loadingscreentip>
-  <loadingscreentip>The so called "Semenov" Artefact is a relatively recent discovery, vividly purple in shade and emitting very high levels of Psi-Radiation, making it very hazardous to handle. Divers complain about strange noises when one is nearby.</loadingscreentip>
-  <loadingscreentip>The "Strahlung" Artefact is a recently discovered artefact, sickly in colour and emitting very high levels of Ionizing Radiation able to cause significant damage. Lots of planning is needed to bring it on board.</loadingscreentip>
   <loadingscreentip>"With Enhanced Armaments I could probably do it." - Polarfuchs, not realising that EHA also overrides NPC loadouts</loadingscreentip>
   <loadingscreentip>"Next time, use imperial." - Technojunkie on metric measurements of ammunition</loadingscreentip>
   <loadingscreentip>"How fucking powerful do you want it?! Yeah good luck security you can't do shit!" - Miles, during very early development of EHA</loadingscreentip>
-  <loadingscreentip>Sahkarov Syndrome is a condition caused by long term, untreated exposure to Psi-Radiation, causing permanent mental disabilities, the severity depending on the prior exposure and time before treatment.</loadingscreentip>
   <loadingscreentip>Depleted Uranium railgun shells are excellent at penetrating hulls and damaging the insides, though have little to no explosive potential aside from the spalling they produce.</loadingscreentip>
   <loadingscreentip>Nuclear weapons such as the Thermonuclear and Nuclear MIRV railgun shells have gained significant notoriety given their intense power, able to destroy most submarines in a single shot.</loadingscreentip>
   <loadingscreentip>Firearm projectiles and Grenade fragmentation do very little to sub hulls and outpost walls.</loadingscreentip>
@@ -1291,6 +1268,4 @@
   <loadingscreentip>It's not inherently clear as to why the Vanguard and Infiltrators decided to customize their helmets to look like both canids and felines respectively, however the leading theory is it's to reflect the defining traits of each role.</loadingscreentip>
   <loadingscreentip>The "Anthrax" Artefact is a recently discovered artefact, emitting a foul miasma and occasionally releasing concentrated pockets of various viruses and bacteria. Needless to say this item is considered a serious Biohazard.</loadingscreentip>
   <loadingscreentip>"I want Liv's thick cheeks to sandwich me~" - A mental patient.</loadingscreentip>
-  <loadingscreentip>You look afraid. Don't be afraid. This is a dream. The last dream you may ever have, for nightmares are coming.</loadingscreentip>
-  <loadingscreentip>Jorge has been expecting you.</loadingscreentip>
 </infotexts>

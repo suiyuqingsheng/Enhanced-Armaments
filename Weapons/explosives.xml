@@ -1157,51 +1157,6 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="scp_40mmdirtygrenade" category="Weapon" subcategory="Weapons of Mass Destruction" maxstacksize="8" maxstacksizecharacterinventory="4" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer secondary="wrecksecarmcab,abandonedsecarmcab" minamount="1" maxamount="2" spawnprobability="0.02" />
-    <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="500" sold="false" minleveldifficulty="15">
-      <Price storeidentifier="merchantoutpost" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" />
-      <Price storeidentifier="merchantresearch" multiplier="1.15" minavailable="0" maxavailable="2" />
-      <Price storeidentifier="merchantmilitary" sold="true" multiplier="0.9" minavailable="0" maxavailable="2" />
-      <Price storeidentifier="merchantmine" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" sold="true" multiplier="0.9" minavailable="0" maxavailable="2" />
-    </Price>
-    <Deconstruct time="5">
-      <Item identifier="iron" />
-      <Item identifier="uranium" outcondition="0.5" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="25">
-      <RequiredSkill identifier="electrical" level="30" />
-      <RequiredItem identifier="iron" />
-      <RequiredItem identifier="uex" />
-      <RequiredItem identifier="uranium" />
-    </Fabricate>
-    <InventoryIcon name="dirty40inv" texture="%ModDir%/Weapons/grenades.png" sourcerect="185,-2,42,42" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/grenades.png" sourcerect="1,53,41,17" depth="0.55" origin="0.5,0.5" />
-    <Body width="38" height="15" density="30" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" launchimpulse="20.0" sticktocharacters="false">
-      <Attack structuredamage="40" penetration="1" severlimbsprobability="5">
-        <Affliction identifier="explosiondamage" strength="50" />
-      </Attack>
-      <sound file="Content/Items/Weapons/FragGrenade40mmShot1.ogg" type="OnImpact" range="3000" selectionmode="Random" />
-      <sound file="Content/Items/Weapons/FragGrenade40mmShot2.ogg" type="OnImpact" range="3000" />
-      <StatusEffect type="OnImpact" target="This" Condition="-100.0" disabledeltatime="true">
-        <sound file="Content/Items/Weapons/ExplosionDebris2.ogg" range="2000" />
-        <SpawnItem identifier="scp_nukegrenadefallout" spawnposition="This" />
-        <Explosion range="300.0" ballastfloradamage="80" structuredamage="20" levelwalldamage="120" itemdamage="400" force="5.0" severlimbsprobability="0.4" decal="explosion" decalsize="0.3">
-          <Affliction identifier="burn" strength="60" />
-          <Affliction identifier="bleeding" strength="65" />
-          <Affliction identifier="radiationsickness" strength="25" />
-          <Affliction identifier="stun" strength="1" />
-        </Explosion>
-        <Remove />
-      </StatusEffect>
-    </Projectile>
-    <Upgrade gameversion="0.10.0.0" scale="0.5" />
-  </Item>
   <Item name="" identifier="scp_at4" description="" category="Weapon" health="100" subcategory="Grenades and Explosives" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate" tags="mediumitem,weapon,explosive,demolitionsexpert,bulkyweapon" scale="0.57">
     <PreferredContainer primary="secarmcab" spawnprobability="0.05" notcampaign="true" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.01" minleveldifficulty="10" />

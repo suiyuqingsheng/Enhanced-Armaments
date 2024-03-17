@@ -472,35 +472,6 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="" identifier="scp_fractalore" category="material" subcategory="Salvagable" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="ruinstoragelarge,ruinstorage,ruinstoragesmall" minamount="0" maxamount="2" spawnprobability="0.05" />
-    <PreferredContainer secondary="wreckstoragecab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="15" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="500" soldeverywhere="false"></Price>
-    <Deconstruct time="25" chooserandom="true" amount="2">
-      <Item identifier="fulgurium" outcondition="0.5" commonness="0.1" />
-      <Item identifier="incendium" commonness="0.1" />
-      <Item identifier="dementonite" commonness="0.25" />
-      <Item identifier="physicorium" outcondition="0.5" commonness="0.1" />
-      <Item identifier="oxygeniteshard" commonness="0.1" />
-      <Item identifier="aluminium" commonness="0.3" />
-      <Item identifier="silicon" commonness="0.3" />
-      <Item identifier="lead" commonness="0.3" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="554,208,78,78" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="40" density="25" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-      <StatusEffect type="OnContained" target="Character,This" targetlimbs="LeftHand,RightHand,Torso" interval="5">
-        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
-        <Affliction identifier="lacerations" amount="64" probability="0.33" />
-        <Affliction identifier="lacerations" amount="256" probability="0.2" />
-      </StatusEffect>
-    </Holdable>
-  </Item>
   <Item name="" identifier="scp_wreckmetalpile" category="material" subcategory="Salvagable" maxstacksize="2" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer secondary="wreckstoragecab,wreckengcab" minamount="0" maxamount="2" spawnprobability="0.2" />
@@ -517,37 +488,6 @@
       <Item identifier="scrap" commonness="0.1" />
     </Deconstruct>
     <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="79,344,122,48" depth="0.55" origin="0.5,0.5" />
-    <Body width="45" height="35" density="25" />
-    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Holdable>
-  </Item>
-  <Item name="" identifier="scp_wreckorepile" category="material" subcategory="Salvagable" maxstacksize="4" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="storagecab" />
-    <PreferredContainer secondary="wreckstoragecab,wreckengcab" minamount="0" maxamount="2" spawnprobability="0.1" />
-    <PreferredContainer secondary="locker" />
-    <Price baseprice="5" soldeverywhere="false"></Price>
-    <Deconstruct time="8" chooserandom="true" amount="2">
-      <Item identifier="iron" commonness="0.6" />
-      <Item identifier="carbon" commonness="0.75" />
-      <Item identifier="copper" commonness="0.6" />
-      <Item identifier="silicon" commonness="0.6" />
-      <Item identifier="amblygonite" commonness="0.5" />
-      <Item identifier="titanite" commonness="0.2" />
-      <Item identifier="ilmenite" commonness="0.2" />
-      <Item identifier="brockite" commonness="0.15" />
-      <Item identifier="thorianite" commonness="0.1" />
-      <Item identifier="uraniumore" commonness="0.15" />
-      <Item identifier="stannite" commonness="0.4" />
-      <Item identifier="chalcopyrite" commonness="0.3" />
-      <Item identifier="galena" commonness="0.3" />
-      <Item identifier="langbeinite" commonness="0.3" />
-      <Item identifier="chamosite" commonness="0.3" />
-      <Item identifier="ironore" commonness="0.2" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="86,405,114,50" depth="0.55" origin="0.5,0.5" />
     <Body width="45" height="35" density="25" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
@@ -673,96 +613,5 @@
       </StatusEffect>
     </Holdable>
     <AiTarget sightrange="1250" static="true" />
-  </Item>
-  <Item name="" identifier="scp_radartifact" category="Alien" Tags="alien,alienartifact,radartifact" sonarsize="120" spritecolor="200,200,200,255" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="1500" sold="false">
-      <Price storeidentifier="merchantoutpost" multiplier="0.85" />
-      <Price storeidentifier="merchantcity" multiplier="0.85" />
-      <Price storeidentifier="merchantresearch" multiplier="2" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.25 " />
-      <Price storeidentifier="merchantmine" />
-    </Price>
-    <PreferredContainer primary="artifactholder,ruinstoragelarge,ruintreasure" amount="1" spawnprobability="0.007" />
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" depth="0.6" sourcerect="860,385,88,108" origin="0.5,0.5" />
-    <Deconstruct time="30">
-      <Item identifier="uranium" amount="4" />
-    </Deconstruct>
-    <Body radius="45" density="40" friction="0.95" />
-    <Holdable slots="RightHand+LeftHand" holdpos="30,-15" handle1="0,10" handle2="0,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This" checkconditionalalways="true">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="Content/Items/Alien/AlienPump.ogg" range="3000.0" volume="2" frequencymultiplier="0.6" dontmuffle="true" loop="true" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This">
-        <Conditional hastag="artifactcontainer" targetcontainer="true" />
-        <sound file="Content/Items/Alien/AlienPump.ogg" range="500.0" volume="0.25" frequencymultiplier="0.6" dontmuffle="true" loop="true" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This" interval="1">
-        <Conditional hastag="artifactcontainer" targetcontainer="true" />
-        <Affliction identifier="radiationsickness" strength="8" />
-        <Affliction identifier="radiationsickness" strength="12" probability="0.25" />
-        <sound file="%ModDir%/Sounds/geigercounter.ogg" range="300.0" loop="true" volume="0.25" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This" range="1000" checkconditionalalways="true">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="%ModDir%/Sounds/geigercounter.ogg" range="1100.0" loop="true" volume="1.25" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="50" distancemax="150" velocitymin="600" velocitymax="1500" particlespersecond="100" scalemin="0.3" scalemax="0.5" colourmultiplier="50,255,50,220" />
-        <ParticleEmitter particle="faradayfx" anglemax="360" distancemax="10" particlespersecond="10" colourmultiplier="50,255,50,150" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" interval="0.5" range="800" checkconditionalalways="true">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <Affliction identifier="radiationsickness" strength="25" />
-        <Affliction identifier="radiationsickness" strength="25" probability="0.2" />
-        <Affliction identifier="radiationsickness" strength="40" probability="0.1" />
-      </StatusEffect>
-    </Holdable>
-  </Item>
-  <Item name="" identifier="scp_toxartifact" category="Alien" Tags="alien,alienartifact,toxartifact" sonarsize="55" spritecolor="200,200,200,255" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <Price baseprice="2000" sold="false">
-      <Price storeidentifier="merchantoutpost" multiplier="0.85" />
-      <Price storeidentifier="merchantcity" multiplier="0.85" />
-      <Price storeidentifier="merchantresearch" multiplier="2" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.25 " />
-      <Price storeidentifier="merchantmine" />
-    </Price>
-    <PreferredContainer primary="artifactholder,ruinstoragesmall,ruinstoragelarge" amount="1" spawnprobability="0.007" />
-    <Sprite texture="%ModDir%/Materials/wreckitems.png" depth="0.6" sourcerect="542,296,96,106" origin="0.5,0.5" />
-    <Deconstruct time="30">
-      <Item identifier="scp_lineavirussyringe" />
-      <Item identifier="dementonite" amount="5" />
-    </Deconstruct>
-    <Body radius="45" density="40" friction="0.95" />
-    <Holdable slots="RightHand+LeftHand" holdpos="30,-15" handle1="0,10" handle2="0,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <sound file="Content/Items/Reactor/Reactor.ogg" range="8000.0" frequencymultiplier="0.7" volume="3" dontmuffle="true" loop="true" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This" range="1000">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="5" distancemax="75" velocitymin="5" velocitymax="15" particlespersecond="35" scalemin="0.5" scalemax="0.75" colormultiplier="50,255,50,255" />
-        <ParticleEmitter particle="toxins" anglemin="0" anglemax="360" particlespersecond="2" velocitymin="0" velocitymax="10" scalemin="0.5" scalemax="0.75" colormultiplier="50,255,50,150" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" interval="3" range="1000">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <Affliction identifier="nausea" strength="300" probability="0.1" />
-        <Affliction identifier="scp_vomitingblood" strength="100" probability="0.1" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters,This" delay="15" duration="0.03" stackable="false" checkconditionalalways="true" range="600">
-        <Conditional hastag="neq artifactcontainer" targetcontainer="true" />
-        <Conditional Voltage="0.0" targetcontainer="true" />
-        <Affliction identifier="scp_lineaviruscontagion" strength="1200" probability="0.03" />
-        <Affliction identifier="scp_wastingdiseasecontagion" strength="1200" probability="0.03" />
-        <Affliction identifier="scp_vomitingblood" strength="1200" probability="0.3" />
-        <ParticleEmitter particle="skyholderfx2" anglemax="360" distancemin="40" distancemax="60" velocitymin="2000" velocitymax="4000" particleamount="50" scalemin="0.5" scalemax="0.75" colormultiplier="50,255,50,255" />
-        <ParticleEmitter particle="toxins" anglemin="0" anglemax="360" particleamount="3" velocitymin="25" velocitymax="45" scalemin="1" scalemax="1.5" colormultiplier="50,255,50,255" />
-        <sound file="%ModDir%/Medical/Sounds/latexfail.ogg" range="1000" probability="0.1" frequencymultiplier="0.75" volume="1.5" />
-      </StatusEffect>
-    </Holdable>
   </Item>
 </Items>

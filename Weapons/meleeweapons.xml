@@ -204,7 +204,8 @@
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="25">
       <RequiredSkill identifier="mechanical" level="45" />
-      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="steel" amount="3" />
       <RequiredItem identifier="plastic" amount="2" />
     </Fabricate>
     <InventoryIcon name="sledgeinv" texture="%ModDir%/Weapons/meleeweapons.png" sourcerect="347,2,100,98" origin="0.5,0.5" />
@@ -217,27 +218,29 @@
         <Affliction identifier="bleeding" strength="5" />
         <Affliction identifier="stun" strength="0.75" />
         <StatusEffect type="OnUse" target="UseTarget">
-          <Sound file="Content/Items/Weapons/Smack1.ogg" range="1200" volume="2" />
+          <Sound file="Content/Items/Weapons/Smack1.ogg" range="1200" volume="2.5" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
           <Conditional skillrequirement="true" mechanical="lt 75" />
           <Conditional skillrequirement="true" mechanical="gte 60" />
-          <Affliction identifier="blunttrauma" strength="1.5" probability="0.1" />
+          <Affliction identifier="blunttrauma" strength="3" probability="0.2" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
           <Conditional skillrequirement="true" mechanical="lt 60" />
           <Conditional skillrequirement="true" mechanical="gte 45" />
-          <Affliction identifier="stun" strength="0.1" probability="0.3" />
-          <Affliction identifier="blunttrauma" strength="3" probability="0.3" />
+          <Affliction identifier="stun" strength="0.1" probability="0.5" />
+          <Affliction identifier="blunttrauma" strength="6" probability="0.4" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
           <Conditional skillrequirement="true" mechanical="lt 45" />
           <Affliction identifier="stun" strength="0.25" />
-          <Affliction identifier="blunttrauma" strength="6" />
+          <Affliction identifier="blunttrauma" strength="12" />
+          <Affliction identifier="blunttrauma" strength="16" probability="0.3" />
         </StatusEffect>
       </Attack>
     </MeleeWeapon>
     <aitarget sightrange="500" soundrange="250" fadeouttime="1" />
+    <SkillRequirementHint identifier="mechanical" level="75" />
   </Item>
   <Item name="" identifier="scp_submissionbaton" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer secondary="outpostsecarmcab" maxamount="1" spawnprobability="0.25" />

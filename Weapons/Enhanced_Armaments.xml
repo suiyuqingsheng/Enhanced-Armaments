@@ -1473,11 +1473,11 @@
         <Reputation faction="coalition" min="10" />
       </Price>
       <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" multiplier="1.25">
-        <Reputation faction="coalition" min="5" />
+        <Reputation faction="coalition" min="15" />
       </Price>
       <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="3" maxavailable="6" />
       <Price storeidentifier="merchantmine" minavailable="0" maxavailable="2" multiplier="1.25">
-        <Reputation faction="coalition" min="10" />
+        <Reputation faction="coalition" min="5" />
       </Price>
       <Price storeidentifier="merchantarmory" multiplier="1" minavailable="3" maxavailable="6">
         <Reputation faction="coalition" min="5" />
@@ -1766,13 +1766,13 @@
     </Price>
     <Deconstruct time="35">
       <Item identifier="steel" amount="2" />
-      <Item identifier="titaniumaluminiumalloy" />
-      <Item identifier="plastic" />
+      <Item identifier="titaniumaluminiumalloy" amount="2" />
+      <Item identifier="rubber" />
     </Deconstruct>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="40">
       <RequiredSkill identifier="weapons" level="60" />
-      <RequiredItem identifier="scp_machinegunkit" mincondition="0.5" />
-      <RequiredItem identifier="scp_m249" />
+      <RequiredItem identifier="scp_machinegunkit" />
+      <RequiredItem identifier="rubber" amount="2" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
       <RequiredItem identifier="plastic" amount="4" />
     </Fabricate>
@@ -1903,9 +1903,10 @@
       </Price>
     </Price>
     <Fabricate suitablefabricators="weaponfabricator" requiredtime="35">
-      <RequiredSkill identifier="weapons" level="55" />
+      <RequiredSkill identifier="weapons" level="65" />
       <RequiredItem identifier="scp_shotgunkit" />
-      <RequiredItem identifier="scp_m4s90" />
+      <RequiredItem identifier="scp_m590" />
+      <RequiredItem identifier="scp_durasteel" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="3" />
       <RequiredItem identifier="steel" amount="3" />
     </Fabricate>
@@ -3314,11 +3315,12 @@
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="scp_pistolkit" mincondition="0.5" />
       <RequiredItem identifier="scp_python" />
-      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
     <Deconstruct time="20">
       <Item identifier="plastic" amount="2" />
-      <Item identifier="steel" />
+      <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="430,0,47,69" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/pistols.png" sourcerect="0,222,136,62" depth="0.55" origin="0.5,0.5" />
@@ -3463,126 +3465,6 @@
         <Conditional hastag="eq door" />
       </StatusEffect>
     </Projectile>
-  </Item>
-  <!--M249-->
-  <Item name="" description="" cargocontaineridentifier="scp_weaponcrate" identifier="scp_m249" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,bulkyweapon" Scale="0.45" impactsoundtag="weaponheavydrop">
-    <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
-    <PreferredContainer secondary="weaponholder" />
-    <Price baseprice="600" displaynonempty="true" minleveldifficulty="9">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="35" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="1">
-        <Reputation faction="coalition" min="35" />
-      </Price>
-    </Price>
-    <Deconstruct time="35">
-      <Item identifier="steel" amount="2" />
-      <Item identifier="plastic" amount="2" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="weaponfabricator" requiredtime="40">
-      <RequiredSkill identifier="weapons" level="40" />
-      <RequiredItem identifier="scp_machinegunkit" mincondition="0.25" />
-      <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="steel" amount="2" />
-    </Fabricate>
-    <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="223,415,71,79" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/heavyweapons.png" sourcerect="0,461,260,78" depth="0.55" origin="0.5,0.5" />
-    <Body width="140" height="60" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="60,-10" aimpos="67,2.5" handle1="-47,-18" handle2="35,4" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="M249 Worn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="0,461,260,78" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.45" origin="0.5,1" />
-    </Wearable>
-    <RangedWeapon reload="0.095" reloadnoskill="0.15" weapondamagemodifier="0.9" reloadskillrequirement="55" barrelpos="115,13" spread="15" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
-      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,3.0" colormultiplier="255,200,200,200" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.5,6.0" colormultiplier="255,200,200,200" />
-      <Sound file="%ModDir%/Sounds/m2491.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/m2492.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse" target="This" Condition="-90" />
-      <StatusEffect type="Always" target="This" Condition="2">
-        <Conditional condition="gt 0" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <sound file="%ModDir%/Sounds/machinegunjam.ogg" type="OnUse" range="900.0" loop="false" frequencymultiplier="1.1" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="9" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="6.5" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained">
-        <Use />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.85" setvalue="true" disabledeltatime="true" />
-      <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="m249ammo,556ammo" />
-      <RequiredSkill identifier="weapons" level="60" />
-      <StatusEffect type="OnUse" target="This" comparison="and">
-        <Conditional condition="lt 35" />
-        <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="5" velocitymax="10" scalemin="1.5" scalemax="2.5" anglemin="0" anglemax="360" colormultiplier="15,15,15,255" />
-        <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="0.8" scalemax="1" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
-      </StatusEffect>
-    </RangedWeapon>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="bullet">
-      <Containable items="m249ammo,556ammo" />
-    </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
-    <Quality>
-      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
-      <QualityStat stattype="Condition" value="0.2" />
-    </Quality>
-    <SkillRequirementHint identifier="weapons" level="60" />
-  </Item>
-  <!--100 round 5.56x45 box mag-->
-  <Item name="" identifier="scp_m249mag" description="" tags="mediumitem,m249ammo,ehaammo" maxstacksize="4" maxstacksizecharacterinventory="1" category="Weapon" subcategory="Coalition" cargocontaineridentifier="scp_ammocrate" impactsoundtag="impact_metal_light" scale="0.3">
-    <PreferredContainer primary="scp_m249" minamount="0" maxamount="1" spawnprobability="0.25" />
-    <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
-    <Price baseprice="400" displaynonempty="true" minleveldifficulty="9">
-      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="35" />
-      </Price>
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="0" maxavailable="2">
-        <Reputation faction="coalition" min="35" />
-      </Price>
-    </Price>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="30">
-      <RequiredSkill identifier="weapons" level="35" />
-      <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="3" />
-      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" amount="3" />
-      <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" amount="2" />
-    </Fabricate>
-    <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
-      <RequiredSkill identifier="weapons" level="30" />
-      <RequiredItem identifier="scp_m249mag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="3" />
-      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" amount="3" />
-      <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" amount="2" />
-    </Fabricate>
-    <Deconstruct time="15">
-      <Item identifier="plastic" amount="2" />
-    </Deconstruct>
-    <Sprite texture="%ModDir%/Ammo/improvedammo.png" depth="0.54" sourcerect="219,324,41,61" origin="0.5,0.5" />
-    <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_556projectile" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_556projectile" />
-      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
-        <SpawnItem identifier="scp_556projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflesmall" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
-        <ParticleEmitter particle="scp_mglink" particleamount="1" anglemin="70" anglemax="100" velocitymin="90" velocitymax="175" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
-      </StatusEffect>
-    </ItemContainer>
-    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--The first weapon in EHA bruh-->
   <Item name="" identifier="scp_mdr" description="" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.45" impactsoundtag="weaponlightdrop">
@@ -4297,7 +4179,7 @@
     </ItemComponent>
   </Item>
   <Item name="" identifier="scp_railgunbunkerbuster" description="" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" hideinmenus="true" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer secondary="wreckrailgunloader,wreckrailgunammocontainer" minamount="0" maxamount="2" spawnprobability="0.04" />
+    <PreferredContainer secondary="wreckrailgunloader,wreckrailgunammocontainer" minamount="0" maxamount="1" spawnprobability="0.01" />
     <Price baseprice="800" minleveldifficulty="30" displaynonempty="true" sold="false">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
@@ -4382,11 +4264,11 @@
   </Item>
   <Item name="" identifier="scp_tsarshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" subcategory="Weapons of Mass Destruction" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" hideinmenus="true">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" />
-    <PreferredContainer secondary="wreckrailgunammocontainer,wreckrailgunammocontainer" amount="1" spawnprobability="0.0065" minleveldifficulty="10" />
+    <PreferredContainer secondary="wreckrailgunammocontainer,wreckrailgunammocontainer" amount="1" spawnprobability="0.005" minleveldifficulty="10" />
     <Price baseprice="1200" sold="false" />
     <Deconstruct time="10">
       <Item identifier="scp_durasteel" amount="4" />
-      <Item identifier="thoriumfuelrod" amount="6" />
+      <Item identifier="thoriumfuelrod" amount="3" />
     </Deconstruct>
     <InventoryIcon name="tsarinv" texture="%ModDir%/Ammo/railgunshells.png" sourcerect="227,427,60,60" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Ammo/railgunshells.png" sourcerect="4,433,217,43" depth="0.55" origin="0.5,0.5" />
@@ -4420,120 +4302,6 @@
         <Use />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Projectile>
-  </Item>
-  <Item name="Strange Railgun Shell" description="A very ominous shell rife with the infamous clicking of Ionizing Radiation apparent. The impact fuse is completely dead and as a result is unusable without replacing it. Heat also appears to be building and is actively making the case hotter and hotter." identifier="scp_doomsdayshellruined" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" hideinmenus="true" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="railgunammoloader,railgunammocontainer" />
-    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.008" />
-    <Price baseprice="2750" sold="false"></Price>
-    <Deconstruct time="10">
-      <Item identifier="steel" amount="8" />
-      <Item identifier="thoriumfuelrod" amount="4" />
-      <Item identifier="ic4block" amount="2" />
-    </Deconstruct>
-    <InventoryIcon name="ruineddoomsdayinv" texture="%ModDir%/Ammo/railgunshells.png" sourcerect="379,55,45,44" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/railgunshells.png" sourcerect="6,201,217,47" depth="0.55" origin="0.5,0.5" />
-    <Body width="215" height="30" density="35" />
-    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" launchimpulse="0" maxtargetstohit="1" damagedoors="true">
-      <Attack structuredamage="100" itemdamage="50" severlimbsprobability="5" penetration="0.5" targetforce="1000">
-        <Affliction identifier="explosiondamage" strength="250" />
-        <Affliction identifier="bleeding" strength="50" />
-        <Affliction identifier="stun" strength="15" />
-      </Attack>
-      <StatusEffect type="Always" target="This" Condition="-0.125" />
-      <StatusEffect type="Always" target="This">
-        <sound file="%ModDir%/Sounds/geigerloop.ogg" range="600.0" loop="true" volume="1.25" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This">
-        <Conditional condition="lte 10" />
-        <Conditional conditon="gt 0" />
-        <sound file="%ModDir%/Sounds/suitalarm.ogg" range="1000" volume="0.25" loop="true" />
-        <ParticleEmitter particle="heavysmoke" particleburstinterval="0.075" particlespersecond="2" scalemin="0.5" scalemax="1.5" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="450">
-        <Affliction identifier="radiationsickness" strength="0.25" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="NearbyCharacters" range="250">
-        <Affliction identifier="radiationsickness" strength="0.5" />
-      </StatusEffect>
-      <sound file="%ModDir%/Sounds/nuke.ogg" type="OnBroken" volume="1.5" range="50000" dontmuffle="true" />
-      <StatusEffect type="OnBroken" target="This" setvalue="true">
-        <Explosion range="6000.0" structuredamage="2400" itemdamage="1000" ballastfloradamage="1000" force="75.0" severlimbsprobability="2" decal="explosion" decalsize="1.0" camerashake="1000" camerashakerange="50000" flashrange="10000" flashduration="7.5" screencolor="255,255,255,255" screencolorrange="5000" screencolorduration="5.0" penetration="1">
-          <Affliction identifier="explosiondamage" strength="3000" />
-          <Affliction identifier="burn" strength="2000" />
-          <Affliction identifier="radiationsickness" strength="1200" />
-          <Affliction identifier="stun" strength="30" />
-        </Explosion>
-        <Explosion range="8000" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
-          <Affliction identifier="emp" strength="50" multiplybymaxvitality="true" />
-        </Explosion>
-        <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="15" scalemax="25" />
-        <SpawnItem identifier="nuclearaftereffectemitter" spawnposition="This" />
-      </StatusEffect>
-      <StatusEffect type="OnActive" target="This">
-        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="Contained" allowwhenbroken="true">
-        <Use />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
-    </Projectile>
-  </Item>
-  <Item name="" identifier="scp_thermodepthcharge" tags="depthchargeammo" category="Weapon" sonarsize="5" scale="0.4" impactsoundtag="impact_metal_heavy" damagedbymonsters="true" damagedbyexplosions="true" damagedbyrepairtools="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" indestructible="true" health="10">
-    <Upgrade gameversion="0.20.4.0" scale="0.4" />
-    <PreferredContainer primary="depthchargeloader" secondary="ammoboxcontainer" />
-    <Price baseprice="1100" minleveldifficulty="30">
-      <Price storeidentifier="merchantoutpost" multiplier="1.35" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantmilitary" sold="true" multiplier="0.9" minavailable="1" />
-      <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantarmory" sold="true" multiplier="0.9" minavailable="1" />
-    </Price>
-    <Deconstruct time="10">
-      <Item identifier="iron" />
-      <Item identifier="thoriumfuelrod" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="50">
-      <RequiredSkill identifier="weapons" level="75" />
-      <RequiredSkill identifier="electrical" level="60" />
-      <RequiredItem identifier="depthchargeshell" />
-      <RequiredItem identifier="incendium" amount="4" />
-      <RequiredItem identifier="thoriumfuelrod" amount="3" />
-      <RequiredItem identifier="ic4block" />
-    </Fabricate>
-    <InventoryIcon texture="%ModDir%/Ammo/railgunshells.png" sourcerect="175,365,45,45" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/railgunshells.png" sourcerect="4,341,167,89" depth="0.55" origin="0.5,0.5" />
-    <Body width="128" height="85" density="50" />
-    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,20" handle2="10,20" aimable="false" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" launchimpulse="5.0">
-      <StatusEffect type="OnUse" target="This" Indestructible="false" />
-      <StatusEffect type="OnImpact" target="this" setvalue="true" condition="-100" />
-      <StatusEffect type="OnDamaged" target="This" disabledeltatime="true" setvalue="true">
-        <particleemitter particle="shrapnel" drawontop="true" particleamount="5" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" distancemin="0" distancemax="20" scalemin="0.1" scalemax="0.35" />
-        <Sound file="Content/Sounds/Damage/HitArmor1.ogg" range="800" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken">
-        <sound file="%ModDir%/Sounds/nuke.ogg" range="20000" volume="2.5" forceplay="true" />
-        <Explosion range="8000.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="90.0" severlimbsprobability="2" decal="explosion" decalsize="1.0" camerashake="1500" camerashakerange="50000" flashrange="20000" flashduration="5" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="7" penetration="1">
-          <Affliction identifier="explosiondamage" strength="3000" />
-          <Affliction identifier="burn" strength="2500" />
-          <Affliction identifier="radiationsickness" strength="500" />
-          <Affliction identifier="stun" strength="30" />
-        </Explosion>
-        <Explosion range="6500" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
-          <Affliction identifier="emp" strength="125" multiplybymaxvitality="true" />
-        </Explosion>
-        <Use />
-        <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="15" scalemax="25" colormultiplier="255,200,200,255" />
-        <SpawnItem identifier="scp_erdfallout" spawnposition="This" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" delay="0.01">
         <Remove />
       </StatusEffect>
     </Projectile>

@@ -226,7 +226,7 @@
     </MeleeWeapon>
     <SkillRequirementHint identifier="medical" level="75" />
   </Item>
-  <Item name="" description="" identifier="scp_painkillers" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
+  <Item name="" description="" identifier="scp_painkillers" category="Medical" Tags="smallitem,medical" maxstacksize="2" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.55" impactsoundtag="impact_soft" RequireAimToUse="True">
     <PreferredContainer primary="medcab" minamount="1" maxamount="2" spawnprobability="0.5" />
     <PreferredContainer primary="supplycab" minamount="0" maxamount="1" spawnprobability="0.5" />
     <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.15" />
@@ -241,15 +241,14 @@
     </Price>
     <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
       <RequiredSkill identifier="medical" level="30" />
-      <RequiredItem identifier="opium" mincondition="0.25" />
+      <RequiredItem identifier="opium" />
       <RequiredItem identifier="plastic" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="plastic" mincondition="0.1" outcondition="0.5" />
     </Deconstruct>
     <SuitableTreatment type="organdamage" suitability="10" />
-    <InventoryIcon texture="%ModDir%/Medical/medical.png" sourcerect="264,30,22,38" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="264,30,22,38" depth="0.6" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Medical/medical.png" sourcerect="265,30,22,38" depth="0.6" origin="0.5,0.5" />
     <Body width="25" height="40" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-20" disabledeltatime="true" />
@@ -267,7 +266,6 @@
         <Remove />
       </StatusEffect>
     </MeleeWeapon>
-    <SkillRequirementHint identifier="medical" level="20" />
   </Item>
   <Item name="" identifier="scp_firelatexhot" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,syringe" description="" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
