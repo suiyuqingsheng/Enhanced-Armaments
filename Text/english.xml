@@ -136,9 +136,9 @@
   <entityname.scp_ksg>Coalition Oppressor Shotgun</entityname.scp_ksg>
   <entitydescription.scp_ksg>A modern 12 gauge pump action shotgun derived from an unconventional American design, utilising 2 switchable tubes allowing for significantly greater capacity over most shotguns.</entitydescription.scp_ksg>
   <entityname.scp_scar17>Coalition Battle Rifle</entityname.scp_scar17>
-  <entitydescription.scp_scar17>A large 7.62x51mm short stroke Battle Rifle chambering a powerful, battle tested cartridge. It is favoured by Coalition members who use it given it's effectiveness against both unarmoured and armoured targets.</entitydescription.scp_scar17>
+  <entitydescription.scp_scar17>A large 7.62x51mm short stroke rifle chambering a powerful, combat tested cartridge. It is favoured by Coalition members who use it given it's effectiveness against both unarmoured and armoured targets.</entitydescription.scp_scar17>
   <entityname.scp_g3>Renegade Battle Rifle</entityname.scp_g3>
-  <entitydescription.scp_g3>A 7.62x51mm Battle Rifle based off an old German design and is used predominantly by the Separatists, with it's longer barrel providing more muzzle energy. However, the weapon uses a large, heavy bolt and off-axis stock, which significantly worsens recoil.</entitydescription.scp_g3>
+  <entitydescription.scp_g3>A 7.62x51mm Battle Rifle based off an old German design and is used predominantly by the Separatists, with it's longer barrel providing more muzzle energy. However, the weapon uses a large, heavy bolt and off-axis stock, which significantly worsens felt recoil.</entitydescription.scp_g3>
   <entityname.scp_scar20>Coalition Marksman Rifle</entityname.scp_scar20>
   <entitydescription.scp_scar20>A 7.62x51mm Marksman Rifle based off of the Battle Rifle, providing a longer free floating barrel for excellent accuracy, the large optic and long dimensions however make it very difficult for an inexperienced user to quickly fire accurately.</entitydescription.scp_scar20>
   <entityname.scp_tabuk>Renegade Marksman Rifle</entityname.scp_tabuk>
@@ -390,7 +390,7 @@
   <entityname.scp_railgunlauncher>Portable Railgun Cannon</entityname.scp_railgunlauncher>
   <entitydescription.scp_railgunlauncher>A humongous launcher with large electromagnets that require a huge amount of power, however it can wreak havoc on an unprepared outpost or submarine.</entitydescription.scp_railgunlauncher>
   <entityname.scp_vector>Prototype Submachine Gun</entityname.scp_vector>
-  <entitydescription.scp_vector>A boxy 9x19mm SMG using a unique delayed blowback operation for recoil mitigation purposes, this allows for an immensely fast hyperburst without the overwhelming recoil.</entitydescription.scp_vector>
+  <entitydescription.scp_vector>A boxy multi-calibre 9x19 and 11.4x23mm SMG using a unique delayed blowback operation for recoil mitigation purposes, this allows for an immensely fast hyperburst without the overwhelming recoil.</entitydescription.scp_vector>
   <entityname.scp_customrifle>Veteran's Rifle</entityname.scp_customrifle>
   <entitydescription.scp_customrifle>A 12.7x55mm Bolt Action Rifle not often seen given it's calibre, however is significantly more powerful than it's predecessor and is very hard to handle upon firing.</entitydescription.scp_customrifle>
   <entityname.scp_aa12>Prototype Combat Shotgun</entityname.scp_aa12>
@@ -403,15 +403,15 @@
   <entitydescription.scp_coilgunclip>A 20 round clip containing 11mm Durasteel slugs meant to be projected at hypersonic speeds.</entitydescription.scp_coilgunclip>
   <!--weapons_meleeweapons-->
   <entityname.scp_m9bayonet>Combat Knife</entityname.scp_m9bayonet>
-  <entitydescription.scp_m9bayonet>A rugged fighting knife intended for hand to hand combat, being significantly more capable than the more common Diving Knife.</entitydescription.scp_m9bayonet>
+  <entitydescription.scp_m9bayonet>A rugged fighting knife intended for hand to hand combat, though still performs very poorly against any form of armour.</entitydescription.scp_m9bayonet>
   <entityname.scp_m9bayonettitan>Titanium Combat Knife</entityname.scp_m9bayonettitan>
   <entitydescription.scp_m9bayonettitan>A combat knife made mostly out of Titanium, providing better characteristics against armoured targets.</entitydescription.scp_m9bayonettitan>
   <entityname.scp_improvmachete>Makeshift Machete</entityname.scp_improvmachete>
   <entitydescription.scp_improvmachete>A crude looking machete ideal for an engineer or mechanic to defend themselves, but does a poor job against armour.</entitydescription.scp_improvmachete>
   <entityname.scp_machete>Machete</entityname.scp_machete>
-  <entitydescription.scp_machete>A multi-purpose blade originally designed for combat and cutting through fauna. Unlike most blades this has the capability of penetrating armour to some degree.</entitydescription.scp_machete>
+  <entitydescription.scp_machete>A large blade used for more utilitarian jobs than the diving knife, though it's capable of doing decent damge to armour.</entitydescription.scp_machete>
   <entityname.scp_dementonitemachete>Dementonite Machete</entityname.scp_dementonitemachete>
-  <entitydescription.scp_dementonitemachete>A heavy and sturdy blade capable of inflicting significantly more damage upon unarmoured and armoured targets alike.</entitydescription.scp_dementonitemachete>
+  <entitydescription.scp_dementonitemachete>A heavy and sturdy blade more designed for a combat role, made to be more capable against armour.</entitydescription.scp_dementonitemachete>
   <entityname.scp_physicoriumsword>Physicorium Tactical Sword</entityname.scp_physicoriumsword>
   <entitydescription.scp_physicoriumsword>A large yet light blade made of Physicorium, capable of cutting through significant amounts of armour.</entitydescription.scp_physicoriumsword>
   <entityname.scp_dementonitemachetelatex>Preso Latex Coated Dementonite Machete</entityname.scp_dementonitemachetelatex>
@@ -662,7 +662,7 @@
   <entityname.scp_renegadespecialrig>Renegade Special Carrier Rig</entityname.scp_renegadespecialrig>
   <entitydescription.scp_renegadespecialrig>An incredibly bulky looking vest made to be the Separatist's cheaper alternative to the Coalition's Special Rig, however the lack of advanced materials makes the vest incredibly cumbersome.</entitydescription.scp_renegadespecialrig>
   <entityname.scp_simplehelmet>Improvised Combat Helmet</entityname.scp_simplehelmet>
-  <entitydescription.scp_simplehelmet>A simple steel and rubber helmet that provides basic protection against sharp objects, however provides minimal protection against projectiles given the helmet's quality and materials.</entitydescription.scp_simplehelmet>
+  <entitydescription.scp_simplehelmet>A very basic steel helmet that provides some level protection against sharp objects, however provides minimal protection against projectiles given the helmet's quality and materials.</entitydescription.scp_simplehelmet>
   <entityname.scp_combathelmet>Combat Helmet</entityname.scp_combathelmet>
   <entitydescription.scp_combathelmet>An upgrade package to the standard issue Coalition headgear for better protection against the ever increasing proliferation of rifles and AP projectiles. it has a ballistic mandible and visor instead of a simple faceshield, worsening field of view.</entitydescription.scp_combathelmet>
   <entityname.scp_heavycombathelmet>Heavy Combat Helmet</entityname.scp_heavycombathelmet>
@@ -1135,6 +1135,7 @@
   <dialogcombatnoweapons>WHERE THE HELL ARE THE GUNS?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>NEED A FORCE MULTIPLIER HERE!</dialogcombatnoweapons>
   <dialogcombatnoweapons>Security get your asses over here I need someone with a gun!</dialogcombatnoweapons>
+  <dialogcombatnoweapons>Come here you bloody cad en-garde where's my weaponry-I don't have any weaponry!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I CAN'T FIGHT ANYONE WITHOUT A WEAPON YOU KNOW?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>AH YES SECURITY WITH THEIR INFINITE WISDOM HAS HOARDED EVERY GUN, WHERE IS ANYTHING I CAN USE?!</dialogcombatnoweapons>
   <dialogcombatnoweapons>I'M STARTING TO FEEL PRETTY NAKED WITHOUT A GUN HERE!</dialogcombatnoweapons>

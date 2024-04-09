@@ -162,13 +162,23 @@
     </ItemContainer>
   </Item>
   <Item name="" identifier="scp_chemdoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
-    <PreferredContainer primary="toxcab" spawnprobability="1" notcampaign="false" />
+    <PreferredContainer primary="toxcab" spawnprobability="1" />
     <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
     <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
     <Body width="35" height="40" density="8" />
     <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
     <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
       <GuiFrame relativesize="0.38,0.76" anchor="Center" style="scp_cheminfo" hidedragicons="true" />
+    </Terminal>
+  </Item>
+  <Item name="" identifier="scp_weaponcraftinfodoc" descriptionidentifier="" allowstealingalways="true" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="storagecab" spawnprobability="1" />
+    <InventoryIcon name="strangepaperinv" texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="214,200,50,50" origin="0.5,0.5" />
+    <Sprite texture="Content/Map/Outposts/Art/FactionItems.png" sourcerect="367,194,12,44" origin="0.5,0.5" depth="0.8" />
+    <Body width="35" height="40" density="8" />
+    <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
+    <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" AutoHideScrollbar="true" readonly="true" autoscrolltobottom="false" linestartsymbol="" marginmultiplier="1.5" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.38,0.76" anchor="Center" style="scp_weaponcraftinfo" hidedragicons="true" />
     </Terminal>
   </Item>
 </Items>

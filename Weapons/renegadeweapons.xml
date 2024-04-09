@@ -28,7 +28,7 @@
       <RequiredItem identifier="scp_ak74m" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
       <RequiredItem identifier="titaniumaluminiumalloy" />
-      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="139,85,69,78" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="464,0,255,68" depth="0.55" origin="0.5,0.5" />
@@ -49,7 +49,7 @@
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -124,7 +124,7 @@
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="30" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -446,12 +446,12 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="467,69,176,65" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="45,-10" handle1="-30,-7" handle2="30,11" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.095" reloadnoskill="0.11" weapondamagemodifier="0.9" reloadskillrequirement="40" barrelpos="88,13" spread="10" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.095" reloadnoskill="0.12" penetrationmultiplier="0.8" reloadskillrequirement="40" barrelpos="88,13" spread="10" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/ak5451.ogg" type="OnUse" range="3000" selectionmode="Random" />
-      <Sound file="%ModDir%/Sounds/ak5451.ogg" type="OnUse" range="3000" frequencymultiplier="0.98" />
+      <Sound file="%ModDir%/Sounds/ak5451.ogg" type="OnUse" range="3000" frequencymultiplier="1.02" />
       <Sound file="%ModDir%/Sounds/ak5451.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
       <StatusEffect type="OnUse" target="This" Condition="-250" />
       <StatusEffect type="Always" target="This" Condition="5">
@@ -461,7 +461,7 @@
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.4" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="17.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -706,20 +706,21 @@
     </Price>
     <Deconstruct time="12">
       <Item identifier="scp_basicparts" />
-      <Item identifier="steel" />
+      <Item identifier="aluminium" />
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="25" requiresrecipe="false" amount="1">
       <RequiredSkill identifier="weapons" level="25" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
       <RequiredItem identifier="scp_aks74u" />
+      <RequiredItem identifier="aluminium" amount="2" />
       <RequiredItem identifier="plastic" />
     </Fabricate>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="70,87,68,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="233,375,254,75" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="45,-10" aimpos="60,-4" handle1="-50,-7" handle2="35,15" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.098" reloadnoskill="0.125" reloadskillrequirement="50" barrelpos="127,22" spread="7" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.098" reloadnoskill="0.135" reloadskillrequirement="50" weapondamagemodifier="1.1" penetrationmultiplier="1.15" barrelpos="127,22" spread="7" unskilledspread="25" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -734,7 +735,7 @@
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="55" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="13.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -774,7 +775,7 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="2.5" itemdamage="2" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="9" />
-        <Affliction identifier="bleeding" strength="6" probability="0.2" />
+        <Affliction identifier="bleeding" strength="6" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="gunshotwound" strength="8" probability="0.2" />
         <Affliction identifier="stun" strength="0.15" probability="0.15" />
@@ -889,8 +890,8 @@
         <sound file="%ModDir%/Sounds/pistoljam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="90" disabledeltatime="true" delay="4.55" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="4.0" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1.3" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -962,7 +963,7 @@
         <sound file="%ModDir%/Sounds/khjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.5" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.3" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="16.5" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1044,7 +1045,7 @@
         <sound file="%ModDir%/Sounds/machinegunjam.ogg" type="OnUse" range="900.0" loop="false" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="55" disabledeltatime="true" delay="10.2" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.9" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.25" setvalue="true" />
@@ -1105,7 +1106,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="69,249,67,74" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/shotguns.png" sourcerect="1,484,251,68" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="45,-10" aimpos="55,-5" handle1="-55,-10" handle2="41,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-10" aimpos="65,-2" handle1="-55,-10" handle2="41,12" holdangle="-35" msg="ItemMsgPickUpSelect" />
     <RangedWeapon reload="0.38" reloadnoskill="1" reloadskillrequirement="60" barrelpos="126,11" spread="11" unskilledspread="24" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -1123,8 +1124,8 @@
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.6" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26.0" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="2.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="45.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1372,7 +1373,7 @@
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/9mmsmg1.ogg" type="OnUse" range="2500" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/9mmsmg2.ogg" type="OnUse" range="2500" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="9.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1486,8 +1487,8 @@
         <sound file="%ModDir%/Sounds/pistoljam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="75" disabledeltatime="true" delay="4.65" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="2.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="2.25" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1582,10 +1583,10 @@
         <Affliction identifier="blunttrauma" strength="32" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="4.3" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="16" shockwave="false" flash="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="65.0" />
       </StatusEffect>
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="500.0" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" />
       </StatusEffect>
       <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="127ammo" />
@@ -1647,12 +1648,13 @@
     <Fabricate suitablefabricators="weaponfabricator,fabricator" requiredtime="27">
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredItem identifier="scp_basicparts" />
+      <RequiredItem identifier="scp_uzi" />
       <RequiredItem identifier="plastic" amount="2" />
-      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
     <Deconstruct time="12">
-      <Item identifier="steel" />
-      <Item identifier="plastic" />
+      <Item identifier="scp_basicparts" />
+      <Item identifier="aluminium" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="556,172,69,74" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="238,297,159,65" depth="0.55" origin="0.5,0.5" />
@@ -1666,15 +1668,15 @@
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="0.95" />
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse" target="This" Condition="-175" />
-      <StatusEffect type="Always" target="This" Condition="5">
+      <StatusEffect type="Always" target="This" Condition="3">
         <Conditional condition="gt 0" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="55" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="18.5" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1.2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="18.5" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1747,8 +1749,8 @@
         <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" frequencymultiplier="0.8" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="6" stackable="false" />
-      <StatusEffect type="OnUse">
-        <Explosion range="150.0" force="1.95" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="2.35" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="39" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
         <Use />
@@ -1835,7 +1837,7 @@
       <Sound file="%ModDir%/Sounds/Riotshotgun1.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/Riotshotgun2.ogg" type="OnUse" range="3000" />
       <Sound file="%ModDir%/Sounds/Riotshotgun3.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse" delay="0.4">
+      <StatusEffect type="OnUse" target="This" delay="0.4">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="1000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/shotgunload2.ogg" type="OnUse" range="1000" />
       </StatusEffect>
@@ -1847,7 +1849,7 @@
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2.8" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="25.0" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -1905,8 +1907,8 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="404,498,70,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="492,436,227,109" depth="0.55" origin="0.5,0.5" />
     <Body width="227" height="75" density="50" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="50,-5" handle1="-12,-1" handle2="30,16" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.16" reloadnoskill="0.25" reloadskillrequirement="70" barrelpos="105,15" spread="12.5" weapondamagemodifier="0.9" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-10" aimpos="55,-5" handle1="-13,1" handle2="30,18" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.16" reloadnoskill="0.33" reloadskillrequirement="70" barrelpos="99,17" spread="13.5" weapondamagemodifier="0.9" unskilledspread="40" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
@@ -1921,7 +1923,7 @@
         <sound file="%ModDir%/Sounds/ash12jam.ogg" type="OnUse" range="900.0" loop="false" volume="1.35" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="4.1" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="250.0" force="1.65" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2014,7 +2016,7 @@
         <sound file="%ModDir%/Sounds/arjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" frequencymultiplier="0.85" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="65" disabledeltatime="true" delay="5" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="0.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="13" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">

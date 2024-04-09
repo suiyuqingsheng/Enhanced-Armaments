@@ -40,7 +40,7 @@
       <Containable items="scp_556projectile" />
       <StatusEffect type="OnUse" target="This" condition="-3.3" disabledeltatime="true">
         <SpawnItem identifier="scp_556projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflesmall" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <ParticleEmitter particle="scp_spentcasingriflesmall" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -85,7 +85,7 @@
       <Containable items="scp_556projectile" />
       <StatusEffect type="OnUse" target="This" condition="-1.6" disabledeltatime="true">
         <SpawnItem identifier="scp_556projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflesmall" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <ParticleEmitter particle="scp_spentcasingriflesmall" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -163,7 +163,7 @@
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.6" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="30" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -192,7 +192,7 @@
   </Item>
   <!--Mossberg 590-->
   <Item name="" identifier="scp_m590" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" scale="0.55" impactsoundtag="weaponlightdrop">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.75" />
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.75" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="400" displaynonempty="true">
@@ -231,7 +231,7 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,6.0" colormultiplier="255,200,200,225" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/590.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse" delay="0.35">
+      <StatusEffect type="OnUse" target="This" delay="0.35">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="1000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/shotgunload2.ogg" type="OnUse" range="1000" />
       </StatusEffect>
@@ -243,7 +243,7 @@
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2.8" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -308,7 +308,7 @@
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.25" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="15.0,7.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,14.0" colormultiplier="255,200,200,200" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="100.0" />
       </StatusEffect>
       <RequiredItems items="arevolverround" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -479,7 +479,7 @@
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="10.0,3.5" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,8.0" colormultiplier="255,200,200,200" />
       <Sound file="%ModDir%/Sounds/deagle.ogg" type="OnUse" volume="1.1" range="3000" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="4.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="55.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -682,7 +682,7 @@
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.05" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6,3.0" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,6.0" colormultiplier="255,200,200,200" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20.0" />
       </StatusEffect>
       <RequiredItems items="357ammo,revolverround" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -752,7 +752,7 @@
   </Item>
   <!--SG550-->
   <Item name="" identifier="scp_sg550" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.45" impactsoundtag="weaponlightdrop">
-    <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="0.6" notcampaign="true" />
+    <PreferredContainer primary="secarmcab" minamount="1" maxamount="1" spawnprobability="0.6" notcampaign="true" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="650" displaynonempty="true" minleveldifficulty="10">
@@ -800,7 +800,7 @@
         <sound file="%ModDir%/Sounds/arjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="9.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -871,7 +871,7 @@
         <sound file="%ModDir%/Sounds/akjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="45" disabledeltatime="true" delay="3.1" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1" shockwave="false" flash="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1074,7 +1074,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="491,320,227,109" depth="0.55" origin="0.5,0.5" />
     <Body width="227" height="75" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-6" aimpos="42,-3" handle1="5,-10" handle2="30,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.175" reloadnoskill="0.5" reloadskillrequirement="70" barrelpos="105,15" spread="10" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.185" reloadnoskill="0.5" reloadskillrequirement="70" barrelpos="105,15" spread="10" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="13.0,5.0" colormultiplier="255,200,200,200" />
@@ -1091,7 +1091,7 @@
         <sound file="%ModDir%/Sounds/ash12jam.ogg" type="OnUse" range="900.0" loop="false" volume="1.15" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="4.4" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="45.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1167,7 +1167,7 @@
       <Containable items="scp_127x55duraprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
         <SpawnItem identifier="scp_127x55duraprojectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.28" scalemax="0.28" />
+        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="0" anglemax="45" velocitymin="900" velocitymax="1300" copyentityangle="true" scalemin="0.28" scalemax="0.28" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -1303,7 +1303,7 @@
       <Containable items="scp_9x19projectile" />
       <StatusEffect type="OnUse" target="This" condition="-6.3" disabledeltatime="true">
         <SpawnItem identifier="scp_9x19projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="350" velocitymax="450" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -1318,9 +1318,9 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.3" severlimbsprobability="0.05">
         <Affliction identifier="bleeding" strength="8" />
-        <Affliction identifier="bleeding" strength="9" probability="0.25" />
-        <Affliction identifier="gunshotwound" strength="14" />
-        <Affliction identifier="gunshotwound" strength="8" probability="0.3" />
+        <Affliction identifier="bleeding" strength="14" probability="0.3" />
+        <Affliction identifier="gunshotwound" strength="15" />
+        <Affliction identifier="gunshotwound" strength="7.5" probability="0.35" />
         <Affliction identifier="stun" strength="0.1" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1370,7 +1370,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/451.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1447,7 +1447,7 @@
         <Affliction identifier="bleeding" strength="12.5" />
         <Affliction identifier="bleeding" strength="12.5" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="gunshotwound" strength="10" probability="0.4" />
+        <Affliction identifier="gunshotwound" strength="15" probability="0.4" />
         <Affliction identifier="stun" strength="0.1" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1502,7 +1502,7 @@
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/p226.ogg" type="OnUse" range="3000" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="4.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1570,7 +1570,7 @@
         <sound file="%ModDir%/Sounds/arjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.6" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="18.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -1817,7 +1817,7 @@
         <sound file="%ModDir%/Sounds/machinegunjam.ogg" type="OnUse" range="900.0" loop="false" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="65" disabledeltatime="true" delay="10.2" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.85" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="23" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.3" setvalue="true" />
@@ -1879,7 +1879,7 @@
       <Containable items="scp_762natoprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
         <SpawnItem identifier="scp_762natoprojectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflemed" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+        <ParticleEmitter particle="scp_spentcasingriflemed" particleamount="1" anglemin="70" anglemax="100" velocitymin="350" velocitymax="600" copyentityangle="true" scalemin="0.37" scalemax="0.37" />
         <ParticleEmitter particle="scp_mglink" particleamount="1" anglemin="70" anglemax="100" velocitymin="90" velocitymax="175" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
@@ -1927,7 +1927,7 @@
       <ParticleEmitter particle="muzzleflash" particleamount="1" scalemultiplier="1,1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/590.ogg" type="OnUse" range="3000" selectionmode="all" />
       <Sound file="%ModDir%/Sounds/t5000.ogg" type="OnUse" range="1000" volume="0.6" frequencymultiplier="1.1" />
-      <StatusEffect type="OnUse" delay="0.5">
+      <StatusEffect type="OnUse" target="This" delay="0.5">
         <Sound file="%ModDir%/Sounds/shotgunload1.ogg" type="OnUse" range="3000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/shotgunload2.ogg" type="OnUse" range="3000" />
       </StatusEffect>
@@ -1939,7 +1939,7 @@
         <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.12" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="35.0" />
       </StatusEffect>
       <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -2011,7 +2011,7 @@
         <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="55" disabledeltatime="true" delay="5.3" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2089,7 +2089,7 @@
         <sound file="%ModDir%/Sounds/battleriflejam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="5.3" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="26" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2152,7 +2152,7 @@
       <Containable items="scp_762natoprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-5" disabledeltatime="true">
         <SpawnItem identifier="scp_762natoprojectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflemed" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.35" scalemax="0.35" />
+        <ParticleEmitter particle="scp_spentcasingriflemed" particleamount="1" anglemin="70" anglemax="100" velocitymin="450" velocitymax="600" copyentityangle="true" scalemin="0.4" scalemax="0.4" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -2227,7 +2227,7 @@
   </Item>
   <!--SMG-9-->
   <Item name="" identifier="scp_smg9" description="" category="Weapon" subcategory="Coalition" tags="smallitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.45" impactsoundtag="weaponlightdrop">
-    <PreferredContainer primary="secarmcab" minamount="1" maxamount="2" spawnprobability="1" />
+    <PreferredContainer primary="secarmcab" minamount="1" maxamount="1" spawnprobability="1" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="300" displaynonempty="true">
@@ -2268,7 +2268,7 @@
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
       <Sound file="%ModDir%/Sounds/9mmsmg1.ogg" type="OnUse" range="2500" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/9mmsmg2.ogg" type="OnUse" range="2500" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2328,7 +2328,7 @@
       <Containable items="scp_9x19projectile" />
       <StatusEffect type="OnUse" target="This" condition="-3.4" disabledeltatime="true">
         <SpawnItem identifier="scp_9x19projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -2369,7 +2369,7 @@
       <Containable items="scp_9x19projectile" />
       <StatusEffect type="OnUse" target="This" condition="-2" disabledeltatime="true">
         <SpawnItem identifier="scp_9x19projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -2415,7 +2415,7 @@
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" selectionmode="Random" />
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="0.95" />
       <Sound file="%ModDir%/Sounds/45smg1.ogg" type="OnUse" range="2500" frequencymultiplier="1.02" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="1.2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="15.0" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2473,7 +2473,7 @@
       <Containable items="scp_45projectile" />
       <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
         <SpawnItem identifier="scp_45projectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="350" velocitymax="450" copyentityangle="true" scalemin="0.55" scalemax="0.55" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -2564,10 +2564,10 @@
       <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="0" velocitymax="0" scalemin="2" scalemax="2.75" />
       <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="1" scalemax="1.25" distancemax="50" anglemin="-20" anglemax="20" copyentityangle="true" colormultiplier="255,200,200,225" />
       <Sound file="%ModDir%/Sounds/ar50.ogg" type="OnUse" range="5500" volume="1.85" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="8" shockwave="false" flash="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="60.0" />
       </StatusEffect>
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="500.0" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">
@@ -2794,8 +2794,8 @@
     <Body width="23" height="10" density="40" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="1">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
-      <Attack structuredamage="0.5" targetforce="10" itemdamage="8" severlimbsprobability="0.2" penetration="0.15">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.75" />
+      <Attack structuredamage="0.5" targetforce="10" itemdamage="8" severlimbsprobability="0.2" penetration="0.2">
         <Affliction identifier="bleeding" strength="35" />
         <Affliction identifier="bleeding" strength="25" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="45" />
@@ -2803,53 +2803,10 @@
         <Affliction identifier="stun" strength="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemin="1.2" scalemax="1.6" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
-      </StatusEffect>
-    </Projectile>
-  </Item>
-  <Item name="" description="" identifier="scp_12gbreachslug" category="Weapon" maxstacksize="40" maxstacksizecharacterinventory="10" interactthroughwalls="true" cargocontaineridentifier="scp_ammocrate" tags="smallitem,shotgunammo,ehaammo" Scale="0.5" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="secarmcab" />
-    <Price baseprice="55" displaynonempty="true" minleveldifficulty="5">
-      <Price storeidentifier="merchantoutpost" minavailable="2" maxavailable="6" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" maxavailable="4" />
-      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.95" minavailable="5" maxavailable="10" />
-      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
-      <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="5" maxavailable="10" />
-    </Price>
-    <Deconstruct time="3">
-      <Item identifier="plastic" outcondition="0.2" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="ammofabricator" requiredtime="20" amount="10">
-      <RequiredSkill identifier="weapons" level="25" />
-      <RequiredItem identifier="plastic" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
-      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
-    </Fabricate>
-    <InventoryIcon name="12gsluginv" texture="%ModDir%/Ammo/shotgunshells.png" sourcerect="98,48,45,46" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/shotgunshells.png" sourcerect="0,134,22,10" depth="0.55" origin="0.5,0.5" />
-    <Body width="23" height="10" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="15">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,100" scalemultiplier="1,0.5" />
-      <Attack structuredamage="0.5" targetforce="9" itemdamage="30" severlimbsprobability="0.2">
-        <Affliction identifier="bleeding" strength="15" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="explosiondamage" strength="10" probability="0.25" />
-        <Affliction identifier="stun" strength="0.2" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="10" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-25" anglemax="25" particleamount="6" velocitymin="-400" velocitymax="-800" scalemin="0.5" scalemax="1" />
       </StatusEffect>
     </Projectile>
   </Item>
@@ -3100,7 +3057,7 @@
       <Containable items="scp_9x19approjectile" />
       <StatusEffect type="OnUse" target="This" condition="-6.2" disabledeltatime="true">
         <SpawnItem identifier="scp_9x19approjectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="400" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
+        <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="350" velocitymax="450" copyentityangle="true" scalemin="0.6" scalemax="0.6" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -3113,9 +3070,9 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,135" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="0.2" itemdamage="4" severlimbsprobability="0.05" penetration="0.1">
-        <Affliction identifier="bleeding" strength="10" />
-        <Affliction identifier="bleeding" strength="6" probability="0.15" />
+      <Attack structuredamage="1.0" targetforce="0.2" itemdamage="4" severlimbsprobability="0.05" penetration="0.15">
+        <Affliction identifier="bleeding" strength="6" />
+        <Affliction identifier="bleeding" strength="9" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="15" />
         <Affliction identifier="explosiondamage" strength="8" probability="0.25" />
         <Affliction identifier="stun" strength="0.1" probability="0.1" />
@@ -3294,7 +3251,7 @@
   </Item>
   <!--Colt Anaconda-->
   <Item name="" identifier="scp_anaconda" description="" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" category="Weapon" subcategory="Coalition" impactsoundtag="weaponlightdrop" scale="0.4">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.175" />
+    <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" minleveldifficulty="15" />
     <Price baseprice="750" displaynonempty="true" minleveldifficulty="7">
@@ -3334,7 +3291,7 @@
       <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.15" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8,3.5" colormultiplier="255,200,200,200" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="2.0,7.0" colormultiplier="255,200,200,200" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="5.4" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25.0" />
       </StatusEffect>
       <RequiredItems items="44ammo,44_round" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -3468,7 +3425,7 @@
   </Item>
   <!--The first weapon in EHA bruh-->
   <Item name="" identifier="scp_mdr" description="" category="Weapon" subcategory="Coalition" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" cargocontaineridentifier="scp_weaponcrate" Scale="0.45" impactsoundtag="weaponlightdrop">
-    <PreferredContainer primary="secarmcab" minamount="0" maxamount="1" spawnprobability="0.2" />
+    <PreferredContainer primary="secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.08" minleveldifficulty="10" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="700" displaynonempty="true" minleveldifficulty="15">
@@ -3507,7 +3464,7 @@
       <Sound file="%ModDir%/Sounds/5.561.ogg" type="OnUse" range="3000" frequencymultiplier="1.02" />
       <StatusEffect type="OnUse" target="This" reload="0.4" setvalue="true" delay="0.1" />
       <StatusEffect type="OnUse" target="This" reload="0.09" setvalue="true" delay="0.5" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Explosion range="150.0" force="0.8" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="9" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Contained">

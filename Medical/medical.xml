@@ -482,7 +482,7 @@
     <Body width="30" height="55" density="20" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.5" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="this">
         <Sound file="%ModDir%/Sounds/ethanoldrink.ogg" range="600" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="UseTarget" delay="2" duration="20">
@@ -719,7 +719,7 @@
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="poison" type="OnUse" target="UseTarget">
@@ -752,7 +752,7 @@
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="poison" type="OnUse" target="UseTarget">
@@ -784,7 +784,7 @@
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="60">
@@ -816,7 +816,7 @@
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-50.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="poison" type="OnUse" target="UseTarget">
@@ -848,7 +848,7 @@
     <Body width="35" height="65" density="20" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="-5,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="This">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="600" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" duration="60">

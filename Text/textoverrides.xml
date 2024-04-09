@@ -46,7 +46,7 @@
     <entityname.magnesium>Magnesium</entityname.magnesium>
     <entitydescription.magnesium>An alkali metal that is popular as a propellant on Europa for various low calibre cartridges and some medicines.</entitydescription.magnesium>
     <entityname.flashpowder>Flash Powder</entityname.flashpowder>
-    <entitydescription.flashpowder>A mixture of metallic fuel and oxidizer, it is extensively used in large calibre ammunition for providing adequate velocities.</entitydescription.flashpowder>
+    <entitydescription.flashpowder>A mixture of metallic fuel and oxidizer, it is extensively used in large calibre ammunition for providing adequate chamber pressures.</entitydescription.flashpowder>
     <entityname.lead>Lead</entityname.lead>
     <entitydescription.lead>A heavy metal that is easy to melt and cast with. This material is in extremely high demand due to it's use in ammunition and radiation shielding.</entitydescription.lead>
     <entityname.grenadelauncher>Surplus Grenade Launcher</entityname.grenadelauncher>

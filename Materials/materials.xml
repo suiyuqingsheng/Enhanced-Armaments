@@ -98,7 +98,7 @@
   <Item name="" identifier="scp_pistolkit" description="" category="material" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.25" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" minleveldifficulty="5" />
-    <Price baseprice="500" displaynonempty="true" minleveldifficulty="5">
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="5">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -111,11 +111,11 @@
       <RequiredSkill identifier="mechanical" level="20" />
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="steel" amount="2" />
-      <RequiredItem identifier="titanium" />
+      <RequiredItem identifier="ballisticfiber" />
     </Fabricate>
     <Deconstruct time="25">
       <Item identifier="plastic" copycondition="true" />
-      <Item identifier="steel" copycondition="true" />
+      <Item identifier="ballisticfiber" copycondition="true" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,0,148,71" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,0,148,71" depth="0.55" origin="0.5,0.5" />
@@ -130,7 +130,7 @@
   <Item name="" identifier="scp_shotgunkit" description="" category="material" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" minamount="0" maxamount="1" spawnprobability="0.15" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.075" />
-    <Price baseprice="700" displaynonempty="true" minleveldifficulty="8">
+    <Price baseprice="900" displaynonempty="true" minleveldifficulty="8">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -141,14 +141,13 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredSkill identifier="mechanical" level="25" />
-      <RequiredItem identifier="plastic" amount="4" />
-      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" amount="3" />
       <RequiredItem identifier="aluminium" amount="3" />
-      <RequiredItem identifier="titaniumaluminiumalloy" />
+      <RequiredItem identifier="ballisticfiber" amount="2" />
     </Fabricate>
     <Deconstruct time="25">
-      <Item identifier="steel" copycondition="true" />
-      <Item identifier="titaniumaluminiumalloy" copycondition="true" />
+      <Item identifier="aluminium" copycondition="true" />
+      <Item identifier="ballisticfiber" copycondition="true" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/Materials/materials.png" sourcerect="0,71,148,70" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Materials/materials.png" sourcerect="0,71,148,70" depth="0.55" origin="0.5,0.5" />
@@ -163,7 +162,7 @@
   <Item name="" identifier="scp_riflekit" description="" category="material" tags="mediumitem" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" scale="0.25">
     <PreferredContainer primary="storagecab" />
     <PreferredContainer primary="wreckstoragecab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.06" minleveldifficulty="15" />
-    <Price baseprice="900" displaynonempty="true" minleveldifficulty="20">
+    <Price baseprice="1200" displaynonempty="true" minleveldifficulty="20">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
       <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
@@ -206,10 +205,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="40">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredSkill identifier="mechanical" level="40" />
-      <RequiredItem identifier="steel" amount="4" />
-      <RequiredItem identifier="ballisticfiber" amount="4" />
-      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
-      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="scp_riflekit" />
+      <RequiredItem identifier="ballisticfiber" amount="2" />
+      <RequiredItem identifier="copper" amount="6" />
     </Fabricate>
     <Deconstruct time="25">
       <Item identifier="steel" copycondition="true" />
@@ -272,9 +270,9 @@
     <Fabricate suitablefabricators="fabricator" requiredtime="50">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredSkill identifier="mechanical" level="55" />
+      <RequiredItem identifier="scp_riflekit" />
       <RequiredItem identifier="scp_durasteel" amount="2" />
       <RequiredItem identifier="dementonite" amount="2" />
-      <RequiredItem identifier="plastic" amount="4" />
     </Fabricate>
     <Deconstruct time="25">
       <Item identifier="plastic" copycondition="true" />

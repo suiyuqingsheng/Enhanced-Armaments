@@ -45,7 +45,7 @@
           <sound file="%ModDir%/Sounds/x95jam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Contained">
@@ -54,7 +54,7 @@
         <RequiredItems items="smgammo" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="30" />
       </RangedWeapon>
-      <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-39,-23" containedspritedepth="0.551" containedstateindicatorstyle="bullet">
+      <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-40,-16" containedspritedepth="0.551" containedstateindicatorstyle="bullet">
         <Containable items="smgammo" />
       </ItemContainer>
       <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
@@ -102,7 +102,7 @@
         <Containable items="smground" />
         <StatusEffect type="OnUse" target="This" condition="-4" disabledeltatime="true">
           <SpawnItem identifiers="smground" spawnposition="ThisInventory" />
-          <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.7" scalemax="0.7" />
+          <ParticleEmitter particle="scp_spentcasingpistol" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="350" copyentityangle="true" scalemin="0.55" scalemax="0.55" />
         </StatusEffect>
       </ItemContainer>
       <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -170,7 +170,7 @@
         <Sound file="%ModDir%/Sounds/Revolver1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
         <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" />
         <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="3" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="8.0" />
         </StatusEffect>
         <RequiredItems items="revolverammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -270,10 +270,10 @@
           <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="3.5" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="12.0" />
         </StatusEffect>
-        <StatusEffect type="OnUse" delay="0.6">
+        <StatusEffect type="OnUse" target="This" delay="0.6">
           <Sound file="Content/Items/Weapons/ShotgunLoad1.ogg" type="OnUse" range="3000" selectionmode="Random" />
           <Sound file="Content/Items/Weapons/ShotgunLoad2.ogg" type="OnUse" range="3000" />
           <Sound file="Content/Items/Weapons/ShotgunLoad3.ogg" type="OnUse" range="3000" />
@@ -372,13 +372,13 @@
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <Sound file="%ModDir%/Sounds/HarpoonGun1.ogg" type="OnUse" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="5" shockwave="false" smoke="false" flames="false" flash="false" sparks="false" underwaterbubble="false" camerashake="6.0" />
         </StatusEffect>
         <RequiredItems items="harpoonammo" type="Contained" msg="ItemMsgSpearRequired" />
         <RequiredSkill identifier="weapons" level="40" />
       </RangedWeapon>
-      <ItemContainer itempos="27,10" iteminterval="0,-4" hideitems="false" capacity="1" maxstacksize="6" containedstateindicatorslot="0" containedstateindicatorstyle="spear" containedspritedepths="0.551,0.552,0.553,0.554,0.555,0.556">
+      <ItemContainer itempos="80,10" iteminterval="0,-4" hideitems="false" capacity="1" maxstacksize="6" containedstateindicatorslot="0" containedstateindicatorstyle="spear" containedspritedepths="0.551,0.552,0.553,0.554,0.555,0.556">
         <Containable items="harpoonammo" />
         <SlotIcon slotindex="0" texture="Content/UI/ContainerIndicators.png" sourcerect="1,123,120,29" origin="0.5,0.5" />
         <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
@@ -405,18 +405,18 @@
       <InventoryIcon name="deadeyeinv" texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="551,0,74,76" origin="0.5,0.5" />
       <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="8,217,159,51" depth="0.55" origin="0.5,0.5" />
       <Body width="140" height="60" density="50" />
-      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-15" aimpos="45,-10" handle1="-31,-10" handle2="18,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-      <RangedWeapon reload="0.09" reloadnoskill="0.175" holdtrigger="true" weapondamagemodifier="1.5" barrelpos="79,15" spread="5" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-15" aimpos="55,-3" handle1="-34,-17" handle2="18,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
+      <RangedWeapon reload="0.08" reloadnoskill="0.175" holdtrigger="true" weapondamagemodifier="1.5" barrelpos="79,15" spread="3" unskilledspread="17" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
         <Sound file="%ModDir%/Sounds/csmg1.ogg" type="OnUse" range="3000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/csmg1.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
         <Sound file="%ModDir%/Sounds/csmg1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
-        <StatusEffect type="OnUse" target="This" reload="0.65" setvalue="true" delay="0.15" />
-        <StatusEffect type="OnUse" target="This" reload="0.09" setvalue="true" delay="0.5" />
-        <StatusEffect type="OnUse">
-          <Explosion range="150.0" force="1.75" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
+        <StatusEffect type="OnUse" target="This" reload="0.55" setvalue="true" delay="0.15" />
+        <StatusEffect type="OnUse" target="This" reload="0.08" setvalue="true" delay="0.4" />
+        <StatusEffect type="OnUse" target="This">
+          <Explosion range="150.0" force="1.75" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="17.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Contained">
           <Use />
@@ -425,7 +425,7 @@
         <RequiredSkill identifier="weapons" level="65" />
       </RangedWeapon>
       <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
-        <Containable items="smgammo" hide="false" itempos="-30,-13" />
+        <Containable items="smgammo" hide="false" itempos="-30,-10" />
         <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
         <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
           <Containable items="flashlight" hide="false" itempos="25,1" setactive="true" />
@@ -463,7 +463,7 @@
           <sound file="%ModDir%/Sounds/dbreload.ogg" type="OnUse" range="500.0" loop="false" volume="1.25" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="100" disabledeltatime="true" delay="2.8" stackable="false" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
         </StatusEffect>
         <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -500,7 +500,7 @@
       <InventoryIcon name="handcannoninv" texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="500,84,42,65" origin="0.5,0.5" />
       <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="1,491,130,56" depth="0.55" origin="0.5,0.5" />
       <Body width="106" height="49" density="70" />
-      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-47,-6" msg="ItemMsgPickUpSelect" />
+      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-52,-9" msg="ItemMsgPickUpSelect" />
       <RangedWeapon reload="2" reloadnoskill="5" reloadskillrequirement="95" barrelpos="65,9" spread="2" holdtrigger="true" unskilledspread="15" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.5">
         <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
@@ -512,7 +512,7 @@
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="5.0,16.0" colormultiplier="255,200,200,200" />
         <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.5,0.5" colormultiplier="255,200,200,255" />
         <ParticleEmitter particle="weldspark" particleamount="15" velocitymin="1500" velocitymax="2500" anglemin="-35" anglemax="35" scalemin="0.75" scalemax="1.2" copyentityangle="true" colormultiplier="255,200,200,225" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="300.0" force="40" shockwave="true" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="175.0" />
         </StatusEffect>
         <RequiredItems items="handcannonammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -615,7 +615,7 @@
         <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
         <Sound file="%ModDir%/Sounds/assaultrifle1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Contained">
@@ -749,7 +749,7 @@
           <sound file="%ModDir%/Sounds/shotgunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3.6" stackable="false" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
         </StatusEffect>
         <RequiredItems items="shotgunammo" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -813,7 +813,7 @@
       </Projectile>
       <Upgrade gameversion="0.10.0.0" scale="0.5" />
     </Item>
-    <Item name="" identifier="spear" description="" category="Weapon" maxstacksize="12" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="mediumitem,harpoonammo" Scale="0.5" impactsoundtag="impact_metal_light">
+    <Item name="" identifier="spear" description="" category="Weapon" maxstacksize="12" maxstacksizecharacterinventory="6" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,harpoonammo" Scale="0.5" impactsoundtag="impact_metal_light">
       <PreferredContainer primary="harpoongun" minamount="6" maxamount="6" spawnprobability="1" />
       <PreferredContainer primary="scp_harpoonlauncher" minamount="6" maxamount="9" spawnprobability="0.5" />
       <PreferredContainer primary="armcab" minamount="0" maxamount="5" spawnprobability="0.25" />
@@ -848,7 +848,9 @@
       <Projectile characterusable="false" launchimpulse="20.0" sticktocharacters="true" sticktoitems="false" sticktostructures="false" stickpermanently="true">
         <Attack structuredamage="20" itemdamage="0" targetforce="5" severlimbsprobability="0.1">
           <Affliction identifier="bleeding" strength="30" />
-          <Affliction identifier="lacerations" strength="30" />
+          <Affliction identifier="bleeding" strength="15" probability="0.25" />
+          <Affliction identifier="lacerations" strength="20" />
+          <Affliction identifier="lacerations" strength="20" probability="0.35" />
           <Affliction identifier="stun" strength="0.3" />
         </Attack>
         <StatusEffect type="OnActive" target="UseTarget,This" checkconditionalalways="true" comparison="And">
@@ -900,7 +902,7 @@
       <InventoryIcon name="glinv" texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="426,80,62,73" origin="0.5,0.5" />
       <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="3,426,198,59" depth="0.55" origin="0.5,0.5" />
       <Body width="170" height="40" density="50" />
-      <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="40,-20" aimpos="45,-10" handle1="-33,-15" handle2="26,5" holdangle="-25" />
+      <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="50,-20" aimpos="55,0" handle1="-33,-15" handle2="26,5" holdangle="-25" />
       <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
         <sprite name="Grenade Launcher Worn" texture="%ModDir%/Weapons/vanillaweaponchanges.png" canbehiddenbyotherwearables="false" sourcerect="4,426,197,59" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
       </Wearable>
@@ -913,11 +915,11 @@
         <Sound file="Content/Items/Weapons/GrenadeLauncherShot2.ogg" type="OnUse" />
         <Sound file="Content/Items/Weapons/GrenadeLauncherShot3.ogg" type="OnUse" />
         <StatusEffect type="OnUse" target="This" Condition="-10000" />
-        <StatusEffect type="OnBroken" target="This" delay="0.5">
+        <StatusEffect type="OnBroken" target="This" delay="0.65">
           <Sound file="%ModDir%/Sounds/40mmreload.ogg" type="OnUse" range="1000" volume="1" forceplay="true" frequencymultiplier="0.95" />
         </StatusEffect>
-        <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="1.8" stackable="false" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnBroken" target="This" Condition="100" disabledeltatime="true" delay="2.3" stackable="false" />
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="2" shockwave="false" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="6.0" />
         </StatusEffect>
         <RequiredItems items="grenade" type="Contained" msg="ItemMsgAmmoRequired" />
@@ -1063,11 +1065,11 @@
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
         <Sound file="%ModDir%/Sounds/rifle.ogg" type="OnUse" range="4000" volume="1.2" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <RequiredItem items="grenade" type="Contained" targetslot="1" />
           <Sound file="Content/Items/Weapons/WEAPON_rifleGrenadeShot1.ogg" type="OnUse" range="3000" />
         </StatusEffect>
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="2.0" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="10.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" delay="0.5" target="Character">
@@ -1178,7 +1180,7 @@
         <Item identifier="titaniumaluminiumalloy" amount="2" />
         <Item identifier="rubber" />
       </Deconstruct>
-      <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="3,673,273,68" depth="0.55" origin="0.5,0.5" />
+      <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="3,673,273,67" depth="0.55" origin="0.5,0.5" />
       <InventoryIcon texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="415,163,69,77" origin="0.5,0.5" />
       <Body width="220" height="60" density="30" />
       <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="55,-20" aimpos="65,-5" handle1="-45,-10" handle2="26,2" holdangle="-30">
@@ -1192,7 +1194,7 @@
         <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="12.0,6.0" colormultiplier="255,200,200,200" />
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="3.0,12.0" colormultiplier="255,200,200,200" />
-        <StatusEffect type="OnUse" forceplaysounds="true">
+        <StatusEffect type="OnUse" target="This" forceplaysounds="true">
           <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" selectionmode="Random" volume="1.15" />
           <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" volume="1.15" frequencymultiplier="0.9" />
           <Sound file="%ModDir%/Sounds/hmg1.ogg" type="OnUse" range="3500" volume="1.15" frequencymultiplier="1.05" />
@@ -1201,7 +1203,7 @@
         <StatusEffect type="Always" target="This" Condition="1.5">
           <Conditional condition="gt 0" />
         </StatusEffect>
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="180.0" force="2" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="20.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
@@ -1318,10 +1320,10 @@
     </Item>
     <Item name="" identifier="bodyarmor" category="Equipment" subcategory="Coalition" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
       <Upgrade gameversion="0.9.3.0" scale="0.35" />
-      <PreferredContainer primary="secarmcab" spawnprobability="0.8" amount="1" />
+      <PreferredContainer primary="armcab" spawnprobability="0.6" minamount="1" maxamount="2" notcampaign="true" />
       <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
       <PreferredContainer secondary="armcab" />
-      <Price baseprice="500">
+      <Price baseprice="600" minleveldifficulty="5">
         <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
         <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="1" />
         <Price storeidentifier="merchantresearch" sold="false" />
@@ -1378,7 +1380,7 @@
         <Sound file="%ModDir%/Sounds/machinepistol1.ogg" type="OnUse" range="3000" selectionmode="Random" />
         <Sound file="%ModDir%/Sounds/machinepistol1.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
         <Sound file="%ModDir%/Sounds/machinepistol1.ogg" type="OnUse" range="3000" frequencymultiplier="1.05" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="25.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Contained">
@@ -1392,9 +1394,6 @@
           <sound file="%ModDir%/Sounds/x95jam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="3.6" stackable="false" />
-        <StatusEffect type="OnUse">
-          <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
-        </StatusEffect>
         <RequiredItems items="smgammo" type="Contained" msg="ItemMsgAmmoRequired" />
         <RequiredSkill identifier="weapons" level="45" />
       </RangedWeapon>
@@ -1410,9 +1409,8 @@
     <!--Ballistic Helmet-->
     <Item name="" identifier="ballistichelmet1" aliases="ballistichelmet" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
       <Upgrade gameversion="0.9.6.0" scale="0.325" />
-      <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
+      <PreferredContainer primary="armcab" amount="1" notcampaign="true" />
       <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
-      <PreferredContainer secondary="armcab" />
       <Price baseprice="325" minleveldifficulty="5" maxavailable="3">
         <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
         <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="1" />
@@ -1442,9 +1440,8 @@
     </Item>
     <!--Gunners Helmet-->
     <Item name="" identifier="ballistichelmet2" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
-      <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
       <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
-      <PreferredContainer secondary="armcab" />
+      <PreferredContainer secondary="armcab" amount="1" notcampaign="true" />
       <Price baseprice="250">
         <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
         <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="1" sold="false" />
@@ -1473,9 +1470,9 @@
     </Item>
     <!--Riot Helmet-->
     <Item name="" identifier="ballistichelmet3" category="Equipment" subcategory="Coalition" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.4">
-      <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
+      <PreferredContainer primary="secarmcab" />
       <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
-      <PreferredContainer secondary="armcab" />
+      <PreferredContainer secondary="armcab" amount="1" notcampaign="true" />
       <Price baseprice="250">
         <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.3" />
         <Price storeidentifier="merchantcity" multiplier="1.2" minavailable="1" sold="false" />
@@ -1767,7 +1764,7 @@
         <Sound file="Content/Items/JobGear/Engineer/WEAPONS_rapidFissileAccelerator3.ogg" type="OnUse" range="3000" />
         <Sound file="Content/Items/JobGear/Engineer/WEAPONS_rapidFissileAccelerator4.ogg" type="OnUse" range="3000" />
         <ChargeSound file="Content/Items/JobGear/Engineer/WEAPONS_rapidFissileAcceleratorStartLoop.ogg" range="1000" />
-        <StatusEffect type="OnUse">
+        <StatusEffect type="OnUse" target="This">
           <Explosion range="150.0" force="3" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="25.0" />
         </StatusEffect>
         <StatusEffect type="OnUse" target="Contained">
