@@ -9,9 +9,9 @@
       <Price storeidentifier="merchantoutpost" multiplier="1.35" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
       <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="4" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="3" />
       <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="1" maxavailable="4" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="3" />
     </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
@@ -67,9 +67,9 @@
       <Price storeidentifier="merchantoutpost" multiplier="1.35" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="6" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="3" />
       <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="1" maxavailable="6" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="3" />
     </Price>
     <Deconstruct time="10">
       <Item identifier="scp_durasteel" outcondition="0.5" />
@@ -118,9 +118,9 @@
       <Price storeidentifier="merchantoutpost" multiplier="1.35" sold="false" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="2" />
       <Price storeidentifier="merchantmine" multiplier="1.25" sold="false" />
-      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="1" maxavailable="3" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="1" maxavailable="2" />
     </Price>
     <Deconstruct time="10">
       <Item identifier="depletedfuel" outcondition="0.5" />
@@ -173,7 +173,7 @@
     <Price baseprice="500" sold="false"></Price>
     <Deconstruct time="10">
       <Item identifier="iron" />
-      <Item identifier="scp_replicatinglatex" copycondition="true" />
+      <Item identifier="scp_replicatinglatex" outcondition="0.5" />
     </Deconstruct>
     <Fabricate suitablefabricators="chemstation" requiredtime="30" amount="2">
       <RequiredSkill identifier="weapons" level="25" />
@@ -739,7 +739,7 @@
         <Sound file="%ModDir%/Sounds/40mmreload.ogg" type="OnUse" range="1000" volume="1" forceplay="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="1.5" stackable="false" />
-      <StatusEffect type="OnUse">
+      <StatusEffect type="OnUse" target="this">
         <Explosion range="150.0" force="4" shockwave="false" smoke="false" flames="false" flash="true" sparks="false" underwaterbubble="false" applyfireeffects="false" camerashake="50.0" />
       </StatusEffect>
       <RequiredItems items="grenade" type="Contained" msg="ItemMsgAmmoRequired" />

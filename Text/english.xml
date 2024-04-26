@@ -265,7 +265,7 @@
   <entityname.scp_latexgrenade>Preso Latex Grenade</entityname.scp_latexgrenade>
   <entitydescription.scp_latexgrenade>A nasty chemical weapon that can be thrown to coat an area in Preso Latex. Usage without protection is ill-advised.</entitydescription.scp_latexgrenade>
   <entityname.scp_rpg7>Renegade Anti-Sub Grenade Launcher</entityname.scp_rpg7>
-  <entitydescription.scp_rpg7>A simple 40mm recoilless weapon system based on a Russian design for use against outposts and submarines.</entitydescription.scp_rpg7>
+  <entitydescription.scp_rpg7>A simple 40mm recoilless muzzle loading launcher, as a result of not being restricted to the bore diameter, it is able to use a variety of warhead types for different purposes. As a result, it has found favourites outside of the Seperatists.</entitydescription.scp_rpg7>
   <entityname.scp_rpg7he>Anti-Sub Fragmentation Grenade</entityname.scp_rpg7he>
   <entitydescription.scp_rpg7he>A 40mm fragmentation warhead for use against enemies in close proximity, using a thin steel sleeve akin to standard hand grenades.</entitydescription.scp_rpg7he>
   <entityname.scp_rpg7incend>Anti-Sub Incendiary Grenade</entityname.scp_rpg7incend>
@@ -401,6 +401,8 @@
   <entitydescription.scp_portablecoilgun>A very large weapon meant to function as a coilgun, firing a Durasteel slug at high speeds and penetrating several walls and people.</entitydescription.scp_portablecoilgun>
   <entityname.scp_coilgunclip>Portable Coilgun Clip</entityname.scp_coilgunclip>
   <entitydescription.scp_coilgunclip>A 20 round clip containing 11mm Durasteel slugs meant to be projected at hypersonic speeds.</entitydescription.scp_coilgunclip>
+  <entityname.scp_harpooncoillauncher>Harpoon Coil Cannon</entityname.scp_harpooncoillauncher>
+  <entitydescription.scp_harpooncoillauncher>A large 2 handed harpoon gun using larger and more powerful coils to propel harpoons at break-neck speed, significantly increasing it's damage and AP potential.</entitydescription.scp_harpooncoillauncher>
   <!--weapons_meleeweapons-->
   <entityname.scp_m9bayonet>Combat Knife</entityname.scp_m9bayonet>
   <entitydescription.scp_m9bayonet>A rugged fighting knife intended for hand to hand combat, though still performs very poorly against any form of armour.</entitydescription.scp_m9bayonet>
@@ -454,9 +456,9 @@
   <entityname.scp_aks74u>Renegade Assault Carbine</entityname.scp_aks74u>
   <entitydescription.scp_aks74u>A rugged 5.45x39mm Assault Carbine for use in confined spaces. It is easily concealable alongside having a high fire rate, however is very inaccurate and has a significantly higher gas intake.</entitydescription.scp_aks74u>
   <entityname.scp_ak74mag>Renegade Assault Rifle Magazine</entityname.scp_ak74mag>
-  <entitydescription.scp_ak74mag>A polymer 30 round 5.45x39mm magazine, the cartridge is easier to fabricate than 5.56x45, though comes at the cost of accuracy and less direct wounding.</entitydescription.scp_ak74mag>
+  <entitydescription.scp_ak74mag>A polymer 30 round 5.45x39mm magazine, the cartridge is easier to fabricate than 5.56x45, though suffers from lesser accuracy and lack of yawing and fragmentation.</entitydescription.scp_ak74mag>
   <entityname.scp_ak74apmag>Renegade Assault Rifle AP Magazine</entityname.scp_ak74apmag>
-  <entitydescription.scp_ak74apmag>A polymer 30 round 5.45x39mm magazine containing AP ammunition for use against armour, though sacrifices a degree of yawing and frag.</entitydescription.scp_ak74apmag>
+  <entitydescription.scp_ak74apmag>A polymer 30 round 5.45x39mm magazine containing AP ammunition for use against armour, though sacrifices a large degree of already low yawing and frag.</entitydescription.scp_ak74apmag>
   <entityname.scp_ak74dumag>Renegade Assault Rifle DU Magazine</entityname.scp_ak74dumag>
   <entitydescription.scp_ak74dumag>A polymer 30 round 5.45x39mm magazine containing Depleted Uranium ammunition, capable of taking on significantly more sophisticated armour and poisoning the target, though this results in near non-existent yawing and frag.</entitydescription.scp_ak74dumag>
   <entityname.scp_ak74extmag>Renegade Assault Rifle Extended Magazine</entityname.scp_ak74extmag>
@@ -478,7 +480,7 @@
   <entityname.scp_rpk74m>Renegade Light Machine Gun</entityname.scp_rpk74m>
   <entitydescription.scp_rpk74m>A rugged 5.45x39mm Light Machine Gun featuring a longer, thicker barrel for sustained fire, however due to its length and lack of a folding stock, it is very difficult to conceal.</entitydescription.scp_rpk74m>
   <entityname.scp_kh2020>Renegade Caseless Assault Rifle</entityname.scp_kh2020>
-  <entitydescription.scp_kh2020>A 6.5x39mm Bullpup Assault Rifle favoured by the more notable Separatist members given it's balance between power and fire rate. It is however much less accurate than it's conventional counterpart despite the same barrel length in a more compact package.</entitydescription.scp_kh2020>
+  <entitydescription.scp_kh2020>A 6.5x39mm Bullpup Assault Rifle favoured by the more notable Separatist members given it's balance between power and fire rate. It is however much less accurate than it's conventional counterpart due to an insufficient rifling twist.</entitydescription.scp_kh2020>
   <entityname.scp_65bullmag>Renegade Caseless Assault Rifle Magazine</entityname.scp_65bullmag>
   <entitydescription.scp_65bullmag>A stamped steel 25 round 6.5x39mm caseless magazine used in the Renegade Caseless Assault Rifle, being easier to produce however carries less ammunition.</entitydescription.scp_65bullmag>
   <entityname.scp_rhino>Renegade Revolver</entityname.scp_rhino>
@@ -712,7 +714,7 @@
   <entityname.scp_renegadecaptainuniform>Renegade Captain Uniform</entityname.scp_renegadecaptainuniform>
   <entitydescription.scp_renegadecaptainuniform>A uniform worn by Jovian Separatist captains featuring aramid layers to provide negligible protection against small arms.</entitydescription.scp_renegadecaptainuniform>
   <entityname.scp_combathardsuit>Combat Hardsuit</entityname.scp_combathardsuit>
-  <entitydescription.scp_combathardsuit>A heavy duty Diving Suit used for providing vastly more protection against small arms and creatures than any other option. However this suit severely hampers tool usage in addition having to having poorer oxygen cycling efficiency. It's servomotors are also incredibly power hungry and rapidly drain battery cells.</entitydescription.scp_combathardsuit>
+  <entitydescription.scp_combathardsuit>A powerhouse of a Diving Suit meant for heavy combat, featuring thick anti-ballistic materials and sharp angles to maximize deflection. However this suit severely hampers tool usage in addition having to having poorer oxygen cycling efficiency. It's servomotors are also incredibly power hungry and rapidly drain battery cells.</entitydescription.scp_combathardsuit>
   <entityname.scp_softvest>Soft Armour Vest</entityname.scp_softvest>
   <entitydescription.scp_softvest>A lightweight and low profile vest made of aramid fibres, making it more comfortable to wear but is much less effective against high velocity projectiles. A specialised shoulder pad allows for more comfortable shouldering of firearms.</entitydescription.scp_softvest>
   <entityname.scp_riotvest>Riot Vest</entityname.scp_riotvest>
@@ -811,8 +813,8 @@
   <entitydescription.scp_picture>I am watching.</entitydescription.scp_picture>
   <entitydescription.scp_picture>Thanks Andrew.</entitydescription.scp_picture>
   <entitydescription.scp_picture>What fate a Slugcat?</entitydescription.scp_picture>
-  <entityname.scp_weaponsinfodoc>Firearm and Munitions Fabrication Document</entityname.scp_weaponsinfodoc>
-  <entitydescription.scp_weaponsinfodoc>A single page document glancing over the very basics of producing firearms and ammunition on a submarine.</entitydescription.scp_weaponsinfodoc>
+  <entityname.scp_weaponcraftinfodoc>Firearm and Munitions Fabrication Document</entityname.scp_weaponcraftinfodoc>
+  <entitydescription.scp_weaponcraftinfodoc>A single page document glancing over the very basics of producing firearms and ammunition on a submarine.</entitydescription.scp_weaponcraftinfodoc>
   <entityname.scp_chemdoc>Chemical Weapons Manufacturing Document</entityname.scp_chemdoc>
   <entitydescription.scp_chemdoc>A document pertaining to the production of chemical weapons.</entitydescription.scp_chemdoc>
   <entityname.scp_effigium>Strange Metal</entityname.scp_effigium>
@@ -824,7 +826,7 @@
   <entityname.scp_largeweaponcase>Abandoned Large Weapons Case</entityname.scp_largeweaponcase>
   <entitydescription.scp_largeweaponcase>A very worn looking box potentially containing rifles or shotguns, the polymer case however has fused together and the lock is completely rusted shut.</entitydescription.scp_largeweaponcase>
   <entityname.scp_durasteel>Durasteel Bar</entityname.scp_durasteel>
-  <entitydescription.scp_durasteel>A superalloy of Steel and Titanium, providing significant tensile strength and durability against external forces. As a result of it's cost to manufacture, it is sparingly used across Europa unlike Titanium Aluminide.</entitydescription.scp_durasteel>
+  <entitydescription.scp_durasteel>A novel superalloy of Steel, Titanium and Thorium providing vastly superior strength than TiAl+. As a result it is the best option for armour, AP ammo and tough barrels and receivers despite it's cost to manufacture.</entitydescription.scp_durasteel>
   <entityname.scp_durasteelmunitionscase>Durasteel Munitions Kit</entityname.scp_durasteelmunitionscase>
   <entitydescription.scp_durasteelmunitionscase>A heavy-duty case of Durasteel projectiles and high strength casings designed to withstand significantly higher powder loads. These are very sparingly produced as a result of their manufacturing costs and are exclusively handed out to high ranking Coalition members.</entitydescription.scp_durasteelmunitionscase>
   <entityname.scp_hexanovagent>Hexa-Nova Agent Container</entityname.scp_hexanovagent>
@@ -945,6 +947,8 @@
   <entitydescription.scp_radartifact>A bizzarely bleached looking artifact, constantly emitting extremely high levels of Ionizing Radiation, making an adequate container a requirement for safe handling.</entitydescription.scp_radartifact>
   <entityname.scp_toxartifact>Anthrax Artefact</entityname.scp_toxartifact>
   <entitydescription.scp_toxartifact>A strangely rusted and rotting looking artefact that emits concentrated, spore-like particles into the environment. Probably best not to keep this around for too long.</entitydescription.scp_toxartifact>
+  <entityname.scp_duspear>DU Harpoon</entityname.scp_duspear>
+  <entitydescription.scp_duspear>Dense, heavy harpoons made from Depleted Uranium, having lots of impact though has worse range.</entitydescription.scp_duspear>
   <!--turrets_turrets-->
   <entityname.scp_tankcannon>Heavy Coilgun</entityname.scp_tankcannon>
   <entitydescription.scp_tankcannon>An 80mm cannon derived from an existing coilgun base, meant to act as a stop gap between coilguns and a fully fledged railgun. It packs a greater punch though requires it's own proprietary ammunition, alongside being more power demanding.</entitydescription.scp_tankcannon>

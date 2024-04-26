@@ -150,6 +150,7 @@
         <ReduceAffliction type="gunshotwound" amount="24" />
         <ReduceAffliction type="bitewounds" amount="12" />
         <ReduceAffliction type="explosiondamage" amount="8" />
+        <ReduceAffliction type="blunttrauma" amount="4" />
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="This, Limb" delay="3">
         <Sound file="Content/Sounds/Damage/LimbSlash2.ogg" range="1200" />
@@ -216,7 +217,8 @@
       </StatusEffect>
       <StatusEffect tags="medical" type="OnFailure" target="This, Limb" delay="3">
         <Sound file="Content/Sounds/Damage/LimbBlunt4.ogg" range="1200" volume="1.25" />
-        <Affliction identifier="blunttrauma" amount="2400" />
+        <Affliction identifier="blunttrauma" amount="2700" />
+        <Affliction identifier="blunttrauma" amount="1200" probability="0.33" />
         <Affliction identifier="bleeding" amount="1800" probability="0.33" />
         <Affliction identifier="stun" amount="15" />
       </StatusEffect>

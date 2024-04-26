@@ -2,11 +2,11 @@
 <infotexts language="English" nowhitespace="false" translatedname="English">
   <Override>
     <entityname.smg>Surplus Submachine Gun</entityname.smg>
-    <entitydescription.smg>An old and used 11.43x23mm SMG, it's design having been on Europa since humanity arrived. Its large sealed bolt severely hampers its cyclic rate and as a result it has been mostly phased out by other options, as more sophisticated bolt designs were made allowing for more reliable options to be developed.</entitydescription.smg>
+    <entitydescription.smg>An old and used 11.4x30mm SMG, it's design having been on Europa since humanity arrived. It's heavy lock up system severely hampers its cyclic rate and as a result it has been mostly phased out by other options, as more sophisticated bolt designs were made allowing for more reliable options to be developed.</entitydescription.smg>
     <entityname.smgmagazine>Surplus SMG Magazine</entityname.smgmagazine>
-    <entitydescription.smgmagazine>An old 25 round 11.43x23mm magazine meant for use in the older Coalition SMGs, its shape designed for the cartridges that contain an older form of oxidizing propellant.</entitydescription.smgmagazine>
+    <entitydescription.smgmagazine>An old 25 round 11.4x30mm magazine meant for use in the older Coalition SMGs, its shape designed for the cartridges that contain an older form of oxidizing propellant.</entitydescription.smgmagazine>
     <entityname.smgmagazinedepletedfuel>Surplus SMG DU Magazine</entityname.smgmagazinedepletedfuel>
-    <entitydescription.smgmagazinedepletedfuel>An old 25 round 11.43x23mm magazine loaded with custom Depleted Uranium projectiles for better effectiveness against armour, though has awful terminal ballistics.</entitydescription.smgmagazinedepletedfuel>
+    <entitydescription.smgmagazinedepletedfuel>An old 25 round 11.4x30mm magazine loaded with custom Depleted Uranium projectiles for better effectiveness against armour, though has awful terminal ballistics.</entitydescription.smgmagazinedepletedfuel>
     <entityname.smground></entityname.smground>
     <entitydescription.smground></entitydescription.smground>
     <entityname.revolver>Surplus Revolver</entityname.revolver>
@@ -46,7 +46,7 @@
     <entityname.magnesium>Magnesium</entityname.magnesium>
     <entitydescription.magnesium>An alkali metal that is popular as a propellant on Europa for various low calibre cartridges and some medicines.</entitydescription.magnesium>
     <entityname.flashpowder>Flash Powder</entityname.flashpowder>
-    <entitydescription.flashpowder>A mixture of metallic fuel and oxidizer, it is extensively used in large calibre ammunition for providing adequate chamber pressures.</entitydescription.flashpowder>
+    <entitydescription.flashpowder>A mixture of metallic fuel and oxidizer extensively used in large calibre ammunition for providing adequate chamber pressures.</entitydescription.flashpowder>
     <entityname.lead>Lead</entityname.lead>
     <entitydescription.lead>A heavy metal that is easy to melt and cast with. This material is in extremely high demand due to it's use in ammunition and radiation shielding.</entitydescription.lead>
     <entityname.grenadelauncher>Surplus Grenade Launcher</entityname.grenadelauncher>

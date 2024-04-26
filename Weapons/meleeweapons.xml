@@ -6,10 +6,10 @@
     <PreferredContainer secondary="wreckarmcab,storagecab" minamount="0" maxamount="2" spawnprobability="0.2" />
     <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.4" />
     <Price baseprice="125">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="6" />
-      <Price locationtype="city" multiplier="1.25" minavailable="8" />
+      <Price locationtype="outpost" multiplier="1.5" minavailable="4" />
+      <Price locationtype="city" multiplier="1.25" minavailable="4" />
       <Price locationtype="research" multiplier="1.25" minavailable="2" />
-      <Price locationtype="military" multiplier="0.9" minavailable="15" />
+      <Price locationtype="military" multiplier="0.9" minavailable="6" />
       <Price locationtype="mine" multiplier="1.25" minavailable="2" />
     </Price>
     <Deconstruct time="10">
@@ -82,8 +82,8 @@
   </Item>
   <Item name="" description="" identifier="scp_dementonitemachete" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,gunsmith" cargocontaineridentifier="metalcrate" scale="0.37" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="armcab" />
-    <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.05" minleveldifficulty="15" />
-    <Price baseprice="450" minleveldifficulty="15">
+    <PreferredContainer secondary="abandonedarmcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.03" minleveldifficulty="15" />
+    <Price baseprice="700" minleveldifficulty="15">
       <Price locationtype="outpost" multiplier="1.5" sold="false" />
       <Price locationtype="city" multiplier="1.25" sold="false" />
       <Price locationtype="research" multiplier="1.25" sold="false" />
@@ -219,14 +219,15 @@
     </Quality>
   </Item>
   <Item name="" description="" identifier="scp_sledge" category="Weapon" subcategory="Melee" Tags="mediumitem,weapon,gunsmith,mountableweapon" cargocontaineridentifier="metalcrate" scale="0.27" impactsoundtag="impact_metal_light" RequireAimToUse="True">
-    <PreferredContainer secondary="storagecab" minamount="0" maxamount="1" spawnprobability="0.1" />
-    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab" minamount="0" maxamount="1" spawnprobability="0.05" />
-    <Price baseprice="300">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="2" />
-      <Price locationtype="city" multiplier="1.25" minavailable="4" />
-      <Price locationtype="research" multiplier="1.25" minavailable="1" />
-      <Price locationtype="military" multiplier="0.9" minavailable="8" />
-      <Price locationtype="mine" multiplier="1.25" minavailable="4" />
+    <PreferredContainer secondary="storagecab" minamount="0" maxamount="1" spawnprobability="0.07" />
+    <PreferredContainer secondary="wreckstoragecab,wreckengcab,abandonedstoragecab" minamount="0" maxamount="1" spawnprobability="0.03" />
+    <Price baseprice="600" displaynonempty="true" minleveldifficulty="10">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.5" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" minavailable="0" maxavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="0" maxavailable="4" />
+      <Price storeidentifier="merchantarmory" multiplier="1" minavailable="0" maxavailable="1" />
     </Price>
     <Deconstruct time="10">
       <Item identifier="steel" />
@@ -272,9 +273,9 @@
     <SkillRequirementHint identifier="mechanical" level="75" />
   </Item>
   <Item name="" identifier="scp_submissionbaton" category="Weapon" subcategory="Melee" Tags="smallitem,weapon,stunner,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light" RequireAimToUse="True">
-    <PreferredContainer secondary="outpostsecarmcab" maxamount="1" spawnprobability="0.25" />
-    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="armcab" minamount="1" maxamount="2" spawnprobability="0.5" />
+    <PreferredContainer secondary="outpostsecarmcab" maxamount="1" spawnprobability="0.2" />
+    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" amount="1" spawnprobability="0.06" />
+    <PreferredContainer primary="armcab" minamount="1" maxamount="2" spawnprobability="0.3" notcampaign="true" />
     <Price baseprice="600" minleveldifficulty="10">
       <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.35" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />

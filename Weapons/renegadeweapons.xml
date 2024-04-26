@@ -345,7 +345,7 @@
       <Attack structuredamage="1.0" targetforce="3" itemdamage="3" severlimbsprobability="0.05" penetration="0.075">
         <Affliction identifier="bleeding" strength="20" />
         <Affliction identifier="bleeding" strength="10" probability="0.2" />
-        <Affliction identifier="gunshotwound" strength="17" />
+        <Affliction identifier="gunshotwound" strength="20" />
         <Affliction identifier="gunshotwound" strength="9" probability="0.2" />
         <Affliction identifier="stun" strength="0.2" probability="0.275" />
       </Attack>
@@ -1990,7 +1990,8 @@
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="scp_ak74m" />
       <RequiredItem identifier="scp_basicparts" amount="3" />
-      <RequiredItem identifier="plastic" amount="4" />
+      <RequiredItem identifier="titanium" amount="2" />
+      <RequiredItem identifier="plastic" amount="3" />
     </Fabricate>
     <Deconstruct time="12">
       <Item identifier="scp_ak74m" />
