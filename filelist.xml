@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Enhanced Armaments" modversion="1.0.190" corepackage="False" steamworkshopid="2764968387" gameversion="1.4.4.1" expectedhash="4BBC3BD61C29F499BE9494065CBE1164">
+<contentpackage name="Enhanced Armaments" modversion="1.0.191" corepackage="False" steamworkshopid="2764968387" gameversion="1.4.4.1" expectedhash="17D366BA829876A699C15B1E1DBB28A5">
   <Item file="%ModDir%/Weapons/Enhanced_Armaments.xml" />
   <Item file="%ModDir%/Weapons/alienweapons.xml" />
   <Item file="%ModDir%/Weapons/vintageweapons.xml" />

@@ -3895,7 +3895,7 @@
   <Item name="" identifier="scp_railgunthermoshell" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" subcategory="Weapons of Mass Destruction" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="railgunammoloader,railgunammocontainer" amount="1" spawnprobability="0.01" notcampaign="true" />
     <PreferredContainer secondary="wreckrailgunammocontainer,wreckrailgunammocontainer" amount="1" spawnprobability="0.01" minleveldifficulty="20" />
-    <Price baseprice="1200" sold="false">
+    <Price baseprice="1600" sold="false">
       <Price storeidentifier="merchantoutpost" multiplier="1.35" />
       <Price storeidentifier="merchantcity" multiplier="1.25" sold="false" />
       <Price storeidentifier="merchantresearch" multiplier="1.25" sold="false" />
@@ -3930,7 +3930,7 @@
       </Attack>
       <sound file="%ModDir%/Sounds/nuke.ogg" type="OnBroken" volume="1.8" range="50000" dontmuffle="true" forceplay="true" />
       <StatusEffect type="OnImpact" target="This" Condition="-100.0" setvalue="true" allowwhenbroken="true">
-        <Explosion range="7500.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="100.0" severlimbsprobability="2" decal="explosion" decalsize="12.0" camerashake="1000" camerashakerange="50000" flashrange="20000" flashduration="5" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="7" penetration="1">
+        <Explosion range="8000.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="100.0" severlimbsprobability="2" decal="explosion" decalsize="12.0" camerashake="1000" camerashakerange="50000" flashrange="20000" flashduration="8" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="7" penetration="1">
           <Affliction identifier="explosiondamage" strength="2500" />
           <Affliction identifier="burn" strength="2000" />
           <Affliction identifier="radiationsickness" strength="300" />

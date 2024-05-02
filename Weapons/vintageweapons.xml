@@ -1140,4 +1140,64 @@
     </Quality>
     <SkillRequirementHint identifier="weapons" level="55" />
   </Item>
+  <Item name="" description="" identifier="scp_mars" category="Weapon" subcategory="Vintage" cargocontaineridentifier="metalcrate" tags="smallitem,weapon,gun,pistolitem,mountableweapon" Scale="0.37" impactsoundtag="weaponheavydrop">
+    <PreferredContainer primary="weaponholder,secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.005" />
+    <PreferredContainer secondary="locker" />
+    <Price baseprice="600" soldeverywhere="false"></Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="50" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredSkill identifier="helm" level="100" />
+      <RequiredItem identifier="scp_rsh12" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
+      <RequiredItem identifier="dementonite" amount="6" />
+    </Fabricate>
+    <Deconstruct time="30">
+      <Item identifier="titaniumaluminiumalloy" />
+      <Item identifier="dementonite" />
+    </Deconstruct>
+    <InventoryIcon name="handcannoninv" texture="%ModDir%/Weapons/vintageinv.png" sourcerect="307,257,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="616,297,138,84" depth="0.55" origin="0.5,0.5" />
+    <Body width="106" height="49" density="70" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" aimpos="90,10" handle1="-47,-9" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.9" reloadnoskill="5" reloadskillrequirement="95" weapondamagemodifier="0.8" barrelpos="65,9" spread="6" holdtrigger="true" unskilledspread="23" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2" maxchargetime="0.07">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <Sound file="%ModDir%/Sounds/mars.ogg" type="OnUse" range="3500" selectionmode="Random" volume="1.5" />
+      <Sound file="%ModDir%/Sounds/mars.ogg" type="OnUse" range="3500" volume="1.5" frequencymultiplier="0.9" />
+      <Sound file="%ModDir%/Sounds/mars.ogg" type="OnUse" range="3500" volume="1.5" frequencymultiplier="0.85" />
+      <ChargeSound file="%ModDir%/Sounds/doubleaction.ogg" range="1000" volume="1.5" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="20.0,8.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="5.0,16.0" colormultiplier="255,200,200,200" />
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="0.3,0.3" colormultiplier="255,200,200,255" />
+      <ParticleEmitter particle="weldspark" particleamount="12" velocitymin="1500" velocitymax="2500" anglemin="-35" anglemax="35" scalemin="0.5" scalemax="0.9" copyentityangle="true" colormultiplier="255,200,200,225" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="300.0" force="40" shockwave="true" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="175.0" />
+      </StatusEffect>
+      <RequiredItems items="handcannonammo" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="90" />
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
+        <Conditional skillrequirement="true" weapons="lt 95" />
+        <Conditional skillrequirement="true" weapons="gte 85" />
+        <Affliction identifier="stun" strength="0.1" />
+        <Affliction identifier="blunttrauma" strength="10" probability="0.25" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
+        <Conditional skillrequirement="true" weapons="lt 85" />
+        <Conditional skillrequirement="true" weapons="gte 65" />
+        <Affliction identifier="stun" strength="0.2" probability="0.5" />
+        <Affliction identifier="blunttrauma" strength="17.5" probability="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="Head">
+        <Conditional skillrequirement="true" weapons="lt 65" />
+        <Affliction identifier="stun" strength="0.5" />
+        <Affliction identifier="blunttrauma" strength="35" probability="0.9" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="8" hideitems="true" containedstateindicatorstyle="bullet">
+      <Containable items="handcannonammo" />
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="5000" fadeouttime="5" />
+    <SkillRequirementHint identifier="weapons" level="90" />
+  </Item>
 </Items>

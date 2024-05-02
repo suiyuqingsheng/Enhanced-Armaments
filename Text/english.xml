@@ -244,9 +244,9 @@
   <entityname.scp_railgunphyspiercingshell>Railgun Physicorium HEAS Shell</entityname.scp_railgunphyspiercingshell>
   <entitydescription.scp_railgunphyspiercingshell>A large, High Explosive Anti-Sub railgun shell with a Phyiscorium kinetic penetrator and an explosive charge, for piercing a thick hull and detonating after penetrating.</entitydescription.scp_railgunphyspiercingshell>
   <entityname.scp_railgunthermoshell>Thermonuclear Railgun Shell</entityname.scp_railgunthermoshell>
-  <entitydescription.scp_railgunthermoshell>A railgun shell utilizing a highly miniaturized and sophisticated implosion type fusion design, retro-fitted into an existing nuclear railgun shell. Due to its immense explosive potential, it has gained a very infamous reputation for being nigh suicide to use without extreme precautions.</entitydescription.scp_railgunthermoshell>
+  <entitydescription.scp_railgunthermoshell>A heavy shell utilizing a sophisticated implosion type fusion payload for unsurpassable explosive potential, however as a result it has gained a very infamous reputation for being nigh suicide to use.</entitydescription.scp_railgunthermoshell>
   <entityname.scp_railgunerdshell>Irradiator Railgun Shell</entityname.scp_railgunerdshell>
-  <entitydescription.scp_railgunerdshell>An unwieldly device designed to emit an extremely high amount of gamma and neutron radiation for a fraction of a second, the resulting immense radiation exposure, material penetration and area contamination invariably fatal to anyone without significant protection. Truely, it is an instrument of suffering.</entitydescription.scp_railgunerdshell>
+  <entitydescription.scp_railgunerdshell>An unwieldly shell designed to emit an extremely high amount of neutron radiation for a fraction of a second, the resulting immense radiation exposure, material penetration and area contamination invariably fatal to anyone without significant protection. Truely an instrument of suffering.</entitydescription.scp_railgunerdshell>
   <entityname.scp_railgunbunkerbuster>Sub Buster Shell</entityname.scp_railgunbunkerbuster>
   <entitydescription.scp_railgunbunkerbuster>A railgun shell with a very unconventional warhead, with a Physicorium-Durasteel penetrator and staged charges that have incrementally larger explosive payloads. Given how old it looks, it's evident this design was discontinued despite it's incredible sub and outpost-busting capabilities.</entitydescription.scp_railgunbunkerbuster>
   <entityname.scp_railgunruinedshell>Ruined Shell</entityname.scp_railgunruinedshell>
@@ -254,7 +254,7 @@
   <entityname.scp_thermodepthcharge>Thermonuclear Depth Charge</entityname.scp_thermodepthcharge>
   <entitydescription.scp_thermodepthcharge>A large depth charge that awkwardly fits in a loader. It features a miniaturized and sophisticated implosion type fusion design. Given it doesn't need to be particularly fast, a larger warhead can be used, significantly increasing explosive potential and makes it an even more dangerous choice.</entitydescription.scp_thermodepthcharge>
   <entityname.scp_tsarshell>Prototype Thermonuclear Shell</entityname.scp_tsarshell>
-  <entitydescription.scp_tsarshell>Now I am become death, the destroyer of worlds.</entitydescription.scp_tsarshell>
+  <entitydescription.scp_tsarshell>Behold, the bringer of light.</entitydescription.scp_tsarshell>
   <!--weapons_explosives-->
   <entityname.scp_f1>Heavy Fragmentation Grenade</entityname.scp_f1>
   <entitydescription.scp_f1>A large grenade with a thick fragmentation sleeve and large explosive payload, making it hard to throw. It has a 6.5m explosion radius and a 20m frag radius.</entitydescription.scp_f1>
@@ -592,6 +592,8 @@
   <entitydescription.scp_ds200>A compact double action 12.7x55mm revolver, why anyone would want a cartridge in such a small design with a short barrel is anyone's guess, though makes an impressive fireball.</entitydescription.scp_ds200>
   <entityname.scp_bw5>Großwildjäger</entityname.scp_bw5>
   <entitydescription.scp_bw5>A hefty 12.7x55mm rifle hailing from a very old under-over shotgun design, firing two powerful shots simultaneously but the recoil is immense for untrained users.</entitydescription.scp_bw5>
+  <entityname.scp_mars>Fairfax</entityname.scp_mars>
+  <entitydescription.scp_mars>A massive, ridiculously bulky 15.5x50mm pistol in an equally massive cartridge, resembling a small cannon more than a pistol.</entitydescription.scp_mars>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
