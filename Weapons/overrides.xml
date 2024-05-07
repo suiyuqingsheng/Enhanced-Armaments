@@ -605,7 +605,7 @@
         <Item identifier="titaniumaluminiumalloy" />
       </Deconstruct>
       <InventoryIcon name="assaultrifleinv" texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="353,78,68,77" origin="0.5,0.5" />
-      <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="2,335,222,71" depth="0.55" origin="0.5,0.5" />
+      <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="2,335,222,68" depth="0.55" origin="0.5,0.5" />
       <Body width="220" height="50" density="70" />
       <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="55,-20" aimpos="67,0" handle1="-38,-10" handle2="40,0" holdangle="-25" />
       <RangedWeapon reload="0.14" reloadnoskill="0.45" reloadskillrequirement="70" holdtrigger="true" barrelpos="100,20" spread="8" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
@@ -1228,7 +1228,7 @@
       <Sprite texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="3,673,273,67" depth="0.55" origin="0.5,0.5" />
       <InventoryIcon texture="%ModDir%/Weapons/vanillaweaponchanges.png" sourcerect="415,163,69,77" origin="0.5,0.5" />
       <Body width="220" height="60" density="30" />
-      <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="55,-20" aimpos="65,-5" handle1="-45,-10" handle2="26,2" holdangle="-30">
+      <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="55,-20" aimpos="40,-29" handle1="-62,-12" handle2="32,24" holdangle="-30">
         <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.5" setvalue="true" />
       </Holdable>
       <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">

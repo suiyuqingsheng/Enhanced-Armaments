@@ -1007,7 +1007,7 @@
           </Item>
           <Item identifier="batterycell" />
           <Item identifier="handcuffs" />
-          <Item identifier="scp_ak74">
+          <Item identifier="scp_ak74m">
             <Item identifier="scp_ak74mag" />
           </Item>
           <Item identifier="scp_ak74mag" amount="3" />

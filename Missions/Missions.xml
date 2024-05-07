@@ -15,17 +15,12 @@
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="engineeringmodule" />
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="engineeringmodule" />
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="securitymodule" />
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
       <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinateliv" text="missionmessage0.abandonedoutpostassassinateliv" />
@@ -50,12 +45,9 @@
       <Character identifier="seplivfollower" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" />
       <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="seplivfollowerwanderer" from="abandonedlivnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
+      <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
       <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
       <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
-      <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
       <Character identifier="yui" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinateliv" text="missionmessage0.abandonedoutpostassassinateliv" />
@@ -78,12 +70,9 @@
       <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
-      <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
-      <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
-      <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinateyui" text="missionmessage0.abandonedoutpostassassinateyui" />
   </OutpostDestroyMission>
@@ -101,16 +90,15 @@
       <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="engineeringmodule" />
       <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="engineeringmodule" />
       <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
-      <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="sepyuifollower" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="sepyuifollowerwanderer" from="abandonedyuinpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
-      <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
       <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
       <Character identifier="yui" from="abandonedyuinpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
+      <Character identifier="liv" from="abandonedlivnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" multiplayeronly="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinateyui" text="missionmessage0.abandonedoutpostassassinateyui" />
   </OutpostDestroyMission>
@@ -126,13 +114,11 @@
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="researchmodule" multiplayeronly="true" />
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="engineeringmodule" />
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="engineeringmodule" />
-      <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="engineeringmodule" />
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="securitymodule" />
       <Character identifier="roguecoalitionsoldier" from="roguecoalitionmembers" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="roguecoalitionsoldierwanderer" from="roguecoalitionmembers" moduleflags="securitymodule" />
       <Character identifier="roguecoalitionsoldierwanderer" from="roguecoalitionmembers" moduleflags="securitymodule" />
-      <Character identifier="roguecoalitionsoldierwanderer" from="roguecoalitionmembers" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="roguecoalitionsoldierwanderer" from="roguecoalitionmembers" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="rogueleader" from="roguecoalitionmembers" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
     </Characters>
@@ -156,9 +142,6 @@
       <Character identifier="piratescav" from="piratescavnpcs" moduleflags="engineeringmodule" />
       <Character identifier="piratescav" from="piratescavnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="piratescav" from="piratescavnpcs" moduleflags="securitymodule" />
-      <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
-      <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
-      <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" />
       <Character identifier="piratescavwanderer" from="piratescavnpcs" moduleflags="securitymodule" multiplayeronly="true" />
@@ -203,8 +186,6 @@
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="crewmodule" multiplayeronly="true" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="researchmodule" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="researchmodule" />
-      <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="researchmodule" />
-      <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="researchmodule" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="researchmodule" multiplayeronly="true" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="engineeringmodule" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="engineeringmodule" />
@@ -213,8 +194,6 @@
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="securitymodule" />
       <Character identifier="separatistsoldier" from="separatistoutpostmembers" moduleflags="securitymodule" />
       <Character identifier="separatistsoldierwanderer" from="separatistoutpostmembers" moduleflags="securitymodule" />
-      <Character identifier="separatistsoldierwanderer" from="separatistoutpostmembers" moduleflags="securitymodule" />
-      <Character identifier="separatistsoldierwanderer" from="separatistoutpostmembers" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="separatistsoldierwanderer" from="separatistoutpostmembers" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="separatistoutpostleader" from="separatistoutpostmembers" moduleflags="securitymodule" />
       <Character identifier="separatistoutpostleader" from="separatistoutpostmembers" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
@@ -233,21 +212,16 @@
       <Character identifier="coalveronfollowerwanderer" from="abandonedveronnpcs" moduleflags="crewmodule" multiplayeronly="true" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="researchmodule" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="researchmodule" />
-      <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="researchmodule" />
-      <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="researchmodule" multiplayeronly="true" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="researchmodule" multiplayeronly="true" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="engineeringmodule" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="engineeringmodule" />
-      <Character identifier="coalveronfollowerwanderer" from="abandonedveronnpcs" moduleflags="securitymodule" />
       <Character identifier="coalveronfollowerwanderer" from="abandonedveronnpcs" moduleflags="securitymodule" />
       <Character identifier="coalveronfollowerwanderer" from="abandonedveronnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="securitymodule" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="securitymodule" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="securitymodule" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="coalveronfollower" from="abandonedveronnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="veron" from="abandonedveronnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
-      <Character identifier="veron" from="abandonedveronnpcs" moduleflags="securitymodule" requirekill="true" multiplayeronly="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinateveron" text="missionmessage0.abandonedoutpostassassinateveron" />
   </OutpostDestroyMission>
@@ -263,7 +237,6 @@
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="crewmodule" multiplayeronly="true" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="researchmodule" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="researchmodule" />
-      <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="researchmodule" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="researchmodule" multiplayeronly="true" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="engineeringmodule" />
       <Character identifier="coalmarfollower" from="abandonedmarnpcs" moduleflags="engineeringmodule" />
@@ -271,12 +244,9 @@
       <Character identifier="coalmarfollower" from="abandonedmarnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" />
-      <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" />
-      <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="coalmarfollowerwanderer" from="abandonedmarnpcs" moduleflags="securitymodule" multiplayeronly="true" />
       <Character identifier="coalmarfollower" from="abandonedmarnpcs" moduleflags="securitymodule" multiplayeronly="true" />
-      <Character identifier="marauder" from="abandonedmarnpcs" moduleflags="securitymodule" requirekill="true" multiplayeronly="true" />
       <Character identifier="marauder" from="abandonedmarnpcs" spawnpointtags="banditleader" requirekill="true" asfaraspossible="true" />
     </Characters>
     <message header="missionheader0.abandonedoutpostassassinatemar" text="missionmessage0.abandonedoutpostassassinatemar" />

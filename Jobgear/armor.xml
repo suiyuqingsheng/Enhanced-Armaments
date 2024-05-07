@@ -27,8 +27,8 @@
       <RequiredItem identifier="ballisticfiber" amount="4" />
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
     </Fabricate>
-    <InventoryIcon texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="11,8,97,114" depth="0.6" origin="0.5,0.5" />
-    <Sprite name="Heavy Security Vest Item" texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="0,0,117,168" depth="0.6" />
+    <InventoryIcon texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="7,5,110,114" depth="0.6" origin="0.5,0.5" />
+    <Sprite name="Heavy Security Vest Item" texture="%ModDir%/Jobgear/heavyarmor.png" sourcerect="7,5,110,114" depth="0.6" />
     <Body radius="45" height="25" density="40" />
     <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="armourmedimpact" deflectprojectiles="true" />
@@ -131,7 +131,7 @@
       <SkillModifier skillidentifier="medical" skillvalue="-10" />
       <SkillModifier skillidentifier="mechanical" skillvalue="-40" />
       <SkillModifier skillidentifier="electrical" skillvalue="-40" />
-      <sprite name="Special Rig Wearable" texture="%ModDir%/Jobgear/specialrig.png" sound="footstep_armor_heavy" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" hideotherwearables="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
+      <sprite name="Special Rig Wearable" texture="%ModDir%/Jobgear/specialrig.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" hideotherwearables="true" inheritsourcerect="true" scale="1.05" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Right Protector" texture="%ModDir%/Jobgear/specialrig.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Left Protector" texture="%ModDir%/Jobgear/specialrig.png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
       <sprite name="Special Rig Right Armpad" texture="%ModDir%/Jobgear/specialrig.png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,683,264" origin="0.5,0.5" />
@@ -142,9 +142,6 @@
       <StatValue stattype="SwimmingSpeed" value="-0.2" />
     </Wearable>
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use" />
-    <ItemContainer capacity="4" slotsperrow="8" keepopenwhenequipped="false" movableframe="true">
-      <Containable items="smallitem" excludeditems="toolbox,mobilecontainer,rucksack,backpack,waistbelt,vest,backpack1,medicalbackpack,power-backpack,duffelbag,heavybackpack,oxy-gen. backpack,xeno-backpack,techno-backpack" />
-    </ItemContainer>
   </Item>
   <Item name="" identifier="scp_renegadespecialrig" category="Equipment" subcategory="Renegade" tags="mediumitem,clothing,vest" scale="0.55" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_soft">
     <PreferredContainer primary="armcab" />

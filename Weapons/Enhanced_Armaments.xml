@@ -1779,7 +1779,7 @@
     <InventoryIcon texture="%ModDir%/Weapons/weaponsinv.png" sourcerect="297,413,70,77" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/Weapons/heavyweapons.png" sourcerect="291,385,288,61" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="30,-60" aimpos="80,-3" handle1="-64,-11" handle2="26,5" holdangle="40" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="30,-60" aimpos="84,-3" handle1="-67,-11" handle2="26,5" holdangle="40" msg="ItemMsgPickUpSelect" />
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="MAG Worn" texture="%ModDir%/Weapons/heavyweapons.png" canbehiddenbyotherwearables="false" sourcerect="291,385,288,61" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.95" />
       <StatValue stattype="WalkingSpeed" value="-0.1" />
@@ -3452,7 +3452,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="212,160,232,103" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="55,1" handle1="-15,-15" handle2="35,7" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.09" barrelpos="79,11" weapondamagemodifier="1.4" spread="2" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.09" barrelpos="79,11" weapondamagemodifier="1.5" spread="2" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />

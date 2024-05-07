@@ -94,7 +94,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="RPT-93 Worn" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="0,386,308,89" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.47" origin="0.45,0.8" />
     </Wearable>
-    <RangedWeapon reload="0.11" reloadnoskill="0.25" penetrationmultiplier="1.15" reloadskillrequirement="85" barrelpos="125,15" spread="18" unskilledspread="36" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.11" reloadnoskill="0.27" penetrationmultiplier="1.15" reloadskillrequirement="85" barrelpos="125,15" spread="18" unskilledspread="36" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="8.0,5.0" colormultiplier="255,200,200,220" />
@@ -116,7 +116,7 @@
         <Use />
       </StatusEffect>
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" disabledeltatime="true" />
-      <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="hmgmagazine" />
+      <RequiredItems msg="ItemmsgAmmoRequired" type="Contained" tags="hmgmagazine,gpmgammo" />
       <RequiredSkill identifier="weapons" level="90" />
       <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
         <Conditional skillrequirement="true" weapons="lt 100" />
@@ -136,7 +136,7 @@
       </StatusEffect>
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="1,-11" containedspritedepth="0.56" containedstateindicatorstyle="bullet">
-      <Containable items="hmgmagazine" />
+      <Containable items="hmgmagazine,gpmgammo" />
     </ItemContainer>
     <aitarget sightrange="3000" soundrange="8500" fadeouttime="5" />
     <Quality>
@@ -323,7 +323,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="8" removeonhit="true" spread="10">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1" targetforce="5" itemdamage="2" severlimbsprobability="0.5" penetration="0.1">
+      <Attack structuredamage="1" targetforce="5" itemdamage="2" severlimbsprobability="0.5" penetration="0.15">
         <Affliction identifier="bleeding" strength="15" />
         <Affliction identifier="bleeding" strength="15" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="15" />
@@ -361,7 +361,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" hitscancount="1" removeonhit="true" spread="1">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,200" scalemultiplier="1,0.75" />
-      <Attack structuredamage="1" targetforce="25" itemdamage="12" severlimbsprobability="0.2" penetration="0.4">
+      <Attack structuredamage="1" targetforce="25" itemdamage="12" severlimbsprobability="0.2" penetration="0.45">
         <Affliction identifier="bleeding" strength="35" />
         <Affliction identifier="bleeding" strength="35" probability="0.5" />
         <Affliction identifier="gunshotwound" strength="75" />
@@ -874,135 +874,6 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
     <SkillRequirementHint identifier="weapons" level="65" />
-  </Item>
-  <Item name="" identifier="scp_microgun" category="Weapon" subcategory="Prototype" description="" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,bulkyweapon" Scale="0.5" impactsoundtag="weaponheavydrop">
-    <PreferredContainer primary="secarmcab" />
-    <Price baseprice="2000" sold="false"></Price>
-    <Fabricate suitablefabricators="advweaponfabricator" requiredtime="50">
-      <RequiredSkill identifier="weapons" level="85" />
-      <RequiredItem identifier="scp_prototypeusb" />
-      <RequiredItem identifier="scp_machinegunkit" />
-      <RequiredItem identifier="fulgurium" amount="4" />
-      <RequiredItem identifier="dementonite" amount="12" />
-    </Fabricate>
-    <Deconstruct time="20">
-      <Item identifier="steel" />
-      <Item identifier="fulgurium" />
-      <Item identifier="scp_durasteel" amount="4" />
-    </Deconstruct>
-    <InventoryIcon name="microguninv" texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="401,273,68,68" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="489,268,303,91" depth="0.55" origin="0.5,0.5" />
-    <Body width="303" height="91" density="50" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="65,-50" aimpos="65,-36" handle1="-145,20" handle2="-15,28" holdangle="-13" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
-      <sprite name="microgun Worn" texture="%ModDir%/Weapons/hightierweapons.png" canbehiddenbyotherwearables="false" sourcerect="489,268,303,91" rotation="90" inheritlimbdepth="false" depth="0.6" limb="Torso" scale="0.5" origin="0.5,0.9" />
-    </Wearable>
-    <RangedWeapon reload="0.05" reloadnoskill="0.09" reloadskillrequirement="90" barrelpos="190,15" spread="16" unskilledspread="35" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
-      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="6.0,3.0" colormultiplier="255,220,115,255" />
-      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="1.5,6.0" colormultiplier="255,200,200,225" />
-      <StatusEffect type="OnUse" target="This" Condition="-50" />
-      <StatusEffect type="Always" target="This" Condition="0.5">
-        <Conditional condition="gt 0" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <sound file="%ModDir%/Sounds/machinegunjam.ogg" type="OnUse" range="900.0" loop="false" volume="1.2" />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" Condition="60" disabledeltatime="true" delay="3.74" stackable="false" />
-      <StatusEffect type="OnUse" target="This">
-        <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="35.0" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Contained">
-        <Use />
-      </StatusEffect>
-      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.75" setvalue="true" disabledeltatime="true" />
-      <RequiredItems items="scp_microgunmag" type="Contained" msg="ItemMsgAmmoRequired" />
-      <RequiredSkill identifier="weapons" level="100" />
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
-        <Conditional skillrequirement="true" weapons="lt 115" />
-        <Conditional skillrequirement="true" weapons="gte 90" />
-        <Affliction identifier="blunttrauma" strength="3" probability="0.05" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
-        <Conditional skillrequirement="true" weapons="lt 90" />
-        <Conditional skillrequirement="true" weapons="gte 75" />
-        <Affliction identifier="stun" strength="0.1" probability="0.1" />
-        <Affliction identifier="blunttrauma" strength="2" probability="0.5" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="Character" disabledeltatime="true" comparison="and" targetlimbs="LeftHand,RightHand">
-        <Conditional skillrequirement="true" weapons="lt 75" />
-        <Affliction identifier="stun" strength="0.1" probability="0.25" />
-        <Affliction identifier="blunttrauma" strength="5" />
-      </StatusEffect>
-      <StatusEffect type="OnUse" target="This" comparison="and">
-        <Conditional condition="lt 35" />
-        <ParticleEmitter particle="steamspray" particleamount="1" velocitymin="5" velocitymax="10" scalemin="1.5" scalemax="2.5" anglemin="0" anglemax="360" colormultiplier="15,15,15,255" />
-        <ParticleEmitter particle="weldspark" particleamount="5" velocitymin="2000" velocitymax="3000" scalemin="0.8" scalemax="1" anglemin="-50" anglemax="50" copyentityangle="true" colormultiplier="255,200,200,225" />
-      </StatusEffect>
-    </RangedWeapon>
-    <RepairTool firedamage="0.0" structurefixamount="0.0" range="0" barrelpos="100,35" combatpriority="10" spread="0" unskilledspread="0">
-      <sound file="%ModDir%/Sounds/microgun.ogg" type="OnUse" range="3500.0" loop="true" volume="1.65" />
-      <RequiredItems items="scp_microgunmag" type="Contained" msg="ItemMsgAmmoRequired" />
-    </RepairTool>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="-35,-37" containedstateindicatorstyle="bullet">
-      <Containable items="scp_microgunmag" />
-    </ItemContainer>
-    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
-    <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <SkillRequirementHint identifier="weapons" level="100" />
-  </Item>
-  <Item name="" identifier="scp_microgunmag" description="" tags="mediumitem,microgunammo,ehaammo" maxstacksize="1" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" scale="0.5">
-    <PreferredContainer primary="secarmcab" />
-    <Price baseprice="950" sold="false"></Price>
-    <Fabricate suitablefabricators="advweaponfabricator" requiredtime="45" requiresrecipe="false">
-      <RequiredSkill identifier="weapons" level="90" />
-      <RequiredItem identifier="steel" amount="3" />
-      <RequiredItem identifier="flashpowder" amount="6" />
-      <RequiredItem identifier="lead" amount="6" />
-    </Fabricate>
-    <Fabricate suitablefabricators="advweaponfabricator" displayname="recycleitem" requiredtime="35" amount="1">
-      <RequiredSkill identifier="weapons" level="50" />
-      <RequiredItem identifier="scp_microgunmag" mincondition="0.0" maxcondition="0.0" />
-      <RequiredItem identifier="steel" amount="3" />
-      <RequiredItem identifier="flashpowder" amount="6" />
-    </Fabricate>
-    <Deconstruct time="15">
-      <Item identifier="steel" amount="2" />
-    </Deconstruct>
-    <InventoryIcon name="microgunboxinv" texture="%ModDir%/Weapons/hightierweapons.png" sourcerect="391,419,91,91" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Weapons/hightierweapons.png" depth="0.54" sourcerect="402,341,67,76" origin="0.5,0.5" />
-    <Body width="30" height="40" density="50" />
-    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="scp_microproj" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
-      <Containable items="scp_microproj" />
-      <StatusEffect type="OnUse" target="This" condition="-0.5" disabledeltatime="true">
-        <SpawnItem identifier="scp_microproj" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflesmall" emitinterval="1.5" particleamount="1" particlespersecond="50" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
-      </StatusEffect>
-    </ItemContainer>
-    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
-  </Item>
-  <Item name="microgun Projectile" identifier="scp_microproj" tags="smallitem,microgunammo" Scale="0.3" category="Weapon" subcategory="Prototype" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.4">
-    <InventoryIcon texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/Ammo/scp_556round.png" sourcerect="896,960,64,54" origin="0.5,0.5" />
-    <Body width="40" height="15" density="40" />
-    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
-    <Projectile characterusable="false" hitscan="true" removeonhit="true">
-      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,255" scalemultiplier="1,0.5" />
-      <Attack structuredamage="3" targetforce="2" itemdamage="0.05" severlimbsprobability="0.15" penetration="0.15">
-        <Affliction identifier="bleeding" strength="10" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="gunshotwound" strength="5" probability="0.05" />
-        <Affliction identifier="stun" strength="0.1" probability="0.15" />
-      </Attack>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
-      </StatusEffect>
-      <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure" />
-        <Conditional hastag="eq door" />
-      </StatusEffect>
-    </Projectile>
   </Item>
   <Item name="" identifier="scp_fnx45" description="" category="Weapon" subcategory="Prototype" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" Scale="0.34" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="secarmcab" />

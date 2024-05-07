@@ -85,6 +85,33 @@
       </Conversation>
     </Conversation>
   </Conversation>
+  <Conversation line="Anyone else think there's far too many guns on the market?" speaker="0" maxintensity="0.3">
+    <Conversation line="Yes, 100% but given the immense arms race that's cooking off right now between the Coalition and the Separatists it's almost a given..." speaker="1">
+      <Conversation line="You can find some pretty nice  weapons in some wrecks, some being pretty vintage, I bet captains keep them as a trophies, until they switch hands upon their demise." speaker="1">
+        <Conversation line="I remember hearing about someone from another sub finding this ancient, almost cannon-like pistol, it had a bizzare feeding system and was almost like a precursor to the Desert Eagle." speaker="0">
+          <Conversation line="Really now? What cartridge?" speaker="1">
+            <Conversation line="Hell if I know as I said it's an ancient prototype pistol." speaker="0">
+              <Conversation line="Maybe if we're lucky we'll find one ourselves." speaker="1" />
+            </Conversation>
+          </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="More the merrier if you ask me, niches need to be filled and sometimes a different cartridge with a different operating system can be a neat change and some R and D." speaker="1">
+      <Conversation line="I'm definitely not in the same sub as you, far too many materials being used to make guns that go nowhere." speaker="0">
+        <Conversation line="What about armour? Have you seen just how much both side's amped up their protective equipment?" speaker="1">
+          <Conversation line="I have and I don't exactly like it, boarding parties and outposts are going to be so much more dangerous if we get the wrong attention..." speaker="0" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="Not really sure, all I know is it's going to be hell on keeping all our equipment supplied given the disparity of ammo." speaker="1">
+      <Conversation line="I know bullets have different use cases but there is far too many on the market." speaker="0">
+        <Conversation line="Because as you'd expect said market is massive and has a lot of people that likely need different guns for different reasons, it's just the fact that it makes it so much harder to keep track of." speaker="0">
+          <Conversation line="Eh, I suppose it could be a lot worse..." speaker="1" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
+  </Conversation>
   <Conversation line="Can't wait to get my hands on an Anti-Materiel Rifle, it can punch through any wearable armour and mess up sub hulls." speaker="0" maxintensity="0.3">
     <Conversation line="I have a feeling that would be incredibly expensive to maintain, .50 BMG isn't cheap you know." speaker="1">
       <Conversation line="Screw price, I just want to put a big ass hole into something." speaker="0">
@@ -107,7 +134,7 @@
     </Conversation>
     <Conversation line="It's meant to be a really cheap, power efficient means of slinging lead at things, I suppose they chose 7.62 because it's a lot easier to bulk manufacture." speaker="1" allowedjobs="securityofficer">
       <Conversation line="Now granted a .50 cal would be amazingly cool and make it more viable, Coilguns are kinda everywhere now and MG turrets are sorta legacy options." speaker="1">
-        <Conversation line="Imagine a 5.56 Sub Machine Turret, that'd be pretty useless." speaker="0">
+        <Conversation line="Imagine a 5.56 Sub Machine Turret, that'd be pretty cheap to run." speaker="0">
           <Conversation line="That'd be only good against those really small fish I sometimes see out of the window, though I guess they could be alright for interior security." speaker="1" />
         </Conversation>
       </Conversation>
@@ -138,7 +165,7 @@
   <Conversation line="Anyone seen those Vanguards? Damn fine suits if I say..." speaker="0" speakertags="crazy,joker" maxintensity="0.3">
     <Conversation line="... What? You're not hinting at what I think you are, are you?" speaker="1">
       <Conversation line="Oh you and me both know." speaker="0">
-        <Conversation line="Lay off the Ethanol you pervert..." speaker="1" />
+        <Conversation line="Lay off the Ethanol you utter weirdo I have no clue why that's even a thought process you have..." speaker="1" />
       </Conversation>
     </Conversation>
     <Conversation line="Your imagination must be one hell of a thing, those suits show absolutely nothing aside from 'you're screwed'." speaker="1">
@@ -146,15 +173,15 @@
         <Conversation line="Good Jove almighty you need to chill out..." speaker="1" />
       </Conversation>
     </Conversation>
-    <Conversation line="I think you need some anti-psy pills, you've been acting... weird lately." speaker="1" allowedjobs="medicaldoctor">
-      <Conversation line="Hey I'm not one to complain about some good ass in a skintight suit." speaker="0">
-        <Conversation line="You won't have an ass yourself if security decides they're tired of your less than tasteful statements." speaker="1" />
+    <Conversation line="I think you need some anti-psychotics, you've been acting... weird lately." speaker="1" allowedjobs="medicaldoctor">
+      <Conversation line="Hey I'm not one to complain about some good ass in a skintight suit, you know?" speaker="0">
+        <Conversation line="You won't have an ass yourself if security decides they're tired of your less than tasteful statements, we're professionals not freaks." speaker="1" />
       </Conversation>
     </Conversation>
-    <Conversation line="Fuck off you furry." speaker="1" speakertags="rude">
+    <Conversation line="Oh fuck off you furry have your fantasies outside of comms." speaker="1" speakertags="rude">
       <Conversation line="Jealous much?" speaker="0">
         <Conversation line="Seriously piss off, I have little to no patience for people like you." speaker="1">
-          <Conversation line="Wow, I've never seen someone get so angry over this before, take a chill pill my guy." speaker="0" />
+          <Conversation line="Wow, I've never seen someone get so angry over this before, take a chill pill my guy it's a fucking joke, learn to get a sense of humour you boring bastard." speaker="0" />
         </Conversation>
       </Conversation>
     </Conversation>
@@ -200,7 +227,7 @@
   </Conversation>
   <Conversation line="Does anyone else find it weird how the Separatists use the G3 and G36? Given both those guns don't even use their standard issue cartridges." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="You sure? The Separatists have been using .308 for some time now and I doubt they're not making it themselves." speaker="1">
-      <Conversation line="Eh, I suppose but what about the G36? it's in 5.56x45 yet their standard intermediate cartridge is 5.45x39." speaker="0">
+      <Conversation line="Eh, I suppose but what about the G36? it's in 5.56 yet their standard intermediate cartridge is 5.45." speaker="0">
         <Conversation line="My best guess is it's for accuracy reasons, their 5.45 is pretty lackluster for it, you'd also think with it's longer bullet it'd yaw more and do more damage." speaker="0">
           <Conversation line="To be frank in my opinion I think velocity, temporary cavitation and frag are the bigger damagers than the bullet yawing, just my take though." speaker="1">
             <Conversation line="Yawing causes the bullet to increase it's surface area and dump all it's energy into where you need it to be so... I'll not lie that's kind of a mid take." speaker="0">
@@ -210,7 +237,7 @@
         </Conversation>
       </Conversation>
     </Conversation>
-    <Conversation line="I'm not entirely sure given it's the AK's barrels that are the primary issue, 5.45x39 is decent out of a well made barrel." speaker="1" allowedjobs="securityofficer">
+    <Conversation line="I'm not entirely sure given it's the AK's barrels that are the primary issue, 5.45 is decent out of a well made barrel." speaker="1" allowedjobs="securityofficer">
       <Conversation line="To be honest I don't know why they don't just use 5.56, it'd make logistics for them a hell of a lot easier." speaker="0">
         <Conversation line="It's because the ammo's a lot cheaper to produce, they evidently use less powder and crappier materials." speaker="1">
           <Conversation line="I remember being on duty on another sub and we confiscated some AKs and some ammo for it from one of the engies." speaker="1">
@@ -282,7 +309,7 @@
         </Conversation>
       </Conversation>
     </Conversation>
-    <Conversation line="Hell no that's way too expensive we sure can't do that right now." speaker="1">
+    <Conversation line="You must be joking that's way too expensive we sure can't do that right now." speaker="1">
       <Conversation line="Just an idea bro, might help if we find ourselves against an enemy sub." speaker="0">
         <Conversation line="It might but that won't matter if we get nuked." speaker="1">
           <Conversation line="I guess that's a fair point but that's kind of the captain's responsibility to not let that happen." speaker="0" />
@@ -290,12 +317,12 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Oh for fucks sakes who's moved the armour vests again? This is the third damn time someone's shuffled all the stuff around." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
+  <Conversation line="Oh for heaven's sakes who's moved the armour vests again? This is the third damn time someone's shuffled all the stuff around." speaker="0" allowedjobs="securityofficer" maxintensity="0.3">
     <Conversation line="Goddamnit really? We kinda need those." speaker="1">
       <Conversation line="I hope to Jove not, we need them in case shit goes south and we get boarded." speaker="0" />
     </Conversation>
     <Conversation line="Like with everything on this submarine it's disorganised as hell, we really need to start sorting this stuff out better." speaker="1" allowedjobs="securityofficer">
-      <Conversation line="I'd do that if there was any reason to but y'all partially renovate this submarine everytime we dock." speaker="0" />
+      <Conversation line="I'd do that if there was any reason to but we partially renovate this submarine everytime we dock and I'm sick to death of having my work all for nothing." speaker="0" />
     </Conversation>
     <Conversation line="Looks like the submarine fairy's been moving shit again." speaker="1" speakertags="laid-back,joker">
       <Conversation line="At this point it wouldn't surprise me if that's true anymore, the past few days have been wacky as hell." speaker="0">
@@ -438,7 +465,7 @@
       </Conversation>
     </Conversation>
     <Conversation line="I'm not really a gun guy I'll not lie, my job kinda has more to it than just shoot things." speaker="1">
-      <Conversation line="Dude your qualifications required you to have a decent understanding of firearms do you know where you are?" speaker="2">
+      <Conversation line="Dude your qualifications required you to have a basic understanding of firearms do you know where you are?" speaker="2">
         <Conversation line="Yeah thanks but not everyone needs to be a fucking gun nerd." speaker="1" />
       </Conversation>
     </Conversation>
@@ -485,4 +512,10 @@
   <Conversation line="You lot come on RED ALERT we gotta put our shit on overdrive!" speaker="0" minintensity="0.6" />
   <Conversation line="This has not gonna last written all over it!" speaker="0" minintensity="0.6" />
   <Conversation line="This is BAD BAD BAD!" speaker="0" minintensity="0.6" />
+  <Conversation line="I jinxed this shit so bad!" speaker="0" minintensity="0.6" />
+  <Conversation line="What did I do to deserve a fate like this?!" speaker="0" minintensity="0.6" />
+  <Conversation line="WHAT ARE WE DOING?! THIS IS HORRIBLE!" speaker="0" minintensity="0.6" />
+  <Conversation line="Times like this make me wish I was into botany instead!" speaker="0" minintensity="0.6" />
+  <Conversation line="Boy we've really fucked up big time this time around huh?" speaker="0" minintensity="0.6" />
+  <Conversation line="Get your asses in gear this is DEFCON 1!" speaker="0" minintensity="0.6" />
 </Conversations>
