@@ -181,7 +181,7 @@
     <Conversation line="Oh fuck off you furry have your fantasies outside of comms." speaker="1" speakertags="rude">
       <Conversation line="Jealous much?" speaker="0">
         <Conversation line="Seriously piss off, I have little to no patience for people like you." speaker="1">
-          <Conversation line="Wow, I've never seen someone get so angry over this before, take a chill pill my guy it's a fucking joke, learn to get a sense of humour you boring bastard." speaker="0" />
+          <Conversation line="Wow, I've never seen someone get so angry over this before, take a chill pill my guy it's a damn joke, learn to get a sense of humour you boring bastard." speaker="0" />
         </Conversation>
       </Conversation>
     </Conversation>
@@ -241,7 +241,7 @@
       <Conversation line="To be honest I don't know why they don't just use 5.56, it'd make logistics for them a hell of a lot easier." speaker="0">
         <Conversation line="It's because the ammo's a lot cheaper to produce, they evidently use less powder and crappier materials." speaker="1">
           <Conversation line="I remember being on duty on another sub and we confiscated some AKs and some ammo for it from one of the engies." speaker="1">
-            <Conversation line="Turns out he was an insider and was planning to kill the captain, the ammo would've definitely worked but it was steel cased and the powder pretty lackluster deflag wise." speaker="1">
+            <Conversation line="Turns out he was an insider and was planning to kill the captain, the ammo would've definitely worked but it was steel cased and the powder pretty lackluster." speaker="1">
               <Conversation line="I wish something like that'd happen here, half of the time I'm bored as hell." speaker="0">
                 <Conversation line="Trust me I'd rather be bored there's no end to the nightmares that can happen." speaker="0" />
               </Conversation>
@@ -291,7 +291,7 @@
         <Conversation line="I think the EC and Separatists have more to worry about than some random junkies trying to rob people, which mostly goes down horribly for them anyways." speaker="1" />
       </Conversation>
     </Conversation>
-    <Conversation line="As much as I understand where you're coming from, from a security standpoint, especially with the crap going on right now both sides are clearly getting ready for war." speaker="1" allowedjobs="securityofficer">
+    <Conversation line="As much as I understand where you're coming from especially with the crap going on right now, both sides are clearly getting ready for war." speaker="1" allowedjobs="securityofficer">
       <Conversation line="They're making sure they cover all their bases, including arming civilians." speaker="1">
         <Conversation line="I think that's a horrible idea, giving every man, woman and child their own firearm seems incredibly uneccessary and dangerous." speaker="0">
           <Conversation line="Then run your own campaign rallying against it, I'm sure that'll go down well for you." speaker="1">
@@ -340,7 +340,7 @@
         </Conversation>
       </Conversation>
     </Conversation>
-    <Conversation line="The hell kind of name is that? Sounds like some really shitty movie." speaker="1" speakertags="laid-back,joker">
+    <Conversation line="The hell kind of name is that? Sounds like some really crappy movie." speaker="1" speakertags="laid-back,joker">
       <Conversation line="I don't speak... Latin? I'm sure that's the language." speaker="1">
         <Conversation line="Uh, kind of a weird segway but alright." speaker="0">
           <Conversation line="My point still stands that's a really weird name." speaker="1">
@@ -456,22 +456,8 @@
       </Conversation>
     </Conversation>
   </Conversation>
-  <Conversation line="Alright quick question for all of you, what's your favourite kind of firearm?" speaker="0" maxintensity="0.3">
-    <Conversation line="I'd say something light and compact like an SMG so I can carry that alongside a bunch of equipment." speaker="1">
-      <Conversation line="I'm kinda torn on maybe ARs or BRs, they're both good for general use, BRs dare I say even more so given their power." speaker="2">
-        <Conversation line="I'm more on the shotgun side, get a KSG, load one tube with slugs, the other Magnum Buckshot and you'll be laughing." speaker="3">
-          <Conversation line="I guess I don't really have a preference, whatever gets the job done best I suppose." speaker="0" />
-        </Conversation>
-      </Conversation>
-    </Conversation>
-    <Conversation line="I'm not really a gun guy I'll not lie, my job kinda has more to it than just shoot things." speaker="1">
-      <Conversation line="Dude your qualifications required you to have a basic understanding of firearms do you know where you are?" speaker="2">
-        <Conversation line="Yeah thanks but not everyone needs to be a fucking gun nerd." speaker="1" />
-      </Conversation>
-    </Conversation>
-  </Conversation>
-  <Conversation line="Any of you remember that accident last week in one of the mines? Where 3 miners were sucked into a metal tube and left to drown?" speaker="0" maxintensity="0.3">
-    <Conversation line="Jesus fucking christ why the fuck did you have to remind me of that? I couldn't sleep for days after hearing about that..." speaker="1">
+  <Conversation line="Any of you remember that accident last week in one of the mines? Where 3 miners were sucked into a metal tube and left to drown? Horrible shit." speaker="0" maxintensity="0.3">
+    <Conversation line="Jesus fucking christ why the hell did you have to remind me of that? I couldn't sleep for days after hearing about that..." speaker="1">
       <Conversation line="Just reminding you all that the Coalition's safety standards are wack... that could've been avoided if the area was marked as under maintenance." speaker="0">
         <Conversation line="I'd rather be shot to death, or at the very least die instantly from the horrific pressures outside." speaker="0">
           <Conversation line="I think we should just stop talking about this you're making me anxious as hell..." speaker="1" />
@@ -484,6 +470,22 @@
           <Conversation line="I didn't need that mental image in my head..." speaker="0">
             <Conversation line="I rest my case then, I'll get shot any day over going out like that." speaker="0" />
           </Conversation>
+        </Conversation>
+      </Conversation>
+    </Conversation>
+  </Conversation>
+  <Conversation line="When we next raiding a wreck? I wanna get out of this tin can for once." speaker="0" maxintensity="0.3">
+    <Conversation line="You'd rather be out there than in here?" speaker="1">
+      <Conversation line="Yes, do you not like finding people's mementos they leave behind in wrecks?" speaker="0">
+        <Conversation line="I do but I don't think that's our top priority." speaker="1">
+          <Conversation line="Your loss once we find one then." speaker="0" />
+        </Conversation>
+      </Conversation>
+    </Conversation>
+    <Conversation line="Hell yeah, just as long as we don't get jumped by anyone else or... something else inside of it." speaker="1">
+      <Conversation line="I've heard some pretty nasty horror stories in some of those submarines." speaker="1">
+        <Conversation line="I think finding a gold mine of equipment more than makes it worth it." speaker="0">
+          <Conversation line="Yeah but I'm not one to test my luck, as good of a gamble as it is.." speaker="1" />
         </Conversation>
       </Conversation>
     </Conversation>
@@ -516,6 +518,6 @@
   <Conversation line="What did I do to deserve a fate like this?!" speaker="0" minintensity="0.6" />
   <Conversation line="WHAT ARE WE DOING?! THIS IS HORRIBLE!" speaker="0" minintensity="0.6" />
   <Conversation line="Times like this make me wish I was into botany instead!" speaker="0" minintensity="0.6" />
-  <Conversation line="Boy we've really fucked up big time this time around huh?" speaker="0" minintensity="0.6" />
+  <Conversation line="Boy we've really messed up big time this time around huh?" speaker="0" minintensity="0.6" />
   <Conversation line="Get your asses in gear this is DEFCON 1!" speaker="0" minintensity="0.6" />
 </Conversations>

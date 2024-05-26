@@ -50,7 +50,7 @@
   <Item name="" identifier="scp_valbigmag" description="" maxstacksize="2" maxstacksizecharacterinventory="1" tags="smallitem,valammo,ehaammo" Scale="0.7" category="Weapon" subcategory="Vintage" impactsoundtag="impact_metal_light" scale="0.5">
     <PreferredContainer spawnprobability="0.025" maxamount="1" minamount="0" primary="scp_val" />
     <PreferredContainer spawnprobability="0.5" maxamount="1" minamount="0" primary="scp_sr3" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.008" minleveldifficulty="20" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="2" spawnprobability="0.008" minleveldifficulty="25" />
     <Price baseprice="400" sold="false" canbespecial="false"></Price>
     <Fabricate suitablefabricators="reloadfabricator" displayname="recycleitem" requiredtime="15" amount="1">
       <RequiredSkill identifier="weapons" level="50" />
@@ -351,7 +351,7 @@
   </Item>
   <Item name="" description="" identifier="scp_spas12" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" scale="0.46" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.009" minleveldifficulty="10" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="600" sold="false" />
     <Deconstruct time="20">
@@ -405,7 +405,7 @@
   </Item>
   <Item name="" identifier="scp_akms" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" minleveldifficulty="10" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" minleveldifficulty="15" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="500" sold="false" />
     <Deconstruct time="15">
@@ -468,7 +468,7 @@
   </Item>
   <Item name="" identifier="scp_m16a3" description="" cargocontaineridentifier="metalcrate" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.42" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" minleveldifficulty="10" />
+    <PreferredContainer primary="abandonedsecarmcab,wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.007" minleveldifficulty="15" />
     <Price baseprice="800" sold="false"></Price>
     <Deconstruct time="12">
       <Item identifier="steel" />
@@ -544,8 +544,8 @@
   </Item>
   <Item name="" description="" identifier="scp_pkm" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" cargocontaineridentifier="scp_weaponcrate" impactsoundtag="weaponheavydrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="20" />
-    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" minleveldifficulty="10" />
+    <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="25" />
+    <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.008" minleveldifficulty="20" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="600" sold="false" />
     <Deconstruct time="35">
@@ -657,7 +657,7 @@
   </Item>
   <Item name="" identifier="scp_rsh50" description="" category="Weapon" subcategory="Vintage" cargocontaineridentifier="scp_weaponcrate" tags="smallitem,weapon,gun,pistolitem,gunsmith" scale="0.45" impactsoundtag="weaponheavydrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="15" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.005" minleveldifficulty="30" />
     <Price baseprice="1200" sold="false" displaynonempty="true" />
     <Deconstruct time="20">
       <Item identifier="steel" amount="2" />
@@ -809,7 +809,7 @@
   </Item>
   <Item name="" identifier="scp_akliv" description="" cargocontaineridentifier="scp_weaponcrate" category="Weapon" subcategory="Vintage" tags="mediumitem,weapon,gun,gunsmith,mountableweapon" Scale="0.5" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="25" />
+    <PreferredContainer primary="wrecksecarmcab,abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.006" minleveldifficulty="30" />
     <PreferredContainer secondary="weaponholder" />
     <Price baseprice="1200" sold="false" />
     <Deconstruct time="15">
@@ -1076,7 +1076,7 @@
   </Item>
   <Item name="" description="" identifier="scp_mars" category="Weapon" subcategory="Vintage" cargocontaineridentifier="metalcrate" tags="smallitem,weapon,gun,pistolitem,mountableweapon" Scale="0.37" impactsoundtag="weaponheavydrop">
     <PreferredContainer primary="weaponholder,secarmcab" />
-    <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.005" />
+    <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.005" minleveldifficulty="30" />
     <PreferredContainer secondary="locker" />
     <Price baseprice="950" soldeverywhere="false"></Price>
     <Deconstruct time="30">
@@ -1126,5 +1126,55 @@
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="5000" fadeouttime="5" />
     <SkillRequirementHint identifier="weapons" level="90" />
+  </Item>
+  <Item name="" identifier="scp_annihilator" category="Weapon" subcategory="Surplus" description="" cargocontaineridentifier="metalcrate" tags="smallitem,weapon,gun,gunsmith,mountableweapon" Scale="0.44" impactsoundtag="weaponlightdrop">
+    <PreferredContainer primary="weaponholder,secarmcab" />
+    <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.007" />
+    <Price baseprice="750" sold="false"></Price>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="35" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="55" />
+      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Weapons/vintageinv.png" sourcerect="370,257,60,69" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/vintageweapons.png" sourcerect="281,718,171,55" depth="0.55" origin="0.5,0.5" />
+    <Body width="140" height="60" density="50" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="42,-30" aimpos="33,-26" handle1="-44,-12" handle2="29,6" holdangle="-35" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon reload="0.084" reloadnoskill="0.15" reloadskillrequirement="65" holdtrigger="true" barrelpos="86,9" spread="18" unskilledspread="45" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <Sound file="%ModDir%/Sounds/annhi.ogg" type="OnUse" range="3000" selectionmode="random" />
+      <Sound file="%ModDir%/Sounds/annhi.ogg" type="OnUse" range="3000" frequencymultiplier="1.02" />
+      <Sound file="%ModDir%/Sounds/annhi.ogg" type="OnUse" range="3000" frequencymultiplier="0.96" />
+      <Sound file="%ModDir%/Sounds/annhi.ogg" type="OnUse" range="3000" frequencymultiplier="1.07" />
+      <Sound file="%ModDir%/Sounds/annhi.ogg" type="OnUse" range="3000" frequencymultiplier="0.9" />
+      <StatusEffect type="OnUse" target="This" Condition="-100" />
+      <StatusEffect type="Always" target="This" Condition="4">
+        <Conditional condition="gt 0" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="%ModDir%/Sounds/x95jam.ogg" type="OnUse" range="900.0" frequencymultiplier="0.7" loop="false" volume="1.2" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" Condition="40" disabledeltatime="true" delay="6" stackable="false" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="1.5" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="12.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained">
+        <Use />
+      </StatusEffect>
+      <RequiredItems items="smgammo" type="Contained" msg="ItemMsgAmmoRequired" />
+      <RequiredSkill identifier="weapons" level="65" />
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="3,-2.3" containedspritedepth="0.551" containedstateindicatorstyle="bullet">
+      <Containable items="smgammo" />
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="4000" fadeouttime="5" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <SkillRequirementHint identifier="weapons" level="65" />
   </Item>
 </Items>

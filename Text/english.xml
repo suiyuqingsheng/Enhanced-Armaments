@@ -60,7 +60,7 @@
   <!--entityname.scp_556projectile>5.56 Round</entityname.scp_556projectile>
     <entitydescription.scp_556projectile></entitydescription.scp_556projectile>-->
   <entityname.scp_m4s90>Coalition Combat Shotgun</entityname.scp_m4s90>
-  <entitydescription.scp_m4s90>A high quality 12 Gauge Semi Automatic Shotgun which has a large magazine tube and can fire relatively quickly.</entitydescription.scp_m4s90>
+  <entitydescription.scp_m4s90>A high quality 12 Gauge Semi Automatic Shotgun, having a large magazine tube and can fire relatively quickly.</entitydescription.scp_m4s90>
   <entityname.scp_m590>Coalition Pump Action Shotgun</entityname.scp_m590>
   <entitydescription.scp_m590>A common 12 gauge shotgun mainly used as a more robust and combat effective alternative to the clunky and dated Riot Shotgun that preceded it.</entitydescription.scp_m590>
   <entityname.scp_rm93>Renegade Pump Action Shotgun</entityname.scp_rm93>
@@ -72,7 +72,7 @@
   <entityname.scp_arevolverduraround>Assault Revolver Durasteel Cartridge</entityname.scp_arevolverduraround>
   <entitydescription.scp_arevolverduraround>A large 12.7x55mm cartridge using immense amounts of powder and a substantially tough projectile, capable of penetrating through multiple objects.</entitydescription.scp_arevolverduraround>
   <entityname.scp_deagle>Oppressor Heavy Pistol</entityname.scp_deagle>
-  <entitydescription.scp_deagle>A large and unweidly 12.7x33mm pistol. It is carried around by individuals to show superiority as a result of its intimidating profile and price tag.</entitydescription.scp_deagle>
+  <entitydescription.scp_deagle>A large and unweidly 12.7x33mm pistol. It is carried around by individuals to show superiority due to it's intimidating profile and price tag.</entitydescription.scp_deagle>
   <entityname.scp_deaglemag>Oppressor Heavy Pistol Magazine</entityname.scp_deaglemag>
   <entitydescription.scp_deaglemag>A 7 round 12.7x33mm magazine containing large cartridges originally designed for hunting big game animals, thus making it a devastating choice against unarmoured targets.</entitydescription.scp_deaglemag>
   <entityname.scp_deagleincendmag>Oppressor Heavy Pistol Burner Magazine</entityname.scp_deagleincendmag>
@@ -594,6 +594,8 @@
   <entitydescription.scp_bw5>A hefty 12.7x55mm rifle hailing from a very old under-over shotgun design, firing two powerful shots simultaneously but the recoil is immense for untrained users.</entitydescription.scp_bw5>
   <entityname.scp_mars>Fairfax</entityname.scp_mars>
   <entitydescription.scp_mars>A massive, ridiculously bulky 15.5x50mm pistol in an equally massive cartridge, resembling a small cannon more than a pistol.</entitydescription.scp_mars>
+  <entityname.scp_annihilator>Annihilator</entityname.scp_annihilator>
+  <entitydescription.scp_annihilator>A very heavy and ancient looking 11.4x30mm SMG with no stock, giving it some horrible recoil though it's impressive fire rate is more than enough to compensate.</entitydescription.scp_annihilator>
   <!--afflictions_afflictions-->
   <afflictionname.scp_presolatexinfection>Preso Latex Petrification</afflictionname.scp_presolatexinfection>
   <afflictiondescription.scp_presolatexinfection>The patient's dermal, subcutaneous and muscle tissues are rapidly being converted into Preso Latex. The affected areas beginning to rapidly shut down, with the patient's skin turning an anoxic black.</afflictiondescription.scp_presolatexinfection>
@@ -649,52 +651,47 @@
   <scpfirelatexburnmin>The patient has Ignis Latex stuck onto their body, the tissue damage however appears minimal for the time being.</scpfirelatexburnmin>
   <scpfirelatexburnmod>The patient is experiencing significant burn damage from Ignis Latex, the injury seeping deep into the affected body part.</scpfirelatexburnmod>
   <scpfirelatexburnsev>The patient is suffering severe Ignis Latex burns that encompass the entire body part internally and externally, leaving a horrific scene.</scpfirelatexburnsev>
-  <afflictionname.scp_psidamagechronic>Sakharov Syndrome</afflictionname.scp_psidamagechronic>
-  <afflictiondescription.scp_psidamagechronic>The patient's CNS remains permanently damaged after prolonged exposure to Psi-Radiation.</afflictiondescription.scp_psidamagechronic>
-  <descscppsichronmin>The patient is experiencing long term effects of Psi-Radiation exposure and is constantly agitated and paranoid, complaining of photopsia and hallucinations.</descscppsichronmin>
-  <descscppsichronmod>The patient is experiencing heavy long term effects of Psi-Radiation exposure, their entire body continues to ache, their consciousness is heavily clouded and appear to be developing Alzheimers related symptoms.</descscppsichronmod>
-  <descscppsichronsev>The patient is experiencing severe side effects of Psi-Radiation exposure, they have a never-ending migraine and are night incapable of even the most basic of coordination.</descscppsichronsev>
   <!--jobgear_armour-->
   <entityname.scp_bodyrig>Plate Carrier Rig</entityname.scp_bodyrig>
   <entitydescription.scp_bodyrig>A standard issue vest featuring a bandolier for the storage of ammunition.</entitydescription.scp_bodyrig>
   <entityname.scp_heavyvest>Coalition Heavy Plate Carrier</entityname.scp_heavyvest>
-  <entitydescription.scp_heavyvest>A modernized version of the current Coalition vests, further designed to protect against rifle projectiles and will likely become Coalition standard issue at some point, despite the increased weight of the plates and aramid soft armour.</entitydescription.scp_heavyvest>
+  <entitydescription.scp_heavyvest>A modernized version of the current Coalition vests, further designed to protect against rifle projectiles and will likely become Coalition standard issue at some point despite the weight.</entitydescription.scp_heavyvest>
   <entityname.scp_heavyrig>Coalition Heavy Carrier Rig</entityname.scp_heavyrig>
-  <entitydescription.scp_heavyrig>A futher modified Coalition carrier, meant to further enhance it's capabilities in combat, featuring pouches and armour for the extremities. This does however noticably increase weight.</entitydescription.scp_heavyrig>
+  <entitydescription.scp_heavyrig>A futher modified Coalition carrier, meant to further increase combat effectiveness, featuring pouches and extremity coverage. This does however noticably increase weight.</entitydescription.scp_heavyrig>
   <entityname.scp_specialrig> Coalition Special Carrier Rig</entityname.scp_specialrig>
-  <entitydescription.scp_specialrig>A large, intimidating vest utilizing advanced anti-ballistic materials to provide excellent protection against even AP rifle projectiles. As it's specifically designed for outpost assaulting, it's a poor choice for daily usage.</entitydescription.scp_specialrig>
+  <entitydescription.scp_specialrig>A large, intimidating vest using advanced anti-ballistic materials to provide excellent protection from most rifle threats. As it's specifically designed for outpost assaulting, it's a poor choice for daily usage.</entitydescription.scp_specialrig>
   <entityname.scp_renegadespecialrig>Renegade Special Carrier Rig</entityname.scp_renegadespecialrig>
-  <entitydescription.scp_renegadespecialrig>An incredibly bulky looking vest made to be the Separatist's cheaper alternative to the Coalition's Special Rig, however the lack of advanced materials makes the vest incredibly cumbersome.</entitydescription.scp_renegadespecialrig>
+  <entitydescription.scp_renegadespecialrig>An incredibly bulky looking vest designed as the Separatist's cheaper alternative to the Coalition's Special Rig, however the lesser materials makes it incredibly cumbersome.</entitydescription.scp_renegadespecialrig>
   <entityname.scp_simplehelmet>Improvised Combat Helmet</entityname.scp_simplehelmet>
-  <entitydescription.scp_simplehelmet>A very basic steel helmet that provides some level protection against sharp objects, however provides minimal protection against projectiles given the helmet's quality and materials.</entitydescription.scp_simplehelmet>
+  <entitydescription.scp_simplehelmet>A very basic steel helmet that provides protection against sharp objects, however is marginally effective against projectiles given the helmet's build.</entitydescription.scp_simplehelmet>
   <entityname.scp_combathelmet>Combat Helmet</entityname.scp_combathelmet>
-  <entitydescription.scp_combathelmet>An upgrade package to the standard issue Coalition headgear for better protection against the ever increasing proliferation of rifles and AP projectiles. it has a ballistic mandible and visor instead of a simple faceshield, worsening field of view.</entitydescription.scp_combathelmet>
-  <entityname.scp_heavycombathelmet>Heavy Combat Helmet</entityname.scp_heavycombathelmet>
-  <entitydescription.scp_heavycombathelmet>A large and bulky helmet using an anti-ballistic superalloy to protect even against significant AP rifle threats, at the cost of a hefty price tag and weight.</entitydescription.scp_heavycombathelmet>
+  <entitydescription.scp_combathelmet>An upgrade package to the standard issue Coalition headgear for better protection against the ever increasing proliferation of rifles and AP projectiles. It has a ballistic mandible and visor which worsens vision.</entitydescription.scp_combathelmet>
+  <entityname.scp_heavycombathelmet>Coalition Heavy Combat Helmet</entityname.scp_heavycombathelmet>
+  <entitydescription.scp_heavycombathelmet>A hefty helmet using advanced anti-ballistic materials to protect against AP rifle threats, at the cost of a hefty price tag and weight.</entitydescription.scp_heavycombathelmet>
   <entityname.scp_renegadeheavyhelmet>Renegade Heavy Combat Helmet</entityname.scp_renegadeheavyhelmet>
-  <entitydescription.scp_renegadeheavyhelmet>A heavier, more producible version of the Coalition's alternative, using simpler materials however needs to have thicker layers of armour to compete against similar threats.</entitydescription.scp_renegadeheavyhelmet>
+  <entitydescription.scp_renegadeheavyhelmet>A heavier, cheaper version of the Coalition's alternative using simpler, thicker layers of armour to compete against similar threats.</entitydescription.scp_renegadeheavyhelmet>
   <entityname.scp_renegadecaptainhat>Renegade Captain's Hat</entityname.scp_renegadecaptainhat>
-  <entitydescription.scp_renegadecaptainhat>A basic hat made from aramid fibers and cloth, making it more protective against small arms, though not by much due to the lack of thickness.</entitydescription.scp_renegadecaptainhat>
+  <entitydescription.scp_renegadecaptainhat>A basic hat made to identify the wearer's allegiance.</entitydescription.scp_renegadecaptainhat>
   <entityname.scp_alienhelmet>Fractal Helmet</entityname.scp_alienhelmet>
   <entitydescription.scp_alienhelmet>A large helmet of alien origin which encompasses the entire head and is strangely suited for human anatomy.</entitydescription.scp_alienhelmet>
   <entityname.scp_assaultpack>Assault Backpack</entityname.scp_assaultpack>
-  <entitydescription.scp_assaultpack>A conveniently sized backpack designed for general purpose use. Almost anyone can find a use for such a utile pack, from combat medic work, to mining missions and infantry combat.</entitydescription.scp_assaultpack>
+  <entitydescription.scp_assaultpack>A conveniently sized backpack designed for everyday use. Almost anyone can find a use for such a utile pack, from combat medic work, to mining missions and infantry combat.</entitydescription.scp_assaultpack>
   <entityname.scp_heavypack>Collosal Backpack</entityname.scp_heavypack>
-  <entitydescription.scp_heavypack>A gigantic backpack that can almost fit another person in, utilized primarily for salvage missions or for very long hauls outside of a submarine. It's inherent weight and bulkiness severely hampers movement, making it a large liability in combat without assistance.</entitydescription.scp_heavypack>
+  <entitydescription.scp_heavypack>A gigantic backpack that can almost fit another person in, mainly used for salvage missions or for very long hauls. It's inherent weight and bulkiness severely hampers the wearer's capabilities however.</entitydescription.scp_heavypack>
   <entityname.scp_tacpack>Tactical Backpack</entityname.scp_tacpack>
-  <entitydescription.scp_tacpack>A more spacious backpack designed to fit more equipment or materials in, however is heavier as a result.</entitydescription.scp_tacpack>
+  <entitydescription.scp_tacpack>A more spacious pack designed to store more equipment, however is naturally bulkier as a result.</entitydescription.scp_tacpack>
   <entityname.scp_protopack>Prototype Backpack</entityname.scp_protopack>
-  <entitydescription.scp_protopack>A top of the line, low profile backpack using a heavy duty Durasteel frame and large weapon mount, making carrying a heavy weapon around significantly easier.</entitydescription.scp_protopack>
+  <entitydescription.scp_protopack>A top of the line, low profile pack using a heavy duty Durasteel frame and large weapon mount, making carrying a heavy weapon around significantly easier.</entitydescription.scp_protopack>
   <entityname.scp_fieldpack>Field Backpack</entityname.scp_fieldpack>
-  <entitydescription.scp_fieldpack>An even larger and heavier backpack meant to carry as much equipment as possible without severely hampering the wearer's capabilities, especially useful for long hauls or mining trips or ammo bearing.</entitydescription.scp_fieldpack>
+  <entitydescription.scp_fieldpack>An even larger and heavier pack meant for long distance dives or storing lots of combat equipment, though puts quite the strain on the wearer.</entitydescription.scp_fieldpack>
   <entityname.scp_renegadevest>Renegade Soft Armour</entityname.scp_renegadevest>
-  <entitydescription.scp_renegadevest>A soft armour vest designed to provide basic protection against low velocity small arms whilst being easy for an insurgent to craft on the submarine.It has small pockets which allow for storage of small items.</entitydescription.scp_renegadevest>
+  <entitydescription.scp_renegadevest>A soft armour vest designed to provide basic protection against low velocity small arms whilst being easy for an insurgent to create. It has small pockets for storing things.</entitydescription.scp_renegadevest>
   <entityname.scp_heavyuniform>Coalition Fragmentation Suit</entityname.scp_heavyuniform>
-  <entitydescription.scp_heavyuniform>A low profile suit designed for CQC operations where explosives are a factor. It provides protection against fragmentation though provides marginal ballistic protection against firearms, alongside having some weight to it.</entitydescription.scp_heavyuniform>
+  <entitydescription.scp_heavyuniform>A low profile suit designed for where explosives are a hazard. It provides protection against fragmentation, though has marginal ballistic protection alongside being heavier than standard uniforms.</entitydescription.scp_heavyuniform>
   <entityname.scp_heavyrenuniform>Renegade Fragmentation Suit</entityname.scp_heavyrenuniform>
-  <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit. Featuring mostly thin steel armour inserts, it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
+  <entitydescription.scp_heavyrenuniform>A bulkier alternative to the Coalition's frag suit featuring mostly thin steel armour inserts. it's heavier and more awkward to move in but will regardless protect the user.</entitydescription.scp_heavyrenuniform>
   <entityname.scp_renegadeplatecarrier>Renegade Plate Carrier</entityname.scp_renegadeplatecarrier>
-  <entitydescription.scp_renegadeplatecarrier>A vest using thick steel plates to provide protection against small arms fire, whilst more capable than it's soft alternative, it's heavier than the Coalition's standard vests.</entitydescription.scp_renegadeplatecarrier>
+  <entitydescription.scp_renegadeplatecarrier>A vest using older steel plate designs to provide protection, whilst more capable than it's soft alternative, it's bulkier than the Coalition's standard vests.</entitydescription.scp_renegadeplatecarrier>
   <entityname.scp_heavyhazmatuniform>Heavy HAZMAT Suit</entityname.scp_heavyhazmatuniform>
   <entitydescription.scp_heavyhazmatuniform>A modified HAZMAT Suit with a full face mask and thicker lead shielding, protecting significantly more against radiation though drastically increases weight.</entitydescription.scp_heavyhazmatuniform>
   <entityname.scp_liquidatorsuit>Liquidator Suit</entityname.scp_liquidatorsuit>
@@ -704,37 +701,37 @@
   <entityname.scp_heavymechanicsuitbluesuit2>Engineering Suit</entityname.scp_heavymechanicsuitbluesuit2>
   <entitydescription.scp_heavymechanicsuitbluesuit2>A set of overalls which have been designed to further protect against cuts and crushes caused by operating and maintaining mechanical devices.</entitydescription.scp_heavymechanicsuitbluesuit2>
   <entityname.scp_combatmedicuniform>Combat Medic Uniform</entityname.scp_combatmedicuniform>
-  <entitydescription.scp_combatmedicuniform>A uniform with a unique looking digital camouflage printed onto it. It features thick aramid padding and larger pockets for equipment.</entitydescription.scp_combatmedicuniform>
+  <entitydescription.scp_combatmedicuniform>A uniform sporting a unique looking camouflage, featuring thick aramid padding and larger pockets for equipment.</entitydescription.scp_combatmedicuniform>
   <entityname.scp_renegadecombatmedicuniform>Renegade Combat Medic Uniform</entityname.scp_renegadecombatmedicuniform>
   <entitydescription.scp_renegadecombatmedicuniform>A uniform meant to distinguish the wearer from Coalition medics, however is made with less materials and compromises protection and capacity for greater agility.</entitydescription.scp_renegadecombatmedicuniform>
   <entityname.scp_renegadeuniform>Renegade Combat Fatigues</entityname.scp_renegadeuniform>
-  <entitydescription.scp_renegadeuniform>A standard issue Separatist uniform, providing a small amount of protection though allows for slightly more agile movement.</entitydescription.scp_renegadeuniform>
+  <entitydescription.scp_renegadeuniform>A standard issue Separatist uniform, providing negligable protection though is more flexible.</entitydescription.scp_renegadeuniform>
   <entityname.scp_renegadehelmet>Renegade Ballistic Helmet</entityname.scp_renegadehelmet>
-  <entitydescription.scp_renegadehelmet>A somewhat easily producible helmet used by the Jovian Separatists providing protection against most threats, though due to the basic materials does faulter slightly against most Coalition helmets.</entitydescription.scp_renegadehelmet>
+  <entitydescription.scp_renegadehelmet>An easily producible helmet used by the Jovian Separatists providing protection against most threats, though due to basic materials it faulters against most Coalition helmets.</entitydescription.scp_renegadehelmet>
   <entityname.scp_renegadedivingsuit>Renegade Diving Suit</entityname.scp_renegadedivingsuit>
   <entitydescription.scp_renegadedivingsuit>A diving suit utilised by Jovian Separatists to show which faction they are a part of, it has been designed to protect mostly against small arms fire. Has a depth rating of 6,000m.</entitydescription.scp_renegadedivingsuit>
   <entityname.scp_renegadecaptainuniform>Renegade Captain Uniform</entityname.scp_renegadecaptainuniform>
   <entitydescription.scp_renegadecaptainuniform>A uniform worn by Jovian Separatist captains featuring aramid layers to provide negligible protection against small arms.</entitydescription.scp_renegadecaptainuniform>
   <entityname.scp_combathardsuit>Combat Hardsuit</entityname.scp_combathardsuit>
-  <entitydescription.scp_combathardsuit>A powerhouse of a Diving Suit meant for heavy combat, featuring thick anti-ballistic materials and sharp angles to maximize deflection. However this suit severely hampers tool usage in addition having to having poorer oxygen cycling efficiency. It's servomotors are also incredibly power hungry and rapidly drain battery cells.</entitydescription.scp_combathardsuit>
+  <entitydescription.scp_combathardsuit>A powerhouse of a Diving Suit meant for heavy combat, featuring thick anti-ballistic materials and sharp angles to maximize deflection. However this suit severely hampers tool usage in addition to poorer oxygen cycling efficiency. It's servomotors are also incredibly power hungry and rapidly drain battery cells.</entitydescription.scp_combathardsuit>
   <entityname.scp_softvest>Soft Armour Vest</entityname.scp_softvest>
-  <entitydescription.scp_softvest>A lightweight and low profile vest made of aramid fibres, making it more comfortable to wear but is much less effective against high velocity projectiles. A specialised shoulder pad allows for more comfortable shouldering of firearms.</entitydescription.scp_softvest>
+  <entitydescription.scp_softvest>A lightweight and low profile vest made of aramid, making it more comfortable to wear but is much less effective against high velocity projectiles. A shoulder pad allows for more comfortable shouldering of weapons.</entitydescription.scp_softvest>
   <entityname.scp_riotvest>Riot Vest</entityname.scp_riotvest>
-  <entitydescription.scp_riotvest>A basic vest with internal and external padding for protecting against bladed and blunt attacks, though fairs extremely poorly against small arms fire.</entitydescription.scp_riotvest>
+  <entitydescription.scp_riotvest>A basic vest with internal and external padding for use against bladed and blunt attacks, however fairs extremely poorly against small arms fire.</entitydescription.scp_riotvest>
   <entityname.scp_bulldozerhelm>Dozer Helmet</entityname.scp_bulldozerhelm>
   <entitydescription.scp_bulldozerhelm>An extremely heavy and bulky helmet with a large plate in front, providing near inpenetrable protection against small arms fire. As a result of the front plate's small eyeholes it dramatically reduces the wearer's field of vision and ability to equip items.</entitydescription.scp_bulldozerhelm>
   <entityname.scp_yuihelmet>Infiltrator Helmet</entityname.scp_yuihelmet>
-  <entitydescription.scp_yuihelmet>A low profile helmet composed of Prototype composite materials, making it a light yet protective helmet, the visor housing an augmented reality headset for significantly increasing the wearer's combat capabilities.</entitydescription.scp_yuihelmet>
+  <entitydescription.scp_yuihelmet>A low profile helmet composed of Prototype composite materials making it light and protective, the visor housing an augmented reality headset for significantly increasing the wearer's combat capabilities. The feline shape is presumably to represent agility.</entitydescription.scp_yuihelmet>
   <entityname.scp_livhelmet>Vanguard Helmet</entityname.scp_livhelmet>
-  <entitydescription.scp_livhelmet>A heavy duty Phyisicorium helmet housing an experimental augmented reality headset, for significantly increasing the wearer's combat capabilities.</entitydescription.scp_livhelmet>
+  <entitydescription.scp_livhelmet>A heavy duty Phyisicorium helmet housing an experimental augmented reality headset, for significantly increasing the wearer's combat capabilities. The canine shape is presumably to represent raw power</entitydescription.scp_livhelmet>
   <entityname.scp_yuirig>Infiltrator Vest</entityname.scp_yuirig>
-  <entitydescription.scp_yuirig>A low profile vest that uses intricate Durasteel-Titanium Dragon Skin plating, making it respectively protective whilst staying incredibly light.</entitydescription.scp_yuirig>
+  <entitydescription.scp_yuirig>A low profile vest that uses intricate Durasteel-Titanium Dragon Skin plating, making it respectively protective whilst staying light.</entitydescription.scp_yuirig>
   <entityname.scp_livrig>Vanguard Rig</entityname.scp_livrig>
-  <entitydescription.scp_livrig>A heavily customized and maintained rig with Physicorium-Polymer plates on the front, back and sides for maximum protection.</entitydescription.scp_livrig>
+  <entitydescription.scp_livrig>A heavily customized and maintained Renegade Carrier with thick Physicorium-Polymer plates on the front, back and sides for maximum protection.</entitydescription.scp_livrig>
   <entityname.scp_specopsuniform>Infiltrator Fragmentation Suit</entityname.scp_specopsuniform>
-  <entitydescription.scp_specopsuniform>A Renegade Frag Suit that has had a significant overhaul by the previous user, using highly sophisticated soft armour and flexible materials around the areas of the body that require the least protection.</entitydescription.scp_specopsuniform>
+  <entitydescription.scp_specopsuniform>A Renegade Frag Suit that has had a significant overhaul by the previous user, using advanced aramid and flexible materials around joints.</entitydescription.scp_specopsuniform>
   <entityname.scp_livuniform>Vanguard Ballistic Undersuit</entityname.scp_livuniform>
-  <entitydescription.scp_livuniform>An advanced undersuit utilizing an experimental Durasteel-Silicon Carbide plating for excellent protection against both fragmentation and small arms fire.</entitydescription.scp_livuniform>
+  <entitydescription.scp_livuniform>An advanced undersuit being the pinnacle of Separatist equipment, using an experimental Durasteel-Silicon Carbide plating for decent protection against both frag and firearms.</entitydescription.scp_livuniform>
   <entityname.scp_marauderuniform>Marauder Undersuit</entityname.scp_marauderuniform>
   <entitydescription.scp_marauderuniform>A very heavily modified Combat Medic Uniform that's been turned into a combat undersuit, utilizing rifle rated armour and thicker aramid layers. </entitydescription.scp_marauderuniform>
   <entityname.scp_veronuniform>Protectorate Fragmentation Suit</entityname.scp_veronuniform>
@@ -752,11 +749,11 @@
   <entityname.scp_hazmathelmet>HAZMAT Headpiece</entityname.scp_hazmathelmet>
   <entitydescription.scp_hazmathelmet>A lead lined hood made of a hydrophobic synthetic fabric meant to be either draped over or tucked into a uniform. It features a hardened diving mask with thicker rubber parts to better protect against more penetrating radiation.</entitydescription.scp_hazmathelmet>
   <entityname.scp_cbrnsuit>CBRN Suit</entityname.scp_cbrnsuit>
-  <entitydescription.scp_cbrnsuit>A 1-piece hydrophobic suit and helmet designed for protection against radiological and chemical threats with some degree of anti-ballistic ability.</entitydescription.scp_cbrnsuit>
+  <entitydescription.scp_cbrnsuit>A 1-piece hydrophobic suit and helmet designed for radiological and chemical protection with some level of anti-ballistic ability.</entitydescription.scp_cbrnsuit>
   <entityname.scp_cbrnhelmet>CBRN Helmet</entityname.scp_cbrnhelmet>
   <entitydescription.scp_cbrnhelmet>A combat helmet fitted with a HAZMAT hood and Hardened Diving Mask, the hood predomintantly using soft armour.</entitydescription.scp_cbrnhelmet>
   <entityname.scp_hardeneddivingmask>Hardened Diving Mask</entityname.scp_hardeneddivingmask>
-  <entitydescription.scp_hardeneddivingmask>A modernized, heavy duty diving mask that both provides a degree of protection for the face but also features a more efficient SCBA system.</entitydescription.scp_hardeneddivingmask>
+  <entitydescription.scp_hardeneddivingmask>A modernized, heavy duty diving mask that both provides a degree of protection for the face and a more efficient SCBA system.</entitydescription.scp_hardeneddivingmask>
   <entityname.scp_clownbatuniform>Honkbat Ensemble</entityname.scp_clownbatuniform>
   <entitydescription.scp_clownbatuniform>A clown outfit made for protecting the Honkmother's servants.</entitydescription.scp_clownbatuniform>
   <entityname.scp_clownbatmask>Honkbat Ballistic Mask</entityname.scp_clownbatmask>
@@ -769,37 +766,37 @@
   <entityname.scp_firelatex>Ignis Latex Canister</entityname.scp_firelatex>
   <entitydescription.scp_firelatex>A synthetic polymer which undergoes a strong exothermic reaction upon application onto a surface. It is a major component in most lethal chemical weapons and bulk production of ammo propellant. Must be contained in a Containment Box to handle safely.</entitydescription.scp_firelatex>
   <entityname.scp_pistolkit>Pistol Parts Kit</entityname.scp_pistolkit>
-  <entitydescription.scp_pistolkit>A weapon parts kit containing various parts for constructing pistol calibre firearms.</entitydescription.scp_pistolkit>
+  <entitydescription.scp_pistolkit>A weapon parts kit containing various trigger mechanisms, frames, hammers and more for constructing pistol calibre weapons.</entitydescription.scp_pistolkit>
   <entityname.scp_shotgunkit>Shotgun Parts Kit</entityname.scp_shotgunkit>
-  <entitydescription.scp_shotgunkit>A weapon parts kit containing various parts for constructing shotgun calibre firearms.</entitydescription.scp_shotgunkit>
+  <entitydescription.scp_shotgunkit>A weapon parts kit containing various furniture, receivers, tube sizes and more for constructing shotgun calibre weapons.</entitydescription.scp_shotgunkit>
   <entityname.scp_riflekit>Rifle Parts Kit</entityname.scp_riflekit>
-  <entitydescription.scp_riflekit>A weapon parts kit containing various parts for constructing rifle calibre firearms.</entitydescription.scp_riflekit>
+  <entitydescription.scp_riflekit>A weapon parts kit containing various operating systems, receivers, bolt carriers and more for constructing rifle calibre firearms.</entitydescription.scp_riflekit>
   <entityname.scp_sniperkit>Precision Rifle Parts Kit</entityname.scp_sniperkit>
-  <entitydescription.scp_sniperkit>A weapon parts kit containing precision tooling and parts used to make various precision weapons.</entitydescription.scp_sniperkit>
+  <entitydescription.scp_sniperkit>A weapon parts kit containing various free floating furniture, reinforced receivers and scope schematics used to make various precision weapons.</entitydescription.scp_sniperkit>
   <entityname.scp_machinegunkit>Machine Gun Parts Kit</entityname.scp_machinegunkit>
-  <entitydescription.scp_machinegunkit>A big weapon parts kit containing various heavy, high durability parts for constructing heavy duty machine guns.</entitydescription.scp_machinegunkit>
+  <entitydescription.scp_machinegunkit>A big weapon parts kit containing various heavy duty furniture, reinforced receivers and feed covers for constructing heavy duty machine guns.</entitydescription.scp_machinegunkit>
   <entityname.scp_explosiveskit>Explosive Weapon Parts Kit</entityname.scp_explosiveskit>
-  <entitydescription.scp_explosiveskit>A big weapon parts kit containing various heavy parts for constructing explosive weapons.</entitydescription.scp_explosiveskit>
+  <entitydescription.scp_explosiveskit>A big weapon parts kit containing various furniture and reinforced receivers for constructing explosive weapons.</entitydescription.scp_explosiveskit>
   <entityname.scp_basicparts>Basic Weapon Parts</entityname.scp_basicparts>
-  <entitydescription.scp_basicparts>A bundle of various weapon parts made from mostly common materials for developing Separatist weapons.</entitydescription.scp_basicparts>
+  <entitydescription.scp_basicparts>A bundle of various rudimentary parts made from mostly common materials, of questionable quality, for developing Separatist weapons.</entitydescription.scp_basicparts>
   <entityname.scp_taucannonparts>Particle Accelerator Cannon Parts Kit</entityname.scp_taucannonparts>
   <entitydescription.scp_taucannonparts>A very heavy and expensive weapon kit containing what is essentially the assembly for a micro particle accelerator, requiring lots of fine tuned parts.</entitydescription.scp_taucannonparts>
   <entityname.scp_wrecktools>Wrecked Tool Parts</entityname.scp_wrecktools>
   <entitydescription.scp_wrecktools>A bunch of ruined tools that have lost their use from years of water damage and erosion, however may yield some useful materials when deconstructed.</entitydescription.scp_wrecktools>
   <entityname.scp_wreckfuel>Ruined Fuel Rod Cases</entityname.scp_wreckfuel>
-  <entitydescription.scp_wreckfuel>A few old fuel rods that have been left neglected in a submarine for many years. The vast majority of the Uranium and Thorium fuel has long decayed into Lead, however some fuel may still be salvaged.</entitydescription.scp_wreckfuel>
+  <entitydescription.scp_wreckfuel>A few old fuel rods that have been left neglected in a submarine for many years. The vast majority of the fuel has long decayed into Lead, however may still be salvaged.</entitydescription.scp_wreckfuel>
   <entityname.scp_wreckglowingfuel>Glowing Fuel Rod Cases</entityname.scp_wreckglowingfuel>
   <entitydescription.scp_wreckglowingfuel>Old fuel rods that emit an eerie greenish-blue glow. It's evident they still have some life in them, with U-235 and Th-232 traces producing relatively high levels of alpha particles.</entitydescription.scp_wreckglowingfuel>
   <entityname.scp_wreckarmor>Ruined armour Parts</entityname.scp_wreckarmor>
-  <entitydescription.scp_wreckarmor>A messy collection of scraps from various clothing and armour pieces, the degradation from water damage has left most of the pieces useless.</entitydescription.scp_wreckarmor>
+  <entitydescription.scp_wreckarmor>A messy collection of scraps from various clothing and armour pieces, the water degradation has left most of it useless.</entitydescription.scp_wreckarmor>
   <entityname.scp_erlangshenium>Noxious Ore</entityname.scp_erlangshenium>
   <entitydescription.scp_erlangshenium>A mysterious ore with very unnatural looking, brightly glowing cracks on the rock's surface. It is screaming with radioactivity and lights the environment up in an eerie cyan hue. Containing it within radiation shielded containers is mandatory for safety.</entitydescription.scp_erlangshenium>
   <entityname.scp_noxcium>Noxious Crystal</entityname.scp_noxcium>
   <entitydescription.scp_noxcium>A vivid green crystal, constantly releasing immensely high levels of ionizing radiation. Containing it within radiation shielded containers is mandatory for safety.</entitydescription.scp_noxcium>
   <entityname.scp_wreckweapons>Wrecked Weapon Parts</entityname.scp_wreckweapons>
-  <entitydescription.scp_wreckweapons>An incoherent assortment of severely rusted weapon parts that are warped and corroded beyond any use, some materials may be able to be salvaged.</entitydescription.scp_wreckweapons>
+  <entitydescription.scp_wreckweapons>An incoherent assortment of rusted weapon parts which are warped and corroded beyond any use. Some materials may be able to be salvaged.</entitydescription.scp_wreckweapons>
   <entityname.scp_wreckammo>Ruined Ammunition Pile</entityname.scp_wreckammo>
-  <entitydescription.scp_wreckammo>A dilapidated pile of random magazines and loose ammuntion, the magazines missing followers, springs or sections of the housing entirely and warped and corroded cartridges.</entitydescription.scp_wreckammo>
+  <entitydescription.scp_wreckammo>A dilapidated pile of random magazines and loose ammuntion in unusable condition, only being useful for salvaging whatever's left.</entitydescription.scp_wreckammo>
   <entityname.scp_wreckflashpowder>Old flashpowder bottle</entityname.scp_wreckflashpowder>
   <entitydescription.scp_wreckflashpowder>A very old powder bottle that is impossible to open normally as a result of the metal cap being rusted shut.</entitydescription.scp_wreckflashpowder>
   <entityname.scp_wreckfractal>Fractal Ruin Fragments</entityname.scp_wreckfractal>
@@ -807,14 +804,9 @@
   <entityname.scp_wreckchem>Abandoned Chemical Box</entityname.scp_wreckchem>
   <entitydescription.scp_wreckchem>A worn looking waterproof crate presumably containing various chemicals.</entitydescription.scp_wreckchem>
   <entityname.scp_wreckmetalpile>Abandoned Metal Pile</entityname.scp_wreckmetalpile>
-  <entitydescription.scp_wreckmetalpile>A pile of metal that has been left neglected for a very long period of time, the metal is heavily rust damaged however some materials may be salvagable.</entitydescription.scp_wreckmetalpile>
+  <entitydescription.scp_wreckmetalpile>A neglected and heavily rusted pile of metal, potentially being salvagable.</entitydescription.scp_wreckmetalpile>
   <entityname.scp_wreckammocrate>Abandoned Ammunition Component Crate</entityname.scp_wreckammocrate>
-  <entitydescription.scp_wreckammocrate>An old, heavy box that looks like it's been sitting in the water for a long time, regardless the contents should be relatively intact.</entitydescription.scp_wreckammocrate>
-  <entityname.scp_picture>Strange Sketch</entityname.scp_picture>
-  <entitydescription.scp_picture>It watches.</entitydescription.scp_picture>
-  <entitydescription.scp_picture>I am watching.</entitydescription.scp_picture>
-  <entitydescription.scp_picture>Thanks Andrew.</entitydescription.scp_picture>
-  <entitydescription.scp_picture>What fate a Slugcat?</entitydescription.scp_picture>
+  <entitydescription.scp_wreckammocrate>An old, heavy box that's sat in the water for a very long time, regardless the contents should be relatively intact.</entitydescription.scp_wreckammocrate>
   <entityname.scp_weaponcraftinfodoc>Firearm and Munitions Fabrication Document</entityname.scp_weaponcraftinfodoc>
   <entitydescription.scp_weaponcraftinfodoc>A single page document glancing over the very basics of producing firearms and ammunition on a submarine.</entitydescription.scp_weaponcraftinfodoc>
   <entityname.scp_chemdoc>Chemical Weapons Manufacturing Document</entityname.scp_chemdoc>
@@ -838,20 +830,20 @@
   <entityname.scp_wreckexplosivescase>Abandoned Explosives Box</entityname.scp_wreckexplosivescase>
   <entitydescription.scp_wreckexplosivescase>An old and ruined shipment of explosive items, which are hopefully still somewhat intact.</entitydescription.scp_wreckexplosivescase>
   <entityname.scp_prototypeusb>Prototype Authenticator Storage Stick</entityname.scp_prototypeusb>
-  <entitydescription.scp_prototypeusb>A reinforced storage stick containing 2 authentication keys, providing the ability to fabricate prototype weapons. The keys themselves are no longer produced and heavily encrypted, meaning the only viable ones can be found in wrecks or abandoned outposts.</entitydescription.scp_prototypeusb>
+  <entitydescription.scp_prototypeusb>A reinforced storage stick containing 2 single use authentication keys, providing the ability to fabricate prototype weapons. The keys themselves are no longer produced and heavily encrypted, meaning the only viable ones can be found in wrecks or abandoned outposts.</entitydescription.scp_prototypeusb>
   <!--medical_medical-->
   <entityname.scp_smallcivkit>First Aid Kit</entityname.scp_smallcivkit>
-  <entitydescription.scp_smallcivkit>A small kit full of common treatments for non life-threatening injuries, it is found all across Europa as a result of it's ease of production and is mostly required by Coalition safety standards.</entitydescription.scp_smallcivkit>
+  <entitydescription.scp_smallcivkit>A small kit full of common treatments for non life-threatening injuries, it is found all across Europa due to it's ease of production and is required by Coalition safety standards.</entitydescription.scp_smallcivkit>
   <entityname.scp_largecivkit>Large First Aid Kit</entityname.scp_largecivkit>
   <entitydescription.scp_largecivkit>A large derivative of the smaller first aid kit, containing more supplies for greater injuries or simply dealing with minor injuries in a large crew.</entitydescription.scp_largecivkit>
   <entityname.scp_largearmykit>Large Military First Aid Kit</entityname.scp_largearmykit>
   <entitydescription.scp_largearmykit>A large medical kit designed for use by combat medics out in the field where they will be distant from any sort of intensive care, coming with various tools and chemical compounds to deal with most injuries caused by weapons, however requires a skilled user to utilise properly.</entitydescription.scp_largearmykit>
   <entityname.scp_armykit>Combat First Aid Kit</entityname.scp_armykit>
-  <entitydescription.scp_armykit>a medical kit specifically designed for dealing with injuries caused by firearms and blades, as a result it is excellent for stabilising most severe physical injuries.</entitydescription.scp_armykit>
+  <entitydescription.scp_armykit>a medical kit specifically designed for dealing with injuries caused by intense fighting, ergo it is excellent for stabilising most severe physical injuries.</entitydescription.scp_armykit>
   <entityname.scp_surgicalkit>Combat Surgical Kit</entityname.scp_surgicalkit>
-  <entitydescription.scp_surgicalkit>A medical kit containing surgical equipment for dealing with immediately life threatening physical injuries, though requires a dedicated medic to use as such equipment needs extensive training.</entitydescription.scp_surgicalkit>
+  <entitydescription.scp_surgicalkit>A medical kit containing surgical equipment for dealing with severe wounds and profuse bleeding, though requires a dedicated medic to use as such equipment needs extensive training.</entitydescription.scp_surgicalkit>
   <entityname.scp_tourniquet>Combat Tourniquet</entityname.scp_tourniquet>
-  <entitydescription.scp_tourniquet>A device meant to effectively stop even the most severe of bleeding, making it useful in immediately life threatening cases, however using it incorrectly can cause significant damage.</entitydescription.scp_tourniquet>
+  <entitydescription.scp_tourniquet>A device meant to rapidly stop even the most severe bleeding, making it useful in dire scenarios, however using it incorrectly can cause it to be useless.</entitydescription.scp_tourniquet>
   <entityname.scp_healthpills>Rejuvination Pills</entityname.scp_healthpills>
   <entitydescription.scp_healthpills>a plastic bottle containing capsuled pills with a highly experimental powdered mutagenic chemical, remaining in the body for a long period of time and treating most physical and biological abnormalities. Caution must be taken however due to the sheer stress this imparts on the patient's vital structures.</entitydescription.scp_healthpills>
   <entityname.scp_painkillers>Painkillers</entityname.scp_painkillers>
@@ -861,19 +853,19 @@
   <entityname.scp_replicatinglatexrefined>Diluted Preso Latex Syringe</entityname.scp_replicatinglatexrefined>
   <entitydescription.scp_replicatinglatexrefined>A sample of Preso Latex which has been chemically modified to take advantage of Preso latex's mutagenic properties, directly counteracting any Preso Latex reactions alongside partially inverting celluar atrophy caused by Ionizing Radiation.</entitydescription.scp_replicatinglatexrefined>
   <entityname.scp_diamorphine>Diamorphine</entityname.scp_diamorphine>
-  <entitydescription.scp_diamorphine>An incredibly potent opiate with immensely high addictivity and potential danger. It can be used to treat the most excruciating pain and to a degree flush out chemicals and infections.</entitydescription.scp_diamorphine>
+  <entitydescription.scp_diamorphine>An incredibly potent opiate with immensely high addictivity. It can be used to treat the most excruciating pain and to a degree flush out chemicals and infections.</entitydescription.scp_diamorphine>
   <entityname.scp_concoction>The Concoction</entityname.scp_concoction>
   <entitydescription.scp_concoction>A syringe containing a mixture of Morbusine, Radiotoxin and Sufforin, capable of inflicting a horrendous death upon an individual you are especially not fond of in addition to being difficult to remediate. This practice of combining toxins is outlawed due to the intense degree of suffering it causes to an individual.</entitydescription.scp_concoction>
   <entityname.scp_vodka>Condensed Ethanol</entityname.scp_vodka>
-  <entitydescription.scp_vodka>A bottle of high quality ethanol that should be used in small doses as a result of its potency. It is capable of flushing out free-radicals and poisons from the circulatory system as veins and arteries vasolidate.</entitydescription.scp_vodka>
+  <entitydescription.scp_vodka>A bottle of high quality ethanol that should be used in small doses as a result of its potency. It can flush out free-radicals and poisons in a pinch.</entitydescription.scp_vodka>
   <entityname.scp_pomegrenadedrink>Pomegrenade Punch</entityname.scp_pomegrenadedrink>
   <entitydescription.scp_pomegrenadedrink>A bottle of Pomegrenade juice and Condensed Ethanol, providing an excellent drink for thirsty submariners who want a quick break from something.</entitydescription.scp_pomegrenadedrink>
   <entityname.scp_propital>Combat Stimulant Autoinjector</entityname.scp_propital>
-  <entitydescription.scp_propital>An autoinjector using long lasting Anabolic Steroids and analgesics to boost both tissue regeneration and blood coagulation, making it an excellent choice for imminent combat scenarios.</entitydescription.scp_propital>
+  <entitydescription.scp_propital>An autoinjector using long lasting Anabolic Steroids and analgesics to boost both tissue regeneration and blood coagulation, making it a prime choice for imminent combat.</entitydescription.scp_propital>
   <entityname.scp_condensedstabilozine>Condensed Stabilozine Autoinjector</entityname.scp_condensedstabilozine>
-  <entitydescription.scp_condensedstabilozine>A 2-stage autoinjector containing Anabolic Steroids and high levels of Stabilozine for use against most poisons and minor radiation exposure. It allows for multiple small dose injections, though is liable to fail due to being fairly experimental.</entitydescription.scp_condensedstabilozine>
+  <entitydescription.scp_condensedstabilozine>A 2-stage autoinjector containing Anabolic Steroids and high levels of Stabilozine for use against most poisons and radiation exposure. It allows for multiple small doses though is liable to fail due to being experimental.</entitydescription.scp_condensedstabilozine>
   <entityname.scp_condenseddeusizine>Condensed Deusizine Autoinjector</entityname.scp_condenseddeusizine>
-  <entitydescription.scp_condenseddeusizine>A 2-stage autoinjector containing Preso Latex and high levels of Deusizine, capable of treating most diseases and radiation poisoning, though improper use can have drastic consequences.</entitydescription.scp_condenseddeusizine>
+  <entitydescription.scp_condenseddeusizine>A 2-stage autoinjector containing Preso Latex and high levels of Deusizine, capable of treating most diseases and severe radiation exposure, though improper use can have drastic consequences.</entitydescription.scp_condenseddeusizine>
   <entityname.scp_adrenaline>Adrenaline Autoinjector</entityname.scp_adrenaline>
   <entitydescription.scp_adrenaline>An autoinjector comprised of Adrenaline, which is useful for reviving unconscious patients from oxygen deprivation and marginally increasing combat capabilities.</entitydescription.scp_adrenaline>
   <entityname.scp_themedicbag>The Medic Bag.</entityname.scp_themedicbag>
@@ -984,16 +976,16 @@
   <entityname.scp_machinegunturretloader>Machine Gun Turret Loader</entityname.scp_machinegunturretloader>
   <entitydescription.scp_machinegunturretloader></entitydescription.scp_machinegunturretloader>
   <entityname.scp_mgturretfmjbox>Machine Gun Ammo Box</entityname.scp_mgturretfmjbox>
-  <entitydescription.scp_mgturretfmjbox>A 250 round box of 7.62x51mm FMJ cartridges inside of a plastic box, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretfmjbox>
+  <entitydescription.scp_mgturretfmjbox>A 250 round box of 7.62x51mm FMJ cartridges, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretfmjbox>
   <entityname.scp_mgturretapbox>Machine Gun Armour Piercing Box</entityname.scp_mgturretapbox>
-  <entitydescription.scp_mgturretapbox>A 250 round box of 7.62x51mm AP cartridges inside of a plastic box, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretapbox>
+  <entitydescription.scp_mgturretapbox>A 250 round box of 7.62x51mm AP cartridges, meant to be used within a sub mounted Machine Gun</entitydescription.scp_mgturretapbox>
   <!--Missions-->
   <missionname.abandonedoutpostassassinateliv>Vanguard Assassination</missionname.abandonedoutpostassassinateliv>
-  <missiondescription.abandonedoutpostassassinateliv>A Vanguard operation has been located at [location1], likely to use it as a vector for attack at nearby outposts. They are heavily armed and will put up a significant fight against you alongside having a very loose RoE, extreme preparation is advised as a result.</missiondescription.abandonedoutpostassassinateliv>
+  <missiondescription.abandonedoutpostassassinateliv>A Vanguard operation has been located at [location1], likely to use it as a vector for attack at nearby outposts. They are heavily armed and will put up a significant fight against you, extreme preparation is advised as a result.</missiondescription.abandonedoutpostassassinateliv>
   <missionsuccess.abandonedoutpostassassinateliv>The Vanguard has been successfully neutralized.</missionsuccess.abandonedoutpostassassinateliv>
   <missionfailure.abandonedoutpostassassinateliv>Neutralizing the Vanguard failed.</missionfailure.abandonedoutpostassassinateliv>
   <missionheader0.abandonedoutpostassassinateliv>Vanguard killed</missionheader0.abandonedoutpostassassinateliv>
-  <missionmessage0.abandonedoutpostassassinateliv>The Vanguard has been killed despite their intense resistance, the Separatists are going to be very unhappy with this. undock to leave the outpost.</missionmessage0.abandonedoutpostassassinateliv>
+  <missionmessage0.abandonedoutpostassassinateliv>The Vanguard has been killed despite their intense resistance, the Separatists are going to be furious with this loss. undock to leave the outpost.</missionmessage0.abandonedoutpostassassinateliv>
   <missionname.abandonedoutpostassassinaterogues>Rogue Coalition Cleansing</missionname.abandonedoutpostassassinaterogues>
   <missiondescription.abandonedoutpostassassinaterogues>A group of rogue Coalition members have been located at [location1], likely departing from the Coalition to begin illegal item trafficking or other nefarious practices. Killing the leader alongside their men will be beneficial for both the Coalition and the Separatists.</missiondescription.abandonedoutpostassassinaterogues>
   <missionsuccess.abandonedoutpostassassinaterogues>The rogue leader has been successfully taken out.</missionsuccess.abandonedoutpostassassinaterogues>
@@ -1001,7 +993,7 @@
   <missionheader0.abandonedoutpostassassinaterogues>Rogue Leader killed</missionheader0.abandonedoutpostassassinaterogues>
   <missionmessage0.abandonedoutpostassassinaterogues>The traitorous leader has been taken care of. Undock to leave.</missionmessage0.abandonedoutpostassassinaterogues>
   <missionname.abandonedoutpostassassinateyui>Infiltrator Assassination</missionname.abandonedoutpostassassinateyui>
-  <missiondescription.abandonedoutpostassassinateyui>A cell of Infiltrator operators have been found in [location1], suggesting an imminent ambush on nearby outposts. The Separatists deny their existence and as a result allow for a very loose ROE for the Infiltrators. Being underequipped for this task is nigh suicide.</missiondescription.abandonedoutpostassassinateyui>
+  <missiondescription.abandonedoutpostassassinateyui>A cell of Infiltrator operators have been found in [location1], suggesting an imminent ambush on nearby outposts. The Separatists like to keep hush-hush about their existence. Being underequipped for this task is ill-advised.</missiondescription.abandonedoutpostassassinateyui>
   <missionsuccess.abandonedoutpostassassinateyui>The infiltrator has been successfully taken out.</missionsuccess.abandonedoutpostassassinateyui>
   <missionfailure.abandonedoutpostassassinateyui>Neutralizing the infiltrator failed.</missionfailure.abandonedoutpostassassinateyui>
   <missionheader0.abandonedoutpostassassinateyui>Infiltrator neutralized</missionheader0.abandonedoutpostassassinateyui>
@@ -1029,13 +1021,13 @@
   <missionsuccess.abandonedoutpostassassinateveron>The Protectorate has been successfully neutralized.</missionsuccess.abandonedoutpostassassinateveron>
   <missionfailure.abandonedoutpostassassinateveron>Neutralizing the Protectorate failed.</missionfailure.abandonedoutpostassassinateveron>
   <missionheader0.abandonedoutpostassassinateveron>Protectorate killed</missionheader0.abandonedoutpostassassinateveron>
-  <missionmessage0.abandonedoutpostassassinateveron>The Protectorate has been killed despite their intense resistance, the Coalition is going to be furious with this victory. undock to leave the outpost.</missionmessage0.abandonedoutpostassassinateveron>
+  <missionmessage0.abandonedoutpostassassinateveron>The Protectorate has been killed despite their intense resistance, the Coalition is going to be livid with this victory. Undock to leave.</missionmessage0.abandonedoutpostassassinateveron>
   <missionname.abandonedoutpostassassinatemar>Marauder Assassination</missionname.abandonedoutpostassassinatemar>
   <missiondescription.abandonedoutpostassassinatemar>A Marauder operation has been identified at [location1], presumably preparing a large raid on a Separatist outpost. They are well known for their highly aggressive tactics and will likely assault your submarine. Confront them if you dare to.</missiondescription.abandonedoutpostassassinatemar>
   <missionsuccess.abandonedoutpostassassinatemar>The Marauder has been successfully neutralized.</missionsuccess.abandonedoutpostassassinatemar>
   <missionfailure.abandonedoutpostassassinatemar>Neutralizing the Marauder failed.</missionfailure.abandonedoutpostassassinatemar>
   <missionheader0.abandonedoutpostassassinatemar>Marauder killed</missionheader0.abandonedoutpostassassinatemar>
-  <missionmessage0.abandonedoutpostassassinatemar>The Marauder has been killed despite their intense resistance, the Coalition is going to be unhappy with this victory. undock to leave the outpost.</missionmessage0.abandonedoutpostassassinatemar>
+  <missionmessage0.abandonedoutpostassassinatemar>The Marauder has been killed despite their intense resistance, the Coalition is going to be very unhappy with this victory. Undock to leave the outpost.</missionmessage0.abandonedoutpostassassinatemar>
   <missionname.scp_salvagewrecktsar>Prototype Railgun Shell Recovery</missionname.scp_salvagewrecktsar>
   <missiondescription.scp_salvagewrecktsar>The Armourer of [location1] was expecting a shipment of weapons that included a Prototype nuclear weapon, however the submarine was lost at sea. They're willing to pay a hefty sum for the weapon's arrival.</missiondescription.scp_salvagewrecktsar>
   <missionsonarlabel.scp_salvagewrecktsar>Prototype Nuke Location</missionsonarlabel.scp_salvagewrecktsar>
@@ -1080,6 +1072,11 @@
   <dialogattackedbyfriendly>Man what is your problem?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>You piece of shit the hell did i do to you?!</dialogattackedbyfriendly>
   <dialogattackedbyfriendly>SOMEONE HELP ME THIS GUY'S GONE MAD!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>What are you doing?! Why are you shooting me?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>What's gotten into you?! Stop trying to kill me!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Hey I'm not the enemy why are you doing this?!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Stop shooting holy goddamn I'm on your side!</dialogattackedbyfriendly>
+  <dialogattackedbyfriendly>Wow that is BEYOND rude!</dialogattackedbyfriendly>
   <dialogattackedbyfriendlysecurityresponse>Oh you're in for it now Private Trigger Happy!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Don't fucking try to kill the king if you know you'll miss!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Alright you're for it now you damn traitor!</dialogattackedbyfriendlysecurityresponse>
@@ -1091,6 +1088,9 @@
   <dialogattackedbyfriendlysecurityresponse>Time for your ass to learn the hard way!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Oh you're fucked now!</dialogattackedbyfriendlysecurityresponse>
   <dialogattackedbyfriendlysecurityresponse>Time to teach you some damn manners!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>There's only one good response to this.</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>That's it I've had enough lip from you!</dialogattackedbyfriendlysecurityresponse>
+  <dialogattackedbyfriendlysecurityresponse>Okay fuck this you've screwed up big time!</dialogattackedbyfriendlysecurityresponse>
   <dialogbleeding>I'm hit!</dialogbleeding>
   <dialogbleeding>Wounded!</dialogbleeding>
   <dialogbleeding>Somebody help me!</dialogbleeding>
@@ -1109,6 +1109,7 @@
   <dialoglowoxygen>helppleaseicantfuckingbreathehere</dialoglowoxygen>
   <dialoglowoxygen>oxygen.... what's... that...</dialoglowoxygen>
   <dialoglowoxygen>air... is for... losers...</dialoglowoxygen>
+  <dialoglowoxygen>oh man... thissucks...</dialoglowoxygen>
   <dialogaffirmative>Wilco.</dialogaffirmative>
   <dialogaffirmative>Solid Copy.</dialogaffirmative>
   <dialogaffirmative>Say less.</dialogaffirmative>
@@ -1129,6 +1130,7 @@
   <dialogturrettargetdead>That sure as Jove ain't coming back to get us now.</dialogturrettargetdead>
   <dialogturrettargetdead>That was liberating, where's the next thing to kill?</dialogturrettargetdead>
   <dialogturrettargetdead>That abomination won't be doing much of anything now.</dialogturrettargetdead>
+  <dialogturrettargetdead>Split in two and no more.</dialogturrettargetdead>
   <dialogenemydown>Dropped 'em'.</dialogenemydown>
   <dialogenemydown>One prick taken care of.</dialogenemydown>
   <dialogenemydown>Killed them.</dialogenemydown>
@@ -1169,8 +1171,13 @@
   <orderdialog.operateweapons>[name], man the turret and keep those creatures of our backs.</orderdialog.operateweapons>
   <orderdialog.operateweapons>[name], get on that gun and keep the creatures from burrowing in.</orderdialog.operateweapons>
   <orderdialog.operateweapons>[name], get on the turret and get ready to show everything outside who's boss here.</orderdialog.operateweapons>
+  <orderdialog.operateweapons>[name], get on that weapon and stay vigilant.</orderdialog.operateweapons>
+  <orderdialog.operateweapons>[name], get on that sub gun.</orderdialog.operateweapons>
   <dialogcannottreatpatient>Fucks sakes I cant treat [name]'s problems we don't have the stuff for it!</dialogcannottreatpatient>
   <dialogcannottreatpatient>Shit! I cant deal with [name]'s injuries I haven't got the tools for this!</dialogcannottreatpatient>
+  <dialogcannottreatpatient>Oh man I can't deal with [name]'s injuries I don't have the stuff for this!</dialogcannottreatpatient>
+  <dialogcannottreatpatient>Uh oh I can't deal with [name]'s problems!</dialogcannottreatpatient>
+  <dialogcannottreatpatient>We really shoulda prepared better [name]'s injuries are too severe for me to deal with!</dialogcannottreatpatient>
   <dialogtargetarrested>Scumbag arrested! How about you don't be an asshole next time.</dialogtargetarrested>
   <dialogtargetarrested>You're under arrest, I've had enough of your crap.</dialogtargetarrested>
   <dialogtargetarrested>Have fun in the cuffs after the shitshow you caused.</dialogtargetarrested>
@@ -1193,12 +1200,33 @@
   <dialogstealwarning>What fuck do you think you're doing?! Put that back right now!</dialogstealwarning>
   <dialogdamagewallswarning>WHAT IN THE HELL ARE YOU DOING?! STOP THAT SHIT NOW!</dialogdamagewallswarning>
   <dialogicespirespotted>Fucks sakes another Ice Spire!</dialogicespirespotted>
-  <dialogicespirespotted>Another Ice Spire, these things are a fucking nightmare.</dialogicespirespotted>
+  <dialogicespirespotted>Another Ice Spire, these things are a nightmare.</dialogicespirespotted>
   <dialogicespirespotted>Cap get us away from that ice spire we're drifting really close to it!</dialogicespirespotted>
-  <dialogicespirespotted>Woah shit watch the Ice Spire don't make me shoot the damn thing!</dialogicespirespotted>
+  <dialogicespirespotted>Woah shit watch the Ice Spire don't make me shoot the thing!</dialogicespirespotted>
   <dialogicespirespotted>Getting a little too close to that Ice Spire!</dialogicespirespotted>
   <dialogicespirespotted>Hey hey we're about to hit a damn Ice Spire get the hell away from it!</dialogicespirespotted>
   <dialogicespirespotted>Getting FAR TOO CLOSE to that ice spire!</dialogicespirespotted>
+  <dialogicespirespotted>Ugh jeez these Ice Spires are a pain can we not hit them please?</dialogicespirespotted>
+  <dialogicespirespotted>Hey hey get us away from that Ice Spire that'll cut through our hull like no one's business!</dialogicespirespotted>
+  <dialogicespirespotted>WOAH Ice Spire get away from it before it shishkebabs the whole sub!</dialogicespirespotted>
+  <dialogicespirespotted>Too close to another Ice Spire, I really hope this isn't a running theme from now on...</dialogicespirespotted>
+  <dialogicespirespotted>Hey Ice Spire right next to us! I know they're a pain but we really don't have much choice here!</dialogicespirespotted>
+  <dialogicespirespotted>Spire's danger close! Please move the sub or I'm shooting it!</dialogicespirespotted>
+  <dialogicespirespotted>oh COME ON it's another Ice Spire! I don't wanna do this song and dance again for the whole journey!</dialogicespirespotted>
+  <dialogtargethealed>[targetname] is doing fine now!</dialogtargethealed>
+  <dialogtargethealed>[targetname] is a-okay for the time being!</dialogtargethealed>
+  <dialogtargethealed>[targetname] is stable now!</dialogtargethealed>
+  <dialogtargethealed>[targetname] is ready to go!</dialogtargethealed>
+  <dialogtargethealed>[targetname] is fully back on their feet!</dialogtargethealed>
+  <dialogignoreminorinjuries>[targetname] is mildly injured but won't need anything much.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] is fine for the most part.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] is relatively okay, doesn't need too much from me.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] is a tad banged up but is stable.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] is fine for now, I'll keep an eye on it for now.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] should be okay unless anything worse happens.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>Nah [targetname] is okay as is for the time being.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] should be just fine for now.</dialogignoreminorinjuries>
+  <dialogignoreminorinjuries>[targetname] is fine, now get back to work.</dialogignoreminorinjuries>
   <!--Extra Tips-->
   <loadingscreentip>Vanguard Operators are the mainstay of Separatist raiding parties with their heavy armour and highly capable weaponry, be very well prepared in case you meet any.</loadingscreentip>
   <loadingscreentip>Infiltrators are the Separatist's answer to covert operations on Europa, primarily used for assassinations, recon or, as their name states, infiltrating Coalition outposts.</loadingscreentip>
@@ -1259,7 +1287,7 @@
   <loadingscreentip>Armour is only so effective, with larger and/or AP cartridges remaining a threat to even the heaviest of armours.</loadingscreentip>
   <loadingscreentip>The Assault Revolver, whilst using quite an unorthodox and questionably practical cartridge, packs an immense punch and is an ideal weapon for a captain wishing for "the biggest of irons".</loadingscreentip>
   <loadingscreentip>When bullets are flying around it is vital you have something to protect you, wear body armour when you know a fight is likely to occur.</loadingscreentip>
-  <loadingscreentip>From the trenches of the 1st World War to the Europan Arms Race of 2462, firearms have been a pivotal means of taking power away from people, for better or worse.</loadingscreentip>
+  <loadingscreentip>From the bloody trenches of World War 1 to the Europan Arms Race of 2462, modern firearms have been a pivotal means of taking power away from people, for better or worse.</loadingscreentip>
   <loadingscreentip>"Put that down, it's a prototype!"</loadingscreentip>
   <loadingscreentip>"With Enhanced Armaments I could probably do it." - Polarfuchs, not realising that EHA also overrides NPC loadouts</loadingscreentip>
   <loadingscreentip>"Next time, use imperial." - Technojunkie on metric measurements of ammunition</loadingscreentip>
@@ -1273,6 +1301,6 @@
   <loadingscreentip>"Thank you for the heads up, at last the war is won." - Klaus the Flammenwerfer, who fought a 'truly valiant' war over 3 2D sprites</loadingscreentip>
   <loadingscreentip>"You disliked my perverted dog******ng therefore you are into perverted dog******ng tr***/f** 101, never change." - Gas, being triggered after being clowned on.</loadingscreentip>
   <loadingscreentip>It's not inherently clear as to why the Vanguard and Infiltrators decided to customize their helmets to look like both canids and felines respectively, however the leading theory is it's to reflect the defining traits of each role.</loadingscreentip>
-  <loadingscreentip>The "Anthrax" Artefact is a recently discovered artefact, emitting a foul miasma and occasionally releasing concentrated pockets of various viruses and bacteria. Needless to say this item is considered a serious Biohazard.</loadingscreentip>
   <loadingscreentip>"I want Liv's thick cheeks to sandwich me~" - A mental patient.</loadingscreentip>
+  <loadingscreentip>Si vis pacem, para bellum.</loadingscreentip>
 </infotexts>

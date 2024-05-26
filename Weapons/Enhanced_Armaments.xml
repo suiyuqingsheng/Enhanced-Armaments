@@ -1167,7 +1167,7 @@
       <Containable items="scp_127x55duraprojectile" />
       <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
         <SpawnItem identifier="scp_127x55duraprojectile" spawnposition="ThisInventory" />
-        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="0" anglemax="45" velocitymin="900" velocitymax="1300" copyentityangle="true" scalemin="0.28" scalemax="0.28" />
+        <ParticleEmitter particle="scp_spentcasingriflelarge" particleamount="1" anglemin="70" anglemax="100" velocitymin="250" velocitymax="500" copyentityangle="true" scalemin="0.28" scalemax="0.28" />
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
@@ -3930,7 +3930,7 @@
       </Attack>
       <sound file="%ModDir%/Sounds/nuke.ogg" type="OnBroken" volume="1.8" range="50000" dontmuffle="true" forceplay="true" />
       <StatusEffect type="OnImpact" target="This" Condition="-100.0" setvalue="true" allowwhenbroken="true">
-        <Explosion range="8000.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="100.0" severlimbsprobability="2" decal="explosion" decalsize="12.0" camerashake="1000" camerashakerange="50000" flashrange="20000" flashduration="8" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="7" penetration="1">
+        <Explosion range="8000.0" structuredamage="1250" itemdamage="1000" ballastfloradamage="1000" force="100.0" severlimbsprobability="2" shockwave="true" decal="explosion" decalsize="12.0" camerashake="1000" camerashakerange="50000" flashrange="20000" flashduration="6" screencolor="255,200,200,255" screencolorrange="20000" screencolorduration="6" penetration="1">
           <Affliction identifier="explosiondamage" strength="2500" />
           <Affliction identifier="burn" strength="2000" />
           <Affliction identifier="radiationsickness" strength="300" />
@@ -3946,11 +3946,11 @@
       <StatusEffect type="OnActive" target="This">
         <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
       </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <ParticleEmitter particle="scp_nukepulse" particleamount="1" scalemin="4" scalemax="4" />
+      </StatusEffect>
       <StatusEffect type="OnImpact" target="Contained" allowwhenbroken="true">
         <Use />
-      </StatusEffect>
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
       </StatusEffect>
     </Projectile>
   </Item>
@@ -4036,6 +4036,9 @@
       <StatusEffect type="OnBroken" target="This">
         <Remove />
       </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <ParticleEmitter particle="scp_nukepulse" particleamount="1" scalemin="0.2" scalemax="0.2" />
+      </StatusEffect>
       <LightComponent LightColor="255,150,0,255" Flicker="0.0" range="250" IsOn="True" />
     </Projectile>
   </Item>
@@ -4083,7 +4086,7 @@
         </Explosion>
         <Explosion range="4000" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
           <Affliction identifier="emp" strength="50" multiplybymaxvitality="true" />
-          <Affliction identifier="radiationsickness" strength="650" />
+          <Affliction identifier="radiationsickness" strength="300" />
         </Explosion>
         <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="15" scalemax="25" />
         <SpawnItem identifier="scp_erdfallout" spawnposition="This" />
@@ -4100,16 +4103,19 @@
     </Projectile>
   </Item>
   <Item name="scp_erdfallout" identifier="scp_erdfallout" Scale="0.5" tags="" sonarsize="20" hideinmenus="true" health="60">
-    <AiTarget sightrange="3000.0" soundrange="1000" sonardisruption="10" static="True" />
+    <AiTarget sightrange="3000.0" soundrange="1000" sonardisruption="25" static="True" />
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <ItemComponent>
       <StatusEffect type="Always" target="This">
-        <ParticleEmitter particle="risingbubbles" anglemin="0" anglemax="360" velocitymin="0" velocitymax="50" scalemin="6" scalemax="12" distancemin="0" distancemax="500" />
-        <Sound file="%ModDir%/Sounds/geigercounter.ogg" type="always" range="3000" volume="1" loop="true" />
+        <ParticleEmitter particle="risingbubbles" anglemin="0" anglemax="360" particlespersecond="1" velocitymin="0" velocitymax="50" scalemin="5" scalemax="7" distancemin="0" distancemax="1000" />
+        <ParticleEmitter particle="nasonovsparkles" anglemin="0" anglemax="360" particlespersecond="90" scalemin="1" scalemax="1.3" distancemin="0" distancemax="2500" colormultiplier="50,50,200,255" />
+        <ParticleEmitter particle="nasonovsparkles" anglemin="0" anglemax="360" particlespersecond="5" scalemin="2" scalemax="2.8" distancemin="0" distancemax="2500" colormultiplier="0,0,255,255" />
+        <Sound file="%ModDir%/Sounds/geigercounter.ogg" type="always" range="4000" volume="4" loop="true" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" condition="-1" />
-      <StatusEffect type="Always" target="NearbyCharacters" range="2500" interval="0.5">
+      <StatusEffect type="Always" target="NearbyCharacters" range="2000" interval="0.5">
         <Affliction identifier="radiationsickness" strength="300" />
+        <Affliction identifier="radiationsickness" strength="125" probability="0.2" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />
@@ -4121,7 +4127,9 @@
     <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
     <ItemComponent>
       <StatusEffect type="Always" target="This">
-        <Sound file="%ModDir%/Sounds/geigercounter.ogg" type="always" range="700" volume="1" loop="true" />
+        <Sound file="%ModDir%/Sounds/geigercounter.ogg" type="always" range="1000" volume="3" loop="true" />
+        <ParticleEmitter particle="nasonovsparkles" anglemin="0" anglemax="360" particlespersecond="35" scalemin="0.3" scalemax="0.5" distancemin="0" distancemax="700" colormultiplier="75,75,175,255" />
+        <ParticleEmitter particle="nasonovsparkles" anglemin="0" anglemax="360" particlespersecond="3" scalemin="1.35" scalemax="2.5" distancemin="0" distancemax="700" colormultiplier="0,0,255,255" />
       </StatusEffect>
       <StatusEffect type="Always" target="This" condition="-1" />
       <StatusEffect type="Always" target="NearbyCharacters" range="700" interval="0.5">
@@ -4246,6 +4254,7 @@
         <Explosion range="2000" force="0.0" smoke="false" sparks="false" empstrength="2.5" applyfireeffects="false" ignorecover="true">
           <Affliction identifier="emp" strength="50" multiplybymaxvitality="true" />
         </Explosion>
+        <ParticleEmitter particle="scp_nukepulse" anglemin="0" anglemax="360" particleamount="1" velocitymin="0" velocitymax="0" scalemin="7" scalemax="7" colormultiplier="200,50,50,255" />
         <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="15" velocitymin="0" velocitymax="0" scalemin="40" scalemax="80" colormultiplier="200,50,50,255" />
         <SpawnItem identifier="nuclearaftereffectemitter" spawnposition="This" />
       </StatusEffect>
@@ -4254,6 +4263,9 @@
       </StatusEffect>
       <StatusEffect type="OnImpact" target="Contained" allowwhenbroken="true">
         <Use />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <ParticleEmitter particle="scp_nukepulse" particleamount="1" scalemin="8" scalemax="8" colormultiplier="200,125,125,255" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <Remove />

@@ -499,13 +499,16 @@
     <PreferredContainer secondary="locker" />
     <Price baseprice="5" soldeverywhere="false"></Price>
     <Deconstruct time="15" chooserandom="true" amount="2">
-      <Item identifier="magnesium" commonness="0.65" amount="3" />
+      <Item identifier="magnesium" commonness="0.5" amount="2" />
       <Item identifier="magnesium" commonness="0.25" amount="3" />
-      <Item identifier="flashpowder" commonness="0.4" amount="3" />
+      <Item identifier="flashpowder" commonness="0.3" amount="2" />
       <Item identifier="flashpowder" commonness="0.15" amount="3" />
       <Item identifier="lead" commonness="0.1" amount="3" />
       <Item identifier="lead" commonness="0.05" amount="3" />
+      <Item identifier="depletedfuel" commonness="0.1" />
+      <Item identifier="depletedfuel" commonness="0.05" amount="2" />
       <Item identifier="scp_firelatex" commonness="0.1" />
+      <Item identifier="scp_durasteel" commonness="0.1" />
       <Item identifier="scp_durasteel" commonness="0.05" amount="2" />
       <Item identifier="scp_durasteelmunitionscase" commonness="0.03" outcondition="0.5" />
     </Deconstruct>
