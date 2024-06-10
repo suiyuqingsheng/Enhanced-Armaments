@@ -1,15 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Afflictions>
-  <Affliction name="" identifier="scp_presolatexinfection" description="" type="poison" damageoverlayalpha="1" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Torso" karmachangeonapplied="-100" maxstrength="200">
+  <Affliction name="" identifier="scp_presolatexinfection" description="" type="poison" causeofdeathdescription="" selfcauseofdeathdescription="" limbspecific="false" indicatorlimb="Torso" karmachangeonapplied="-100" maxstrength="200">
     <Description textidentifier="descscppresomin" minstrength="0" maxstrength="50" />
     <Description textidentifier="descscppresomod" minstrength="50" maxstrength="100" />
     <Description textidentifier="descscppresosev" minstrength="100" maxstrength="175" />
     <Description textidentifier="descscppresomax" minstrength="175" maxstrength="200" />
-    <Effect minstrength="0" maxstrength="25" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="1" minscreendistort="0.0" maxscreendistort="0.25" minscreenblur="0.0" maxscreenblur="0.2" minchromaticaberration="0.0" maxchromaticaberration="0.4" minfacetint="0,0,0,0" maxfacetint="0,0,0,100" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.1"></Effect>
+    <Effect minstrength="0" maxstrength="25" minvitalitydecrease="0" maxvitalitydecrease="0" strengthchange="0.5" minscreendistort="0.0" maxscreendistort="0.25" minscreenblur="0.0" maxscreenblur="0.2" minchromaticaberration="0.0" maxchromaticaberration="0.4" minfacetint="0,0,0,0" maxfacetint="0,0,0,100" minafflictionoverlayalphamultiplier="0.0" maxafflictionoverlayalphamultiplier="0.1"></Effect>
     <Effect minstrength="25" maxstrength="100" minvitalitydecrease="0" maxvitalitydecrease="15" strengthchange="2" minscreendistort="0.25" maxscreendistort="1" minscreenblur="0.0" maxscreenblur="0.2" minchromaticaberration="0.4" maxchromaticaberration="1.6" minfacetint="0,0,0,100" maxfacetint="0,0,0,200" minbodytint="0,0,0,100" maxbodytint="0,0,0,200" minafflictionoverlayalphamultiplier="0.1" maxafflictionoverlayalphamultiplier="0.6">
       <StatusEffect target="Character" SpeedMultiplier="0.8" setvalue="true" />
       <StatusEffect target="Character" interval="1">
         <Affliction identifier="organdamage" amount="10" />
+      </StatusEffect>
+      <StatusEffect target="Character" targetlimbs="torso">
+        <Conditional scp_presolatexinfection="gte 25" />
+        <ParticleEmitter particle="blackblood" particlespersecond="2" scalemin="0.3" scalemax="0.5" colormultiplier="255,255,255,255" />
       </StatusEffect>
     </Effect>
     <Effect minstrength="100" maxstrength="150" minvitalitydecrease="15" maxvitalitydecrease="50" strengthchange="2" minscreendistort="1" maxscreendistort="2" minscreenblur="0.2" maxscreenblur="0.4" minchromaticaberration="1.6" maxchromaticaberration="2.5" minfacetint="0,0,0,200" maxfacetint="0,0,0,255" minbodytint="0,0,0,200" maxbodytint="0,0,0,255" minafflictionoverlayalphamultiplier="0.6" maxafflictionoverlayalphamultiplier="0.8">
@@ -17,11 +21,27 @@
       <StatusEffect target="Character" interval="0.75">
         <Affliction identifier="organdamage" amount="20" />
       </StatusEffect>
+      <StatusEffect target="Character" targetlimbs="torso">
+        <Conditional scp_presolatexinfection="gte 100" />
+        <ParticleEmitter particle="blackblood" particlespersecond="6" scalemin="0.6" scalemax="1.1" colormultiplier="255,255,255,255" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="1" scalemin="1" scalemax="2" colormultiplier="25,25,25,255" />
+      </StatusEffect>
+      <StatusEffect type="OnDeath" target="Character">
+        <SpawnItem identifiers="scp_presowaste" spawnposition="This" />
+      </StatusEffect>
     </Effect>
     <Effect minstrength="150" maxstrength="200" minvitalitydecrease="50" maxvitalitydecrease="200" strengthchange="3" minscreendistort="2" maxscreendistort="4" minscreenblur="0.4" maxscreenblur="3" minchromaticaberration="1.6" maxchromaticaberration="2.5" minfacetint="0,0,0,255" maxfacetint="0,0,0,255" minbodytint="0,0,0,255" maxbodytint="0,0,0,255" minafflictionoverlayalphamultiplier="0.8" maxafflictionoverlayalphamultiplier="1">
       <StatusEffect target="Character" SpeedMultiplier="0.4" setvalue="true" />
       <StatusEffect target="Character" interval="0.5">
         <Affliction identifier="organdamage" amount="40" />
+      </StatusEffect>
+      <StatusEffect target="Character" targetlimbs="torso">
+        <Conditional scp_presolatexinfection="gte 150" />
+        <ParticleEmitter particle="blackblood" particlespersecond="12" scalemin="1.1" scalemax="1.6" colormultiplier="255,255,255,255" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="1" scalemin="2" scalemax="3" colormultiplier="25,25,25,255" />
+      </StatusEffect>
+      <StatusEffect type="OnDeath" target="Character">
+        <SpawnItem identifiers="scp_presowaste" spawnposition="This" />
       </StatusEffect>
     </Effect>
     <PeriodicEffect mininterval="1" maxinterval="3">
@@ -60,6 +80,13 @@
         <Conditional IsDead="False" />
         <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="1" dontmuffle="True" loop="true" />
       </StatusEffect>
+      <StatusEffect target="Character" interval="0.6" targetlimb="head">
+        <ParticleEmitter particle="blooddrop" copyentityangle="true" particleamount="3" scalemin="0.2" scalemax="0.5" colormultiplier="255,255,255,255" />
+      </StatusEffect>
+      <StatusEffect target="Character" targetlimb="torso">
+        <Conditional scp_devilpoisoning="gte 35" />
+        <ParticleEmitter particle="blooddrop" copyentityangle="true" velocitymin="15" velocitymax="25" particlespersecond="3" scalemin="0.75" scalemax="1.35" colormultiplier="255,255,255,255" />
+      </StatusEffect>
     </Effect>
     <Effect minstrength="100" maxstrength="150" minvitalitydecrease="20" maxvitalitydecrease="60" strengthchange="2" minscreenblur="0.4" maxscreenblur="0.6" minchromaticaberration="3" maxchromaticaberration="4" minfacetint="50,0,0,100" maxfacetint="100,0,0,200" minbodytint="50,0,0,100" maxbodytint="100,0,0,200" minafflictionoverlayalphamultiplier="0.3" maxafflictionoverlayalphamultiplier="0.6" screeneffectfluctuationfrequency="1.75">
       <StatusEffect target="Character" SpeedMultiplier="0.8" setvalue="true" />
@@ -74,6 +101,10 @@
         <Conditional IsDead="False" />
         <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="1.5" dontmuffle="True" loop="true" frequencymultiplier="1.1" />
       </StatusEffect>
+      <StatusEffect target="Character" targetlimbs="torso">
+        <Conditional scp_devilpoisoning="gte 100" />
+        <ParticleEmitter particle="blooddrop" copyentityangle="true" velocitymin="15" velocitymax="25" particlespersecond="6" scalemin="1.5" scalemax="2.3" colormultiplier="255,255,255,255" />
+      </StatusEffect>
     </Effect>
     <Effect minstrength="150" maxstrength="200" minvitalitydecrease="60" maxvitalitydecrease="150" strengthchange="3" minscreenblur="0.8" maxscreenblur="2" minchromaticaberration="4" maxchromaticaberration="5" minfacetint="100,0,0,150" maxfacetint="200,0,0,220" minbodytint="100,0,0,100" maxbodytint="175,0,0,220" minafflictionoverlayalphamultiplier="0.6" maxafflictionoverlayalphamultiplier="1.0" screeneffectfluctuationfrequency="2">
       <StatusEffect target="Character" SpeedMultiplier="0.6" setvalue="true" />
@@ -86,6 +117,10 @@
         <Conditional IsLocalPlayer="True" />
         <Conditional IsDead="False" />
         <sound file="%ModDir%/Medical/Sounds/heartbeat.ogg" volume="2" dontmuffle="True" loop="true" frequencymultiplier="1.2" />
+      </StatusEffect>
+      <StatusEffect target="Character" targetlimbs="torso">
+        <Conditional scp_devilpoisoning="gte 100" />
+        <ParticleEmitter particle="blooddrop" copyentityangle="true" velocitymin="15" velocitymax="25" particlespersecond="12" scalemin="2" scalemax="3" colormultiplier="255,255,255,255" />
       </StatusEffect>
     </Effect>
     <PeriodicEffect mininterval="1" maxinterval="3">

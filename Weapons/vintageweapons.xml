@@ -1127,7 +1127,7 @@
     <aitarget sightrange="2000" soundrange="5000" fadeouttime="5" />
     <SkillRequirementHint identifier="weapons" level="90" />
   </Item>
-  <Item name="" identifier="scp_annihilator" category="Weapon" subcategory="Surplus" description="" cargocontaineridentifier="metalcrate" tags="smallitem,weapon,gun,gunsmith,mountableweapon" Scale="0.44" impactsoundtag="weaponlightdrop">
+  <Item name="" identifier="scp_annihilator" category="Weapon" subcategory="Vintage" description="" cargocontaineridentifier="metalcrate" tags="smallitem,weapon,gun,gunsmith,mountableweapon" Scale="0.44" impactsoundtag="weaponlightdrop">
     <PreferredContainer primary="weaponholder,secarmcab" />
     <PreferredContainer primary="wrecksecarmcab" spawnprobability="0.007" />
     <Price baseprice="750" sold="false"></Price>

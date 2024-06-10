@@ -64,7 +64,7 @@
     <entityname.riflebullet>Surplus Rifle Cartridge</entityname.riflebullet>
     <entitydescription.riflebullet>A 7.62x67mm FMJ cartridge, being one of the first successful prototype supercavitating options on Europa, making it ideal for long distance fauna hunting.</entitydescription.riflebullet>
     <entityname.machinepistol>Surplus Machine Pistol</entityname.machinepistol>
-    <entitydescription.machinepistol>An 11.43x23mm firearm made to bridge the gap between the Revolver and SMG, however is unpopular due to it's recoil, inaccuracy and lackluster power.</entitydescription.machinepistol>
+    <entitydescription.machinepistol>An 11.4x30mm firearm made to bridge the gap between the Revolver and SMG, however is unpopular due to it's recoil, inaccuracy and lackluster power.</entitydescription.machinepistol>
     <entityname.fraggrenade>Fragmentation Grenade</entityname.fraggrenade>
     <entitydescription.fraggrenade>A standard issue hand grenade with a thin steel casing meant to break apart on detonation, it has a 5m explosion radius and 9m fragmentation radius.</entitydescription.fraggrenade>
     <entityname.backpack>Utility Backpack</entityname.backpack>

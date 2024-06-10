@@ -876,4 +876,32 @@
       </StatusEffect>
     </Holdable>
   </Item>
+  <Item name="" identifier="scp_presowaste" category="Alien" maxstacksize="1" Tags="smallitem" canbepicked="true" description="" cargocontaineridentifier="metalcrate" scale="0.65" hideinmenus="true">
+    <PreferredContainer primary="storagecab" />
+    <Price baseprice="100" soldeverywhere="false"></Price>
+    <Deconstruct time="15" chooserandom="true" amount="2">
+      <Item identifier="carbon" commonness="0.5" />
+      <Item identifier="carbon" amount="3" commonness="0.2" />
+      <Item identifier="dementonite" outcondition="0.5" commonness="0.1" />
+      <Item identifier="silicon" commonness="0.3" />
+      <Item identifier="scp_replicatinglatex" commonness="0.1" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" sourcerect="716,669,240,27" depth="0.3" origin="0.5,0.5" />
+    <Body width="240" height="18" density="25" />
+    <Holdable canBeCombined="true" removeOnCombined="true" slots="Any" handle1="0,0" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" condition="-0.2">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="1" scalemin="2" scalemax="3" colormultiplier="15,15,15,255" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters,This" range="150" interval="2">
+        <Conditional hastag="neq radiationshielding" targetcontainer="true" />
+        <Affliction identifier="organdamage" amount="12" />
+        <Affliction identifier="scp_presolatexinfection" amount="1" probability="0.1" />
+        <Affliction identifier="organdamage" amount="12" probability="0.3" />
+      </StatusEffect>
+    </Holdable>
+  </Item>
 </Items>

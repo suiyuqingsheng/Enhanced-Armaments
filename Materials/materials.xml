@@ -616,4 +616,23 @@
     </Holdable>
     <AiTarget sightrange="1250" static="true" />
   </Item>
+  <Item name="" identifier="scp_ruinedcoilgunammobox" scale="0.5" tags="coilgunequipment,coilgunammo,ammobox" category="Material" subcategory="Salvagable" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="">
+    <PreferredContainer secondary="wreckammoboxcontainer" minamount="1" maxamount="3" spawnprobability="0.5" />
+    <Price baseprice="120" displaynonempty="true" sold="false" />
+    <Deconstruct time="10" chooserandom="true" amount="2">
+      <Item identifier="steel" commonness="0.6" />
+      <Item identifier="plastic" commonness="0.6" />
+      <Item identifier="titanium" commonness="0.2" />
+      <Item identifier="titanium" commonness="0.1" />
+      <Item identifier="lead" commonness="0.25" />
+      <Item identifier="lead" commonness="0.15" />
+      <Item identifier="depletedfuel" commonness="0.1" />
+      <Item identifier="depletedfuel" commonness="0.05" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Materials/wreckitems.png" depth="0.54" sourcerect="93,475,95,78" origin="0.5,0.5" />
+    <Body width="90" height="72" density="30" />
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+  </Item>
 </Items>

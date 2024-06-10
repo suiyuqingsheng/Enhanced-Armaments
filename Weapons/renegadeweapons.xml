@@ -23,7 +23,7 @@
     <Deconstruct time="15">
       <Item identifier="scp_basicparts" amount="2" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator,weaponfabricator" requiredtime="30">
+    <Fabricate suitablefabricators="weaponfabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="35" />
       <RequiredItem identifier="scp_ak74m" />
       <RequiredItem identifier="scp_basicparts" amount="2" />
@@ -346,8 +346,8 @@
         <Affliction identifier="bleeding" strength="20" />
         <Affliction identifier="bleeding" strength="10" probability="0.2" />
         <Affliction identifier="gunshotwound" strength="20" />
-        <Affliction identifier="gunshotwound" strength="9" probability="0.2" />
-        <Affliction identifier="stun" strength="0.2" probability="0.275" />
+        <Affliction identifier="gunshotwound" strength="9" probability="0.15" />
+        <Affliction identifier="stun" strength="0.2" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -775,7 +775,6 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="2.5" itemdamage="2" severlimbsprobability="0.05" penetration="0.05">
         <Affliction identifier="bleeding" strength="9" />
-        <Affliction identifier="bleeding" strength="6" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="gunshotwound" strength="8" probability="0.2" />
         <Affliction identifier="stun" strength="0.15" probability="0.15" />
@@ -799,8 +798,7 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colourmultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="2" itemdamage="3" severlimbsprobability="0.05" penetration="0.15">
         <Affliction identifier="bleeding" strength="7" />
-        <Affliction identifier="bleeding" strength="4" probability="0.1" />
-        <Affliction identifier="gunshotwound" strength="10" />
+        <Affliction identifier="gunshotwound" strength="12" />
         <Affliction identifier="explosiondamage" strength="8" probability="0.25" />
         <Affliction identifier="stun" strength="0.2" probability="0.15" />
       </Attack>
@@ -948,7 +946,7 @@
     <Sprite texture="%ModDir%/Weapons/weapons.png" sourcerect="202,0,224,62" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="60" density="50" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="49,-10" aimpos="52,3" handle1="-15,-15" handle2="26,5" holdangle="-35" msg="ItemMsgPickUpSelect" />
-    <RangedWeapon reload="0.095" reloadnoskill="0.145" weapondamagemodifier="0.9" reloadskillrequirement="60" barrelpos="112,4" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.098" reloadnoskill="0.145" weapondamagemodifier="0.85" reloadskillrequirement="60" barrelpos="112,4" spread="9" unskilledspread="28" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1014,7 +1012,7 @@
       <Item identifier="scp_basicparts" amount="4" />
       <Item identifier="steel" amount="2" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator,weaponfabricator" requiredtime="30">
+    <Fabricate suitablefabricators="weaponfabricator" requiredtime="30">
       <RequiredSkill identifier="weapons" level="50" />
       <RequiredItem identifier="scp_basicparts" amount="4" />
       <RequiredItem identifier="steel" amount="5" />
@@ -1535,7 +1533,7 @@
       <Item identifier="titaniumaluminiumalloy" />
       <Item identifier="plastic" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator,weaponfabricator" requiredtime="25">
+    <Fabricate suitablefabricators="weaponfabricator" requiredtime="25">
       <RequiredSkill identifier="weapons" level="60" />
       <RequiredItem identifier="scp_basicparts" amount="4" />
       <RequiredItem identifier="steel" amount="5" />

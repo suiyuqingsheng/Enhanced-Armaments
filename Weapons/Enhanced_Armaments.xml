@@ -99,10 +99,10 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1" itemdamage="1" severlimbsprobability="0.05" penetration="0.05">
-        <Affliction identifier="bleeding" strength="12.5" />
+        <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="12.5" probability="0.33" />
         <Affliction identifier="gunshotwound" strength="12" />
-        <Affliction identifier="gunshotwound" strength="7" probability="0.1" />
+        <Affliction identifier="gunshotwound" strength="6" probability="0.1" />
         <Affliction identifier="stun" strength="0.15" probability="0.15" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -605,9 +605,9 @@
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,150,150,240" scalemultiplier="0.7,0.7" />
       <Attack structuredamage="1.0" targetforce="15" itemdamage="2" severlimbsprobability="0.3" penetration="0.1">
         <Affliction identifier="bleeding" strength="30" />
-        <Affliction identifier="bleeding" strength="30" probability="0.3" />
+        <Affliction identifier="bleeding" strength="30" probability="0.35" />
         <Affliction identifier="gunshotwound" strength="50" />
-        <Affliction identifier="gunshotwound" strength="25" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="25" probability="0.2" />
         <Affliction identifier="stun" strength="0.35" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -957,7 +957,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,255,75" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="1" itemdamage="1" severlimbsprobability="0.05" penetration="0.025">
+      <Attack structuredamage="1.0" targetforce="1" itemdamage="1" severlimbsprobability="0.05" penetration="0.03">
         <Affliction identifier="bleeding" strength="10" />
         <Affliction identifier="bleeding" strength="15" probability="0.25" />
         <Affliction identifier="gunshotwound" strength="15" />
@@ -980,8 +980,7 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,255,75" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1" itemdamage="1" severlimbsprobability="0.05" penetration="0.1">
-        <Affliction identifier="bleeding" strength="6" />
-        <Affliction identifier="bleeding" strength="6" probability="0.1" />
+        <Affliction identifier="bleeding" strength="8" />
         <Affliction identifier="gunshotwound" strength="9" />
         <Affliction identifier="explosiondamage" strength="6" probability="0.2" />
         <Affliction identifier="stun" strength="0.075" />
@@ -1225,11 +1224,11 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="210,255,115,100" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1.0" targetforce="5" itemdamage="7.5" severlimbsprobability="0.05" penetration="0.2">
+      <Attack structuredamage="1.0" targetforce="5" itemdamage="7.5" severlimbsprobability="0.05" penetration="0.25">
         <Affliction identifier="bleeding" strength="30" />
-        <Affliction identifier="bleeding" strength="15" probability="0.5" />
-        <Affliction identifier="gunshotwound" strength="30" />
-        <Affliction identifier="gunshotwound" strength="25" probability="0.3" />
+        <Affliction identifier="bleeding" strength="20" probability="0.5" />
+        <Affliction identifier="gunshotwound" strength="35" />
+        <Affliction identifier="gunshotwound" strength="30" probability="0.3" />
         <Affliction identifier="stun" strength="0.2" probability="0.5" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1251,8 +1250,8 @@
       <Attack structuredamage="1.0" targetforce="5" itemdamage="25" severlimbsprobability="0.05" penetration="0.35">
         <Affliction identifier="bleeding" strength="25" />
         <Affliction identifier="bleeding" strength="10" probability="0.5" />
-        <Affliction identifier="gunshotwound" strength="25" />
-        <Affliction identifier="gunshotwound" strength="20" probability="0.1" />
+        <Affliction identifier="gunshotwound" strength="30" />
+        <Affliction identifier="gunshotwound" strength="20" probability="0.2" />
         <Affliction identifier="stun" strength="0.2" probability="0.4" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1319,8 +1318,8 @@
       <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.3" severlimbsprobability="0.05">
         <Affliction identifier="bleeding" strength="8" />
         <Affliction identifier="bleeding" strength="14" probability="0.3" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="gunshotwound" strength="7.5" probability="0.35" />
+        <Affliction identifier="gunshotwound" strength="10" />
+        <Affliction identifier="gunshotwound" strength="5" probability="0.35" />
         <Affliction identifier="stun" strength="0.1" probability="0.2" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -1446,9 +1445,9 @@
       <Attack structuredamage="1.0" targetforce="1.5" itemdamage="0.4" severlimbsprobability="0.125">
         <Affliction identifier="bleeding" strength="12.5" />
         <Affliction identifier="bleeding" strength="12.5" probability="0.5" />
-        <Affliction identifier="gunshotwound" strength="15" />
-        <Affliction identifier="gunshotwound" strength="15" probability="0.4" />
-        <Affliction identifier="stun" strength="0.1" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="12" />
+        <Affliction identifier="gunshotwound" strength="12" probability="0.4" />
+        <Affliction identifier="stun" strength="0.25" probability="0.25" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -1658,10 +1657,10 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="1.75" itemdamage="4" severlimbsprobability="0.05" penetration="0.1">
-        <Affliction identifier="bleeding" strength="10" />
+        <Affliction identifier="bleeding" strength="12" />
         <Affliction identifier="bleeding" strength="7.5" probability="0.15" />
-        <Affliction identifier="gunshotwound" strength="16" />
-        <Affliction identifier="gunshotwound" strength="7.5" probability="0.2" />
+        <Affliction identifier="gunshotwound" strength="15" />
+        <Affliction identifier="gunshotwound" strength="7.5" probability="0.25" />
         <Affliction identifier="stun" strength="0.2" probability="0.175" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
@@ -2210,11 +2209,11 @@
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,255,115,175" scalemultiplier="1,0.6" />
       <Attack structuredamage="1.0" targetforce="4" itemdamage="8" severlimbsprobability="0.35" penetration="0.175">
-        <Affliction identifier="bleeding" strength="15" />
-        <Affliction identifier="bleeding" strength="20" probability="0.25" />
-        <Affliction identifier="gunshotwound" strength="28" />
-        <Affliction identifier="gunshotwound" strength="14" probability="0.25" />
-        <Affliction identifier="stun" strength="0.25" probability="0.25" />
+        <Affliction identifier="bleeding" strength="20" />
+        <Affliction identifier="bleeding" strength="15" probability="0.25" />
+        <Affliction identifier="gunshotwound" strength="25" />
+        <Affliction identifier="gunshotwound" strength="10" probability="0.25" />
+        <Affliction identifier="stun" strength="0.25" probability="0.275" />
       </Attack>
       <StatusEffect type="OnImpact" target="UseTarget">
         <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
@@ -3949,8 +3948,8 @@
       <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
         <ParticleEmitter particle="scp_nukepulse" particleamount="1" scalemin="4" scalemax="4" />
       </StatusEffect>
-      <StatusEffect type="OnImpact" target="Contained" allowwhenbroken="true">
-        <Use />
+      <StatusEffect type="OnBroken" target="This" disabledeltatime="true">
+        <Remove />
       </StatusEffect>
     </Projectile>
   </Item>

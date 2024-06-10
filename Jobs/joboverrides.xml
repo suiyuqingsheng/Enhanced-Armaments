@@ -34,12 +34,6 @@
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
         <Item identifier="stunbaton">
           <Item identifier="batterycell" showpreview="false" />
         </Item>
@@ -62,6 +56,12 @@
           <Item identifier="revolverround" showpreview="false" />
           <Item identifier="revolverround" showpreview="false" />
         </Item>
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
+        <Item identifier="revolverround" />
         <Item identifier="revolverround" />
         <Item identifier="revolverround" />
         <Item identifier="revolverround" />
@@ -252,12 +252,6 @@
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
         <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
-        <Item identifier="scp_357round" />
         <Item identifier="scp_baton" />
         <Item identifier="stunbaton">
           <Item identifier="batterycell" showpreview="false" />
@@ -315,10 +309,6 @@
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
           <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antibleeding1" />
-          <Item identifier="antidama1" />
-          <Item identifier="antidama1" />
           <Item identifier="antidama1" />
           <Item identifier="antidama1" />
         </Item>

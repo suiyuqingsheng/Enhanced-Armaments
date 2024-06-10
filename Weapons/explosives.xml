@@ -168,8 +168,7 @@
   </Item>
   <!--Latex Grenade-->
   <Item name="" description="" identifier="scp_latexgrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="toxcab" />
-    <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="20" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="10" />
     <Price baseprice="500" sold="false"></Price>
     <Deconstruct time="10">
       <Item identifier="iron" />
@@ -756,7 +755,7 @@
   </Item>
   <!--Latex Grenade-->
   <Item name="" description="" identifier="scp_devilsgrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
-    <PreferredContainer primary="toxcab" minamount="0" maxamount="1" spawnprobability="0.075" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="1" spawnprobability="0.075" minleveldifficulty="15" />
     <PreferredContainer secondary="wreckarmcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="15" />
     <Price baseprice="400" sold="false"></Price>
     <Deconstruct time="10">
@@ -968,7 +967,7 @@
   </Item>
   <Item name="" description="" identifier="scp_hexgasgrenade" category="Weapon" subcategory="Chemical Weapons" maxstacksize="2" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert" scale="0.5" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="toxcab" />
-    <PreferredContainer secondary="wreckmedcab" minamount="0" maxamount="2" spawnprobability="0.01" minleveldifficulty="15" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="20" />
     <Price baseprice="400" sold="false"></Price>
     <Deconstruct time="10">
       <Item identifier="iron" />
@@ -1065,7 +1064,7 @@
   </Item>
   <Item name="" identifier="scp_40mmgrenadelatex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
-    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.03" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="10" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <Price baseprice="250" sold="false"></Price>
     <Deconstruct time="5">
@@ -1102,7 +1101,7 @@
   </Item>
   <Item name="" identifier="scp_40mmgrenadedevil" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
-    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.03" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="2" spawnprobability="0.075" minleveldifficulty="15" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <Price baseprice="250" sold="false"></Price>
     <Deconstruct time="5">
@@ -1139,7 +1138,7 @@
   </Item>
   <Item name="" identifier="scp_40mmgrenadehex" category="Weapon" subcategory="Chemical Weapons" maxstacksize="4" maxstacksizecharacterinventory="2" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,grenade" Scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="grenadelauncher" />
-    <PreferredContainer secondary="wreckarmcab,abandonedarmcab" minamount="1" maxamount="2" spawnprobability="0.01" />
+    <PreferredContainer primary="wrecktoxcab" minamount="0" maxamount="2" spawnprobability="0.05" minleveldifficulty="20" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <Price baseprice="450" sold="false"></Price>
     <Deconstruct time="5">
@@ -1257,5 +1256,45 @@
         <ParticleEmitter particle="impactfirearm" particleamount="1" scalemin="10" scalemax="15" velocitymin="0" velocitymax="0" />
       </StatusEffect>
     </Projectile>
+  </Item>
+  <Item name="" identifier="scp_cobaltstick" category="Weapon" maxstacksize="2" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" Scale="0.5" tags="smallitem,light,provocative" impactsoundtag="impact_soft" isshootable="true" health="12">
+    <PreferredContainer primary="wreckreactorcab,wreckengcab,wreckstoragecab" maxamount="2" spawnprobability="0.03" />
+    <Price baseprice="600" displaynonempty="true" sold="false" />
+    <Deconstruct time="15" />
+    <Fabricate suitablefabricators="fabricator" requiredtime="55">
+      <RequiredSkill identifier="weapons" level="35" />
+      <RequiredSkill identifier="electrical" level="75" />
+      <RequiredItem identifier="depletedfuel" />
+      <RequiredItem identifier="thorium" />
+      <RequiredItem identifier="scp_cobaltstick" mincondition="0" maxcondition="0" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/Weapons/Grenades.png" sourcerect="47,42,60,60" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Weapons/Grenades.png" sourcerect="0,198,50,9" depth="0.55" origin="0.5,0.5" />
+    <Body width="50" height="9" density="10" />
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" holdangle="90" throwforce="2.5" aimpos="35,-10" msg="ItemMsgPickUpSelect"></Throwable>
+    <LightComponent LightColor="75,75,255,255" Flicker="0.5" range="500" IsOn="false">
+      <sprite texture="Content/Items/Tools/tools.png" sourcerect="374,140,62,20" alpha="1.0" origin="0.5,0.5" />
+      <StatusEffect type="OnUse" targettype="This" IsOn="true" DontCleanUp="True">
+        <Conditional IsOn="eq False" targetitemcomponent="LightComponent" />
+        <sound file="Content/Items/Tools/FlareIgnite.ogg" range="800.0" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" targettype="This" Condition="-1.5" />
+      <StatusEffect type="OnActive" targettype="This">
+        <Conditional PhysicsBodyActive="eq true" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" targettype="This" IsOn="false" />
+      <StatusEffect type="OnActive" target="NearbyCharacters,This" delay="1" interval="0.1" range="500">
+        <Affliction identifier="nausea" amount="75" />
+        <Affliction identifier="radiationsickness" amount="150" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <sound file="%ModDir%/Sounds/cobaltstick.ogg" range="1000.0" volume="2" loop="true" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="%ModDir%/Sounds/cobaltstickdone.ogg" range="1000.0" volume="2" />
+      </StatusEffect>
+    </LightComponent>
+    <AiTarget sightrange="4000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
 </Items>
